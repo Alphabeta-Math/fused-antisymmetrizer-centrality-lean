@@ -1,0 +1,9 @@
+{
+  "type": "(∀ (K : Type*) (A : Type*) [Field K] [Ring A] [Algebra K A] [IsSemisimpleRing A]\n    (I : Ideal A) [Ideal.IsTwoSided I], Module.finrank K (↥I) = 1 →\n    ∀ x : A, x ≠ 0 → Ideal.span ({x} : Set A) = I →\n      x ∈ Subring.center A ∧\n        ∃ (e : A) (c : K), e ≠ 0 ∧ IsIdempotentElem e ∧ e ∈ Subring.center A ∧\n          (∀ f : A, IsIdempotentElem f → f ∈ Subring.center A → f * e = f → f = 0 ∨ f = e) ∧\n          c ≠ 0 ∧ x = c • e) ∧\n  (let x : MonoidAlgebra Complex (Equiv.Perm (Fin 2)) :=\n    1 - MonoidAlgebra.single (Equiv.swap (0 : Fin 2) (1 : Fin 2)) 1\n   let I := Ideal.span ({x} : Set (MonoidAlgebra Complex (Equiv.Perm (Fin 2))))\n   Ideal.IsTwoSided I ∧ Module.finrank Complex (↥I) = 1 ∧\n     x ≠ 0 ∧ x ^ 2 = (2 : Complex) • x ∧ ¬ IsIdempotentElem x)",
+  "value": null,
+  "source": "article",
+  "sourceReason": "The owner designates the new English manuscript as the original article. Its local TeX and matching PDF agree in §7, p. 7 on the normalization correction and the complex group-algebra example. The semisimple-algebra setting comes from arXiv:2001.11372v1, proof of Proposition 9.5(1), which the manuscript cites for the wording correction. The supplied defect-report URL returned HTTP 404, and the plan provides no portal source for this endpoint.",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/translator-95c46f3c-9cb8-4b24-b098-bb02949015cf/proposal.json"
+  ]
+}

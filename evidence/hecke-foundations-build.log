@@ -1,0 +1,15 @@
+compile TauCeti.Algebra.TypeAHeckeAlgebra.Infinite
+compile TauCeti.Algebra.TypeAHeckeAlgebra.Finite
+compile TauCeti.GroupTheory.Coxeter.BraidEquivalence
+compile TauCeti.GroupTheory.Coxeter.Matsumoto
+compile TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord
+compile TauCeti.GroupTheory.Coxeter.Hecke.Operator
+compile TauCeti.Algebra.TypeAHeckeAlgebra.Basis
+compile TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.Basic
+compile TauCeti.Algebra.Ring.QuadraticPow
+compile TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic
+compile TauCeti.GroupTheory.Coxeter.Poincare
+compile TauCeti.GroupTheory.Perm.Poincare
+compile TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization
+compile TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
+OK 33 modules

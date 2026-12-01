@@ -29,7 +29,7 @@ The Left to Solve entry `arxiv-2001.11372` summarizes the separate kernel-genera
 The supervisor inspected Tau Ceti source at exact revision
 `f6a70c1b68fb4b512b07b51ae3725c4785d8a768` (Apache-2.0). Its current
 toolchain is Lean **4.37.0-rc1**, so it is a source-adaptation lead rather
-than an importable dependency of this Lean 4.33.1 project.
+than an automatically importable dependency. The native project subsequently moved to Lean 4.36 (see below).
 
 - `TauCeti/GroupTheory/Coxeter/Hecke/Basic.lean`: the actual quotient
   presentation `CoxeterMatrix.HeckeAlgebra`, `Tw`, `Tw_mul_Tw`, standard
@@ -53,3 +53,7 @@ Canonical source prefix:
 The native investigator must check exact statements, dependencies and
 backport compatibility before admitting uses to the ledger. No compilation
 or axiom audit of these new sources has yet been performed here.
+
+## Native supplier selection after Step 2
+
+Before any translation or proof, the native package moved to Lean 4.36.0-rc2, mathlib `048fffa1dbcd080d3058fab41d8c188168595c22` and TauCeti `b2350004c40546f72a9ed4f47921b94b9517174e`, matching the owner’s existing Kronecker workspace. This is a different revision from the historical source investigation above. Exact endpoint applicability must be checked at the selected pins. Missing Hecke foundation modules are compiled in this project’s private cache, leaving owner library sources and artifacts unchanged.

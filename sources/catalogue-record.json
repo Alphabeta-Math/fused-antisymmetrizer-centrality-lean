@@ -1,0 +1,31 @@
+{
+  "repository": "https://github.com/lazy-git-dev/open-math-agents",
+  "localCommit": "4ec80d1bcd26fe27dce11e9aea23ea9ee5adbc4e",
+  "file": "data/extra2.json",
+  "fileSha256": "d85c52385b56273779f8a604937baa91146000713cdc61dbe7c27d3895c04a7b",
+  "matchingRows": [
+    [
+      "arxiv-2001.11372",
+      "Fused braids and centralisers of tensor representations of $U_q(gl_N)$",
+      6,
+      [
+        "Group Theory"
+      ],
+      "We exhibit a simple explicit element that we conjecture to generate the kernel from the fused Hecke algebra to the centraliser.\n\nWe present in this paper the algebra of fused permutations and its deformation the fused Hecke algebra. The first one is defined on a set of combinatorial objects that we call fused permutations, and its deformation is defined on a set of topological objects that we call fused braids. We use these algebras to prove a Schur--Weyl duality theorem for any tensor products of any symmetrised powers of the natural representation of $U_q(gl_N)$. Then we proceed to the study of the fused Hecke algebras and in particular, we describe explicitely the irreducible representations and the branching rules. Finally, we aim to an algebraic description of the centralisers of the tensor products of $U_q(gl_N)$-representations under consideration. We exhibit a simple explicit element that we conjecture to generate the kernel from the fused Hecke algebra to the centraliser. We prove this conjecture in some cases and in particular, we obtain a description of the centraliser of any tensor products of any finite-dimensional representations of $U_q(sl_2)$.",
+      "https://arxiv.org/abs/2001.11372",
+      [
+        "N. Crampe",
+        "L. Poulain d'Andecy"
+      ],
+      26,
+      70,
+      [
+        "math.RT",
+        "2020"
+      ],
+      "Open as stated in arXiv 2001.11372 (2020-01-30); not re-checked against later work",
+      0
+    ]
+  ],
+  "scope": "The catalogue abstract concerns kernel generation. This project solves only the explicitly identified Conjecture9.3 centrality subquestion of the same source."
+}

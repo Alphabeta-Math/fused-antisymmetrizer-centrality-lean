@@ -1,0 +1,995 @@
+{
+  "timestamp": "2026-12-01T09:16:09.173520+00:00",
+  "status": "Native Step 2 source-compatibility investigation; not endpoint proof credit. The core log reports 19/19 builds; the broader attempted port has additional failures. Axiom audits for actual uses remain required.",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "upstream": "TauCetiProject/TauCeti@f6a70c1b68fb4b512b07b51ae3725c4785d8a768",
+  "files": [
+    {
+      "path": "tau-port/TauCeti/Dynamics/ForwardOrbit.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Dynamics/ForwardOrbit.olean",
+      "sha256": "215a80401b3891dd87a37a68f2144b8bac1d9052fd607558466fc80a32d2a4c5",
+      "bytes": 30256,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Dynamics/ForwardOrbit.lean",
+      "sha256": "53c46088925d3a8dc7c6436942d9e14e13d1ead1df94f5267d55ec022cbf6c0b",
+      "bytes": 7961,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/AddCircle.log",
+      "sha256": "0616394f4e1c222cd62be0862fa0ee1a1e16c574018f287006ab4be0b56e9135",
+      "bytes": 473,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/AddCircle.lean",
+      "sha256": "f889492a74641b2a5c4ec6129c3517b7ce0af9df954f8e80dbf9292ab4e76a3c",
+      "bytes": 42681,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/GroupAction/OrbitRelQuotient.lean",
+      "sha256": "657f8ead59bbb15679c8606f04a5a0f67eae9b15c844fa6684b7a7899572990d",
+      "bytes": 79213,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Ring/QuadraticPow.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Ring/QuadraticPow.olean",
+      "sha256": "8340291ceba0793199206887bf80ecf148de202ffba1dbae2e722ded1e98b7a8",
+      "bytes": 11712,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Ring/QuadraticPow.lean",
+      "sha256": "5759a9c2fa64b9135e557a85d91b404ae7cfbabb114893313bd8d75cffbfde5a",
+      "bytes": 1027,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean",
+      "sha256": "7f96ec9b321e8887a914bf77e7a403b63e4e0bfa66d46bd4ec0d1d7ea00e2887",
+      "bytes": 27933,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/TypeAHeckeAlgebra/Coxeter.lean",
+      "sha256": "aa022398ffface44e51d913146b0f32515807c29fe9b705dc8e311204db2d5c4",
+      "bytes": 4350,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean",
+      "sha256": "b0568323bdb3f32aa7392ceae41de39c4a3470923472f56ad67369969fe8ed35",
+      "bytes": 9650,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/TypeAHeckeAlgebra/Infinite.lean",
+      "sha256": "a3e47de2e9e1c95f17c5b2aae74d3832fe759d81b5cf8f1d703a67b6b2016cb2",
+      "bytes": 38721,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/TypeAHeckeAlgebra/GroupAlgebra.lean",
+      "sha256": "584e120bbc472f07500cea85c64d665bc5680e2555ecaf2dbc1e2bce555b6768",
+      "bytes": 11271,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/TypeAHeckeAlgebra/Reverse.lean",
+      "sha256": "4f2a1f3bb16e2e2bcea9916799a9cadb0f3de22267624dcf64205672d987abf8",
+      "bytes": 13379,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/TypeAHeckeAlgebra/Basis.lean",
+      "sha256": "d2cd97e75644c9f9b8583ccc3a7c15f730bb8033a21539e23e8dab1eb23bea29",
+      "bytes": 8503,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean",
+      "sha256": "af188f8c617247d1ff3286f67e88214e7f8d4e5d2227fe8c1a60e86d1cf56b55",
+      "bytes": 8755,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.lean",
+      "sha256": "23cc8d6f4fdbebe9809ab45abd322ae09aee958d53aae4a8b6e5bd59fa1ff054",
+      "bytes": 13753,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Normalization.lean",
+      "sha256": "379af6e6c4034a410e5b738e2591d0f51271920c2aff36441c5f016d0b1923e0",
+      "bytes": 2329,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic/Basic.lean",
+      "sha256": "52613628a67dcebd1aac7c9dcf128ebd8403af53b9f8465b2f5b1aee98f147a5",
+      "bytes": 15631,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Algebra/Subalgebra/Prefix.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Algebra/Subalgebra/Prefix.olean",
+      "sha256": "6794e8d8dac380e35267d9b5eb46c5bc73f3e8ce5882c551317bf555e76c0e34",
+      "bytes": 73240,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Algebra/Subalgebra/Lattice.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Algebra/Subalgebra/Lattice.olean",
+      "sha256": "987b349282cf8088ca268ee9ab02a0b09d43cc724ad01b7b9403ff5c7af56638",
+      "bytes": 73280,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Algebra/Subalgebra/Prefix.lean",
+      "sha256": "a9ac98783f65a60563dc04f7c9b4dc01526b447999c201fafe8a83a094d8f076",
+      "bytes": 13877,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Algebra/Subalgebra/Lattice.lean",
+      "sha256": "16ba8c29a98cf9ce471ae9125601cd27157ff1bb4666fcc49ee65eb1fc2627fc",
+      "bytes": 6434,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Group/NormalizerQuotient/Basic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Group/NormalizerQuotient/Basic.olean",
+      "sha256": "e6b3f856f3b46f9e5493d1129007967a82863521263c18eda8bb17cb7291906b",
+      "bytes": 131624,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Group/NormalizerQuotient/Basic.lean",
+      "sha256": "bd219c8fdf0b187abc4eeecf7e8ba3d0ba8ea01279f370f4a51f2e57c8968d51",
+      "bytes": 13378,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Group/Subgroup/Map.olean",
+      "sha256": "5c10286c3746efd3d7243d264a88dad5622cc4257af119db2e189d28e0a1c0a4",
+      "bytes": 312880,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Group/Subgroup/Map.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Group/Subgroup/Map.lean",
+      "sha256": "708731aa1a2d62466d88d115077e16c22bc8869d1b2ac088a3d9f70193480959",
+      "bytes": 38095,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Group/Action/End.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Group/Action/End.olean",
+      "sha256": "c0b0d1625c252b9fe92b60a5d41a897f3a8948cb7f34ccbfa7c9e404c47530c8",
+      "bytes": 35504,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Group/Action/End.lean",
+      "sha256": "f4711b7576110af79e503bc97bd6aa78b9cac34ca424e38fe23c784e071c1ada",
+      "bytes": 3657,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Module/Torsion/Basic.olean",
+      "sha256": "617d7274cb3b91016a212ff0bdaae9c00654e025f5b1fd24a1661744a23de511",
+      "bytes": 312832,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Module/Torsion/Basic.log",
+      "sha256": "16b964e00e1edd15c1d0f4e6575010a2aae04c2c3a687c10ff51bcb170a897ef",
+      "bytes": 97,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Algebra/Module/Torsion/Basic.lean",
+      "sha256": "01a848382e9dbe3cce623b7773c80f31934cee3bb89e52d103446db39bda8cfa",
+      "bytes": 31638,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Index/Basic.log",
+      "sha256": "7aae7902e810b3bcd5872346c04f7b41503c045242e527c9be4c5accc7030836",
+      "bytes": 911,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Index/Basic.lean",
+      "sha256": "a3d75c2d2557103b508e160ce9e1f7842d2822820202f857fbfc75d850256a95",
+      "bytes": 33911,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/GroupAction/Closure.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/GroupAction/Closure.olean",
+      "sha256": "0f56a1ea7aaa39f027925415821abfc8e250c3dfa53a7272ad62a164dd461f9c",
+      "bytes": 38968,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/GroupAction/Closure.lean",
+      "sha256": "533f4efff41d0ce9317355e9cd993c4009a2a1088d75fd61678de45810698c0b",
+      "bytes": 5738,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/QuotientGroup/KerEquiv.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/QuotientGroup/KerEquiv.olean",
+      "sha256": "7847157c196aa1be4f16cf27bc47fd7c7a574b2989e4ffd6a3dcc3226a8161c7",
+      "bytes": 90168,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/QuotientGroup/KerEquiv.lean",
+      "sha256": "e24bcfb0d80784a99d6880e176e92cbf1775d7fb1033326a9cea48128c3130e3",
+      "bytes": 8338,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/ProdCongr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/ProdCongr.olean",
+      "sha256": "a8a09efb576e027fc4b0b7fc6fc446256f23cdc112690cae1a77eb749c7b86cb",
+      "bytes": 19032,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/Partition.lean",
+      "sha256": "8ccd1f01251375750bd86a91e513e3081581ee3c61a030150f2de5a7a35df4ff",
+      "bytes": 41534,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/ProdCongr.lean",
+      "sha256": "9bd809dc366adcec76a0b6b4eecb5e9a50a11f89b1aaabf47b19d9d0c976c2a3",
+      "bytes": 5354,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/SwapFactors.lean",
+      "sha256": "31e018e071d48619c192ae1549848c0a5d630919f6fd5b0a009391ad55cc2d60",
+      "bytes": 47377,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/Basic.lean",
+      "sha256": "7e03cac6d69d25fc7c3c84af96026549b6115a7682e5a84d092f34cbd903bfec",
+      "bytes": 49039,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/Fin.lean",
+      "sha256": "d307678e86b2aeea532d3ed9aeb370113131cb9935646c5b4e7d5d35abf3a48b",
+      "bytes": 19245,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/SumCongr.lean",
+      "sha256": "0754ec7404fbe0cb4a41569ee9c0ca0dda0b0821cf82af3e82ab18d030d97bcd",
+      "bytes": 29276,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/Inversion.lean",
+      "sha256": "cb87df4a105f4c38a9047c3048078f79a35723cdbe838a75329f99990ce57153",
+      "bytes": 27319,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/Parabolic.lean",
+      "sha256": "38e66ec244c7c90ac630acf3c2e9276f37411c5046981664b7354a2bce1f566c",
+      "bytes": 13984,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/Poincare.lean",
+      "sha256": "e1ae747ec7ea1b056f743f85a15e1fb7e0b666920bd74568f915196f0f126659",
+      "bytes": 2459,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/Coxeter.lean",
+      "sha256": "d4e2bf7525d47a774ce1ec8a7f4b977c77a3946c8cafe920fca8681b2b2eb757",
+      "bytes": 29063,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Restriction.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Restriction.olean",
+      "sha256": "7bda913b30a7d8e549e6e760a0d1408d99343e85f467b6d74a66abe2f831f8fc",
+      "bytes": 35288,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Matsumoto.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Matsumoto.olean",
+      "sha256": "7bda3569a01e59eceb1c0ae63121a29f40e4c0b20cbb3c9733b913bc2d6d4b9f",
+      "bytes": 21976,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/ExchangeCondition.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/ExchangeCondition.olean",
+      "sha256": "63a8e94f41858b056a929f8822e5338f7437ce4224b366e7d8764531c420012b",
+      "bytes": 61584,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Bruhat.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Bruhat.olean",
+      "sha256": "2d504a67f345d314a34bff47f2451c36cbae927ee70e33cbbac5b09860d2f51f",
+      "bytes": 158264,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Dihedral.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Dihedral.olean",
+      "sha256": "d2a8d317a54377d4ef646128d7cfbf9ba1596aba6f8b1c038c695d440c21e528",
+      "bytes": 86056,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Parabolic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Parabolic.olean",
+      "sha256": "65351640ac1f7a032fbf72aa11c2ec026773f537ea676c4fd8349517b6405df6",
+      "bytes": 132576,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/StrongExchange.olean",
+      "sha256": "1974bf893c647629df0468b52b8b255a45201c3fa59d727a30a7351e37843d35",
+      "bytes": 93024,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Artin.olean",
+      "sha256": "34257528cfff45c71f5d4c2d204f3f346a319b09d7b0107da07d6c06dc5869d7",
+      "bytes": 113104,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/StrongExchange.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Poincare.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Poincare.olean",
+      "sha256": "4570d8453bbed07d3a417559e9e0a4823841aea48dc39b492b1f325ddb64fb33",
+      "bytes": 44800,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Artin.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Length.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Length.olean",
+      "sha256": "3777c0ac183348ab67307d07efb986ad6739d08f4a3520fb2128f975f11b607f",
+      "bytes": 93040,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Matrix.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/BraidEquivalence.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Matrix.olean",
+      "sha256": "d2c1cb0ebc158245fc373699c00682c424b8af5117d088254fecf879e9bf5c2b",
+      "bytes": 27792,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/BraidEquivalence.olean",
+      "sha256": "ac57542ab6f739acb5985121b3754f678b668a99e613f85ddd7523aa8256e5f3",
+      "bytes": 40512,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Basic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Basic.olean",
+      "sha256": "71dc8fa701c7ed5d9ae2a67eacd91a0c188688df93b67cea8aec290f3e5e5235",
+      "bytes": 105712,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Artin.lean",
+      "sha256": "ac6692224867cd6f60e74771583bc042e916d4d683548e50e2f7f15570d59ff0",
+      "bytes": 21141,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Bruhat.lean",
+      "sha256": "23f630749c346a51761dda0cc1c8fb39615fae0290557954e9a0b2721ef5c8aa",
+      "bytes": 35210,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Matrix.lean",
+      "sha256": "ad4a428cef054307c0dbe275d8797ca5cd1b87f4c4aa38ead91a844475e2cfce",
+      "bytes": 4763,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Dihedral.lean",
+      "sha256": "f5be8480fb3d4f5ca2f54357cf7756806c3a32dbc7ce4ba7041f99c45fb19e60",
+      "bytes": 23704,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/BraidEquivalence.lean",
+      "sha256": "62e4342533ee2ac57fbf17be11ef3fa365e3596313f7c620a3c66013236b7d9f",
+      "bytes": 8881,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Basic.lean",
+      "sha256": "5e6347f6c0ae075b33a217e074fa357cc2917fa0db18b36dab2847bed68e26bf",
+      "bytes": 16938,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Restriction.lean",
+      "sha256": "c0eb7016fe350f04ebafbd827bba1398bd47c94082ab98945f51c7f55a4ad30d",
+      "bytes": 9491,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Poincare.lean",
+      "sha256": "ceb05e822d56c693dc111a590ad5266240fc5f2a35c1c5dbd18c9228427d2129",
+      "bytes": 12377,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/StrongExchange.lean",
+      "sha256": "413a7b8be475f4039c2ff354e3b490759a8d05645a17418d89d8a2aa9a560915",
+      "bytes": 31232,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/ExchangeCondition.lean",
+      "sha256": "4dbe0a49d2a33ba8e3ada46a273e0e41096e5a45269a9f7f333d82aea1f7f357",
+      "bytes": 24181,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Length.lean",
+      "sha256": "f5528959344bd9f89cc1b7633c6571c804e075be33a657ba1a33476f73422cf6",
+      "bytes": 11823,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Matsumoto.lean",
+      "sha256": "64892e2cdee487ad98c98b4e9ca0f078ca3529d7eca2121187e0d3ed9df3f627",
+      "bytes": 10741,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Parabolic.lean",
+      "sha256": "93dea6730dc393473bb3e51822ff899e7795ab5ec03a77b1d50185fbe0b0c39b",
+      "bytes": 31681,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Geometric/Basic.olean",
+      "sha256": "f18962c76d977bbd470becd7f9c9f7c3167f156c87434a293364eaa24ea8ccb8",
+      "bytes": 106048,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean",
+      "sha256": "9dc6ec459ab6c75737ad413824f49f1c554851340e2d61f26a3a858830298826",
+      "bytes": 30320,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Geometric/Basic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Basis.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Basis.olean",
+      "sha256": "bf6868e9020487e3589371b089ea74b59745e6cac7ec889fd14c19fe66d79bcb",
+      "bytes": 66032,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Reverse.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Reverse.olean",
+      "sha256": "c869cfb769b0529fca981a67bd0b6f14874ed8f722a9a2f0b78ddacca6033cd3",
+      "bytes": 80048,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Operator.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Operator.olean",
+      "sha256": "0a02ac038747159ac2613845f01a7c12167b4849d4dde1dd07d41d7541d65d43",
+      "bytes": 85728,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Basic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Basic.olean",
+      "sha256": "c58e8a0681ad4f8481b284a63b14f03ca74c12ad54b0bd89bbb3204fa9911217",
+      "bytes": 319264,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Operator.lean",
+      "sha256": "3080b8795eedfe7b0111cf10cf071149420d00a66c5019f76bc24e41a166f3ef",
+      "bytes": 11663,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Basic.lean",
+      "sha256": "cc4a6292c077ca655139a75b7bcb9736ec3d6899e43f941fde09d1b5c6e876ab",
+      "bytes": 17530,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Basis.lean",
+      "sha256": "ae2e576b942940150f09cc0b864749132c375cd2458ed80af75eaa45d19b7ae5",
+      "bytes": 9892,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Coxeter/Hecke/Reverse.lean",
+      "sha256": "98fc43b49108e518d56034ec11c0f532f2721ff24ae56f8f85fd53ca84c6159a",
+      "bytes": 7035,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/Cycle/Colouring.lean",
+      "sha256": "2ef763f39ced44208aa03cfaef41d9b478659e01637cef26e8f2330c6d2d2a01",
+      "bytes": 2854,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/WreathProduct/Basic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/WreathProduct/Basic.olean",
+      "sha256": "7724b610f68f9b77525733574c61fd212f848e2ee17f1bbe6b745dbe8f95fdd9",
+      "bytes": 426752,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean",
+      "sha256": "88d59a9478febb95632061688ec51b8bfc22e00b4531cba4b82fb52615b09682",
+      "bytes": 31693,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/Perm/OrbitCount/Basic.lean",
+      "sha256": "73fab1bbf61c73f884672954db118006dd729fa9607f5ce7e80da641237986ef",
+      "bytes": 36837,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/SpecificGroups/Braid/Basic.lean",
+      "sha256": "a2ac7b71defac51613f5c2093647a61de8406593633fe9c952fe5a839c9a3a7b",
+      "bytes": 35756,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/GroupAction/Orbit/Basic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/GroupAction/Orbit/Basic.olean",
+      "sha256": "a605ebe7b9d77c091aa49460b37953d514714f93e98c9cc24c93c254dd9e2e3e",
+      "bytes": 74664,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/GroupAction/Orbit/Basic.lean",
+      "sha256": "4ad3a30e760e6b37eabcf577ea21a70dff2d451e5384f659592b46a7209ef303",
+      "bytes": 9384,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/GroupTheory/GroupAction/Orbit/Card.lean",
+      "sha256": "ecf88518ba3551b4a85dc9c2cb24e0fa36539f8afdcbd23ac75fa5dc08476381",
+      "bytes": 12306,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Setoid/Basic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Setoid/Basic.olean",
+      "sha256": "dda9922ffd28fd5c4a684f3af364a8c71101abf74165795b64ee7ba90b0eae28",
+      "bytes": 23032,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Setoid/Basic.lean",
+      "sha256": "6aac33b3c4fb50faebc62fb6db492c1e2187de5852a9f7ba6bbc3dd78d023612",
+      "bytes": 5146,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Multiset/Fintype.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Multiset/Fintype.olean",
+      "sha256": "1646975337b850eaa3ff26042847d846e4019c263e4667e1c8c90337cf1c23d9",
+      "bytes": 20896,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Multiset/Fintype.lean",
+      "sha256": "7c115cd2804b6c0c362cdc722e467d3f9ac90b1b4eeb91ad83c16e1d1afba645",
+      "bytes": 3426,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Finset/Inversions.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Finset/Inversions.olean",
+      "sha256": "2030ac2b2c5ca0991418fbb69f1c49e2f761e12daf5d54392876f285a673947f",
+      "bytes": 110120,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Finset/Inversions.lean",
+      "sha256": "38563192f3a2f8fdeedfcdf859d66bb8ec9bb77bb94ed84acba92c87880f31bf",
+      "bytes": 19040,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Fin/Sum.olean",
+      "sha256": "9cc149a4df6ba63e5d24fbb13d83b52bf4f1d5725c4e1eea0749acdc50777b44",
+      "bytes": 102464,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Fin/Sum.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Fin/Basic.olean",
+      "sha256": "0c5fa8fc5326a794211cf92860d575f961a1ad23dbde0c76704d47bd58397e04",
+      "bytes": 245304,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Fin/Basic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Fin/Basic.lean",
+      "sha256": "44561fab5c7cfd5f31b2247810b78b0d710f9c425880d92598ae557691261498",
+      "bytes": 69035,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Fin/Sum.lean",
+      "sha256": "9af457d1347ac519128ab0f2c0becd46e14094760cf375ffbac158b7c3f61cab",
+      "bytes": 18236,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/List/Rotate.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/List/Rotate.olean",
+      "sha256": "f6d9f570296862cc1718b52d63e89daf43812ffff2e742de79c3d2dfbd692c21",
+      "bytes": 61808,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/List/Rotate.lean",
+      "sha256": "37b4e0128013112c83b000958ca30c38ec3734c23754a4e77d8ce6badc5c1659",
+      "bytes": 14199,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Int/Cast/Basic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Int/Cast/Basic.olean",
+      "sha256": "b2c372eda6507e41a20ce6468ea45e530a506f53a1e9135b24c0452b4dd79034",
+      "bytes": 8112,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Int/Cast/Basic.lean",
+      "sha256": "eb4c1ec6ea087b9815fc8bbf99405882b1d265d0c8bbf594ddaf5e13777adb92",
+      "bytes": 897,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Nat/Factorial/Basic.log",
+      "sha256": "4d1d5048df0facb8bf23568e90a071bef444e4b046307a89e178a58d571d546f",
+      "bytes": 672,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Data/Nat/Factorial/Basic.lean",
+      "sha256": "35c858bc8acb8419d6a7a58db2a57a93eee0345902c29a93035465fc46403b0e",
+      "bytes": 8897,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Logic/Equiv/Basic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Logic/Equiv/Basic.olean",
+      "sha256": "a6a82364921f64b4d2635c53c88c98e4518c5a8690fe0a401dc7c2b15f9e97b7",
+      "bytes": 99432,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Logic/Equiv/Basic.lean",
+      "sha256": "b3e4ef01e88b1e9f544036f95edb076e8d239888a0772efefe364730de2eac84",
+      "bytes": 11697,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Analysis/SpecialFunctions/Hyperbolic.lean",
+      "sha256": "5bc4e43d117ac72449f0560f3de8c6c244d7d86230e19215b8c32a47a086ac95",
+      "bytes": 28613,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Analysis/SpecialFunctions/Trigonometric/Bounds.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Analysis/SpecialFunctions/Trigonometric/Bounds.olean",
+      "sha256": "21f634768f501a5ed46de3a7d0a31438649621d9a593940d87c43eb50c61a10f",
+      "bytes": 36120,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Analysis/SpecialFunctions/Trigonometric/Angle.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Analysis/SpecialFunctions/Trigonometric/Angle.olean",
+      "sha256": "b6d28b7398007d32d17b4d2f11e62ab21775eeed93b37eef170c3823b40fce4a",
+      "bytes": 28144,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
+      "sha256": "43a7fb657f636da46773c8916fd026746032d0a67bb3c34b8845740c1147af84",
+      "bytes": 10024,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Analysis/SpecialFunctions/Trigonometric/Angle.lean",
+      "sha256": "8aaf3231569ffbb2e8dbbe38d579ee6a38d7e015e24ff9e965bc95afe2300bce",
+      "bytes": 9792,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Combinatorics/Enumerative/Partition/Basic.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Combinatorics/Enumerative/Partition/Basic.olean",
+      "sha256": "d36e3f28e5f8d1c086ee273920da799a57f7286ac90a204f4a47c5903b21419c",
+      "bytes": 40008,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-port/TauCeti/Combinatorics/Enumerative/Partition/Basic.lean",
+      "sha256": "a26f44ce0aba0ee5bccdf3263db4957c04a45313d3b2511bd71a85d99358eb37",
+      "bytes": 7307,
+      "stable_during_copy": true
+    },
+    {
+      "path": "MackeyAudit.lean",
+      "sha256": "864457082cda06f4627f57580ec014331f1259860ae3da8c2dfed41613fc97de",
+      "bytes": 704,
+      "stable_during_copy": true
+    },
+    {
+      "path": "MackeyAudit.txt",
+      "sha256": "93914afbaa49b179575379216c14b390ab8076a6764ea865f14fef41b15a4e4f",
+      "bytes": 8568,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau_build.py",
+      "sha256": "31af23b9d1449bc1e298ad8a9663a5f8fa8454c7e192856a1facf1de0215142a",
+      "bytes": 1700,
+      "stable_during_copy": true
+    },
+    {
+      "path": "fetch_tau.py",
+      "sha256": "977a70d576880d612a1ffa76bb08185dae6c78395fa4edf4abf9994617f95dbc",
+      "bytes": 1298,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-core-build.log",
+      "sha256": "e1039340c2ad32ab0065cf6e77b9e06a0ae7fba838b4e41c8817783b3337b748",
+      "bytes": 333,
+      "stable_during_copy": true
+    },
+    {
+      "path": "tau-build.log",
+      "sha256": "2526eb80e5b84295c4561837395ea835aad4c5684c15734667f4055b9026014d",
+      "bytes": 1759,
+      "stable_during_copy": true
+    }
+  ],
+  "archiveSha256": "7043f7fb6b3f58a0795f95ce239009c84227f88c68a144a21311e3628ef33181",
+  "archiveBytes": 1628209
+}

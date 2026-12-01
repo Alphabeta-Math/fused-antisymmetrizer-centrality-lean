@@ -1,0 +1,84 @@
+warning: TauCeti: repository has local changes:
+  /home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/packages/TauCeti
+TauCeti.TypeAHeckeAlgebra.basisTw.{u_1, u_2} {R : Type u_1} [CommRing R] (q : Rˣ) {n : ℕ} {W : Type u_2} [Group W]
+  (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) : Module.Basis W R (TauCeti.TypeAHeckeAlgebra R q n)
+'TauCeti.TypeAHeckeAlgebra.basisTw' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.coe_basisTw.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2} [Group W]
+  (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) :
+  ⇑(TauCeti.TypeAHeckeAlgebra.basisTw q cs) = TauCeti.TypeAHeckeAlgebra.Tw q cs
+'TauCeti.TypeAHeckeAlgebra.coe_basisTw' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.regularRep_injective.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) :
+  Function.Injective ⇑(TauCeti.TypeAHeckeAlgebra.regularRep q cs)
+'TauCeti.TypeAHeckeAlgebra.regularRep_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.parabolic.{u_1} {R : Type u_1} [CommRing R] (q : Rˣ) {n : ℕ} (J : Set (Fin (n - 1))) :
+  Subalgebra R (TauCeti.TypeAHeckeAlgebra R q n)
+'TauCeti.TypeAHeckeAlgebra.parabolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.parabolicBasis.{u_1, u_2} {R : Type u_1} [CommRing R] (q : Rˣ) {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) :
+  Module.Basis (↥(cs.parabolic J)) R ↥(TauCeti.TypeAHeckeAlgebra.parabolic q J)
+'TauCeti.TypeAHeckeAlgebra.parabolicBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.parabolicCosetEquivRight.{u_1, u_2} {R : Type u_1} [CommRing R] (q : Rˣ) {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) :
+  ({ d // cs.IsMinimalCosetRep J d } →₀ ↥(TauCeti.TypeAHeckeAlgebra.parabolic q J)) ≃ₗ[R]
+    TauCeti.TypeAHeckeAlgebra R q n
+'TauCeti.TypeAHeckeAlgebra.parabolicCosetEquivRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.parabolicCosetEquiv.{u_1, u_2} {R : Type u_1} [CommRing R] (q : Rˣ) {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) :
+  ({ d // ∀ i ∈ J, ¬cs.IsLeftDescent d i } →₀ ↥(TauCeti.TypeAHeckeAlgebra.parabolic q J)) ≃ₗ[R]
+    TauCeti.TypeAHeckeAlgebra R q n
+'TauCeti.TypeAHeckeAlgebra.parabolicCosetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) [Finite ↥(cs.parabolic J)]
+  (a : R) : TauCeti.TypeAHeckeAlgebra R q n
+'TauCeti.TypeAHeckeAlgebra.parabolicEigenSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.T_mul_parabolicEigenSum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) [Finite ↥(cs.parabolic J)] {a : R}
+  (ha : a * a = (↑q - ↑q⁻¹) * a + 1) {i : Fin (n - 1)} (hi : i ∈ J) :
+  TauCeti.TypeAHeckeAlgebra.T q i * TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a =
+    a • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+'TauCeti.TypeAHeckeAlgebra.T_mul_parabolicEigenSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_T.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) [Finite ↥(cs.parabolic J)] {a : R}
+  (ha : a * a = (↑q - ↑q⁻¹) * a + 1) {i : Fin (n - 1)} (hi : i ∈ J) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a * TauCeti.TypeAHeckeAlgebra.T q i =
+    a • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+'TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.Tw_mul_parabolicEigenSum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Finite ↥(cs.parabolic J)] {a : R} (ha : a * a = (↑q - ↑q⁻¹) * a + 1) {w : W} (hw : w ∈ cs.parabolic J) :
+  TauCeti.TypeAHeckeAlgebra.Tw q cs w * TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a =
+    a ^ cs.length w • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+'TauCeti.TypeAHeckeAlgebra.Tw_mul_parabolicEigenSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_Tw.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Finite ↥(cs.parabolic J)] {a : R} (ha : a * a = (↑q - ↑q⁻¹) * a + 1) {w : W} (hw : w ∈ cs.parabolic J) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a * TauCeti.TypeAHeckeAlgebra.Tw q cs w =
+    a ^ cs.length w • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+'TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_Tw' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_self.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Fintype ↥(cs.parabolic J)] {a : R} (ha : a * a = (↑q - ↑q⁻¹) * a + 1) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a * TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a =
+    (∑ w, a ^ (2 * cs.length ↑w)) • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+'TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.isIdempotentElem_smul_parabolicEigenSum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ}
+  {n : ℕ} {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Fintype ↥(cs.parabolic J)] {a : R} (ha : a * a = (↑q - ↑q⁻¹) * a + 1) (h : IsUnit (∑ w, a ^ (2 * cs.length ↑w))) :
+  IsIdempotentElem (↑h.unit⁻¹ • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a)
+'TauCeti.TypeAHeckeAlgebra.isIdempotentElem_smul_parabolicEigenSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_univ_mul_self_eq_prod.{u_1} {R : Type u_1} [CommRing R] (q : Rˣ) (n : ℕ)
+  {a : R} (ha : a * a = (↑q - ↑q⁻¹) * a + 1) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (TauCeti.permCoxeterSystem n) Set.univ a *
+      TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (TauCeti.permCoxeterSystem n) Set.univ a =
+    (∏ d ∈ Finset.Icc 1 n, ∑ j ∈ Finset.range d, a ^ (2 * j)) •
+      TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (TauCeti.permCoxeterSystem n) Set.univ a
+'TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_univ_mul_self_eq_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TauCeti.TypeAHeckeAlgebra.permutationModuleBasis.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) [Finite ↥(cs.parabolic J)] :
+  Module.Basis { d // cs.IsMinimalCosetRep J d } R ↥(TauCeti.TypeAHeckeAlgebra.permutationModule cs J)
+'TauCeti.TypeAHeckeAlgebra.permutationModuleBasis' depends on axioms: [propext, Classical.choice, Quot.sound]

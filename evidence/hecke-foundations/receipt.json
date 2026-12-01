@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "compileLog": "../hecke-foundations-build.log",
+  "axiomAudit": "axiom-audit.log",
+  "axiomAuditCommand": "lake env lean verification/HeckeFoundationAudit.lean",
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarationCount": 16,
+  "archiveSha256": "62faf032a57dec7cdca4e57997d4759427e3ae6454697c0220bd7d6d77ad62ec",
+  "archiveBytes": 7838478,
+  "scope": "Only foundations, not the main centrality theorem. These source/artifact hashes are checked independently of native main-proof credit."
+}

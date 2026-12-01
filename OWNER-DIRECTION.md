@@ -36,3 +36,7 @@ Do not weaken the all-parameter centrality theorem to a conditional
 interface or to the classical specialization. Source-scoped PR preparation
 does not assert site acceptance or solve the separate kernel-generation
 conjecture.
+
+The native toolchain was changed before any translation/proof to match the existing Kronecker workspace (see evidence/toolchain-selection.json). Reuse of the owner's own proof code is explicitly authorized; absence of a published license must not be treated as an owner-permission blocker.
+
+Prepared native reuse: `OwnerReuse/ParabolicOrbitTableClassification.lean` keeps the entire owner proof body unchanged and narrows its imports. It has compiled in this package. `verification/HeckeFoundationAudit.lean` checks the compiled actual type-A Hecke foundations; evidence is in `evidence/hecke-foundations/`. These are suppliers, not main theorem credit.

@@ -1,0 +1,12 @@
+{
+  "stage": "after Step2 before any translation or proof",
+  "ownerDirections": [
+    "reuse own proofs whenever available",
+    "any kernel version with compiled evidence"
+  ],
+  "nativeLean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "TauCeti": "b2350004c40546f72a9ed4f47921b94b9517174e",
+  "reason": "Matches existing owner Kronecker proofs; avoids unneeded backwards port. Historical Step2 ledger requires exact revised-pin connections; no inherited proof credit.",
+  "previousLean": "leanprover/lean4:v4.33.1"
+}

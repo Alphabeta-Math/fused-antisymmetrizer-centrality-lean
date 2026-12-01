@@ -1,0 +1,35 @@
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization
+import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
+
+#check TauCeti.TypeAHeckeAlgebra.basisTw
+#print axioms TauCeti.TypeAHeckeAlgebra.basisTw
+#check TauCeti.TypeAHeckeAlgebra.coe_basisTw
+#print axioms TauCeti.TypeAHeckeAlgebra.coe_basisTw
+#check TauCeti.TypeAHeckeAlgebra.regularRep_injective
+#print axioms TauCeti.TypeAHeckeAlgebra.regularRep_injective
+#check TauCeti.TypeAHeckeAlgebra.parabolic
+#print axioms TauCeti.TypeAHeckeAlgebra.parabolic
+#check TauCeti.TypeAHeckeAlgebra.parabolicBasis
+#print axioms TauCeti.TypeAHeckeAlgebra.parabolicBasis
+#check TauCeti.TypeAHeckeAlgebra.parabolicCosetEquivRight
+#print axioms TauCeti.TypeAHeckeAlgebra.parabolicCosetEquivRight
+#check TauCeti.TypeAHeckeAlgebra.parabolicCosetEquiv
+#print axioms TauCeti.TypeAHeckeAlgebra.parabolicCosetEquiv
+#check TauCeti.TypeAHeckeAlgebra.parabolicEigenSum
+#print axioms TauCeti.TypeAHeckeAlgebra.parabolicEigenSum
+#check TauCeti.TypeAHeckeAlgebra.T_mul_parabolicEigenSum
+#print axioms TauCeti.TypeAHeckeAlgebra.T_mul_parabolicEigenSum
+#check TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_T
+#print axioms TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_T
+#check TauCeti.TypeAHeckeAlgebra.Tw_mul_parabolicEigenSum
+#print axioms TauCeti.TypeAHeckeAlgebra.Tw_mul_parabolicEigenSum
+#check TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_Tw
+#print axioms TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_Tw
+#check TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_self
+#print axioms TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_self
+#check TauCeti.TypeAHeckeAlgebra.isIdempotentElem_smul_parabolicEigenSum
+#print axioms TauCeti.TypeAHeckeAlgebra.isIdempotentElem_smul_parabolicEigenSum
+#check TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_univ_mul_self_eq_prod
+#print axioms TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_univ_mul_self_eq_prod
+#check TauCeti.TypeAHeckeAlgebra.permutationModuleBasis
+#print axioms TauCeti.TypeAHeckeAlgebra.permutationModuleBasis

@@ -1,0 +1,281 @@
+{
+  "role": "article-results",
+  "context": {
+    "title": "Centrality of fused antisymmetrizers by parabolic Mackey compression",
+    "request": "Formalize the complete NEW English paper in english/fused-antisymmetrizer-centrality.tex and its matching PDF in this repository, including its exact main theorem and every substantial stated lemma/result. This is NOT a request to inventory the entire old CP or GP article. The new manuscript is the original article for this run. It proves CP arXiv:2001.11372 Conjecture9.3 for arbitrary positive k, exactly r=N+1 blocks, all commutative coefficient rings with q and block Poincare denominator units; original complex q is included. No ordered-block hypothesis or ambient semisimplicity is required. Keep kernel generation distinct and out of scope. User explicitly requires full English theorem, precise native Lean endpoints, complete proof, honest verification and a standalone GitHub/WSL repo ready for a LeftToSolve source-scoped PR, similar to Alphabeta-Math/wreath-mixed-hom-lean. The new English manuscript is locally accessible; read the exact local TeX/PDF even if its public URL is not yet available. Read sources/README.md, sources/manifest.json, evidence/exploration and docs/reviews/english. The three preliminary GPT6.1Sol/high assistants independently accepted the algebraic norm proof, and the diagram specialist accepted the repaired typed diagrams. These are English reviews, NOT Lean proof credit. Reuse Mathlib and established reputable verified repositories, especially exact existing Coxeter/parabolic declarations and Ian Xiao's /home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean (currently Lean4.36, so adapt/verify exact declarations if useful; do not import incompatible oleans). Relevant group-diagram theory: finite parabolic doublecoset matrices, intersection groups, right-curl transfer formula. All q-Hecke extension facts must be proved in the new library. Main proof: relative norm Z=sum minimal right Jcosets Td a Td_inverse_word is central; P-J doublecoset collision cancellation kills all but one transversal; lower-length annihilation replaces algebra inverse Gamma^-1 after a,e sandwich; eZe=prod[k_i]q² X; unit scalar yields corner centrality. Main Lean endpoint must refer to the actual type-A Hecke algebra/presentation and actual symmetrizers, gamma and antisymmetrizer, with every structural bridge proved. Do not assume norm centrality, collision, compression or inverse replacement as hypotheses of the advertised main theorem. Abstract interface lemmas are useful, but an uninstantiated structure or a conditional stand-in does not formalize the source main result. Do not silently downgrade to q=1 or a finite computation. If a new faithful Hecke basis construction or standard relation is missing, plan and prove it or report the exact blocker honestly; preserve independent work. Use specific Mathlib imports, local helper declarations for routine decomposition, exact reused suppliers and truthful provenance. No sorry/axioms/unchecked computation in verified proof files. Formalize any displayed diagram equality only against its actual typed evaluation, with termwise eligible ordinary dots and separate explicitly defined Hecke coupons. Retain all original statement scope and the English–Lean connection. Keep source native-state and compiler/axiom evidence. Stop after native Step4 graph verification: deferCloseout true, no Step5 required. No LeftToSolve PR or other external messages without explicit instruction; prepare submission files only.",
+    "article": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf",
+    "portal": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean",
+    "directory": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
+    "github": "Alphabeta-Math/fused-antisymmetrizer-centrality-lean",
+    "visibility": "public",
+    "lean": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "existing": true,
+    "moduleRoot": "FusedCentrality",
+    "deferCloseout": true,
+    "defectReport": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects"
+  },
+  "answer": [
+    {
+      "id": "FullCentrality",
+      "title": "Full centrality",
+      "article": {
+        "statement": "Let $r=N+1\\ge2$ and let $\\mathbf k=(k_1,\\ldots,k_r)$ be positive integers.\nPut $m=\\sum_i k_i$, $b_i=\\sum_{j<i}k_j$, and\n$B_i=\\{b_i+1,\\ldots,b_i+k_i\\}$. The Young parabolic subgroup is\n$P=\\prod_i\\mathfrak S(B_i)\\le W=\\mathfrak S_m$. Products of permutations act from\nright to left. Their Coxeter length $\\ell(w)$ is the number of inversions.\n\nLet $R$ be a commutative unital ring and let $q\\in R^\\times$.\nWrite\n\\[\n [j]_{q^2}=1+q^2+\\cdots+q^{2(j-1)},\\qquad\n Q_P=\\prod_{i=1}^r\\prod_{j=1}^{k_i}[j]_{q^2}.\n\\]\nWe assume $Q_P$ is a unit. The Hecke algebra $\\mathcal H_m=\\mathcal H_m(R,q)$\nhas generators $T_1,\\ldots,T_{m-1}$, the braid and distant-commutation\nrelations, and\n\\[\n (T_i-q)(T_i+q^{-1})=0,\\qquad T_i^2=1+(q-q^{-1})T_i.\\tag{1}\n\\]\nThe standard basis $\\{T_w:w\\in W\\}$ and its multiplication rule are\nused throughout:\n\\[\n T_sT_w=\\begin{cases}T_{sw}&\\ell(sw)=\\ell(w)+1,\\\\\n T_{sw}+(q-q^{-1})T_w&\\ell(sw)=\\ell(w)-1.\n \\end{cases}\\tag{2}\n\\]\nThere is the analogous rule on the right. These are the conventional\nHecke presentation and standard basis in [1, \\S3.1]; the\nargument below does not assume any centrality or kernel theorem.\n\nSet\n\\[\n e=Q_P^{-1}\\sum_{p\\in P}q^{\\ell(p)}T_p.\\tag{3}\n\\]\nThe usual two-term pairing in (2) gives $e^2=e$ and\n$T_se=eT_s=qe$ for every simple generator of $P$.\nConsequently $T_pe=eT_p=q^{\\ell(p)}e$ for $p\\in P$.\nThe fused algebra is the corner $e\\mathcal H_m e$, with unit $e$.\n\nLet $J=\\mathfrak S_r\\times\\mathfrak S_{m-r}$ be the standard parabolic preserving\n$\\{1,\\ldots,r\\}$ and its complement. Define\n\\[\n a=a_r=\\sum_{w\\in\\mathfrak S_r}(-q^{-1})^{\\ell(w)}T_w.\\tag{4}\n\\]\nPairing again gives $T_sa=aT_s=-q^{-1}a$ for simple $s\\in\\mathfrak S_r$.\nIt follows that $a$ is central in $\\mathcal H_J$: its other factor has\ngenerators distant from $T_1,\\ldots,T_{r-1}$.\n\nLet $\\gamma$ send $1,\\ldots,r$, in order, to $b_1+1,\\ldots,b_r+1$,\nand send the remaining points increasingly to the complement. Its\npositive lift is\n\\[\n \\Gamma=T_\\gamma=\n (T_{k_1}\\cdots T_2)\n (T_{k_1+k_2}\\cdots T_3)\\cdots\n (T_{k_1+\\cdots+k_{r-1}}\\cdots T_r).\\tag{5}\n\\]\nEmpty products are $1$. The element in the conjecture is exactly\n\\[\n X=e\\Gamma a\\Gamma^{-1}e.\\tag{6}\n\\]\nHere $\\Gamma^{-1}$ is the \\emph{algebra inverse}. In general it differs\nfrom the positive lift $T_{\\gamma^{-1}}$.\n\nTheorem 1.1 (Full centrality). Under the assumptions above, $X$ is central in $e\\mathcal H_m e$.\nIn particular this proves [1, Conjecture 9.3] for every parameter\nin its stated range, including $q^2=1$.\n\nThe original range is $q\\in\\mathbb C^\\times$ with $q^2$ not a nontrivial root\nof unity, together with the indeterminate case. Our assumption also\nallows specializations for which $\\mathcal H_m$ is not semisimple, provided\n$Q_P$ remains invertible.\n\nThe argument proves centrality for arbitrary positive, unordered\nblock sizes at the level of exactly $r=N+1$ blocks. Centrality in\nlarger fused algebras is not asserted: that is not Conjecture 9.3.\nKernel generation in [1, Conjecture 9.2], or\n[2, Conjecture 6.11(a)--(c)], is a separate assertion and is\nnot used or claimed here. The later paper still lists centrality\nas conjectural in Remark 6.12.",
+        "locator": "§1, pp. 1–2 (setup and Eqs. (1)–(6)); Theorem 1.1 (thm:centrality), p. 2; §7, p. 7 (scope)",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2"
+      }
+    },
+    {
+      "id": "HeckeStandardBasisMultiplication",
+      "title": "Hecke standard basis and multiplication",
+      "article": {
+        "statement": "Let $R$ be a commutative unital ring and let $q\\in R^\\times$.\nWrite\n\\[\n [j]_{q^2}=1+q^2+\\cdots+q^{2(j-1)},\\qquad\n Q_P=\\prod_{i=1}^r\\prod_{j=1}^{k_i}[j]_{q^2}.\n\\]\nWe assume $Q_P$ is a unit. The Hecke algebra $\\mathcal H_m=\\mathcal H_m(R,q)$\nhas generators $T_1,\\ldots,T_{m-1}$, the braid and distant-commutation\nrelations, and\n\\[\n (T_i-q)(T_i+q^{-1})=0,\\qquad T_i^2=1+(q-q^{-1})T_i.\\tag{1}\n\\]\nThe standard basis $\\{T_w:w\\in W\\}$ and its multiplication rule are\nused throughout:\n\\[\n T_sT_w=\\begin{cases}T_{sw}&\\ell(sw)=\\ell(w)+1,\\\\\n T_{sw}+(q-q^{-1})T_w&\\ell(sw)=\\ell(w)-1.\n \\end{cases}\\tag{2}\n\\]\nThere is the analogous rule on the right. These are the conventional\nHecke presentation and standard basis in [1, \\S3.1]; the\nargument below does not assume any centrality or kernel theorem.",
+        "locator": "§1, p. 1, Eqs. (1)–(2)",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=1"
+      }
+    },
+    {
+      "id": "ParabolicSymmetrizer",
+      "title": "Parabolic symmetrizer and corner unit",
+      "article": {
+        "statement": "Set\n\\[\n e=Q_P^{-1}\\sum_{p\\in P}q^{\\ell(p)}T_p.\\tag{3}\n\\]\nThe usual two-term pairing in (2) gives $e^2=e$ and\n$T_se=eT_s=qe$ for every simple generator of $P$.\nConsequently $T_pe=eT_p=q^{\\ell(p)}e$ for $p\\in P$.\nThe fused algebra is the corner $e\\mathcal H_m e$, with unit $e$.",
+        "locator": "§1, p. 2, Eq. (3) and following paragraph",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2"
+      }
+    },
+    {
+      "id": "ParabolicAntisymmetrizer",
+      "title": "Antisymmetrizer sign action and parabolic centrality",
+      "article": {
+        "statement": "Let $J=\\mathfrak S_r\\times\\mathfrak S_{m-r}$ be the standard parabolic preserving\n$\\{1,\\ldots,r\\}$ and its complement. Define\n\\[\n a=a_r=\\sum_{w\\in\\mathfrak S_r}(-q^{-1})^{\\ell(w)}T_w.\\tag{4}\n\\]\nPairing again gives $T_sa=aT_s=-q^{-1}a$ for simple $s\\in\\mathfrak S_r$.\nIt follows that $a$ is central in $\\mathcal H_J$: its other factor has\ngenerators distant from $T_1,\\ldots,T_{r-1}$.",
+        "locator": "§1, p. 2, Eq. (4) and following paragraph",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2"
+      }
+    },
+    {
+      "id": "FusedAntisymmetrizerIdentification",
+      "title": "Positive braid lift and the source fused antisymmetrizer",
+      "article": {
+        "statement": "Let $\\gamma$ send $1,\\ldots,r$, in order, to $b_1+1,\\ldots,b_r+1$,\nand send the remaining points increasingly to the complement. Its\npositive lift is\n\\[\n \\Gamma=T_\\gamma=\n (T_{k_1}\\cdots T_2)\n (T_{k_1+k_2}\\cdots T_3)\\cdots\n (T_{k_1+\\cdots+k_{r-1}}\\cdots T_r).\\tag{5}\n\\]\nEmpty products are $1$. The element in the conjecture is exactly\n\\[\n X=e\\Gamma a\\Gamma^{-1}e.\\tag{6}\n\\]\nHere $\\Gamma^{-1}$ is the \\emph{algebra inverse}. In general it differs\nfrom the positive lift $T_{\\gamma^{-1}}$.\nThe source identification is [1, \\S9, algebraic interpretation,\n(39)--(40), Proposition 9.4]. The later formulation\n[2, Definition 6.8] uses a nonzero power of $q$ times the\nnormalization (4), which does not affect centrality.",
+        "locator": "§1, p. 2, Eqs. (5)–(6) and their conventions",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2"
+      }
+    },
+    {
+      "id": "BlockParameterUnits",
+      "title": "Units from the block denominators",
+      "article": {
+        "statement": "Let $R$ be a commutative unital ring and let $q\\in R^\\times$.\nWrite\n\\[\n [j]_{q^2}=1+q^2+\\cdots+q^{2(j-1)},\\qquad\n Q_P=\\prod_{i=1}^r\\prod_{j=1}^{k_i}[j]_{q^2}.\n\\]\nWe assume $Q_P$ is a unit.\n\nIn a commutative ring, if a product is a\nunit, each factor is a unit. Thus every $[k_i]_{q^2}$ is invertible.\nIf some $k_i\\ge2$, then $1+q^2=[2]_{q^2}$ and\n$q+q^{-1}=q^{-1}[2]_{q^2}$ are invertible as well.",
+        "locator": "§1, pp. 1–2, definition of Q_P and unit consequences after Theorem 1.1",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2"
+      }
+    },
+    {
+      "id": "RegularInductionDotEvaluation",
+      "title": "Termwise admissible regular-induction dots and finite sums",
+      "article": {
+        "statement": "We use the conventions of Xiao [3, \\S\\S1.2,2,3.1,7]:\nregions carry the acting groups, an upward strand\n$\\mathsf I^{G,H}_{\\bar\\alpha}$ denotes an induction bimodule, a downward\nstrand denotes restriction, horizontal juxtaposition balances over\nthe middle algebra, and vertical stacking is read bottom to top.\nAll displayed diagram identities mean equality of evaluated maps,\nnot equality of raw planar shapes.\n\nEvery actual group-element dot in this proof is admissible term by\nterm. For example a dot on $\\mathsf I^{W,1}_{\\overline1}$ may carry any\nelement $g\\in W$, since the source group is trivial. Its evaluation is\n$x\\mapsto xg$. Hence at $q=1$ the following finite scoped sum is an\nadmissible expression for right multiplication by $a_r$:\n\\[\n \\sum_{w\\in\\mathfrak S_r}\\operatorname{sgn}(w)\\,\n \\regularstrand{w}.\n\\]\nAveraging over $P$ is the analogous sum\n$|P|^{-1}\\sum_{p\\in P}$ of $p$-dotted strands. Each product in this\npaper can therefore be expanded into ordered, stacked admissible dots.\nWe never place the antisymmetrizer as an ordinary dot on a $J$-labelled\nstrand: its individual terms need not centralize $J$.\n\nFor readability we use rectangular \\emph{coupons} for explicitly\ndefined composites or sums. A coupon is an abbreviation with a given\nevaluation, not a new dot or an additional diagrammatic axiom.\nIn particular the $e$-coupon is an averaging idempotent; using its\nimage is the standard splitting of that idempotent in the bimodule\ncategory. For $q\\ne1$, the same bimodule diagrams are interpreted\nover the parabolic Hecke subalgebras. A braid lift $T_w$ is a\nHecke-operator coupon, not a group-element dot. We impose only the\nexplicit Hecke relations (1)--(2).",
+        "locator": "§2, pp. 2–3, regular-strand display and its dot and coupon conventions",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2"
+      }
+    },
+    {
+      "id": "TypedHeckeCurlEvaluation",
+      "title": "Bimodule typing and evaluation of the Hecke curl",
+      "article": {
+        "statement": "The right curl of [3, \\S3.1] evaluates, for a centralizing\nalgebra label $c$, to a conjugate-sum transfer. This is the\nwhole-algebra centralizing-label formula in that section, with the\nlabel expanded as a finite sum when necessary. Its Hecke counterpart\nhas the evaluation\n\\[\n Z=\\mathcal N_J^W(a)=\\sum_{d\\in D_J}T_d aT_{d^{-1}},\\tag{7}\n\\]\nwhere $D_J$ consists of minimal representatives of the right cosets\n$W/J$. The positive reversed lift in (7) is the dual-basis\nleg of the cup, not the algebra inverse. We prove the centrality of\nthis evaluated curl directly in Section~3; no\nHecke deformation of a graphical slide is assumed.\n\nHere is its precise typing. Put $H=\\mathcal H_m$, $B=\\mathcal H_J$ and\n$\\Omega=\\sum_{d\\in D_J}T_d\\otimes T_{d^{-1}}\\in H\\otimes_BH$.\nThe reverse cup is $\\widetilde\\eta:H\\to H\\otimes_BH$,\n$h\\mapsto h\\Omega$. The insertion coupon is\n$C_a(u\\otimes v)=ua\\otimes v$; it is balanced because $a\\in Z(B)$.\nThe multiplication cap is $\\mu:H\\otimes_BH\\to H$, $u\\otimes v\\mapsto uv$.\nAll three are $H$--$H$ bimodule maps. For the cup, the calculation\nin Lemma~3.1, performed in $H\\otimes_BH$ instead of\nafter multiplication, proves $h\\Omega=\\Omega h$: a paired contribution\nis $U+(T_s\\otimes1)U(1\\otimes T_s)$ and the quadratic relation\ncancels its commutator; in a fixed coset, the intervening $T_t$\nmoves across the balanced tensor. The other two map properties\nfollow from the displayed formulas. Thus\n$\\mu C_a\\widetilde\\eta(h)=hZ$ is the evaluated curl, with no\ncentrality assumption hidden in its typing.",
+        "locator": "§2, p. 3, Eq. (7), the right-curl figure, and the paragraph giving its precise typing",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=3"
+      }
+    },
+    {
+      "id": "ParabolicDoubleCosetMatrices",
+      "title": "Parabolic double-coset matrices and block intersections",
+      "article": {
+        "statement": "The substantive use of the parabolic theory is its Mackey resolution:\nthe $P$--$J$ region of the curl decomposes by the intersection-count\nmatrix\n\\[\n \\begin{pmatrix}\n \\alpha_1&\\cdots&\\alpha_r\\\\\n k_1-\\alpha_1&\\cdots&k_r-\\alpha_r\n \\end{pmatrix},\\quad\n 0\\le\\alpha_i\\le k_i,\\quad\\sum_i\\alpha_i=r.\\tag{8}\n\\]\nThis is the transpose of Xiao's block-count matrix for $P\\backslash W/J$;\nit has exactly Xiao's ordered-tableau representatives and\nblock-intersection groups [3, \\S7.2, Proposition ``Double coset\nrepresentatives''; \\S7.4, finite-parabolic Mackey theorem].\nThe intersection group in a summand is\n$\\prod_i(\\mathfrak S_{\\alpha_i}\\times\\mathfrak S_{k_i-\\alpha_i})$.\n\nHere $K_\\alpha=P\\cap d_\\alpha Jd_\\alpha^{-1}$.\n\nFor a count vector $\\alpha$ as in\n(8), let $d_\\alpha$ send $1,\\ldots,r$ increasingly\nto the first $\\alpha_i$ points in each $B_i$, and send the remaining\npoints increasingly to the complement. It is the minimal element\nof its $P$--$J$ double coset.",
+        "locator": "§2, pp. 3–4, Eq. (8) and the definition of K_α; §4, pp. 4–5, definition of d_α",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=3"
+      }
+    },
+    {
+      "id": "ClassicalParabolicMackeyDecomposition",
+      "title": "Classical parabolic Mackey bimodule decomposition",
+      "article": {
+        "statement": "Here $K_\\alpha=P\\cap d_\\alpha Jd_\\alpha^{-1}$. Both sides have the\nsame $P$--$J$ boundary. Explicitly the identity is\n\\[\n \\mathsf D^{P,W}_{\\overline1}\\otimes_{\\mathcal H_m}\\mathsf I^{W,J}_{\\overline1}\n \\cong\\bigoplus_\\alpha\n \\mathsf I^{P,K_\\alpha}_{\\overline1}\\otimes_{\\mathcal H_{K_\\alpha}}\n \\mathsf D^{K_\\alpha,J}_{\\overline{d_\\alpha^{-1}}}\n \\quad(q=1).\n\\]\nThe right conjugation embedding is $k\\mapsto d_\\alpha^{-1}kd_\\alpha$.",
+        "locator": "§2, p. 4, the P–J diagram and its explicitly typed isomorphism (q = 1)",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4"
+      }
+    },
+    {
+      "id": "ClosedMackeyComponentEvaluation",
+      "title": "Evaluations of the closed Mackey components",
+      "article": {
+        "statement": "Closing these summands with the typed\ncup, $a$ insertion, cap and the $e$ projectors gives endomorphism\ncoupons $\\mathcal M_\\alpha$ on the single regular induction strand.\nTheir exact evaluations are right multiplication by\n\\[\n \\sum_{d\\in D_J\\cap Pd_\\alpha J}eT_daT_{d^{-1}}e.\n\\]\nConsequently $R_{eZe}=\\sum_\\alpha\\mathcal M_\\alpha$ has one fixed\nboundary throughout. We will prove that its evaluation is\n$\\beta R_X$, where $\\beta=\\prod_i[k_i]_{q^2}$.",
+        "locator": "§2, p. 4, paragraph after the P–J isomorphism; Eq. (7), p. 3; Proposition 5.1, p. 6, for the total evaluation",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4"
+      }
+    },
+    {
+      "id": "CentralRelativeNorm",
+      "title": "Central relative norm",
+      "article": {
+        "statement": "Lemma 3.1 (Central relative norm). If $c\\in\\mathcal H_J$ commutes with $\\mathcal H_J$, then\n$\\mathcal N_J^W(c)=\\sum_{d\\in D_J}T_dcT_{d^{-1}}$ commutes with every\nelement of $\\mathcal H_m$.\n\nwhere $D_J$ consists of minimal representatives of the right cosets\n$W/J$. The positive reversed lift in (7) is the dual-basis\nleg of the cup, not the algebra inverse.",
+        "locator": "§3, Lemma 3.1 (lem:norm), p. 4; D_J and positive reversed lift in §2, Eq. (7), p. 3",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4"
+      }
+    },
+    {
+      "id": "RightCosetShuffleDichotomy",
+      "title": "Minimal right-coset shuffles and the pair/fixed-coset dichotomy",
+      "article": {
+        "statement": "Fix a simple transposition $s$ of $W$. A minimal representative\n$d\\in D_J$ is a shuffle: its values are increasing separately on\n$1,\\ldots,r$ and on $r+1,\\ldots,m$.\nIf $s$ exchanges values $i,i+1$ belonging to different parts of this\nshuffle, then $sd\\in D_J$, and $d,sd$ form a pair. If they belong to\nthe same part, those two consecutive values occur in consecutive\npositions of that part, so $sd=dt$ for a simple $t\\in J$;\n$\\ell(sd)=\\ell(dt)=\\ell(d)+1$. This proves the required\npair/fixed-coset dichotomy directly.",
+        "locator": "§3, p. 4, first paragraph of the proof of Lemma 3.1",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4"
+      }
+    },
+    {
+      "id": "ParabolicLengthAdditiveDecomposition",
+      "title": "Length-additive parabolic decomposition and minimal representatives",
+      "article": {
+        "statement": "At $q\\ne1$ we use the length-additive parabolic Hecke bimodule\ndecomposition proved in Section~4; the same drawing\nrecords its boundary regions.\n\nWe spell out the representative facts needed for the diagrammatic\ndecomposition. The simple generators of $P$ exchange consecutive\npoints within a block. For a count vector $\\alpha$ as in\n(8), let $d_\\alpha$ send $1,\\ldots,r$ increasingly\nto the first $\\alpha_i$ points in each $B_i$, and send the remaining\npoints increasingly to the complement. It is the minimal element\nof its $P$--$J$ double coset.\n\nIndeed, right multiplication by $J$ sorts the images of the two\nparts separately, and left multiplication by $P$ brings the\nselected points to the first $\\alpha_i$ places in each block.\nInversions removed by these sorts are precisely the inversions\nwithin the corresponding parts. The remaining inversions are\nthe cross-part, cross-block inversions of $d_\\alpha$. Counting\nthese separately shows the standard additive decomposition\n\\[\n w=p\\,d_\\alpha\\,j,\\quad p\\in P,\\quad j\\in J,\\qquad\n \\ell(w)=\\ell(p)+\\ell(d_\\alpha)+\\ell(j),\\tag{9}\n\\]\nwith $p$ chosen minimal modulo\n$K_\\alpha=P\\cap d_\\alpha Jd_\\alpha^{-1}$.\nEquivalently the minimal right-$J$ representatives in this double\ncoset are precisely $u d_\\alpha$, for the minimal representatives\n$u$ of $P/K_\\alpha$, with additive lengths. This is also the\nordered-matching construction for the block matrix\n(8). There is no assumed monotonicity of the $k_i$.",
+        "locator": "§4, pp. 4–5, Eq. (9) and surrounding text; §2, p. 4, for the Hecke bimodule interpretation",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5"
+      }
+    },
+    {
+      "id": "MackeyCollisionCancellation",
+      "title": "Mackey collision cancellation",
+      "article": {
+        "statement": "Lemma 4.1 (Mackey collision cancellation). If some $\\alpha_i\\ge2$, then\n$eT_wa=0$ for every $w\\in Pd_\\alpha J$, and\n$aT_ve=0$ for every $v\\in Jd_\\alpha^{-1}P$.",
+        "locator": "§4, Lemma 4.1 (lem:collision), p. 5; Eq. (8), p. 3, and Eq. (9), p. 5, for the indexing and representatives",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5"
+      }
+    },
+    {
+      "id": "CollisionSimpleIntertwining",
+      "title": "Length-additive simple intertwining at a collision",
+      "article": {
+        "statement": "Two consecutive selected entries in $B_i$ yield simple\ntranspositions $s\\in P$ and $t\\in\\mathfrak S_r$ with\n$s d_\\alpha=d_\\alpha t$, both length-additively.",
+        "locator": "§4, p. 5, first paragraph of the proof of Lemma 4.1 (some α_i ≥ 2)",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5"
+      }
+    },
+    {
+      "id": "HeckeInversionAntiAutomorphism",
+      "title": "Hecke inversion anti-automorphism fixes e and a",
+      "article": {
+        "statement": "The anti-automorphism $T_w\\mapsto T_{w^{-1}}$ fixes $a$ and $e$,\nand proves the other assertion.",
+        "locator": "§4, p. 5, end of the proof of Lemma 4.1",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5"
+      }
+    },
+    {
+      "id": "UniqueCollisionFreeDoubleCoset",
+      "title": "Unique collision-free double coset and its minimum length",
+      "article": {
+        "statement": "Since $\\sum_i\\alpha_i=r$ and there are $r$ blocks, the only\ncollision-free vector is $\\alpha=(1,\\ldots,1)$. Its minimal\nrepresentative is $\\gamma$ of (5).\nThus no permutation of length less than $\\ell(\\gamma)$ belongs\nto the surviving double coset.",
+        "locator": "§4, p. 5, between Lemmas 4.1 and 4.2; see Eq. (8), p. 3, and Eq. (5), p. 2",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5"
+      }
+    },
+    {
+      "id": "InverseReplacementAfterSandwich",
+      "title": "Inverse replacement after the sandwich",
+      "article": {
+        "statement": "Lemma 4.2 (Inverse replacement after the sandwich). One has\n\\[\n a\\Gamma^{-1}e=aT_{\\gamma^{-1}}e,\n \\qquad X=eT_\\gamma aT_{\\gamma^{-1}}e.\n\\]",
+        "locator": "§4, Lemma 4.2 (lem:inverse), p. 5; §1, p. 2, Eqs. (5)–(6) for the algebra inverse and positive lift",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5"
+      }
+    },
+    {
+      "id": "InverseLiftLengthTriangularity",
+      "title": "Strict length bound for the difference of the inverse lifts",
+      "article": {
+        "statement": "For a reduced expression of $\\gamma$, expand\n$T_s^{-1}=T_s-(q-q^{-1})$. The term taking $T_s$ from every\nfactor is $T_{\\gamma^{-1}}$. Every other term initially has\nfewer than $\\ell(\\gamma)$ factors. Multiplication rule\n(2) expresses such a term as a linear combination\nof $T_v$ with $\\ell(v)<\\ell(\\gamma)$. Therefore\n\\[\n \\Gamma^{-1}-T_{\\gamma^{-1}}\n \\in\\operatorname{span}_R\\{T_v:\\ell(v)<\\ell(\\gamma)\\}.\n\\]\nEvery such $v$ lies outside $J\\gamma^{-1}P$, by its minimality.\nLemma~4.1 consequently kills it between $a$ and $e$.\nIf all $k_i=1$ then $\\gamma=1$ and the identity is immediate.",
+        "locator": "§4, p. 5, proof of Lemma 4.2",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5"
+      }
+    },
+    {
+      "id": "ExactParabolicCompression",
+      "title": "Exact parabolic compression",
+      "article": {
+        "statement": "Proposition 5.1 (Exact parabolic compression). With $Z$ as in (7),\n\\[\n eZe=\\beta X,\\qquad \\beta=\\prod_{i=1}^r[k_i]_{q^2}.\\tag{10}\n\\]",
+        "locator": "§5, Proposition 5.1 (prop:compression), Eq. (10), p. 6; Z in §2, Eq. (7), p. 3",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6"
+      }
+    },
+    {
+      "id": "SurvivingParabolicIntersection",
+      "title": "Surviving parabolic intersection and its right-coset representatives",
+      "article": {
+        "statement": "Lemma~4.1 annihilates every norm summand whose\nright-$J$ representative is outside $P\\gamma J$.\nThe intersection for the sole remaining matrix is\n\\[\n K=P\\cap\\gamma J\\gamma^{-1}\n   =\\prod_i\\mathfrak S(B_i\\setminus\\{b_i+1\\}).\n\\]\nIts minimal right-$J$ representatives are $d=u\\gamma$, where\n$u$ runs over the minimal representatives of $P/K$.",
+        "locator": "§5, p. 6, proof of Proposition 5.1, intersection and representatives after Eq. (10)",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6"
+      }
+    },
+    {
+      "id": "SurvivingNormSummand",
+      "title": "Evaluation of an individual surviving norm summand",
+      "article": {
+        "statement": "Its minimal right-$J$ representatives are $d=u\\gamma$, where\n$u$ runs over the minimal representatives of $P/K$.\nUsing additive lengths, the two parabolic $e$-actions, and\nLemma~4.2, each summand becomes\n\\[\n eT_daT_{d^{-1}}e\n =eT_uT_\\gamma aT_{\\gamma^{-1}}T_{u^{-1}}e\n =q^{2\\ell(u)}X.\n\\]",
+        "locator": "§5, p. 6, proof of Proposition 5.1, display following the surviving intersection",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6"
+      }
+    },
+    {
+      "id": "ParabolicCurlPoincareIndex",
+      "title": "Weighted transversal count and closed parabolic curl index",
+      "article": {
+        "statement": "Within a block of size $k_i$, a representative of\n$\\mathfrak S_{k_i}/\\mathfrak S_{k_i-1}$ is determined by the image of its first\npoint. Moving it $j$ places to the right creates exactly $j$\ninversions, for $0\\le j<k_i$. The disjoint blocks contribute\nindependently. Thus\n\\[\n \\sum_{u\\in P/K}q^{2\\ell(u)}\n =\\prod_i\\sum_{j=0}^{k_i-1}q^{2j}=\\beta,\n\\]\nwhich proves (10).\n\\end{proof}\n\nIn Xiao's language, the common region of the surviving component\nhas been refined from $P$ to $K$, and the closed parabolic curl\nhas value $[P:K]=\\prod_i k_i$ at $q=1$.\nIts Hecke value is precisely the Poincar\\'e index $\\beta$ computed\nabove. This evaluation, rather than an assumed isotopy, is the\nnew $q$-deformed curl rule used here.",
+        "locator": "§5, p. 6, last display of the proof of Proposition 5.1 and the following paragraph",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6"
+      }
+    },
+    {
+      "id": "EvaluatedStackedMapCommutation",
+      "title": "Stacked-map commutation on the regular induction strand",
+      "article": {
+        "statement": "We use the conventions of Xiao [3, \\S\\S1.2,2,3.1,7]:\nregions carry the acting groups, an upward strand\n$\\mathsf I^{G,H}_{\\bar\\alpha}$ denotes an induction bimodule, a downward\nstrand denotes restriction, horizontal juxtaposition balances over\nthe middle algebra, and vertical stacking is read bottom to top.\nAll displayed diagram identities mean equality of evaluated maps,\nnot equality of raw planar shapes.\n\nLemma~3.1 says that $Z$ is central in $\\mathcal H_m$.\nFor any $y\\in e\\mathcal H_m e$, one has $ey=ye=y$, and therefore\n\\[\n (eZe)y=eZy=e yZ=y(eZe).\n\\]\nSince $\\beta$ is a unit, Proposition~5.1 gives\n$X=\\beta^{-1}eZe$, which is central in the corner.\n\nThe final equality of stacked maps can be displayed on the\nregular induction strand, with $R_x$ denoting right multiplication\nby the explicitly constructed element $x$:\n\\[\n \\stacked{R_X}{R_y}\n \\ =\\ \\beta^{-1}\\stacked{R_{eZe}}{R_y}\n \\ =\\ \\beta^{-1}\\stacked{R_y}{R_{eZe}}\n \\ =\\ \\stacked{R_y}{R_X}.\n\\]\nThe middle equality is exactly the preceding algebra calculation.\nEvery coupon is expanded by its earlier definition. The displayed\ncommutation is thus a proved equality of evaluated diagrams.",
+        "locator": "§5, p. 6, proof of Theorem 1.1 and the subsequent equality of evaluated stacked maps (regular 𝓗_m–R boundary)",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6"
+      }
+    },
+    {
+      "id": "ClassicalCentralSubsetSum",
+      "title": "Central sum of classical subset antisymmetrizers",
+      "article": {
+        "statement": "For clarity we give the shorter group-algebra argument in the\noriginal, undeformed diagram language.\nFor every $r$-element subset $S\\subseteq\\{1,\\ldots,m\\}$ define\n$A_S=\\sum_{w\\in\\mathfrak S(S)}\\operatorname{sgn}(w)w$ and\n$C_r=\\sum_{|S|=r}A_S$. These are finite scoped sums of\nadmissible regular-strand dots. Conjugation sends $A_S$ to\n$A_{gS}$; hence $C_r$ is central in $\\mathbb C[W]$.",
+        "locator": "§6, p. 7, definitions of A_S and C_r and centrality in ℂ[W]",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7"
+      }
+    },
+    {
+      "id": "ClassicalSubsetSandwich",
+      "title": "Classical collision cancellation and transversal sandwich",
+      "article": {
+        "statement": "For every $r$-element subset $S\\subseteq\\{1,\\ldots,m\\}$ define\n$A_S=\\sum_{w\\in\\mathfrak S(S)}\\operatorname{sgn}(w)w$ and\n$C_r=\\sum_{|S|=r}A_S$. These are finite scoped sums of\nadmissible regular-strand dots. Conjugation sends $A_S$ to\n$A_{gS}$; hence $C_r$ is central in $\\mathbb C[W]$.\nIf $S$ contains two points of a $P$-block, their transposition\nis simultaneously trivial under $e$ and negative under $A_S$,\nso $eA_Se=0$. All remaining subsets are block transversals.\nThe $P$-action is transitive on them; since $ep=pe=e$, their\ncompressed diagrams all equal $X$ at $q=1$.",
+        "locator": "§6, p. 7, paragraph before the classical compression display",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7"
+      }
+    },
+    {
+      "id": "ClassicalParabolicCompression",
+      "title": "Classical parabolic compression",
+      "article": {
+        "statement": "For every $r$-element subset $S\\subseteq\\{1,\\ldots,m\\}$ define\n$A_S=\\sum_{w\\in\\mathfrak S(S)}\\operatorname{sgn}(w)w$ and\n$C_r=\\sum_{|S|=r}A_S$.\n\n[…]\n\nThe $P$-action is transitive on them; since $ep=pe=e$, their\ncompressed diagrams all equal $X$ at $q=1$.\nThere are $\\prod_i k_i$ transversals, giving\n\\[\n eC_re=\\left(\\prod_i k_i\\right)X.\n\\]\nThis is the group version of (10), with the\nsame Mackey intersection and the ordinary finite curl index.",
+        "locator": "§6, p. 7, classical compression display and following paragraph",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7"
+      }
+    },
+    {
+      "id": "OneDimensionalIdealNormalization",
+      "title": "One-dimensional ideal generator normalization correction",
+      "article": {
+        "statement": "There is a harmless normalization wording error in\n[1, proof of Proposition 9.5(1)]: a nonzero generator of a\none-dimensional ideal is a nonzero scalar multiple of a minimal\ncentral idempotent; it need not itself be idempotent.\nFor example $1-s\\in\\mathbb C[\\mathfrak S_2]$ satisfies $(1-s)^2=2(1-s)$.\nThe source's centrality conclusion is unaffected.",
+        "locator": "§7, p. 7, wording correction to the proof of [1, Proposition 9.5(1)] and example",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7"
+      }
+    }
+  ]
+}

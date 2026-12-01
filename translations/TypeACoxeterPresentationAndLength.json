@@ -1,0 +1,10 @@
+{
+  "type": "∀ (n : Nat), 2 ≤ n →\n  let M := CoxeterMatrix.A (n - 1)\n  let cs := CoxeterMatrix.toCoxeterSystem M\n  let invCount := fun σ : Equiv.Perm (Fin n) =>\n    Finset.card (Finset.filter\n      (fun p : Fin n × Fin n => p.1 < p.2 ∧ σ p.2 < σ p.1) Finset.univ)\n  ∃ φ : CoxeterMatrix.Group M ≃* Equiv.Perm (Fin n),\n    (∀ i : Fin (n - 1),\n      φ (CoxeterSystem.simple cs i) =\n        Equiv.swap (TauCeti.BraidGroup.strand i) (TauCeti.BraidGroup.strandSucc i)) ∧\n    (∀ w : CoxeterMatrix.Group M, CoxeterSystem.length cs w = invCount (φ w)) ∧\n    (∀ word : List (Fin (n - 1)), CoxeterSystem.IsReduced cs word ↔\n      List.length word = invCount (φ (CoxeterSystem.wordProd cs word)))",
+  "value": null,
+  "source": "portal",
+  "sourceReason": "Alphabeta Math item thm-hh-parabolic-minimal-representatives-and-length-additivity, Statement, part 4 (Type A), supplies the endpoint because item.article is null. CoxeterMatrix.A encodes the stated matrix, and the swap on Fin n exchanges the zero-based indices i and i+1, corresponding to the one-based letters i+1 and i+2. The new manuscript’s TeX and matching PDF give context in §1. The supplied defect-report URL returned HTTP 404, so its contents could not be reviewed. The post-Step 2 owner clarification in input.request authorizes reuse of the owner’s Lean proofs and accepts kernel versions with compilation and axiom evidence. A local check on the pinned Lean 4.36.0-rc2 used TauCeti’s permutation Coxeter system and inversion-length theorem and reported the axioms propext, Classical.choice, and Quot.sound. https://alphabetamath.cc/item/thm-hh-parabolic-minimal-representatives-and-length-additivity https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/translator-8a09b748-41da-409b-8fa8-31eb625b0230/TypeCheck.lean",
+    "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/translator-8a09b748-41da-409b-8fa8-31eb625b0230/proposal.json"
+  ]
+}
