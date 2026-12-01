@@ -1,0 +1,2 @@
+import FusedCentrality.TypedHeckeCurlEvaluation
+#print axioms TypedHeckeCurlEvaluation

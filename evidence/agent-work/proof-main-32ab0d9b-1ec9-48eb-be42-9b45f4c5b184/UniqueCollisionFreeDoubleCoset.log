@@ -1,0 +1,10 @@
+Lean leanprover/lean4:v4.36.0-rc2
+Mathlib 048fffa1dbcd080d3058fab41d8c188168595c22
+TauCeti b2350004c40546f72a9ed4f47921b94b9517174e
+UniqueCollisionFreeDoubleCoset.lean sha256 24defbb80c098e9996e4a88a93bdf48b7cd716df3ad5afcc1c4e0cd9d76172a1
+UniqueCollisionFreeDoubleCoset.olean sha256 cfec2ffc516d93a364dfe6592d9a6e109ff78d52b0689b221e7419b9d15abda9
+Shared-slot build exit status 0
+Shared-slot axiom audit exit status 0
+'ParabolicDoubleCosetMatrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParabolicLengthAdditiveDecomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniqueCollisionFreeDoubleCoset' depends on axioms: [propext, Classical.choice, Quot.sound]

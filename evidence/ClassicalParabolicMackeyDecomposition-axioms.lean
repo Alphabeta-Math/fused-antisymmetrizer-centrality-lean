@@ -1,0 +1,2 @@
+import FusedCentrality.ClassicalParabolicMackeyDecomposition
+#print axioms ClassicalParabolicMackeyDecomposition

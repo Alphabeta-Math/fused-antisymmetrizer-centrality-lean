@@ -1,0 +1,34 @@
+{
+  "source_sha256": "e8eea3cf198415802c1c2ff17bd2313e451cce8e5a49706c49cf984c726bd616",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/FusedCentrality/MackeyCollisionCancellation.olean",
+      "FusedCentrality/MackeyCollisionCancellation.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/MackeyCollisionCancellation-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'MackeyCollisionCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "dd8871bbefc8850fc7d75a0c76636e8ff81c18dcabf41a42342877a020daf9b5",
+  "olean_sha256": "e7b3311e13135863f1dcd4f1907f5b125b6240293b25e461998a04fce0ee9585"
+}

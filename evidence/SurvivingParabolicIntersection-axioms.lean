@@ -1,0 +1,2 @@
+import FusedCentrality.SurvivingParabolicIntersection
+#print axioms SurvivingParabolicIntersection

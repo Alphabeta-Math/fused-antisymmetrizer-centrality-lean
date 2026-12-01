@@ -1,0 +1,2 @@
+import FusedCentrality.RegularInductionDotEvaluation
+#print axioms RegularInductionDotEvaluation

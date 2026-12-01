@@ -1,36 +1,66 @@
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:18:0: warning: Definition `ExactCurrent_HeckeStandardBasisMultiplication` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:28:0: warning: Definition `ExactCurrent_HeckeStandardBasisMultiplication` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:59:0: warning: Definition `ExactCurrent_ParabolicSymmetrizer` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:69:0: warning: Definition `ExactCurrent_ParabolicSymmetrizer` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:90:0: warning: Definition `ExactCurrent_ParabolicAntisymmetrizer` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:100:0: warning: Definition `ExactCurrent_ParabolicAntisymmetrizer` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:116:0: warning: Definition `ExactCurrent_BlockParameterUnits` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:126:0: warning: Definition `ExactCurrent_FusedAntisymmetrizerIdentification` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:131:0: warning: Definition `ExactCurrent_ParabolicDoubleCosetMatrices` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:181:0: warning: Definition `ExactCurrent_BlockParameterUnits` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:169:0: warning: Definition `ExactCurrent_CentralRelativeNorm` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:196:0: warning: Definition `ExactCurrent_RegularInductionDotEvaluation` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:194:0: warning: Definition `ExactCurrent_RightCosetShuffleDichotomy` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:280:0: warning: Definition `ExactCurrent_TypedHeckeCurlEvaluation` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:221:0: warning: Definition `ExactCurrent_CollisionSimpleIntertwining` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:336:0: warning: Definition `ExactCurrent_ParabolicDoubleCosetMatrices` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:259:0: warning: Definition `ExactCurrent_OneDimensionalIdealNormalization` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:374:0: warning: Definition `ExactCurrent_ClassicalParabolicMackeyDecomposition` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:274:0: warning: Definition `ExactCurrent_TypeACoxeterPresentationAndLength` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:456:0: warning: Definition `ExactCurrent_CentralRelativeNorm` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:290:0: warning: Definition `ExactCurrent_ParabolicMinimalRepresentatives` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:481:0: warning: Definition `ExactCurrent_RightCosetShuffleDichotomy` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:398:0: warning: Definition `ExactCurrent_BalancedTensorUniversalProperty` is a proposition; use `theorem` instead of `def`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:508:0: warning: Definition `ExactCurrent_ParabolicLengthAdditiveDecomposition` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:576:0: warning: Definition `ExactCurrent_MackeyCollisionCancellation` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:624:0: warning: Definition `ExactCurrent_CollisionSimpleIntertwining` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:662:0: warning: Definition `ExactCurrent_HeckeInversionAntiAutomorphism` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:691:0: warning: Definition `ExactCurrent_UniqueCollisionFreeDoubleCoset` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:721:0: warning: Definition `ExactCurrent_SurvivingParabolicIntersection` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:750:0: warning: Definition `ExactCurrent_ClassicalCentralSubsetSum` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:767:0: warning: Definition `ExactCurrent_OneDimensionalIdealNormalization` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:782:0: warning: Definition `ExactCurrent_TypeACoxeterPresentationAndLength` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:798:0: warning: Definition `ExactCurrent_ParabolicMinimalRepresentatives` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/CurrentExactTypes.lean:906:0: warning: Definition `ExactCurrent_BalancedTensorUniversalProperty` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`

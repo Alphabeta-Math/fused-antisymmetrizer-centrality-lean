@@ -1,0 +1,2 @@
+import FusedCentrality.HeckeInversionAntiAutomorphism
+#print axioms HeckeInversionAntiAutomorphism

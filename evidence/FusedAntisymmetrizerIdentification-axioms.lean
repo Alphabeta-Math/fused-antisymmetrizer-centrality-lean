@@ -1,0 +1,2 @@
+import FusedCentrality.FusedAntisymmetrizerIdentification
+#print axioms FusedAntisymmetrizerIdentification
