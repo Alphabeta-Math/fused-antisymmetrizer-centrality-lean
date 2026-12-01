@@ -1,15 +1,11 @@
-**Submission hold:** the owner requires full resolution of the original kernel-generation Conjecture 9.2 before any PR. No PR is open. The centrality proposal branch on the owner's fork is unsubmitted and is not a substitute for that objective.
-
 # LeftToSolve submission preparation
 
-The complete centrality result is **Crampé–Poulain d’Andecy, arXiv:2001.11372v1, Conjecture 9.3**, PDF page 42. The existing `arxiv-2001.11372` catalogue text concerns the distinct kernel-generation Conjecture 9.2. This submission needs a separate source-scoped centrality statement; it must not mark that broader entry solved.
+The current target is **Crampé–Poulain d’Andecy, arXiv:2001.11372v1, Conjecture 9.2**, the original kernel-generation question. The complete English proof and all 43 native Lean endpoints, including FullKernelGeneration, have passed. The full standalone replay, all 67 exact-type/recursive-axiom checks and both closed original-question wrappers have passed; the compiled archive retains the local verified closures. Native Step 5 is deferred; it is not claimed by the standalone checks.
 
-- [Exact problem and normalization](problem.md).
-- [Closed statement candidate](StatementCandidate.lean), theorem `CP2001_11372.centrality`.
-- [Closed proof candidate](ProofCandidate.lean), theorem `OMA.solution`.
-- [Source/type manifest](manifest.json) and [successful compilation/axiom receipt](../evidence/final-audit/receipt.json).
-- [Draft PR body](PR_BODY.md).
+The original-kernel material lives in [kernel/](kernel/). Its closed statement and proof wrappers are generated from the exact independently reviewed type only after the per-workspace replay succeeds. They directly use the proved FullKernelGeneration and are compiled and recursively axiom-checked. The [write-up draft](kernel/PAPER_DRAFT.md) remains local submission preparation.
 
-Both candidates have compiled on Lean 4.36.0-rc2 at the repository's pinned mathlib and Tau Ceti revisions. They use the exact reviewed main type and directly apply the fully proved `FullCentrality`; they contain no placeholders. The proof audit reports only `propext`, `Classical.choice` and `Quot.sound`.
+LeftToSolve currently requires official checker acceptance and a confirmed formal statement before its normal `Write-up: <id>` path. This target is still unformalized on the site. The [independent policy review](../docs/submission-review/SUBMISSION_POLICY_REVIEW.md) records the actual validator and trusted-merger checks. Local Lean evidence does not create site acceptance. A maintainer-facing integration PR supplies the exact statement, dependency pins and evidence without changing the site's catalogue/review status or bypassing its checker. A normal write-up must wait for the site's acceptance and independent confirmation.
 
-Native Steps 2–4, the standalone aggregate build, all 33 exact endpoint checks and both candidate checks are complete. The site must support the dependency package/toolchain and check the source-scoped statement/proof pair in its own environment. No site-checker acceptance, credited solve, merge or worldwide priority is claimed here. No PR or external message has been sent.
+## Historical centrality preparation
+
+The files at this directory's top level, including [StatementCandidate.lean](StatementCandidate.lean), [ProofCandidate.lean](ProofCandidate.lean), [manifest.json](manifest.json) and [problem.md](problem.md), concern only Conjecture 9.3. Their exact Lean 4.36 compilation and standard-only axiom receipts remain preserved. They are not the submission for Conjecture 9.2. The former task-created centrality branch/worktree was removed and no centrality PR was submitted.

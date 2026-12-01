@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-01T14:41:35.627428+00:00",
+  "url": "https://getcurious.cc/downloads/fused-antisymmetrizer-kernel-and-centrality.pdf",
+  "httpStatus": 200,
+  "mime": "application/pdf",
+  "bytes": 450525,
+  "sha256": "2b70c804ffda37eab21b6221b88b0179ee286ae272f999415d1f221e717a6cfb",
+  "pages": 12,
+  "ownerGitHubCitationVerified": true,
+  "mathPage": "https://getcurious.cc/pages/math",
+  "mathPageStatus": 200,
+  "kernelLeanStatusLabel": "in progress",
+  "siteCommit": "3c3857cf9cbe377421dbb70d085be6d9ea2b12bb",
+  "siteRepository": "https://github.com/Alphabeta-Math/getcurious",
+  "cloudflareCheck": "success",
+  "cloudflareDeploymentId": "412c1aee-3cfe-44f9-876a-3ae851dbb9d3",
+  "prHold": true,
+  "scope": "Reviewed full English proof published; no claim of new kernel-generation Lean completion."
+}

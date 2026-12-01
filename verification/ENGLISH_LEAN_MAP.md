@@ -4,8 +4,8 @@ The first table covers all 29 main endpoints inventoried from the historical
 centrality-only manuscript, plus four shared prerequisites. All33 retain their
 accepted endpoint reviews, native compilation and standard-axiom checks. Their
 completed graph evidence is preserved in [the immutable baseline](../provenance/centrality-baseline/proof-graph.json).
-The combined manuscript adds the ten endpoints mapped below; its final graph
-verification remains pending. Current proof credit is in state.json and the
+The combined manuscript adds the ten endpoints mapped below; its final native graph
+verification has passed. The standalone replay has passed. Current proof credit is in state.json and the
 individual compiler receipts.
 The main statement uses the actual presentation-defined type-A Hecke algebra,
 positive block sizes, a unit q and the unit block denominator. Its conclusion
@@ -47,11 +47,11 @@ its PR remains withheld until the full statement and required verification close
 
 ## Combined manuscript: original kernel-generation target
 
-The following status is a checkpoint after nine additional endpoints compiled.
+The following status is a checkpoint after all ten additional endpoints compiled.
 Each listed compiled endpoint has a successful native build, a matching retained
 artifact hash and a recursive audit containing only propext, Classical.choice
 and Quot.sound. All ten translations passed two independent endpoint reviews.
-The full theorem and the final combined proof graph remain pending.
+The full theorem and final combined native proof graph have passed; the standalone replay has passed.
 
 | Combined English location | Lean endpoint | Native proof status |
 |---|---|---|
@@ -64,7 +64,7 @@ The full theorem and the final combined proof graph remain pending.
 | Proposition7.4, p.9 | [MinimalKernelSpectrum](../FusedCentrality/MinimalKernelSpectrum.lean) | Compiled and axiom-checked |
 | Theorem7.5, pp.9–10 | [MinimalKernelGeneration](../FusedCentrality/MinimalKernelGeneration.lean) | Compiled and axiom-checked |
 | Lemma7.6, pp.10–11 | [SortedHorizontalStripPredecessor](../FusedCentrality/SortedHorizontalStripPredecessor.lean) | Compiled and axiom-checked |
-| Theorem1.2, p.2; final proof, p.11 | FullKernelGeneration | Proof authoring active |
+| Theorem1.2, p.2; final proof, p.11 | [FullKernelGeneration](../FusedCentrality/FullKernelGeneration.lean) | Compiled and axiom-checked |
 
 Proof-method correspondence is explicit. The trace-weight and Higman endpoints
 follow the matrix-unit expansion and trace-dual evaluation. The latter reuses
@@ -85,8 +85,7 @@ is unchanged: sign vectors are supported exactly on tableaux whose first r label
 fill the first column; deleting that column preserves the tail axial distances
 and yields the actual intertwiner. The source comments at sign_murphy and
 tail_intertwines, and the external-source ledger, record the adaptation and
-suppliers. Final same-coordinator inspection of the actual compiled links is
-still required.
+suppliers. The continuing coordinator has verified the actual compiled links in the final graph.
 
 The spectrum proof supplies the concrete row bound through an injective
 parabolic-permutation-module/word intertwiner, rather than assuming a block
@@ -104,5 +103,18 @@ actual word representation at arbitrary strand and colour counts. This supplies
 the concrete height cutoff rather than leaving a Schur–Weyl hypothesis. It
 directly reuses checked private declarations via open private: block_poincare
 from ParabolicSymmetrizer and cast_a/matrix_rho from MinimalKernelSpectrum.
-These earlier proof bodies are not rewritten. The full tower theorem and
-combined final graph/replay checks remain pending.
+These earlier proof bodies are not rewritten. The full tower theorem has also compiled;
+the combined final graph has passed and standalone replay has passed.
+
+Full kernel generation follows the manuscript's support-and-predecessor
+argument. The formal proof derives dominance by ordinary prefix restriction
+and the already checked word-module row bound, then constructs the positive
+horizontal-strip injections directly. It does not package the unnecessary
+negative or multiplicity-one branches of q-Pieri. This formal decomposition
+uses available checked suppliers while preserving the essential English
+reductions and original scope. The positive injection is the manuscript's
+explicit quantum-integer weight product; the concrete projector concatenation,
+base connection, sorted path and actual action are proved. Higher included
+generators need not be scalar, so the final ideal argument uses compressed
+matrix units with nonzero support. The quotient isomorphism is induced by the
+actual action, as in the reviewed endpoint. Final native graph verification has passed; standalone replay has passed and is recorded separately.

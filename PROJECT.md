@@ -3900,7 +3900,7 @@ Files: [reviewed translation](translations/SortedHorizontalStripPredecessor.json
 
 ## FullKernelGeneration: Full kernel generation in the original parameter range
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -4138,10 +4138,10 @@ endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
   omega)
 ```
 
-Immediate internal dependencies: MinimalKernelGeneration, SortedHorizontalStripPredecessor, FusedAntisymmetrizerIdentification, ParabolicSymmetrizer.
+Immediate internal dependencies: MinimalKernelGeneration, SortedHorizontalStripPredecessor, FusedAntisymmetrizerIdentification, ParabolicSymmetrizer, HeckeCanonicalTraceDuality, MinimalKernelSpectrum.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: TauCetiKernelFiniteStageEmbedding, TauCetiKernelStageBlockPureTensor, TauCetiKernelFiniteBlockTransport, TauCetiKernelOrdinarySeminormalRestriction, TauCetiKernelHorizontalSwapCoefficients, TauCetiKernelParabolicSymmetrizerSquare, TauCetiKernelParabolicReducedWordForProjectors, TauCetiKernel_Tw_wordProd, TauCetiKernel_commute_castAdd_natAdd, TauCetiKernel_seminormalPiEquiv, MathlibKernelMatrixUnitExtraction, MathlibKernelAlgebraQuotientRange (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TauCetiKernelFiniteStageEmbedding, TauCetiKernelStageBlockPureTensor, TauCetiKernelFiniteBlockTransport, TauCetiKernelOrdinarySeminormalRestriction, TauCetiKernelHorizontalSwapCoefficients, TauCetiKernelParabolicSymmetrizerSquare, TauCetiKernelParabolicReducedWordForProjectors, TauCetiKernel_Tw_wordProd, TauCetiKernel_commute_castAdd_natAdd, TauCetiKernel_seminormalPiEquiv, MathlibKernelMatrixUnitExtraction, MathlibKernelAlgebraQuotientRange, TauCetiKernel_castAdd_T, TauCetiKernelShiftedTailGenerator, TauCetiKernelSignGeneratorAdjoin, TauCetiKernelFixedTailGeneratorAction, TauCetiKernelFixedTailDistances, TauCetiKernelFixedTailRowOrder, MathlibKernelFixedTailFiniteOrder, TauCetiKernelFiberSubgroupMembership, TauCetiKernelFinSumPermCoordinates, TauCetiKernelFinSumPermRange, TauCetiKernel_finSumPermHom_injective, TauCetiKernel_permCoxeterSystem_length_finSumPerm, TauCetiKernelInfiniteShiftAssociativity, TauCetiKernelFixedTailAdjacentOrder, TauCetiKernelFixedTailSameRow (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/FullKernelGeneration.json), [proof](FusedCentrality/FullKernelGeneration.lean), [compilation evidence](evidence/FullKernelGeneration-compile.json).

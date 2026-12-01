@@ -1,0 +1,1116 @@
+{
+  "ok": true,
+  "utc": "2026-12-01T18:26:37.775622+00:00",
+  "freshSourceReplay": false,
+  "nativeStep5": "Deferred; this is per-workspace standalone replay and audit evidence.",
+  "nativeStateSha256": "98b36e4905794d55cbf5c687b7069fdbe713f84d9e061cecb59441e12f7c0171",
+  "proofGraphSha256": "585d90120642ce5493d31404860a8266341ff9dc834a48c962ee5922bc726f05",
+  "endpointCount": 43,
+  "workspaces": [
+    {
+      "workspace": "native",
+      "lean": "leanprover/lean4:v4.36.0-rc2",
+      "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+      "actualLean": "Lean (version 4.36.0-rc2, x86_64-unknown-linux-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)",
+      "sourcePins": {
+        "TauCeti": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22"
+      },
+      "manifestSha256": "4d583b0c3fa31d0453dabaea32c4393e5dd207759c30a3a94b0caf6fce15fe14",
+      "lakefileSha256": "5423de893397d20c38b6bb807914ac95ff18e1aa8c1b621ada53c0035a6b2d20",
+      "toolchainSha256": "11c697aebe5b539d74f5069e497a588e7dfab1c4eeb74313f28357e351c55ca3",
+      "aggregate": "FusedCentrality.lean",
+      "aggregateSha256": "83ef3f02d068573589617f9f04e4964d9184338a9fd7cd71da2e7134aa02f8b0",
+      "audit": "verification/workspaces/native.lean",
+      "auditSha256": "97d7bdbbc533d9630b1138c88c1db12ff5901313a37eee406f995a76d4b499bc",
+      "auditOleanSha256": "43bbb283af336d7c3656188aeb9451f4314ae52a20b86dd043029a12a88d112d",
+      "auditCommand": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-R",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
+        "-o",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/workspace-verification/native/ExactEndpoints.olean",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/workspaces/native.lean"
+      ]
+    },
+    {
+      "workspace": "kernel",
+      "lean": "leanprover/lean4:v4.37.0-rc1",
+      "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+      "actualLean": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+      "sourcePins": {
+        "TauCeti": "91605393c18907b1fc127e1cd437538ba3767ebd",
+        "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+      },
+      "manifestSha256": "81413519dc17f9bd7340735907a140a813733e1d9713175540efb30ef83e8709",
+      "lakefileSha256": "6596df515015f30e6a5dba0691946d92f25ce7a9aba69934ca8533e384b4aa26",
+      "toolchainSha256": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+      "aggregate": "formalization-kernel/KernelGeneration.lean",
+      "aggregateSha256": "a8208d8eca20405f6307e22d52ecb9924ba1b07188a77794ef6ef2996885b465",
+      "audit": "verification/workspaces/kernel.lean",
+      "auditSha256": "c557181e5e505309fb3f1cea1a779d7a90e29ef175953aba7270a4c15ee7c86f",
+      "auditOleanSha256": "e958474307231b8aefe57667197a940d7439127345b90d680c2304ad58152570",
+      "auditCommand": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-R",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
+        "-o",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/workspace-verification/kernel/ExactEndpoints.olean",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/workspaces/kernel.lean"
+      ]
+    }
+  ],
+  "endpoints": [
+    {
+      "id": "BlockParameterUnits",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "d14a6c3df1d4ddb346045362e16aa88a5a77c44d07f24bde2ce5551d51e90dd3",
+      "olean": ".lake/build/lib/lean/FusedCentrality/BlockParameterUnits.olean",
+      "oleanSha256": "3c503785d7728cc00ecd2c83a4529d2e15dc5a056c402d1951c564accde6db7b",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "OneDimensionalIdealNormalization",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "355f3a6ea1aabcea1d5f5aeef5d4d3930eb6fdeafc410785ce9336ec7560712f",
+      "olean": ".lake/build/lib/lean/FusedCentrality/OneDimensionalIdealNormalization.olean",
+      "oleanSha256": "aeef07cd2550373888a60ca9a6d41c5ef214a65149e544191bee9b0c34c76ee7",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "TypeACoxeterPresentationAndLength",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "671a88f70d82d6aaff964cfca0a7c0c8f38ab5acc2daf392f9c84ce2eefb7b19",
+      "olean": ".lake/build/lib/lean/FusedCentrality/TypeACoxeterPresentationAndLength.olean",
+      "oleanSha256": "5ec9da933b172f576db3b5f7656484da4175ae5f899ceb5ee48970594e331cfd",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicMinimalRepresentatives",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "631f07235136f86af769f0ca0a2654f9692c24f914c41bdff026f4d5469f65e4",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ParabolicMinimalRepresentatives.olean",
+      "oleanSha256": "4fabbaf0675f382427a8d78f3e18ef65de7432c51fd37d3025bed8c963c11ba2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "BalancedTensorUniversalProperty",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "6ca67f4079f8f8d22e83e39112a83e2cf072a76128c5dbd6ad5478419d61be58",
+      "olean": ".lake/build/lib/lean/FusedCentrality/BalancedTensorUniversalProperty.olean",
+      "oleanSha256": "512b74605eefb49cb6ed1e543ca00fe0baab250b9fe95f513f2d1d9d1d6f7a07",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "HeckeStandardBasisMultiplication",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "3b80efb6b0907f733500818ffff7e5681ea76a5dfbc80e3eaece7a985cbe99af",
+      "olean": ".lake/build/lib/lean/FusedCentrality/HeckeStandardBasisMultiplication.olean",
+      "oleanSha256": "cc87460c529d4fe6f76e73eef7c60bc2604423728511e05edaa899044e65fda3",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicDoubleCosetMatrices",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "d041d495b60ed63f5d5228d53da0b0a494590d79c6b8e66dc25b035a3dde0b20",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ParabolicDoubleCosetMatrices.olean",
+      "oleanSha256": "67bfa2cddc897ba00c581ea2aea39e6c0f9b62e5a5486ae0f59ab09610f7116e",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "RightCosetShuffleDichotomy",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "5173c2f294ec37cf59fedf704660ef8a53c7813093c23ca48cf365970f3a779c",
+      "olean": ".lake/build/lib/lean/FusedCentrality/RightCosetShuffleDichotomy.olean",
+      "oleanSha256": "2237b325c310680edb5571f6bf2035a6f5c10d665fe971d68567ea8833aceebd",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "CollisionSimpleIntertwining",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "1d0d6867b95b4d7d9e6f23ba2d42eac2b7f08c157515bc4fa4fea38edaf1e657",
+      "olean": ".lake/build/lib/lean/FusedCentrality/CollisionSimpleIntertwining.olean",
+      "oleanSha256": "2130255e3336f05d5cc727d144ccc02da41c619bced04849c71e8fac4fbc6474",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicHeckeSubalgebra",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "e37d341d75f32a25e9b1fe9faa5c329c2ef661e8b531853250ac656bcf3718ce",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ParabolicHeckeSubalgebra.olean",
+      "oleanSha256": "9f560f607ff4079370f4f2c82b2e6dd3e5efdd692334fc1fad84680072288719",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicSymmetrizer",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "89d42d91e042f3b36c2f67a0757c577a08f82f04ce98391e407e19427957b4d4",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ParabolicSymmetrizer.olean",
+      "oleanSha256": "baf028258f5d6c1922458881409a3d791a89786fc1c0222f88292a7f9ef4263e",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicAntisymmetrizer",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "59b3838fcda1d228b669b71f083036d2238c42bb459c79392093729edb0fdb54",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ParabolicAntisymmetrizer.olean",
+      "oleanSha256": "bc03baad6a2fae2756defb7d177df61d4a12f49ee5760a0653eb4927f2cb222a",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ClassicalParabolicMackeyDecomposition",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "b2d73428088607b81854a8eeb09d57715d7d880a22204f7a772936271cc5c803",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ClassicalParabolicMackeyDecomposition.olean",
+      "oleanSha256": "3acbe87f49a3c7a4895c03b58711b057d6e6024152b4951107e7f53169c03004",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "CentralRelativeNorm",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "6bdbdffe39a065315c67592e59d2bb5aee4eddba63a33284549e314ed10eb981",
+      "olean": ".lake/build/lib/lean/FusedCentrality/CentralRelativeNorm.olean",
+      "oleanSha256": "91951281d9b5664c60e18e0c47695ba8bf3d8c4cbff7664115289de55dce820b",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicLengthAdditiveDecomposition",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "3d8d7f24beb58aed9ab960bacbd3037f1fe72f9c5ea1831edcc507e889e6fb03",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ParabolicLengthAdditiveDecomposition.olean",
+      "oleanSha256": "a7587aa3ef9c93bb807d7111afaa7bcc27e877c07a078db4df549de08b2c0c66",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "RegularInductionDotEvaluation",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "c028312f0e6e829231e90b73ae2d8e983cb45f8d78c01d48d61330af80a8c779",
+      "olean": ".lake/build/lib/lean/FusedCentrality/RegularInductionDotEvaluation.olean",
+      "oleanSha256": "c521db7a3f938856c5a10fb94810184ddcaaae7e73284dd778561df13522bd11",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "TypedHeckeCurlEvaluation",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "45d91260eaf431f67415967cbf0c23f6ff3553dd531500a57d677f7f35dfd590",
+      "olean": ".lake/build/lib/lean/FusedCentrality/TypedHeckeCurlEvaluation.olean",
+      "oleanSha256": "d24b87170c483c4c7b29b8ffd4dcdbe860b9d54afa64d6ae842cf41f0057e9f5",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "HeckeInversionAntiAutomorphism",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "2a2a00c3ccdb472d73aefe5d0f674e0f1cfcdd9e38a71c1e2ddf67b24d23fded",
+      "olean": ".lake/build/lib/lean/FusedCentrality/HeckeInversionAntiAutomorphism.olean",
+      "oleanSha256": "c928c89ccaa62c1e61fbf02fe65f7559c5683f428e23ca2f6105daa8662309e1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "UniqueCollisionFreeDoubleCoset",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "24defbb80c098e9996e4a88a93bdf48b7cd716df3ad5afcc1c4e0cd9d76172a1",
+      "olean": ".lake/build/lib/lean/FusedCentrality/UniqueCollisionFreeDoubleCoset.olean",
+      "oleanSha256": "fedb291568f47702b297e01068184b0f1e31c0c0feb1c60063324872bbaff530",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "FusedAntisymmetrizerIdentification",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "416fe67a7e700e7536b48acb95975bd95e292f7096ff5358ac96a36bc722776d",
+      "olean": ".lake/build/lib/lean/FusedCentrality/FusedAntisymmetrizerIdentification.olean",
+      "oleanSha256": "e22c113d5b2a3a608d48e39c3c8eb6a1165909bbe028918a8f16ac2de2add2e5",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "MackeyCollisionCancellation",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "e8eea3cf198415802c1c2ff17bd2313e451cce8e5a49706c49cf984c726bd616",
+      "olean": ".lake/build/lib/lean/FusedCentrality/MackeyCollisionCancellation.olean",
+      "oleanSha256": "e7b3311e13135863f1dcd4f1907f5b125b6240293b25e461998a04fce0ee9585",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "SurvivingParabolicIntersection",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "e01d5c9764e5b63b98b1c853110e094554ec4f4fe6dacb180000785960d3f0d8",
+      "olean": ".lake/build/lib/lean/FusedCentrality/SurvivingParabolicIntersection.olean",
+      "oleanSha256": "12dfefccbf732ebaca1afbe23844c19f9fe4440bcf9b10322a63d4c9bd4291b7",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ClassicalCentralSubsetSum",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "9a97dc7e95d4d45308ecffb9855a1021c5661309df8eeee08ec176281b7ac301",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ClassicalCentralSubsetSum.olean",
+      "oleanSha256": "fa96923749cee35c8dbc8012a7de64ea2fd4bc5f8c8d37bb83725cd9f8b77509",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "InverseLiftLengthTriangularity",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "27c0d9ea501197b20e563c43f7006d60e4e43e132cf294a3903506aa2758b770",
+      "olean": ".lake/build/lib/lean/FusedCentrality/InverseLiftLengthTriangularity.olean",
+      "oleanSha256": "adc8c27b82036ee22d7e955120a4318d63fb4ec9ec9382892661afe4a470b526",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicCurlPoincareIndex",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "ff43bec9adc1a590264aac64d9b630c66ca67ea4aff08ed42e40b325cf71e128",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ParabolicCurlPoincareIndex.olean",
+      "oleanSha256": "54e765851b853d37a103870ef0858de9c4d8a3c86f16d304aebd0500d0e21693",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ClassicalSubsetSandwich",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "45d0bb815be289a2dcf90e681e6804ea4f96544b5aa1ea7655f1d34c09eb1e78",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ClassicalSubsetSandwich.olean",
+      "oleanSha256": "1e379546fb5a2f86ea72cfc538d40b5f598470c27a7c7893c86231e842e5bdda",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "InverseReplacementAfterSandwich",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "a2acdc2da4ca952943d1e5cc2051082d8d6f31cc662c41508710ae93099d7038",
+      "olean": ".lake/build/lib/lean/FusedCentrality/InverseReplacementAfterSandwich.olean",
+      "oleanSha256": "9e953ab37cd2179bb3402f11a8dd1bd6caed23ca109936f3df53dadafd0decb5",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ClassicalParabolicCompression",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "235fe4f3e2a0cb95a06700beec4e0d6b93bca2a302f05a4e0d529b27c12bb2fb",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ClassicalParabolicCompression.olean",
+      "oleanSha256": "27422456f29e69d933723d794754f0fbd9cecdfa952b3c70933c2ed945d12898",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "SurvivingNormSummand",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "0c7021ca4aa26d84f40a798cf98cb861ec49c845f139b2677d7bbb21c7e184c4",
+      "olean": ".lake/build/lib/lean/FusedCentrality/SurvivingNormSummand.olean",
+      "oleanSha256": "cba82cc847fdf437f832372cfa9b70421195d543bd4a03cf62586622ebf7d3bb",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ExactParabolicCompression",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "9ce38f154d8926367e485812007fceeaeef0913f72213f0f233044f082133266",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ExactParabolicCompression.olean",
+      "oleanSha256": "1d086e5c51d9245012bab10ec674b2555c56ee4b84a1df7c3d3779a21ed6794f",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "FullCentrality",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "4c43d858d193412b4bae4a5572f44704f6435155323e0cc7795cd0a5ba45052a",
+      "olean": ".lake/build/lib/lean/FusedCentrality/FullCentrality.olean",
+      "oleanSha256": "316ce4ac5229937bbd4cb595cc1af9f30119c66e9a8d872e1522aee50cb57cf2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ClosedMackeyComponentEvaluation",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "0d265cc41ffb49c1ae4425e9a0451ccf9b62b5670e166ca7e061543b09233655",
+      "olean": ".lake/build/lib/lean/FusedCentrality/ClosedMackeyComponentEvaluation.olean",
+      "oleanSha256": "5e5ecc991345dacedaf32c487ad76b75dba7c4424143e8e7f5b8114a1f061bbb",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "EvaluatedStackedMapCommutation",
+      "workspace": "native",
+      "registeredHere": true,
+      "sourceSha256": "36d2ebce3f33116fa3b317e5079db9bc5656586a799211a5ff404597cffeb835",
+      "olean": ".lake/build/lib/lean/FusedCentrality/EvaluatedStackedMapCommutation.olean",
+      "oleanSha256": "50501519fab3c719dc0a849965484a29aa9a3bebf2ec40d7d456b927716bb974",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "BlockParameterUnits",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "d14a6c3df1d4ddb346045362e16aa88a5a77c44d07f24bde2ce5551d51e90dd3",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/BlockParameterUnits.olean",
+      "oleanSha256": "8b46d19bc1c6e559489023f3213c43d75f858c77684d6d2c7f0cb5c592e7c93e",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "TypeACoxeterPresentationAndLength",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "671a88f70d82d6aaff964cfca0a7c0c8f38ab5acc2daf392f9c84ce2eefb7b19",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/TypeACoxeterPresentationAndLength.olean",
+      "oleanSha256": "4d4f779e5804b8c83bc2d53328d1655bb93d2c493791e3f24a1e19ac986d37cb",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicMinimalRepresentatives",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "631f07235136f86af769f0ca0a2654f9692c24f914c41bdff026f4d5469f65e4",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/ParabolicMinimalRepresentatives.olean",
+      "oleanSha256": "7210a6d148ce93702cb85bfa113daded1b784ba6565c37c8347ce97833e9205c",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "BalancedTensorUniversalProperty",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "6ca67f4079f8f8d22e83e39112a83e2cf072a76128c5dbd6ad5478419d61be58",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/BalancedTensorUniversalProperty.olean",
+      "oleanSha256": "e0b6dc832be60e84171d5234e222a284e784b259ae9fd5a2d8c0b8668ea5f18c",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "SplitSymmetricTraceWeights",
+      "workspace": "kernel",
+      "registeredHere": true,
+      "sourceSha256": "5194bf5f1bc448df56720b4a5ecd3a8a943d392f462273171e365dfb3a7ac2c9",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/SplitSymmetricTraceWeights.olean",
+      "oleanSha256": "f2950f3ec890d25cf126988f0461bb4fc2ea28e22774e07411dd433fac6594b7",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "SortedHorizontalStripPredecessor",
+      "workspace": "kernel",
+      "registeredHere": true,
+      "sourceSha256": "c09e7757f70569c25173d9b07619b7f6a57d696da851e8d787f6fff228edb209",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/SortedHorizontalStripPredecessor.olean",
+      "oleanSha256": "2f76fe02556c1fd318e380f07790ffe5e39fd7e290e8e5abcca007a0722af25c",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "HeckeStandardBasisMultiplication",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "3b80efb6b0907f733500818ffff7e5681ea76a5dfbc80e3eaece7a985cbe99af",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/HeckeStandardBasisMultiplication.olean",
+      "oleanSha256": "70e37ae1f77f433a6c74ce0805cadd9cc5904f86059691addc71fcb589fd135f",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicDoubleCosetMatrices",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "d041d495b60ed63f5d5228d53da0b0a494590d79c6b8e66dc25b035a3dde0b20",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/ParabolicDoubleCosetMatrices.olean",
+      "oleanSha256": "1cf8bc5f21f305708ec4aa0c5a0b4da9873f8c887b856e073cb2d87a4c3088fe",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "RightCosetShuffleDichotomy",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "5173c2f294ec37cf59fedf704660ef8a53c7813093c23ca48cf365970f3a779c",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/RightCosetShuffleDichotomy.olean",
+      "oleanSha256": "5fecdeb6f9b7fe7f360a31ece351499e664d325380c554dfd8d4ff3a6165902b",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "MatrixUnitHigmanTrace",
+      "workspace": "kernel",
+      "registeredHere": true,
+      "sourceSha256": "a13c47969e34a2b3105fcbe3006c2ea5bc2df9e2382126a2e4a7000650b19966",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/MatrixUnitHigmanTrace.olean",
+      "oleanSha256": "991d74c2ed0deb9f50892b30f9bfe2e3bdc327ad4757c84284a4aa4532e31e32",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "CollisionSimpleIntertwining",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "1d0d6867b95b4d7d9e6f23ba2d42eac2b7f08c157515bc4fa4fea38edaf1e657",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/CollisionSimpleIntertwining.olean",
+      "oleanSha256": "c38d32b680ff188ec64402ae2a5ea23606cb47d78708dc26567113e1b44daa1f",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicHeckeSubalgebra",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "e37d341d75f32a25e9b1fe9faa5c329c2ef661e8b531853250ac656bcf3718ce",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/ParabolicHeckeSubalgebra.olean",
+      "oleanSha256": "51eb547a8744b973051a7a1fa1a0ea610c2ab3485bc0249ae52ea9c5492383f7",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "HeckeCanonicalTraceDuality",
+      "workspace": "kernel",
+      "registeredHere": true,
+      "sourceSha256": "0182f3e31dc33b1d25459c40688ff2d123c3542a44c5441249a4c606f869aae3",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/HeckeCanonicalTraceDuality.olean",
+      "oleanSha256": "bf0a87cc89dea4bc5c4a6133b5d475e64627504bbc9790a75201072b8afb914d",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicSymmetrizer",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "89d42d91e042f3b36c2f67a0757c577a08f82f04ce98391e407e19427957b4d4",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/ParabolicSymmetrizer.olean",
+      "oleanSha256": "513078b26b27c521d3845479c019709a9dccec660f95c322d2ad6145ae671edd",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicAntisymmetrizer",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "59b3838fcda1d228b669b71f083036d2238c42bb459c79392093729edb0fdb54",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/ParabolicAntisymmetrizer.olean",
+      "oleanSha256": "019d10fc7f6228eefbf08b2a1d59f7c3188f49fcc13e5be197514cb67533bf8e",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "CentralRelativeNorm",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "6bdbdffe39a065315c67592e59d2bb5aee4eddba63a33284549e314ed10eb981",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/CentralRelativeNorm.olean",
+      "oleanSha256": "cfdd1fabdc5af7a84f00e77d4c520e1cc9c7dad1f2bb09525996bb72e356a8a8",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicLengthAdditiveDecomposition",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "3d8d7f24beb58aed9ab960bacbd3037f1fe72f9c5ea1831edcc507e889e6fb03",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/ParabolicLengthAdditiveDecomposition.olean",
+      "oleanSha256": "b628e0a30831a1b16d7dba8b44119d57ae717a25568ff4008a96b7b303f6e40a",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "HeckeInversionAntiAutomorphism",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "2a2a00c3ccdb472d73aefe5d0f674e0f1cfcdd9e38a71c1e2ddf67b24d23fded",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/HeckeInversionAntiAutomorphism.olean",
+      "oleanSha256": "76df8012831e91e2dd6677508f4b4d1e95c87f49f47928193fa1acf0073c7a71",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "UniqueCollisionFreeDoubleCoset",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "24defbb80c098e9996e4a88a93bdf48b7cd716df3ad5afcc1c4e0cd9d76172a1",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/UniqueCollisionFreeDoubleCoset.olean",
+      "oleanSha256": "76e03a7152f3b28c5aaeefe8e1f9623519b5e13b0bc3cf6dc69787ed4f92e2b5",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "RelativeNormCharacterFormula",
+      "workspace": "kernel",
+      "registeredHere": true,
+      "sourceSha256": "63e4f9559cad61f26b7117c2c88318c7f3073a4b09278eda335822cba4e5242f",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/RelativeNormCharacterFormula.olean",
+      "oleanSha256": "8a5f4ffb1ace73ff5e5a87745c5242b56d828f23cc8a9fc024de6fa75d2dee19",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "FirstColumnSignRestriction",
+      "workspace": "kernel",
+      "registeredHere": true,
+      "sourceSha256": "b8e1593a096d93d490d7b4ebc689d003e5544ace4609014f50f7ff95b1288cc8",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/FirstColumnSignRestriction.olean",
+      "oleanSha256": "32831dffaf38ca8d2575dbc1ddc8f6af7e38651b4506adfd7612139800d3902c",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "FusedAntisymmetrizerIdentification",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "416fe67a7e700e7536b48acb95975bd95e292f7096ff5358ac96a36bc722776d",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/FusedAntisymmetrizerIdentification.olean",
+      "oleanSha256": "7ee066ad93a15810acd0d46eaece2abbf0addf5ad35c723881717121a2e563be",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "MackeyCollisionCancellation",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "e8eea3cf198415802c1c2ff17bd2313e451cce8e5a49706c49cf984c726bd616",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/MackeyCollisionCancellation.olean",
+      "oleanSha256": "b050a077e6bc2625da6ffd70d6945fd04dd75dd3755d2239eea70c7102f9afd2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "SurvivingParabolicIntersection",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "e01d5c9764e5b63b98b1c853110e094554ec4f4fe6dacb180000785960d3f0d8",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/SurvivingParabolicIntersection.olean",
+      "oleanSha256": "070834b257ed2361140e5408327b1fc0666d57ada9c653ea182e39dd476635ec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "SignSchurNormalization",
+      "workspace": "kernel",
+      "registeredHere": true,
+      "sourceSha256": "3d020500609d8c13634478d864da2593d93bc38e867cf89fb3eebd0124333bcd",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/SignSchurNormalization.olean",
+      "oleanSha256": "7693061953a7ac15340845b47a1b755f5130a465002d9d1970c9d5154eedebc7",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "InverseLiftLengthTriangularity",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "27c0d9ea501197b20e563c43f7006d60e4e43e132cf294a3903506aa2758b770",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/InverseLiftLengthTriangularity.olean",
+      "oleanSha256": "56fc0eae8a481220817877c32f09b64e41d2292b88cfd2ce2ed577439afc1881",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ParabolicCurlPoincareIndex",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "ff43bec9adc1a590264aac64d9b630c66ca67ea4aff08ed42e40b325cf71e128",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/ParabolicCurlPoincareIndex.olean",
+      "oleanSha256": "07edafacbe1db11ba823edec4dccfa3ce5785937d07345794e812b3d240053c6",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "InverseReplacementAfterSandwich",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "a2acdc2da4ca952943d1e5cc2051082d8d6f31cc662c41508710ae93099d7038",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/InverseReplacementAfterSandwich.olean",
+      "oleanSha256": "0745a16e25c87568551f7c3d604c67965924c3dc5e7507b8ded25d8fbeb02217",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "SurvivingNormSummand",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "0c7021ca4aa26d84f40a798cf98cb861ec49c845f139b2677d7bbb21c7e184c4",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/SurvivingNormSummand.olean",
+      "oleanSha256": "15a25903767df00b29220cdecd4db08cb59fc038355ae124702cdf26011478b7",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "ExactParabolicCompression",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "9ce38f154d8926367e485812007fceeaeef0913f72213f0f233044f082133266",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/ExactParabolicCompression.olean",
+      "oleanSha256": "c1c9b577e04171eeee9e8da086e0f100451afd928237851fba2672819d15575a",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "FullCentrality",
+      "workspace": "kernel",
+      "registeredHere": false,
+      "sourceSha256": "4c43d858d193412b4bae4a5572f44704f6435155323e0cc7795cd0a5ba45052a",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/FullCentrality.olean",
+      "oleanSha256": "f69df03413066b63d7e386ce4e483aee4e7d303a0c0bcd59fdaa82ca618db850",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "MinimalKernelSpectrum",
+      "workspace": "kernel",
+      "registeredHere": true,
+      "sourceSha256": "1ec6222dc9976fadc8ee6d2ecb84f5b5eca056cea12b5061d73875d45f92a517",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/MinimalKernelSpectrum.olean",
+      "oleanSha256": "efad892470aa0e545646f5d0083f90409347b97af49b210bce8d5b8ff2b13949",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "MinimalKernelGeneration",
+      "workspace": "kernel",
+      "registeredHere": true,
+      "sourceSha256": "0187a254374800c746f745dd8545183198893216dc81f3957c33c3428754b79b",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/MinimalKernelGeneration.olean",
+      "oleanSha256": "484c209c9b564773bf9b97219643795fd34e4a181fca3815bcef1238ff960287",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "FullKernelGeneration",
+      "workspace": "kernel",
+      "registeredHere": true,
+      "sourceSha256": "f5c25640f694b6c69ea661d16c53a3208b76c0e584828d3cb443c615b0ff1b84",
+      "olean": "formalization-kernel/.lake/build/lib/lean/FusedCentrality/FullKernelGeneration.olean",
+      "oleanSha256": "13fd15e6ca63b5bc70481da63e23f0461bba2afa345edeab3d75a03139327418",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "originalNativeArtifacts": [
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/BlockParameterUnits.olean",
+      "sha256": "3c503785d7728cc00ecd2c83a4529d2e15dc5a056c402d1951c564accde6db7b"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/OneDimensionalIdealNormalization.olean",
+      "sha256": "aeef07cd2550373888a60ca9a6d41c5ef214a65149e544191bee9b0c34c76ee7"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/TypeACoxeterPresentationAndLength.olean",
+      "sha256": "5ec9da933b172f576db3b5f7656484da4175ae5f899ceb5ee48970594e331cfd"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ParabolicMinimalRepresentatives.olean",
+      "sha256": "4fabbaf0675f382427a8d78f3e18ef65de7432c51fd37d3025bed8c963c11ba2"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/BalancedTensorUniversalProperty.olean",
+      "sha256": "512b74605eefb49cb6ed1e543ca00fe0baab250b9fe95f513f2d1d9d1d6f7a07"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/kernel/FusedCentrality/SplitSymmetricTraceWeights.olean",
+      "sha256": "a05727f9d8c88caabb35630dedc3567f396b63a033c68ad212bc10fd2096e16c"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/kernel/FusedCentrality/SortedHorizontalStripPredecessor.olean",
+      "sha256": "44c7d9a0822a2d636834b63b7e83979bc9dfc7834112b1bfa19185075e7407ff"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/HeckeStandardBasisMultiplication.olean",
+      "sha256": "cc87460c529d4fe6f76e73eef7c60bc2604423728511e05edaa899044e65fda3"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ParabolicDoubleCosetMatrices.olean",
+      "sha256": "67bfa2cddc897ba00c581ea2aea39e6c0f9b62e5a5486ae0f59ab09610f7116e"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/RightCosetShuffleDichotomy.olean",
+      "sha256": "2237b325c310680edb5571f6bf2035a6f5c10d665fe971d68567ea8833aceebd"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/kernel/FusedCentrality/MatrixUnitHigmanTrace.olean",
+      "sha256": "04e10a60a7f6dad0d7d2074f267555bfe68fee41c97b8966241d4fb76b13a86c"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/CollisionSimpleIntertwining.olean",
+      "sha256": "2130255e3336f05d5cc727d144ccc02da41c619bced04849c71e8fac4fbc6474"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ParabolicHeckeSubalgebra.olean",
+      "sha256": "9f560f607ff4079370f4f2c82b2e6dd3e5efdd692334fc1fad84680072288719"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/kernel/FusedCentrality/HeckeCanonicalTraceDuality.olean",
+      "sha256": "350ae0d285baa2825703f03d53cd7263f7edc1d56640fb0b60bb9c3bdcb3a5ff"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ParabolicSymmetrizer.olean",
+      "sha256": "baf028258f5d6c1922458881409a3d791a89786fc1c0222f88292a7f9ef4263e"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ParabolicAntisymmetrizer.olean",
+      "sha256": "bc03baad6a2fae2756defb7d177df61d4a12f49ee5760a0653eb4927f2cb222a"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ClassicalParabolicMackeyDecomposition.olean",
+      "sha256": "3acbe87f49a3c7a4895c03b58711b057d6e6024152b4951107e7f53169c03004"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/CentralRelativeNorm.olean",
+      "sha256": "91951281d9b5664c60e18e0c47695ba8bf3d8c4cbff7664115289de55dce820b"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ParabolicLengthAdditiveDecomposition.olean",
+      "sha256": "a7587aa3ef9c93bb807d7111afaa7bcc27e877c07a078db4df549de08b2c0c66"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/RegularInductionDotEvaluation.olean",
+      "sha256": "c521db7a3f938856c5a10fb94810184ddcaaae7e73284dd778561df13522bd11"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/TypedHeckeCurlEvaluation.olean",
+      "sha256": "d24b87170c483c4c7b29b8ffd4dcdbe860b9d54afa64d6ae842cf41f0057e9f5"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/HeckeInversionAntiAutomorphism.olean",
+      "sha256": "c928c89ccaa62c1e61fbf02fe65f7559c5683f428e23ca2f6105daa8662309e1"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/UniqueCollisionFreeDoubleCoset.olean",
+      "sha256": "fedb291568f47702b297e01068184b0f1e31c0c0feb1c60063324872bbaff530"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/kernel/FusedCentrality/RelativeNormCharacterFormula.olean",
+      "sha256": "83a6bdd18dcd7c84715c06a312fc04c3b480a65b0cf0029cb1b3b50d9bcc5cbe"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/kernel/FusedCentrality/FirstColumnSignRestriction.olean",
+      "sha256": "647c2421ab1e1c3767f721aa1378366218c83a0cfaf70270d759733c58b1726d"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/FusedAntisymmetrizerIdentification.olean",
+      "sha256": "e22c113d5b2a3a608d48e39c3c8eb6a1165909bbe028918a8f16ac2de2add2e5"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/MackeyCollisionCancellation.olean",
+      "sha256": "e7b3311e13135863f1dcd4f1907f5b125b6240293b25e461998a04fce0ee9585"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/SurvivingParabolicIntersection.olean",
+      "sha256": "12dfefccbf732ebaca1afbe23844c19f9fe4440bcf9b10322a63d4c9bd4291b7"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ClassicalCentralSubsetSum.olean",
+      "sha256": "fa96923749cee35c8dbc8012a7de64ea2fd4bc5f8c8d37bb83725cd9f8b77509"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/kernel/FusedCentrality/SignSchurNormalization.olean",
+      "sha256": "395f8dcf8ace20edb50a253b71c127373637fbc1555c5b636d9165ab4b362f42"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/InverseLiftLengthTriangularity.olean",
+      "sha256": "adc8c27b82036ee22d7e955120a4318d63fb4ec9ec9382892661afe4a470b526"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ParabolicCurlPoincareIndex.olean",
+      "sha256": "54e765851b853d37a103870ef0858de9c4d8a3c86f16d304aebd0500d0e21693"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ClassicalSubsetSandwich.olean",
+      "sha256": "1e379546fb5a2f86ea72cfc538d40b5f598470c27a7c7893c86231e842e5bdda"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/InverseReplacementAfterSandwich.olean",
+      "sha256": "9e953ab37cd2179bb3402f11a8dd1bd6caed23ca109936f3df53dadafd0decb5"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ClassicalParabolicCompression.olean",
+      "sha256": "27422456f29e69d933723d794754f0fbd9cecdfa952b3c70933c2ed945d12898"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/SurvivingNormSummand.olean",
+      "sha256": "cba82cc847fdf437f832372cfa9b70421195d543bd4a03cf62586622ebf7d3bb"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ExactParabolicCompression.olean",
+      "sha256": "1d086e5c51d9245012bab10ec674b2555c56ee4b84a1df7c3d3779a21ed6794f"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/FullCentrality.olean",
+      "sha256": "316ce4ac5229937bbd4cb595cc1af9f30119c66e9a8d872e1522aee50cb57cf2"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/ClosedMackeyComponentEvaluation.olean",
+      "sha256": "5e5ecc991345dacedaf32c487ad76b75dba7c4424143e8e7f5b8114a1f061bbb"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/kernel/FusedCentrality/MinimalKernelSpectrum.olean",
+      "sha256": "5d24d61f3bea17e1c66190d81d04f4e2cfbfbee01f337e7fa24a8743dc766912"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/native/FusedCentrality/EvaluatedStackedMapCommutation.olean",
+      "sha256": "50501519fab3c719dc0a849965484a29aa9a3bebf2ec40d7d456b927716bb974"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/kernel/FusedCentrality/MinimalKernelGeneration.olean",
+      "sha256": "afed4eccc47a83dcb836456a7c2fcc84b476fb650d24bf5445f5bbbc5ec0722d"
+    },
+    {
+      "path": ".lake/workspace-verification/native-artifacts/kernel/FusedCentrality/FullKernelGeneration.olean",
+      "sha256": "a7739c38eff82efcd67a3038f08c985b9e8d7660f9c747988361dbdc41e16158"
+    }
+  ]
+}

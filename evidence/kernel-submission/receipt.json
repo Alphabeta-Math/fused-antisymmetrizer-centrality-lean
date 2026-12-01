@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "utc": "2026-12-01T18:27:07.216536+00:00",
+  "sourceConjecture": "arXiv:2001.11372v1, Conjecture9.2",
+  "scope": "Original N>=2, every n>N, decreasing positive blocks; admitted complex q including +/-1 and C(q).",
+  "nativeEndpoint": "FullKernelGeneration",
+  "nativeProofHash": "f5c25640f694b6c69ea661d16c53a3208b76c0e584828d3cb443c615b0ff1b84",
+  "reviewedTypeSha256": "b4f48820999225bf19a94825473c310491e882a20fa80e078040b8f3e4bc695d",
+  "nativeStateSha256": "98b36e4905794d55cbf5c687b7069fdbe713f84d9e061cecb59441e12f7c0171",
+  "replayReceiptSha256": "836997e73aab854c83beacb4560fdf22f559cc9ffcbbf62ef292d7ab00d6f08a",
+  "workspace": "kernel",
+  "lean": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "sourcePins": {
+    "TauCeti": "91605393c18907b1fc127e1cd437538ba3767ebd",
+    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+  },
+  "candidates": [
+    {
+      "declaration": "CP2001_11372.kernel_generation",
+      "source": "submission/kernel/StatementCandidate.lean",
+      "sourceSha256": "2618db2b8874d101308316f46cd10800a8e02e26e87b37560eba3c558bd25b5d",
+      "olean": "evidence/kernel-submission/StatementCandidate.olean",
+      "oleanSha256": "6014282f079894f963cfe26e94c386d3c322d7a9290ac8199b4fe35f4673c76d",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-R",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
+        "-o",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/kernel-submission/StatementCandidate.olean",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/submission/kernel/StatementCandidate.lean"
+      ],
+      "exitCode": 0,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "log": "evidence/kernel-submission/StatementCandidate.log",
+      "logSha256": "66fa5c04f09683d397a701d7ee6e88c2685288b086be49a02fa17cebb222860c"
+    },
+    {
+      "declaration": "OMA.solution",
+      "source": "submission/kernel/ProofCandidate.lean",
+      "sourceSha256": "e345010cdda74e643fb6517b2ea131899668eed99ed61015a007635d8246cacb",
+      "olean": "evidence/kernel-submission/ProofCandidate.olean",
+      "oleanSha256": "25f366640eb58266c9954bbbe559bf9cfa45ae4be811073d79c2f4022c4d58a4",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-R",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
+        "-o",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/kernel-submission/ProofCandidate.olean",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/submission/kernel/ProofCandidate.lean"
+      ],
+      "exitCode": 0,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "log": "evidence/kernel-submission/ProofCandidate.log",
+      "logSha256": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c"
+    }
+  ],
+  "siteAcceptance": "Not claimed. Closed standalone wrappers are distinct from the site statement-review/checker process."
+}

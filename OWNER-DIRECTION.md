@@ -37,9 +37,11 @@ It is not native proof credit.
 native state/logs. The selected modern suppliers and exact24-source connection
 have now passed compilation and axiom checks; historical source-lead notes below
 do not describe their current evidence. Step3 for all ten additional kernel
-results has passed; native Step4 proof teams are active. Nine new endpoints have now compiled
-and passed their recursive axiom audits (42/43 endpoints proved).
-The original kernel-generation endpoint remains pending.
+results has passed; native proof authoring has finished. All ten new endpoints have now compiled
+and passed their recursive axiom audits (43/43 endpoints proved), including
+FullKernelGeneration in the original scope. The continuing coordinator has
+verified the final compiled graph; the full standalone replay and closed
+wrapper audits have passed. Final artifacts are retained in the compiled archive.
 
 1. The English proof must use Ian Xiao's string-diagram language wherever
    appropriate. The manuscript's typed curl, Mackey resolution and stacked
@@ -72,9 +74,9 @@ Its individual Hecke basis artifact has not yet been located or checked;
 the presence of source alone is not compilation evidence.
 
 Do not weaken the all-parameter centrality theorem to a conditional
-interface or to the classical specialization. Source-scoped PR preparation
-does not assert site acceptance or solve the separate kernel-generation
-conjecture.
+interface or to the classical specialization. Historical centrality-only PR preparation did not solve kernel generation.
+The new FullKernelGeneration proof does solve the original kernel statement;
+site acceptance remains a separate integration process.
 
 The native toolchain was changed before any translation/proof to match the existing Kronecker workspace (see evidence/toolchain-selection.json). Reuse of the owner's own proof code is explicitly authorized; absence of a published license must not be treated as an owner-permission blocker.
 

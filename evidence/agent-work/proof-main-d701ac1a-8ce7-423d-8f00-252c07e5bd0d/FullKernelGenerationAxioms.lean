@@ -1,0 +1,3 @@
+import FusedCentrality.FullKernelGeneration
+
+#print axioms FullKernelGeneration

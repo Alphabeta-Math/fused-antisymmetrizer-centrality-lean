@@ -35,13 +35,16 @@ source and performs all exact-type/axiom checks; original binary files are not
 required. Saved within-repository workspace paths are resolved relative to the
 clone location, so the historical state need not be edited for a new machine.
 
-The script is prepared for the current native-plus-kernel layout. Its full
-positive replay remains pending until the new kernel proofs complete. The old
+The full positive replay has passed for the current native-plus-kernel layout:
+43 registered endpoints and 67 exact-type/recursive-axiom checks (33 native,
+34 kernel, including 24 compatible reused suppliers). The old
 single-workspace audit and archive retain their historical centrality scope.
 
-After a successful replay, retain both local compiled closures with:
+After a successful replay, generate and audit the closed original-question
+wrappers, then retain both local compiled closures with:
 
 ```bash
+python3 scripts/prepare-kernel-submission.py
 python3 scripts/archive-workspace-artifacts.py
 ```
 
@@ -50,5 +53,5 @@ hashes and follows actual local imports from Lake's interface metadata. It
 retains the local sources and sidecars at both versions, original native artifact
 snapshots, English manuscripts and replay evidence with a SHA256 manifest. The
 archive overlays the matching public source checkout; external libraries and
-Lean toolchains stay pinned separately. It does not claim native Step5. Like
-the full replay, positive packaging remains pending until Step4 finishes.
+Lean toolchains stay pinned separately. It does not claim native Step5. The successful replay and closed-wrapper receipts bind the inputs used for
+final packaging. The archive receipt records its exact bytes and manifest.

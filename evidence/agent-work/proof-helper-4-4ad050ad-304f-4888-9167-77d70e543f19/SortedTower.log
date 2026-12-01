@@ -1,0 +1,8 @@
+'FullKernelTower.visible_of_placed_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.strands_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.visible_predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.propagate_along_forbidden_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.strands_take_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.placeBlock_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.placeBlock_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.placeBlock_stage' depends on axioms: [propext, Classical.choice, Quot.sound]

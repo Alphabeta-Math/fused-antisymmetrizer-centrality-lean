@@ -1,0 +1,28 @@
+{
+  "source_sha256": "f5c25640f694b6c69ea661d16c53a3208b76c0e584828d3cb443c615b0ff1b84",
+  "olean_sha256": "a7739c38eff82efcd67a3038f08c985b9e8d7660f9c747988361dbdc41e16158",
+  "old_source_sha256": "0701cb5306b40decbbdc6469f884829e33b0de9a9fddce340ab714e70c99d304",
+  "lean": "leanprover/lean4:v4.37.0-rc1",
+  "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "tauceti": "91605393c18907b1fc127e1cd437538ba3767ebd",
+  "direct_plan_imports": [
+    "MinimalKernelGeneration",
+    "SortedHorizontalStripPredecessor",
+    "FusedAntisymmetrizerIdentification",
+    "ParabolicSymmetrizer",
+    "HeckeCanonicalTraceDuality",
+    "MinimalKernelSpectrum"
+  ],
+  "repair_connections": {
+    "FusedCentrality.HeckeCanonicalTraceDuality": "HeckeCanonicalTraceDualityProof.blockProduct in FullKernelProjector.weighted_split. The two component permutations are in disjoint strand blocks. Length additivity supplies the weight factor, including the empty suffix.",
+    "FusedCentrality.MinimalKernelSpectrum": "MinimalSpectrum.matrix_rho relates the split matrices to the actions at the partition cardinality and is used in the placed-kernel, horizontal-edge and tower arguments. MinimalSpectrum.weighted_eq_of_parabolic applies with blockColour_parabolic k to express the exact projector sum by the parabolic eigen-sum."
+  },
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'FullKernelGeneration' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+}

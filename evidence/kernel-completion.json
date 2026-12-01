@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-01T18:30:09.617261+00:00",
+  "originalQuestion": "arxiv-2001.11372v1 Conjecture 9.2",
+  "provedEndpoints": 43,
+  "plannedEndpoints": 43,
+  "proofsRemaining": 0,
+  "finalNativeGraphVerified": true,
+  "standaloneReplayPassed": true,
+  "exactTypeAxiomChecks": 67,
+  "closedWrappersPassed": true,
+  "archiveReadBackPassed": true,
+  "archiveSha256": "6d716f1b79f5bf5dc274568865e17a91f5e6f5f267265cca91a6316b2e6a165d",
+  "allowedObservedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "nativeStep5": "Deferred, not claimed",
+  "publicRepository": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean",
+  "visibility": "public",
+  "onlyBranch": "main",
+  "siteAcceptance": "Pending site integration and official checker/human review",
+  "literatureFindings": "docs/kernel-generation/literature-errors.md (seven confirmed source issues; original target unchanged)"
+}

@@ -1,3 +1,9 @@
+# Original-question verification is complete
+
+All 43 native endpoints and the final dependency graph have passed, including FullKernelGeneration for the original Conjecture 9.2. The full two-workspace replay has passed 67 exact-type/recursive-axiom checks, and both closed kernel wrappers compiled. See [KERNEL_COMPLETION.md](KERNEL_COMPLETION.md), [WORKSPACE_REPLAY.md](WORKSPACE_REPLAY.md) and the [replay receipt](../evidence/workspace-verification/receipt.json). Only the three permitted standard axioms occur. Native Step 5 remains deferred; site checker acceptance is a separate integration process.
+
+The remaining content below preserves the earlier centrality-only verification record.
+
 # Verification
 
 Native Lean Steps 2–4 are complete. All **29 manuscript endpoints and four shared prerequisites** have accepted translations, compiled proofs, standard-axiom audits and final coverage from the same continuing coordinator. The exact main theorem is [FullCentrality](../FusedCentrality/FullCentrality.lean), over arbitrary commutative rings with the stated unit assumptions, in the actual type-A Hecke algebra and its idempotent corner.

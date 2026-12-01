@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-01T14:41:35.627428+00:00",
+  "utc": "2026-12-01T18:31:08.646483+00:00",
   "url": "https://getcurious.cc/downloads/fused-antisymmetrizer-kernel-and-centrality.pdf",
   "httpStatus": 200,
   "mime": "application/pdf",
@@ -9,11 +9,17 @@
   "ownerGitHubCitationVerified": true,
   "mathPage": "https://getcurious.cc/pages/math",
   "mathPageStatus": 200,
-  "kernelLeanStatusLabel": "in progress",
-  "siteCommit": "3c3857cf9cbe377421dbb70d085be6d9ea2b12bb",
+  "kernelLeanStatusLabel": "All 43 endpoints verified; both workspace replays and exact-type/standard-axiom audits passed",
+  "siteCommit": "137053620f558382b8d8c1926340c481729f6e38",
   "siteRepository": "https://github.com/Alphabeta-Math/getcurious",
   "cloudflareCheck": "success",
-  "cloudflareDeploymentId": "412c1aee-3cfe-44f9-876a-3ae851dbb9d3",
-  "prHold": true,
-  "scope": "Reviewed full English proof published; no claim of new kernel-generation Lean completion."
+  "cloudflareDeploymentId": "82c03a9a-0c19-4744-8c6f-4d278fbb6286",
+  "prHold": false,
+  "scope": "Full original kernel theorem and centrality verified; exact reviewed English PDF and updated verification card live. No site checker acceptance claimed.",
+  "searchBuild": {
+    "pages": 62,
+    "words": 15438,
+    "pagefind": "1.5.2"
+  },
+  "httpCheck": "curl production checks passed; Python urllib request initially returned 403."
 }

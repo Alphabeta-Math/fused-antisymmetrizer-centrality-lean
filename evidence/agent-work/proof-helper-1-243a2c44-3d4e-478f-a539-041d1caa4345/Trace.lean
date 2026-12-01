@@ -1,0 +1,532 @@
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching
+
+namespace FullKernelProof.FixedTail
+open TauCeti TauCeti.TypeAHeckeAlgebra
+
+variable {μ ν : YoungDiagram}
+
+abbrev SkewCell (μ ν : YoungDiagram) := ↥(ν.cells \ μ.cells)
+
+def innerCell (h : μ ≤ ν) (c : ↥μ.cells) : ↥ν.cells := ⟨c.val, h c.property⟩
+def outerCell (c : SkewCell μ ν) : ↥ν.cells :=
+  ⟨c.val, (Finset.mem_sdiff.mp c.property).1⟩
+
+structure Tail (μ ν : YoungDiagram) (b : ℕ) where
+  label : SkewCell μ ν ≃ Fin b
+  row_lt : ∀ (c d : SkewCell μ ν), c.val.1 = d.val.1 → c.val.2 < d.val.2 → label c < label d
+  col_lt : ∀ (c d : SkewCell μ ν), c.val.1 < d.val.1 → c.val.2 = d.val.2 → label c < label d
+
+@[ext] theorem Tail.ext {b : ℕ} {S T : Tail μ ν b} (h : ∀ c, S.label c = T.label c) :
+    S = T := by
+  cases S
+  cases T
+  congr
+  exact Equiv.ext h
+
+def HasShape (μ : YoungDiagram) (U : StandardYoungTableau ν) : Prop :=
+  ∀ c : ↥ν.cells, c.val ∈ μ ↔ (U c).val < μ.card
+
+private theorem row_lt {δ : YoungDiagram} (U : StandardYoungTableau δ) (c d : ↥δ.cells)
+    (hrow : c.val.1 = d.val.1) (hlt : c.val.2 < d.val.2) : U c < U d := by
+  obtain ⟨⟨i, j⟩, hc⟩ := c
+  obtain ⟨⟨i', j'⟩, hd⟩ := d
+  dsimp at hrow hlt
+  subst i'
+  exact U.row_strict hlt hd
+
+private theorem col_lt {δ : YoungDiagram} (U : StandardYoungTableau δ) (c d : ↥δ.cells)
+    (hlt : c.val.1 < d.val.1) (hcol : c.val.2 = d.val.2) : U c < U d := by
+  obtain ⟨⟨i, j⟩, hc⟩ := c
+  obtain ⟨⟨i', j'⟩, hd⟩ := d
+  dsimp at hlt hcol
+  subst j'
+  exact U.col_strict hlt hd
+
+variable (h : μ ≤ ν) {b : ℕ} (hs : μ.card + b = ν.card)
+
+private def glueLabel (P : StandardYoungTableau μ) (S : Tail μ ν b) (c : ↥ν.cells) :
+    Fin ν.card := by
+  classical
+  exact if hc : c.val ∈ μ then
+    ⟨(P ⟨c.val, hc⟩).val, by have := (P ⟨c.val, hc⟩).isLt; omega⟩
+  else
+    ⟨μ.card + (S.label ⟨c.val, Finset.mem_sdiff.mpr ⟨c.property, hc⟩⟩).val, by
+      have := (S.label ⟨c.val, Finset.mem_sdiff.mpr ⟨c.property, hc⟩⟩).isLt
+      omega⟩
+
+private theorem glueLabel_inner (P : StandardYoungTableau μ) (S : Tail μ ν b)
+    (c : ↥μ.cells) : (glueLabel hs P S (innerCell h c)).val = (P c).val := by
+  classical
+  simp [glueLabel, innerCell]
+
+private theorem glueLabel_outer (P : StandardYoungTableau μ) (S : Tail μ ν b)
+    (c : SkewCell μ ν) :
+    (glueLabel hs P S (outerCell c)).val = μ.card + (S.label c).val := by
+  classical
+  change (glueLabel hs P S ⟨c.val, (Finset.mem_sdiff.mp c.property).1⟩).val = _
+  unfold glueLabel
+  have hn : c.val ∉ μ := (Finset.mem_sdiff.mp c.property).2
+  rw [dite_eq_right hn]
+
+include h in
+private theorem glueLabel_bijective (P : StandardYoungTableau μ) (S : Tail μ ν b) :
+    Function.Bijective (glueLabel hs P S) := by
+  classical
+  constructor
+  · intro c d he
+    have hv := congrArg Fin.val he
+    by_cases hc : c.val ∈ μ <;> by_cases hd : d.val ∈ μ
+    · simp only [glueLabel, dite_eq_left hc, dite_eq_left hd] at hv
+      exact Subtype.ext (congrArg (fun z : ↥μ.cells => z.val) (P.injective (Fin.ext hv)))
+    · simp only [glueLabel, dite_eq_left hc, dite_eq_right hd] at hv
+      have := (P ⟨c.val, hc⟩).isLt
+      omega
+    · simp only [glueLabel, dite_eq_right hc, dite_eq_left hd] at hv
+      have := (P ⟨d.val, hd⟩).isLt
+      omega
+    · simp only [glueLabel, dite_eq_right hc, dite_eq_right hd, Nat.add_left_cancel_iff] at hv
+      exact Subtype.ext (congrArg (fun z : SkewCell μ ν => z.val) (S.label.injective (Fin.ext hv)))
+  · intro k
+    by_cases hk : k.val < μ.card
+    · obtain ⟨c, hc⟩ := P.surjective ⟨k.val, hk⟩
+      exact ⟨innerCell h c, Fin.ext ((glueLabel_inner h hs P S c).trans (congrArg Fin.val hc))⟩
+    · let j : Fin b := ⟨k.val - μ.card, by have := k.isLt; omega⟩
+      obtain ⟨c, hc⟩ := S.label.surjective j
+      refine ⟨outerCell c, Fin.ext ((glueLabel_outer hs P S c).trans ?_)⟩
+      have e : (S.label c).val = k.val - μ.card := congrArg Fin.val hc
+      omega
+
+private theorem glueLabel_lt (P : StandardYoungTableau μ) (S : Tail μ ν b)
+    (c d : ↥ν.cells) (hdown : d.val ∈ μ → c.val ∈ μ)
+    (hP : ∀ hc hd, P ⟨c.val, hc⟩ < P ⟨d.val, hd⟩)
+    (hS : ∀ hc hd, S.label ⟨c.val, hc⟩ < S.label ⟨d.val, hd⟩) :
+    glueLabel hs P S c < glueLabel hs P S d := by
+  classical
+  by_cases hd : d.val ∈ μ
+  · simp only [glueLabel, dite_eq_left hd, dite_eq_left (hdown hd), Fin.lt_def]
+    exact hP (hdown hd) hd
+  · by_cases hc : c.val ∈ μ
+    · simp only [glueLabel, dite_eq_left hc, dite_eq_right hd, Fin.lt_def]
+      have := (P ⟨c.val, hc⟩).isLt
+      omega
+    · simp only [glueLabel, dite_eq_right hc, dite_eq_right hd, Fin.lt_def, Nat.add_lt_add_iff_left]
+      exact hS _ _
+
+noncomputable def glue (P : StandardYoungTableau μ) (S : Tail μ ν b) :
+    StandardYoungTableau ν where
+  toTableau := Equiv.ofBijective (glueLabel hs P S) (glueLabel_bijective h hs P S)
+  row_strict' hlt hd := by
+    apply glueLabel_lt hs
+    · exact μ.up_left_mem le_rfl hlt.le
+    · intro ha hb
+      exact row_lt P ⟨_, ha⟩ ⟨_, hb⟩ rfl hlt
+    · intro ha hb
+      exact S.row_lt ⟨_, ha⟩ ⟨_, hb⟩ rfl hlt
+  col_strict' hlt hd := by
+    apply glueLabel_lt hs
+    · exact μ.up_left_mem hlt.le le_rfl
+    · intro ha hb
+      exact col_lt P ⟨_, ha⟩ ⟨_, hb⟩ hlt rfl
+    · intro ha hb
+      exact S.col_lt ⟨_, ha⟩ ⟨_, hb⟩ hlt rfl
+
+theorem glue_inner (P : StandardYoungTableau μ) (S : Tail μ ν b) (c : ↥μ.cells) :
+    (glue h hs P S (innerCell h c)).val = (P c).val := glueLabel_inner h hs P S c
+
+theorem glue_outer (P : StandardYoungTableau μ) (S : Tail μ ν b) (c : SkewCell μ ν) :
+    (glue h hs P S (outerCell c)).val = μ.card + (S.label c).val :=
+  glueLabel_outer hs P S c
+
+theorem glue_hasShape (P : StandardYoungTableau μ) (S : Tail μ ν b) :
+    HasShape μ (glue h hs P S) := by
+  classical
+  intro c
+  change _ ↔ (glueLabel hs P S c).val < _
+  by_cases hc : c.val ∈ μ
+  · simp only [hc, true_iff, glueLabel]
+    exact (P ⟨c.val, hc⟩).isLt
+  · simp [hc, glueLabel]
+
+
+private theorem tail_ge {U : StandardYoungTableau ν} (hu : HasShape μ U)
+    (c : SkewCell μ ν) : μ.card ≤ (U (outerCell c)).val :=
+  Nat.le_of_not_lt (fun hl => (Finset.mem_sdiff.mp c.property).2 ((hu _).2 hl))
+
+private def prefixLabel (U : StandardYoungTableau ν) (hu : HasShape μ U) (c : ↥μ.cells) :
+    Fin μ.card := ⟨(U (innerCell h c)).val, (hu _).1 c.property⟩
+
+include hs in
+noncomputable def extractPrefix (U : StandardYoungTableau ν) (hu : HasShape μ U) :
+    StandardYoungTableau μ where
+  toTableau := Equiv.ofBijective (prefixLabel h U hu) (by
+    constructor
+    · intro c d he
+      have e : innerCell h c = innerCell h d := U.injective (Fin.ext (congrArg (fun k : Fin μ.card => k.val) he))
+      exact Subtype.ext (congrArg (fun z : ↥ν.cells => z.val) e)
+    · intro k
+      have hk : k.val < ν.card := k.isLt.trans_le (by rw [← hs]; omega)
+      obtain ⟨c, hc⟩ := U.surjective ⟨k.val, hk⟩
+      have hv : (U c).val = k.val := congrArg Fin.val hc
+      exact ⟨⟨c.val, (hu c).2 (hv ▸ k.isLt)⟩, Fin.ext hv⟩)
+  row_strict' hlt hd := row_lt U _ _ rfl hlt
+  col_strict' hlt hd := col_lt U _ _ hlt rfl
+
+theorem prefix_val (U : StandardYoungTableau ν) (hu : HasShape μ U) (c : ↥μ.cells) :
+    (extractPrefix h hs U hu c).val = (U (innerCell h c)).val := rfl
+
+include hs in
+private def tailLabel (U : StandardYoungTableau ν) (hu : HasShape μ U)
+    (c : SkewCell μ ν) : Fin b :=
+  ⟨(U (outerCell c)).val - μ.card, by have := (U (outerCell c)).isLt; have := tail_ge hu c; omega⟩
+
+noncomputable def tail (U : StandardYoungTableau ν) (hu : HasShape μ U) : Tail μ ν b where
+  label := Equiv.ofBijective (tailLabel hs U hu) (by
+    constructor
+    · intro c d he
+      have hv := congrArg Fin.val he
+      change (U (outerCell c)).val - μ.card = (U (outerCell d)).val - μ.card at hv
+      have hc := tail_ge hu c
+      have hd := tail_ge hu d
+      have e : outerCell c = outerCell d := U.injective (Fin.ext (by omega))
+      exact Subtype.ext (congrArg (fun z : ↥ν.cells => z.val) e)
+    · intro j
+      have hj : μ.card + j.val < ν.card := by have := j.isLt; omega
+      obtain ⟨c, hc⟩ := U.surjective ⟨μ.card + j.val, hj⟩
+      have hv : (U c).val = μ.card + j.val := congrArg Fin.val hc
+      have hn : c.val ∉ μ := fun hm => by have := (hu c).1 hm; omega
+      refine ⟨⟨c.val, Finset.mem_sdiff.mpr ⟨c.property, hn⟩⟩, Fin.ext ?_⟩
+      change (U c).val - μ.card = j.val
+      omega)
+  row_lt c d hr hj := by
+    have hl := Fin.lt_def.mp (row_lt U (outerCell c) (outerCell d) hr hj)
+    have hc := tail_ge hu c
+    change (U (outerCell c)).val - μ.card < (U (outerCell d)).val - μ.card
+    omega
+  col_lt c d hi hc := by
+    have hl := Fin.lt_def.mp (col_lt U (outerCell c) (outerCell d) hi hc)
+    have ha := tail_ge hu c
+    change (U (outerCell c)).val - μ.card < (U (outerCell d)).val - μ.card
+    omega
+
+theorem tail_val (U : StandardYoungTableau ν) (hu : HasShape μ U) (c : SkewCell μ ν) :
+    ((tail hs U hu).label c).val = (U (outerCell c)).val - μ.card := rfl
+
+theorem prefix_glue (P : StandardYoungTableau μ) (S : Tail μ ν b) :
+    extractPrefix h hs (glue h hs P S) (glue_hasShape h hs P S) = P := by
+  apply StandardYoungTableau.ext
+  intro c
+  apply Fin.ext
+  exact glue_inner h hs P S c
+
+theorem tail_glue (P : StandardYoungTableau μ) (S : Tail μ ν b) :
+    tail hs (glue h hs P S) (glue_hasShape h hs P S) = S := by
+  apply Tail.ext
+  intro c
+  apply Fin.ext
+  rw [tail_val, glue_outer, Nat.add_sub_cancel_left]
+
+theorem glue_prefix_tail (U : StandardYoungTableau ν) (hu : HasShape μ U) :
+    glue h hs (extractPrefix h hs U hu) (tail hs U hu) = U := by
+  classical
+  apply StandardYoungTableau.ext
+  intro c
+  apply Fin.ext
+  by_cases hc : c.val ∈ μ
+  · change (glue h hs _ _ (innerCell h ⟨c.val, hc⟩)).val = _
+    rw [glue_inner, prefix_val]
+    rfl
+  · let d : SkewCell μ ν := ⟨c.val, Finset.mem_sdiff.mpr ⟨c.property, hc⟩⟩
+    change (glue h hs _ _ (outerCell d)).val = (U (outerCell d)).val
+    rw [glue_outer, tail_val, Nat.add_sub_of_le (tail_ge hu d)]
+
+noncomputable def coordinates :
+    StandardYoungTableau μ × Tail μ ν b ≃ {U : StandardYoungTableau ν // HasShape μ U} where
+  toFun x := ⟨glue h hs x.1 x.2, glue_hasShape h hs x.1 x.2⟩
+  invFun U := (extractPrefix h hs U.val U.property, tail hs U.val U.property)
+  left_inv x := Prod.ext (prefix_glue h hs x.1 x.2) (tail_glue h hs x.1 x.2)
+  right_inv U := Subtype.ext (glue_prefix_tail h hs U.val U.property)
+
+
+private def swapLabel (k x : ℕ) : ℕ := if x = k then k + 1 else if x = k + 1 then k else x
+
+private theorem swap_val (U : StandardYoungTableau ν) {k : ℕ} {hk : k + 1 < ν.card}
+    (hn : |YoungTableau.axialDistance U.toTableau k hk| ≠ 1) (c : ↥ν.cells) :
+    (U.swap k hk hn c).val = swapLabel k (U c).val := by
+  rw [StandardYoungTableau.swap_apply, Equiv.swap_apply_def]
+  simp only [swapLabel, ← Fin.val_inj]
+  split_ifs <;> rfl
+
+private theorem swapLabel_of_lt {a k x : ℕ} (hk : k + 1 < a) (hx : a ≤ x) :
+    swapLabel k x = x := by unfold swapLabel; split_ifs <;> omega
+
+private theorem swapLabel_of_ge {a k x : ℕ} (hk : a ≤ k) (hx : x < a) :
+    swapLabel k x = x := by unfold swapLabel; split_ifs <;> omega
+
+private theorem swapLabel_lt_iff {a k x : ℕ} (hk : k + 1 < a ∨ a ≤ k) :
+    swapLabel k x < a ↔ x < a := by unfold swapLabel; split_ifs <;> omega
+
+private theorem swapLabel_add (a i j : ℕ) :
+    swapLabel (a + i) (a + j) = a + swapLabel i j := by
+  unfold swapLabel
+  split_ifs <;> omega
+
+theorem swap_hasShape_iff (U : StandardYoungTableau ν) {k : ℕ} {hk : k + 1 < ν.card}
+    (hn : |YoungTableau.axialDistance U.toTableau k hk| ≠ 1) (hc : k + 1 < μ.card ∨ μ.card ≤ k) :
+    HasShape μ (U.swap k hk hn) ↔ HasShape μ U := by
+  unfold HasShape
+  simp only [swap_val U hn, swapLabel_lt_iff hc]
+
+private theorem distance_of_labels {δ : YoungDiagram} (U : StandardYoungTableau δ) {k : ℕ}
+    {hk : k + 1 < δ.card} (c d : ↥δ.cells) (hc : (U c).val = k)
+    (hd : (U d).val = k + 1) :
+    YoungTableau.axialDistance U.toTableau k hk =
+      YoungDiagram.cellContent d.val - YoungDiagram.cellContent c.val :=
+  YoungTableau.axialDistance_eq_of_apply_eq U.toTableau (Fin.ext hc) (Fin.ext hd)
+
+theorem glue_prefix_distance (P : StandardYoungTableau μ) (S : Tail μ ν b) {i : ℕ}
+    (hi : i + 1 < μ.card) :
+    YoungTableau.axialDistance (glue h hs P S).toTableau i (by omega) =
+      YoungTableau.axialDistance P.toTableau i hi := by
+  obtain ⟨c, hc⟩ := P.surjective ⟨i, by omega⟩
+  obtain ⟨d, hd⟩ := P.surjective ⟨i + 1, hi⟩
+  have hc' : (P c).val = i := congrArg Fin.val hc
+  have hd' : (P d).val = i + 1 := congrArg Fin.val hd
+  rw [distance_of_labels _ c d hc' hd']
+  exact distance_of_labels _ (innerCell h c) (innerCell h d)
+    ((glue_inner h hs P S c).trans hc') ((glue_inner h hs P S d).trans hd')
+
+theorem glue_prefix_swap (P : StandardYoungTableau μ) (S : Tail μ ν b) {i : ℕ}
+    (hi : i + 1 < μ.card) (hn : |YoungTableau.axialDistance P.toTableau i hi| ≠ 1) :
+    (glue h hs P S).swap i (by omega) (by rwa [glue_prefix_distance h hs P S hi]) =
+      glue h hs (P.swap i hi hn) S := by
+  classical
+  apply StandardYoungTableau.ext
+  intro c
+  apply Fin.ext
+  by_cases hc : c.val ∈ μ
+  · change ((glue h hs P S).swap i _ _ (innerCell h ⟨c.val, hc⟩)).val =
+      (glue h hs (P.swap i hi hn) S (innerCell h ⟨c.val, hc⟩)).val
+    rw [swap_val, glue_inner, glue_inner, swap_val]
+  · let d : SkewCell μ ν := ⟨c.val, Finset.mem_sdiff.mpr ⟨c.property, hc⟩⟩
+    change ((glue h hs P S).swap i _ _ (outerCell d)).val =
+      (glue h hs (P.swap i hi hn) S (outerCell d)).val
+    rw [swap_val, glue_outer, glue_outer, swapLabel_of_lt hi (Nat.le_add_right ..)]
+
+def tailDistance (S : Tail μ ν b) (j : ℕ) (hj : j + 1 < b) : ℤ :=
+  YoungDiagram.cellContent (S.label.symm ⟨j + 1, hj⟩).val -
+    YoungDiagram.cellContent (S.label.symm ⟨j, by omega⟩).val
+
+theorem glue_tail_distance (P : StandardYoungTableau μ) (S : Tail μ ν b) {j : ℕ}
+    (hj : j + 1 < b) :
+    YoungTableau.axialDistance (glue h hs P S).toTableau (μ.card + j) (by omega) =
+      tailDistance S j hj := by
+  let c := S.label.symm ⟨j, by omega⟩
+  let d := S.label.symm ⟨j + 1, hj⟩
+  have hc : (S.label c).val = j := congrArg Fin.val (S.label.apply_symm_apply _)
+  have hd : (S.label d).val = j + 1 := congrArg Fin.val (S.label.apply_symm_apply _)
+  apply distance_of_labels _ (outerCell c) (outerCell d)
+  · rw [glue_outer, hc]
+  · rw [glue_outer, hd, Nat.add_assoc]
+
+noncomputable def tailSwap (P : StandardYoungTableau μ) (S : Tail μ ν b) {j : ℕ}
+    (hj : j + 1 < b) (hn : |tailDistance S j hj| ≠ 1) : Tail μ ν b :=
+  have hk : μ.card + j + 1 < ν.card := by omega
+  have hn' : |YoungTableau.axialDistance (glue h hs P S).toTableau (μ.card + j) hk| ≠ 1 := by
+    rwa [glue_tail_distance h hs P S hj]
+  tail hs ((glue h hs P S).swap (μ.card + j) hk hn')
+    ((swap_hasShape_iff _ hn' (.inr (Nat.le_add_right ..))).2 (glue_hasShape h hs P S))
+
+private theorem tailSwap_val (P : StandardYoungTableau μ) (S : Tail μ ν b) {j : ℕ}
+    (hj : j + 1 < b) (hn : |tailDistance S j hj| ≠ 1) (c : SkewCell μ ν) :
+    ((tailSwap h hs P S hj hn).label c).val = swapLabel j (S.label c).val := by
+  unfold tailSwap
+  rw [tail_val, swap_val, glue_outer, swapLabel_add, Nat.add_sub_cancel_left]
+
+theorem tailSwap_independent (P P' : StandardYoungTableau μ) (S : Tail μ ν b) {j : ℕ}
+    (hj : j + 1 < b) (hn : |tailDistance S j hj| ≠ 1) :
+    tailSwap h hs P S hj hn = tailSwap h hs P' S hj hn := by
+  apply Tail.ext
+  intro c
+  apply Fin.ext
+  rw [tailSwap_val, tailSwap_val]
+
+theorem glue_tail_swap (P P' : StandardYoungTableau μ) (S : Tail μ ν b) {j : ℕ}
+    (hj : j + 1 < b) (hn : |tailDistance S j hj| ≠ 1) :
+    (glue h hs P S).swap (μ.card + j) (by omega) (by rwa [glue_tail_distance h hs P S hj]) =
+      glue h hs P (tailSwap h hs P' S hj hn) := by
+  classical
+  apply StandardYoungTableau.ext
+  intro c
+  apply Fin.ext
+  by_cases hc : c.val ∈ μ
+  · change ((glue h hs P S).swap (μ.card + j) _ _ (innerCell h ⟨c.val, hc⟩)).val =
+      (glue h hs P _ (innerCell h ⟨c.val, hc⟩)).val
+    rw [swap_val, glue_inner, glue_inner, swapLabel_of_ge (Nat.le_add_right ..) (Fin.isLt _)]
+  · let d : SkewCell μ ν := ⟨c.val, Finset.mem_sdiff.mpr ⟨c.property, hc⟩⟩
+    change ((glue h hs P S).swap (μ.card + j) _ _ (outerCell d)).val =
+      (glue h hs P _ (outerCell d)).val
+    rw [swap_val, glue_outer, glue_outer, swapLabel_add, tailSwap_val]
+
+
+section Action
+
+variable {K : Type} [Field K] (q : Kˣ)
+  (reg : ∀ d : ℕ, 0 < d → additiveContent ((q : K) ^ 2) d ≠ 0)
+
+private noncomputable abbrev action {a : ℕ} {δ : YoungDiagram} (hc : a = δ.card) :
+    TypeAHeckeAlgebra K q a →ₐ[K] Module.End K (StandardYoungTableau δ → K) :=
+  (seminormalRep q δ (fun d hd _ => reg d hd)).comp
+    (AlgEquiv.cast (R := K) (A := TypeAHeckeAlgebra K q) hc).toAlgHom
+
+noncomputable def weighted (w : Tail μ ν b → K) :
+    (StandardYoungTableau μ → K) →ₗ[K] (StandardYoungTableau ν → K) := by
+  classical
+  exact {
+    toFun := fun f U => if hu : HasShape μ U then w (tail hs U hu) * f (extractPrefix h hs U hu)
+      else 0
+    map_add' := fun f g => funext fun U => by
+      by_cases hu : HasShape μ U <;> simp [hu, mul_add]
+    map_smul' := fun r f => funext fun U => by
+      by_cases hu : HasShape μ U <;> simp [hu, mul_left_comm] }
+
+theorem weighted_glue (w : Tail μ ν b → K) (f : StandardYoungTableau μ → K)
+    (P : StandardYoungTableau μ) (S : Tail μ ν b) :
+    weighted h hs w f (glue h hs P S) = w S * f P := by
+  classical
+  change (if hu : HasShape μ (glue h hs P S) then
+      w (tail hs (glue h hs P S) hu) * f (extractPrefix h hs (glue h hs P S) hu) else 0) = _
+  rw [dite_eq_left (glue_hasShape h hs P S), prefix_glue, tail_glue]
+
+theorem weighted_zero (w : Tail μ ν b → K) (f : StandardYoungTableau μ → K)
+    (U : StandardYoungTableau ν) (hu : ¬ HasShape μ U) :
+    weighted h hs w f U = 0 := by
+  classical
+  exact dite_eq_right hu
+
+theorem weighted_injective (w : Tail μ ν b → K) (S : Tail μ ν b) (hw : w S ≠ 0) :
+    Function.Injective (weighted h hs w) := by
+  intro f g hef
+  funext P
+  have e := congrFun hef (glue h hs P S)
+  rw [weighted_glue, weighted_glue] at e
+  exact mul_left_cancel₀ hw e
+
+private theorem action_T {a : ℕ} {δ : YoungDiagram} (hc : a = δ.card) (i : Fin (a - 1)) :
+    action q reg hc (T q i) =
+      seminormalRep q δ (fun d hd _ => reg d hd) (T q ⟨i.val, by omega⟩) := by
+  subst a
+  rfl
+
+private theorem action_weighted_zero (w : Tail μ ν b → K)
+    (f : StandardYoungTableau μ → K) (U : StandardYoungTableau ν) (hu : ¬ HasShape μ U)
+    (i : Fin (ν.card - 1)) (hi : i.val + 1 < μ.card ∨ μ.card ≤ i.val) :
+    seminormalRep q ν (fun d hd _ => reg d hd) (T q i) (weighted h hs w f) U = 0 := by
+  rw [seminormalRep_T_apply, weighted_zero h hs w f U hu, mul_zero, zero_add]
+  split_ifs with hn
+  · rw [mul_zero]
+  · have hswap : ¬ HasShape μ (U.swap i (by omega) hn) :=
+      mt (swap_hasShape_iff U hn hi).mp hu
+    rw [weighted_zero h hs w f _ hswap, mul_zero, mul_zero]
+
+theorem weighted_prefix_generator (w : Tail μ ν b → K) (i : Fin (μ.card - 1)) :
+    action q reg hs (castAdd K q μ.card b (T q i)) ∘ₗ weighted h hs w =
+      weighted h hs w ∘ₗ action q reg rfl (T q i) := by
+  classical
+  have hi : i.val + 1 < μ.card := by omega
+  apply LinearMap.ext
+  intro f
+  funext U
+  simp only [LinearMap.comp_apply, castAdd_T]
+  rw [action_T q reg hs, action_T q reg (δ := μ) rfl]
+  all_goals trace_state
+  by_cases hu : HasShape μ U
+  · let P := extractPrefix h hs U hu
+    let S := tail hs U hu
+    rw [← glue_prefix_tail h hs U hu]
+    change seminormalRep q ν _ (T q ⟨i.val, by omega⟩) (weighted h hs w f) (glue h hs P S) =
+      weighted h hs w (seminormalRep q μ _ (T q i) f) (glue h hs P S)
+    rw [weighted_glue, seminormalRep_T_apply, seminormalRep_T_apply, weighted_glue]
+    have hd := glue_prefix_distance h hs P S hi
+    by_cases hn : |YoungTableau.axialDistance P.toTableau i hi| = 1
+    · have hn' : |YoungTableau.axialDistance (glue h hs P S).toTableau i (by omega)| = 1 :=
+        (congrArg abs hd).trans hn
+      rw [dite_eq_left hn', dite_eq_left hn, hd]
+      ring
+    · have hn' : |YoungTableau.axialDistance (glue h hs P S).toTableau i (by omega)| ≠ 1 :=
+        fun he => hn ((congrArg abs hd).symm.trans he)
+      rw [dite_eq_right hn', dite_eq_right hn, glue_prefix_swap h hs P S hi hn, weighted_glue, hd]
+      ring
+  · rw [weighted_zero h hs w _ U hu]
+    exact action_weighted_zero h hs q reg w f U hu _ (.inl hi)
+
+theorem weighted_prefix (w : Tail μ ν b → K) (x : TypeAHeckeAlgebra K q μ.card) :
+    action q reg hs (castAdd K q μ.card b x) ∘ₗ weighted h hs w =
+      weighted h hs w ∘ₗ action q reg rfl x := by
+  have hx : x ∈ Algebra.adjoin K (Set.range (T (n := μ.card) q)) := by
+    rw [adjoin_range_T]
+    trivial
+  induction hx using Algebra.adjoin_induction with
+  | mem x hx =>
+    obtain ⟨i, rfl⟩ := hx
+    exact weighted_prefix_generator h hs q reg w i
+  | algebraMap r =>
+    refine LinearMap.ext fun f => ?_
+    simp only [AlgHom.commutes, LinearMap.comp_apply, Module.algebraMap_end_apply, map_smul]
+  | add x y _ _ hx hy => simp only [map_add, LinearMap.add_comp, LinearMap.comp_add, hx, hy]
+  | mul x y _ _ hx hy =>
+    simp only [map_mul, Module.End.mul_eq_comp]
+    rw [LinearMap.comp_assoc, hy, ← LinearMap.comp_assoc, hx, LinearMap.comp_assoc]
+
+/-- The exact scalar tail equations suffice for the placed tail generator on all tableaux. -/
+theorem weighted_tail_generator (w : Tail μ ν b → K)
+    (P₀ : StandardYoungTableau μ) (j : Fin (b - 1)) (hj : j.val + 1 < b)
+    (hw : ∀ S : Tail μ ν b,
+      let d := tailDistance S j hj
+      seminormalDiag ((q : K) ^ 2) d * w S +
+        (if hn : |d| = 1 then 0 else
+          seminormalOffDiag ((q : K) ^ 2) d * w (tailSwap h hs P₀ S hj hn)) =
+        (q : K) ^ 2 * w S) :
+    action q reg hs (natAdd K q μ.card b (T q j)) ∘ₗ weighted h hs w =
+      (q : K) • weighted h hs w := by
+  classical
+  apply LinearMap.ext
+  intro f
+  funext U
+  simp only [LinearMap.comp_apply, LinearMap.smul_apply, Pi.smul_apply, smul_eq_mul, natAdd_T]
+  rw [action_T q reg hs]
+  all_goals trace_state
+  by_cases hu : HasShape μ U
+  · let P := extractPrefix h hs U hu
+    let S := tail hs U hu
+    rw [← glue_prefix_tail h hs U hu]
+    change seminormalRep q ν _ (T q ⟨μ.card + j.val, by omega⟩)
+      (weighted h hs w f) (glue h hs P S) = (q : K) * weighted h hs w f (glue h hs P S)
+    rw [seminormalRep_T_apply]
+    simp only [weighted_glue]
+    have hd := glue_tail_distance h hs P S hj
+    have qQ : (↑q⁻¹ : K) * (q : K) ^ 2 = (q : K) := by
+      rw [pow_two, ← mul_assoc, ← Units.val_mul, inv_mul_cancel, Units.val_one, one_mul]
+    have hs' := hw S
+    dsimp only at hs'
+    by_cases hn : |tailDistance S j hj| = 1
+    · have hn' : |YoungTableau.axialDistance (glue h hs P S).toTableau (μ.card + j) (by omega)| = 1 :=
+        (congrArg abs hd).trans hn
+      rw [dite_eq_left hn, add_zero] at hs'
+      rw [dite_eq_left hn', hd, add_zero]
+      calc
+        _ = ((↑q⁻¹ : K) * (seminormalDiag ((q : K) ^ 2) (tailDistance S j hj) * w S)) * f P := by ring
+        _ = _ := by rw [hs', ← mul_assoc (↑q⁻¹ : K), qQ, mul_assoc]
+    · have hn' : |YoungTableau.axialDistance (glue h hs P S).toTableau (μ.card + j) (by omega)| ≠ 1 :=
+        fun he => hn ((congrArg abs hd).symm.trans he)
+      rw [dite_eq_right hn] at hs'
+      rw [dite_eq_right hn', glue_tail_swap h hs P P₀ S hj hn, weighted_glue, hd]
+      calc
+        _ = ((↑q⁻¹ : K) * (seminormalDiag ((q : K) ^ 2) (tailDistance S j hj) * w S +
+              seminormalOffDiag ((q : K) ^ 2) (tailDistance S j hj) *
+                w (tailSwap h hs P₀ S hj hn))) * f P := by ring
+        _ = _ := by rw [hs', ← mul_assoc (↑q⁻¹ : K), qQ, mul_assoc]
+  · rw [weighted_zero h hs w _ U hu, mul_zero]
+    exact action_weighted_zero h hs q reg w f U hu _ (.inr (Nat.le_add_right ..))
+
+end Action
+end FullKernelProof.FixedTail

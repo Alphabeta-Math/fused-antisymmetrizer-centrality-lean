@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-01T18:10:58.841802+00:00",
+  "target": "arxiv-2001.11372",
+  "target_in_eligible_confirmed_set": false,
+  "eligible_count": 570,
+  "complete_metadata_policy_only_test_errors": [
+    "problem: must be a result listed on lefttosolve.com/papers/wanted (proof accepted and statement confirmed)"
+  ],
+  "meaning": "Eligibility rejection persists even with complete metadata, independent of standalone mathematical proof correctness.",
+  "files": {
+    "CONTRIBUTING.md": "116c538e66c61ad841148ca469427c7a31df85d002f639ad49a2725daaf67330",
+    "README.md": "897ac38c9174e6b9711b99fb30e4a704533dd7aa598b6686dae9ef197e6019df",
+    "content/open_review.json": "95c94c6cd0bf579ef1e082dbaa302443960e3dbd75bb65067c13c2b8a2f13d6d",
+    "tools/proposal_vote.py": "c8fc0735f98d6b0461ff27c74a3a7320bb4ef2820015e0390c1865c1c088d9f2",
+    "tools/writeup_check.py": "0b523e120b10a07b6d0530eee636a0ef7bc833e43c9fcee0eca08ace29a79898",
+    "content/proposals/README.md": "a45618844160191ab5ebe50f5b43aec359dd0bf388f14bc97f2d4382991c3818"
+  }
+}

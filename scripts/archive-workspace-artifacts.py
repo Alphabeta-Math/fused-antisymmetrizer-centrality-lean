@@ -101,14 +101,26 @@ def main():
         if sha(path) != entry['sha256']:
             raise SystemExit('Original native snapshot changed: ' + entry['path'])
         add(path)
-    for directory in ['evidence/workspace-verification', 'english', 'verification/workspaces']:
+    candidates = ROOT / 'evidence/kernel-submission/receipt.json'
+    if not candidates.exists():
+        raise SystemExit('Prepare and audit the closed kernel submission wrappers first.')
+    submission = json.loads(candidates.read_text())
+    if not (submission.get('ok') and submission['nativeStateSha256'] == receipt['nativeStateSha256']
+            and submission['replayReceiptSha256'] == sha(receipt_file)):
+        raise SystemExit('Kernel submission wrappers are not bound to this replay.')
+    for entry in submission['candidates']:
+        if sha(ROOT / entry['source']) != entry['sourceSha256'] or sha(ROOT / entry['olean']) != entry['oleanSha256']:
+            raise SystemExit('Closed kernel wrapper changed: ' + entry['declaration'])
+    for directory in ['evidence/workspace-verification', 'english', 'verification/workspaces',
+                      'submission/kernel', 'evidence/kernel-submission']:
         for path in (ROOT / directory).rglob('*'):
             if path.is_file() and (directory != 'english' or path.suffix in {'.tex', '.pdf'}):
                 add(path)
     for name in ['state.json', 'proof-graph.json', 'EXTERNAL_PROOFS.md', 'DEPENDENCIES.md',
                  'README.md', 'PROJECT.md', 'LICENSE', 'NOTICE', 'OWNER-DIRECTION.md',
                  'verification/ENGLISH_LEAN_MAP.md', 'verification/ORIGINAL_QUESTION.md',
-                 'verification/WORKSPACE_REPLAY.md', 'docs/kernel-generation/english-receipt.json']:
+                 'verification/WORKSPACE_REPLAY.md', 'verification/KERNEL_COMPLETION.md',
+                 'docs/kernel-generation/english-receipt.json']:
         add(ROOT / name)
     for path in (ROOT / 'scripts').glob('*'):
         if path.is_file():

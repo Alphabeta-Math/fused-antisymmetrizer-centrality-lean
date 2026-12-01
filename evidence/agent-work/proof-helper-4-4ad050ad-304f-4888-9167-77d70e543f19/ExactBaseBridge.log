@@ -1,0 +1,7 @@
+'FullKernelTower.complex_exact_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.ratFunc_exact_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.complex_forbidden_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.ratFunc_forbidden_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.stageX_top_reviewed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.forbidden_block_for_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.block_support_data' depends on axioms: [propext, Classical.choice, Quot.sound]

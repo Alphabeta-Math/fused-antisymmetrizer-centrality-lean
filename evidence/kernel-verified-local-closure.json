@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "archive": "kernel-verified-local-closure.tar.gz",
+  "sha256": "6d716f1b79f5bf5dc274568865e17a91f5e6f5f267265cca91a6316b2e6a165d",
+  "bytes": 76278778,
+  "files": 747,
+  "modules": 161,
+  "endpointCount": 43,
+  "manifestSha256": "247d337b4c2b1325cdfa7069cebaa6e18b8b8de6fbb55747a18a973e8bfe40ca",
+  "replayReceiptSha256": "836997e73aab854c83beacb4560fdf22f559cc9ffcbbf62ef292d7ab00d6f08a"
+}

@@ -1,0 +1,4 @@
+'FullKernelTower.projector_nonzero_implies_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.visible_implies_projector_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.stageX_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullKernelTower.exact_generator_nonzero_on_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]

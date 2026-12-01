@@ -1,0 +1,6 @@
+import HorizontalTailEdge
+
+#check FullKernelProof.checkedHorizontalStripIntertwiner
+#check FullKernelProof.checkedNonzeroOnHorizontalEdge
+#print axioms FullKernelProof.checkedHorizontalStripIntertwiner
+#print axioms FullKernelProof.checkedNonzeroOnHorizontalEdge

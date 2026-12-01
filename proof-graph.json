@@ -1,52 +1,6 @@
 {
-  "inputHash": "8ead24c06fa0f785b713969f23bb49878210422c21a6a52192c82029e093bb50",
-  "routingHash": "8508784fc4bafa4c97953f4ec8732a5bd1af66bc1fe5f37f45a4fc0a08b7c6fb",
-  "routeInputs": {
-    "FullCentrality": "fc39673d4b11c348bd0239d47542db7f3d87d3d85534f3dde692e0b9095ec953",
-    "HeckeStandardBasisMultiplication": "4aafafee8965b6bb9c497df11639990bf9daeefcad68a1fba74012f6a0f23926",
-    "ParabolicSymmetrizer": "11c59908a269390a7c129da82a35558855c2fc449da214875ab364b7f2ff38f6",
-    "ParabolicAntisymmetrizer": "66e72d06ced3a11f8029c23f848af1b3b58259f8ec5dd61f16ef01951000cddb",
-    "FusedAntisymmetrizerIdentification": "5759328d16be1c19b3235756e703d2c18eb80890c5b5450757f5c278751d5550",
-    "BlockParameterUnits": "896646c90ca457432d228470c3fd40ad779b13532a16e532e11310b8bbfabb97",
-    "RegularInductionDotEvaluation": "013bad6ffa749cbceecc79a5239a02c1cb9ae7673f325bc20e3a95e25d5c6d09",
-    "TypedHeckeCurlEvaluation": "b30605b5ff95fe842048c1de489ab4a40ec7e6cf4d0931bd08af2ebc9b092d86",
-    "ParabolicDoubleCosetMatrices": "89bc3149b9912430ed790bb71ad400a4a55fad56ed0d10271ce5ac53444be6ba",
-    "ClassicalParabolicMackeyDecomposition": "53996ab1374a90037d8fe870ff98eed9cfcff3affca24d01f0f1ada7c25c7943",
-    "ClosedMackeyComponentEvaluation": "86645b464a7e7af474f547eba1408affad2775dabb8e067bebc0a3159b062c24",
-    "CentralRelativeNorm": "326d30bd7e3e8447b6cb67506486b648610fe719c686cea31cc8c0c06206c48e",
-    "RightCosetShuffleDichotomy": "0d8d8358653bd646ce9b041948a9b28157e3a6d6c3caaeed269d49e7a507403f",
-    "ParabolicLengthAdditiveDecomposition": "381215099a08a5c67678c71c6eff56b979f4a723a8915b9f65735eaca5152a72",
-    "MackeyCollisionCancellation": "d1366f737cbb16797cb0a5c27bfff1621ff48edfed11bd40001fc8adc99902d5",
-    "CollisionSimpleIntertwining": "4dc14692883b97e7bc11dc15d05883dec3d3fde8eb2dfef55866bb6b66caf92c",
-    "HeckeInversionAntiAutomorphism": "ad9f4d2b4d3fd306fa308dbbc8e80218744a7d67fa3706833a873b44174b315c",
-    "UniqueCollisionFreeDoubleCoset": "e70ad7daaf1a04b0a3c153ef9028a33732a61264296c7567b0f927e0860e56c8",
-    "InverseReplacementAfterSandwich": "df8d47911db534a0309adfd0a20763117b871287cc7c14913ec795f798c0640e",
-    "InverseLiftLengthTriangularity": "5aee574d223398189621c3d9da0b3baf2e51131bd9e2040e53b3aa7dbbaf1623",
-    "ExactParabolicCompression": "234948d3ac438bb4b4349ee6c2912f1a75e920ebe119ea1e9e1fdeb33cea7b3d",
-    "SurvivingParabolicIntersection": "5020bd9b4d89519d788876ba9821d5665ec1e5403f88d2e9dcd7e6a89eb9013d",
-    "SurvivingNormSummand": "5582229620256b4cd9124322b3fc6753ce28be6f23003024919731da4705e2d3",
-    "ParabolicCurlPoincareIndex": "cf57a49b619748c733e5072c9f8f1bec9c963ca6d7bcd8716cd8a3b0b8a40fa5",
-    "EvaluatedStackedMapCommutation": "8785d6f9bd355a24e85b29a5ee3a9143a32a7f19bf15dad91f038ca51079b014",
-    "ClassicalCentralSubsetSum": "b059a486a4d1bd6037b856dcd9429923bf4aadcddcae23e6d778d7638b4f41d9",
-    "ClassicalSubsetSandwich": "79e5ea7b77047c1e158a32157909d76c182b7ac043581138d1f1baf0a7385f4d",
-    "ClassicalParabolicCompression": "4eb454172be5a753142c423813dcdbb923b37634131d37a0e6030920c49e153f",
-    "OneDimensionalIdealNormalization": "58d75160602ab3497d5680a256525ddfb626e67ea4e1cf9853d7ad3d17ea2c9c",
-    "TypeACoxeterPresentationAndLength": "bd70f38011fd22cc1214e6840cb4550873cc19f7157a40e8e4460afe1cb7b954",
-    "ParabolicMinimalRepresentatives": "f0ef00817900f037c1b473e5289aeecfba3883e5876ce30d877a6e7f2d4346c9",
-    "ParabolicHeckeSubalgebra": "1b142a49a91d46704f7418d841e7575c89edc42e8678b3650d5a8b5cde529b5b",
-    "BalancedTensorUniversalProperty": "ee8515857102dc6f5dc8754f44681437fcdf30d81826aead1c6c8b4711816dff",
-    "HeckeCanonicalTraceDuality": "2a5470adbaebcbb76d5d6e1184188b6353acf5e3d8b7272e5637e1d180e05f23",
-    "SplitSymmetricTraceWeights": "2172a60c6d6c48cd0860169c53d658b4bb96c09e7e4e5956681f281f1fa27772",
-    "MatrixUnitHigmanTrace": "7417b5e46d99700f7bccc5121b9fa380087ca2f825846d8c107c3da13ae17bd4",
-    "RelativeNormCharacterFormula": "a8a8344be0179d8b4ebf402207280050322b36946c020b7dc7022383b99b3b0b",
-    "SignSchurNormalization": "3c6bc077faa77aecb7511a7bd969d9c44083c7bae974f9f042f2529f758de8e5",
-    "FirstColumnSignRestriction": "7af50905e3d77bc24678d09d5a966c6588b77aacd0e4fa312543323aa43ae5a6",
-    "MinimalKernelSpectrum": "9279aaac0cde13acbeaa05ddc04e829e13df11435f56c441e7eac38accd13217",
-    "MinimalKernelGeneration": "1373d64e4226a9e54f19442ebe911b9345f2e812fa87f21fdd831de0651eafe2",
-    "SortedHorizontalStripPredecessor": "89ed1d0664b2b8cc7152c6d753863ca27e85d03fce01c2a6e9355cd40a0df952",
-    "FullKernelGeneration": "5aaf3a411586273487a97332d94cc293ae143bce9f31b1f9f9da3dde68597466"
-  },
-  "verified": false,
+  "inputHash": "c7a889a1da09a211666f40a363be0ef45b288105189bd6c45af57eae8be521be",
+  "verified": true,
   "graph": {
     "routes": [
       {
@@ -231,9 +185,7 @@
       },
       {
         "id": "HeckeStandardBasisMultiplication",
-        "deps": [
-          "TypeACoxeterPresentationAndLength"
-        ],
+        "deps": [],
         "available": [
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
@@ -346,9 +298,7 @@
       },
       {
         "id": "ParabolicDoubleCosetMatrices",
-        "deps": [
-          "TypeACoxeterPresentationAndLength"
-        ],
+        "deps": [],
         "available": [
           {
             "module": "OwnerReuse.ParabolicOrbitTableClassification",
@@ -426,10 +376,7 @@
       },
       {
         "id": "RightCosetShuffleDichotomy",
-        "deps": [
-          "TypeACoxeterPresentationAndLength",
-          "ParabolicMinimalRepresentatives"
-        ],
+        "deps": [],
         "available": [
           {
             "module": "Supplementary.PermParabolic",
@@ -486,10 +433,7 @@
       },
       {
         "id": "CollisionSimpleIntertwining",
-        "deps": [
-          "ParabolicDoubleCosetMatrices",
-          "TypeACoxeterPresentationAndLength"
-        ],
+        "deps": [],
         "available": [
           {
             "module": "Mathlib.Algebra.BigOperators.Fin",
@@ -547,7 +491,6 @@
       {
         "id": "ParabolicHeckeSubalgebra",
         "deps": [
-          "HeckeStandardBasisMultiplication",
           "BalancedTensorUniversalProperty"
         ],
         "available": [
@@ -676,11 +619,7 @@
       },
       {
         "id": "ParabolicSymmetrizer",
-        "deps": [
-          "HeckeStandardBasisMultiplication",
-          "BlockParameterUnits",
-          "ParabolicHeckeSubalgebra"
-        ],
+        "deps": [],
         "available": [
           {
             "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
@@ -758,10 +697,7 @@
       },
       {
         "id": "ParabolicAntisymmetrizer",
-        "deps": [
-          "HeckeStandardBasisMultiplication",
-          "ParabolicHeckeSubalgebra"
-        ],
+        "deps": [],
         "available": [
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic",
@@ -826,10 +762,7 @@
       {
         "id": "ParabolicLengthAdditiveDecomposition",
         "deps": [
-          "ParabolicDoubleCosetMatrices",
-          "ParabolicMinimalRepresentatives",
-          "HeckeStandardBasisMultiplication",
-          "ParabolicHeckeSubalgebra"
+          "ParabolicDoubleCosetMatrices"
         ],
         "available": [
           {
@@ -924,8 +857,7 @@
         "id": "CentralRelativeNorm",
         "deps": [
           "HeckeStandardBasisMultiplication",
-          "RightCosetShuffleDichotomy",
-          "ParabolicHeckeSubalgebra"
+          "RightCosetShuffleDichotomy"
         ],
         "available": [
           {
@@ -987,7 +919,6 @@
           "HeckeStandardBasisMultiplication",
           "ParabolicAntisymmetrizer",
           "RightCosetShuffleDichotomy",
-          "ParabolicHeckeSubalgebra",
           "BalancedTensorUniversalProperty"
         ],
         "available": [
@@ -1047,9 +978,7 @@
       {
         "id": "RegularInductionDotEvaluation",
         "deps": [
-          "HeckeStandardBasisMultiplication",
-          "ParabolicSymmetrizer",
-          "ParabolicAntisymmetrizer"
+          "ParabolicSymmetrizer"
         ],
         "available": [
           {
@@ -1142,11 +1071,7 @@
       },
       {
         "id": "HeckeInversionAntiAutomorphism",
-        "deps": [
-          "HeckeStandardBasisMultiplication",
-          "ParabolicSymmetrizer",
-          "ParabolicAntisymmetrizer"
-        ],
+        "deps": [],
         "available": [
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
@@ -1225,9 +1150,7 @@
       {
         "id": "ClassicalParabolicMackeyDecomposition",
         "deps": [
-          "ParabolicDoubleCosetMatrices",
-          "ParabolicHeckeSubalgebra",
-          "BalancedTensorUniversalProperty"
+          "ParabolicDoubleCosetMatrices"
         ],
         "available": [
           {
@@ -1300,8 +1223,7 @@
       {
         "id": "UniqueCollisionFreeDoubleCoset",
         "deps": [
-          "ParabolicDoubleCosetMatrices",
-          "ParabolicLengthAdditiveDecomposition"
+          "ParabolicDoubleCosetMatrices"
         ],
         "available": [
           {
@@ -1422,9 +1344,7 @@
       {
         "id": "ParabolicCurlPoincareIndex",
         "deps": [
-          "SurvivingParabolicIntersection",
-          "TypeACoxeterPresentationAndLength",
-          "ParabolicLengthAdditiveDecomposition"
+          "SurvivingParabolicIntersection"
         ],
         "available": [
           {
@@ -1519,8 +1439,6 @@
         "id": "FusedAntisymmetrizerIdentification",
         "deps": [
           "HeckeStandardBasisMultiplication",
-          "ParabolicSymmetrizer",
-          "ParabolicAntisymmetrizer",
           "UniqueCollisionFreeDoubleCoset"
         ],
         "available": [
@@ -1579,10 +1497,7 @@
       },
       {
         "id": "InverseLiftLengthTriangularity",
-        "deps": [
-          "FusedAntisymmetrizerIdentification",
-          "HeckeStandardBasisMultiplication"
-        ],
+        "deps": [],
         "available": [
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
@@ -1640,7 +1555,6 @@
       {
         "id": "InverseReplacementAfterSandwich",
         "deps": [
-          "FusedAntisymmetrizerIdentification",
           "InverseLiftLengthTriangularity",
           "UniqueCollisionFreeDoubleCoset",
           "MackeyCollisionCancellation",
@@ -1729,15 +1643,13 @@
       {
         "id": "ExactParabolicCompression",
         "deps": [
-          "CentralRelativeNorm",
           "MackeyCollisionCancellation",
           "UniqueCollisionFreeDoubleCoset",
           "SurvivingNormSummand",
           "ParabolicCurlPoincareIndex",
           "ParabolicDoubleCosetMatrices",
           "SurvivingParabolicIntersection",
-          "FusedAntisymmetrizerIdentification",
-          "ParabolicLengthAdditiveDecomposition"
+          "FusedAntisymmetrizerIdentification"
         ],
         "available": [
           {
@@ -1828,8 +1740,7 @@
           "ParabolicAntisymmetrizer",
           "ExactParabolicCompression",
           "BlockParameterUnits",
-          "ParabolicSymmetrizer",
-          "FusedAntisymmetrizerIdentification"
+          "ParabolicSymmetrizer"
         ],
         "available": [
           {
@@ -1862,11 +1773,9 @@
         "deps": [
           "TypedHeckeCurlEvaluation",
           "ParabolicLengthAdditiveDecomposition",
-          "ParabolicSymmetrizer",
           "BalancedTensorUniversalProperty",
           "ExactParabolicCompression",
-          "FusedAntisymmetrizerIdentification",
-          "ParabolicDoubleCosetMatrices"
+          "FusedAntisymmetrizerIdentification"
         ],
         "available": [
           {
@@ -1987,9 +1896,7 @@
       },
       {
         "id": "ClassicalCentralSubsetSum",
-        "deps": [
-          "RegularInductionDotEvaluation"
-        ],
+        "deps": [],
         "available": [
           {
             "module": "Mathlib.GroupTheory.Perm.Support",
@@ -2027,8 +1934,7 @@
         "id": "ClassicalSubsetSandwich",
         "deps": [
           "ClassicalCentralSubsetSum",
-          "FusedAntisymmetrizerIdentification",
-          "ParabolicSymmetrizer"
+          "FusedAntisymmetrizerIdentification"
         ],
         "available": [
           {
@@ -2189,131 +2095,173 @@
             "declaration": "Matrix.single_mul_single_same",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
             "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Data/Matrix/Basis.lean#L332",
-            "use": "Reversing a matching matrix-unit product exchanges its two diagonal terms."
+            "use": "Evaluates the two orders of a matching matrix-unit product to identify the diagonal weights, and evaluates the product E_pp E_pq."
           },
           {
-            "module": "Mathlib.LinearAlgebra.Matrix.Trace",
-            "declaration": "Matrix.trace_single_eq_same",
+            "module": "Mathlib.Data.Matrix.Basis",
+            "declaration": "Matrix.single_mul_single_of_ne",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Matrix/Trace.lean#L287",
-            "use": "Evaluates the trace on a diagonal test unit."
-          },
-          {
-            "module": "Mathlib.LinearAlgebra.Matrix.Trace",
-            "declaration": "Matrix.trace_single_eq_of_ne",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Matrix/Trace.lean#L283",
-            "use": "Identifies the zero trace on off-diagonal units."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Data/Matrix/Basis.lean#L347",
+            "use": "Vanishes on E_pq E_pp for p ≠ q, so symmetry forces the off-diagonal unit to have zero trace functional."
           },
           {
             "module": "Mathlib.LinearAlgebra.Matrix.StdBasis",
             "declaration": "Matrix.stdBasis_eq_single",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
             "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Matrix/StdBasis.lean#L54",
-            "use": "Supplies the single-entry finite matrix basis for the expansion."
+            "use": "Identifies each standard-basis vector with the matrix unit used to compare the two linear maps in a block."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Matrix.Trace",
+            "declaration": "Matrix.trace_single_eq_same",
+            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Matrix/Trace.lean#L287",
+            "use": "Evaluates the ordinary trace of each diagonal basis unit to one."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Matrix.Trace",
+            "declaration": "Matrix.trace_single_eq_of_ne",
+            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Matrix/Trace.lean#L283",
+            "use": "Evaluates the ordinary trace of each off-diagonal basis unit to zero using the distinct-index hypothesis."
           }
         ],
-        "approach": "Work first over the stated arbitrary field. For a block ℓ and a chosen diagonal index i₀, define tℓ to be τ of the inverse image of its single supported diagonal matrix unit Eᵢ₀ᵢ₀. For off-diagonal Eᵢⱼ compare EᵢᵢEᵢⱼ and EᵢⱼEᵢᵢ by symmetry. For diagonal units reverse the products EᵢⱼEⱼᵢ. These two checks and the sum of block matrix units prove τ=Σ tℓ·trace with no division by the block dimension. If tℓ=0, the nonzero diagonal inverse image pairs to zero with every b, contradicting the exact left nondegeneracy premise. Return sℓ=Units.mk0 (tℓ⁻¹) and simplify its inverse. Keep the unit proof and basis expansion in separate helpers. This route is independent of the Hecke theory."
+        "approach": "The statement takes a split isomorphism and a symmetric nondegenerate trace. The proof compares opposite products of supported matrix units to identify the scalar of each block, extends by the standard basis, and uses a nonzero supported diagonal unit to exclude a zero coefficient. The returned inverse weights are units without a block-dimension premise. Reviewed statement, source hash and compiled object match the engine receipt. The assigned Lean 4.37.0-rc1 audit reports only propext, Classical.choice and Quot.sound.",
+        "proofHash": "5194bf5f1bc448df56720b4a5ecd3a8a943d392f462273171e365dfb3a7ac2c9"
       },
       {
         "id": "HeckeCanonicalTraceDuality",
-        "deps": [
-          "HeckeStandardBasisMultiplication"
-        ],
+        "deps": [],
         "available": [
-          {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_apply",
-            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L43",
-            "use": "Identifies the map as the identity coefficient of the PBW basis."
-          },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
             "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_Tw",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L48",
-            "use": "Evaluates the identity coefficient on the concrete lift."
+            "use": "Evaluates the reviewed identity coefficient on a PBW lift, both for the trace on each algebra and on the three permutations in the block trace calculation."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
             "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_Tw_mul_Tw",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L122",
-            "use": "Supplies exact product duality after substituting the inverse for the second argument."
+            "use": "Apply the checked PBW product formula with arguments v and w⁻¹. The condition v * w⁻¹ = 1 gives the exact indicator of v = w."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
             "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_mul_comm",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L102",
-            "use": "Supplies trace symmetry over the actual Hecke algebra."
+            "use": "Supplies symmetry of the multiplication pairing for arbitrary elements of the native Hecke algebra."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
             "declaration": "TauCeti.TypeAHeckeAlgebra.forall_canonicalTrace_mul_eq_zero_iff",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L187",
-            "use": "Supplies exactly the reviewed vanishing test."
+            "use": "Supplies the exact reviewed vanishing test for the left radical."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
             "declaration": "TauCeti.TypeAHeckeAlgebra.castAdd_T",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L471",
-            "use": "Identifies the left block generator inclusion."
+            "use": "Identifies the unshifted indices of the left-block images of the generators."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
             "declaration": "TauCeti.TypeAHeckeAlgebra.natAdd_T",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L489",
-            "use": "Identifies the right shifted generator inclusion."
+            "use": "Identifies the shifted indices of the right-block images of the generators."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.commute_castAdd_natAdd",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L493",
+            "use": "Supplies the commutation premise for the same tensor algebra lift used in the reviewed statement."
           },
           {
             "module": "TauCeti.GroupTheory.Perm.Parabolic",
             "declaration": "Equiv.Perm.finSumPerm_transposition_one",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L75",
-            "use": "Matches left generator images to the two-block permutation."
+            "use": "Matches the left permutation embedding on adjacent transpositions to the left algebra inclusion."
           },
           {
             "module": "TauCeti.GroupTheory.Perm.Parabolic",
             "declaration": "Equiv.Perm.finSumPerm_one_transposition",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L91",
-            "use": "Matches the right shifted simple to the two-block permutation."
+            "use": "Matches the right permutation embedding on adjacent transpositions to the shifted algebra inclusion."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Perm.Coxeter",
+            "declaration": "TauCeti.permCoxeterSystem_simple",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Coxeter.lean#L229",
+            "use": "Identifies the Coxeter simple reflections with adjacent transpositions for applying the two block transposition lemmas."
           },
           {
             "module": "TauCeti.GroupTheory.Perm.Parabolic",
             "declaration": "Equiv.Perm.permCoxeterSystem_length_finSumPerm",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L128",
-            "use": "Adds the Coxeter lengths on the two disjoint interval permutations."
+            "use": "Establishes length preservation for each block and length additivity for the product of the two embedded permutations, also at zero block size."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord",
             "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_wordProd",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L96",
-            "use": "Connects products over reduced sequences to the actual PBW lifts."
+            "use": "Unfolds the source and target PBW lifts into products once the original reducedness and reindexed reducedness proofs are supplied."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord",
             "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_mul_Tw",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L119",
-            "use": "Identifies the product of the two block lifts when lengths add."
+            "use": "Multiplies the embedded block lifts after establishing length additivity for the two embedded permutations."
           },
           {
-            "module": "Mathlib.LinearAlgebra.TensorProduct.Basis",
-            "declaration": "Module.Basis.tensorProduct_apply",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/TensorProduct/Basis.lean#L48",
-            "use": "Tests the equality of the tensor trace on the pure PBW basis."
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Basis",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.coe_basisTw",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Basis.lean#L114",
+            "use": "Identifies the tensor basis vectors with the pure tensors of the actual PBW lifts."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Perm.SumCongr",
+            "declaration": "Equiv.Perm.finSumPerm_mul",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/SumCongr.lean#L459",
+            "use": "Identifies the product of the two embedded block permutations with finSumPerm v w."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Perm.SumCongr",
+            "declaration": "Equiv.Perm.finSumPermHom_apply",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/SumCongr.lean#L370",
+            "use": "Expresses the block permutation as the value of the block homomorphism on the pair of permutations."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Perm.SumCongr",
+            "declaration": "Equiv.Perm.finSumPermHom_injective",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/SumCongr.lean#L392",
+            "use": "Deduces that both component permutations are the identity when the ambient block permutation is the identity."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Perm.SumCongr",
+            "declaration": "Equiv.Perm.finSumPerm_one",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/SumCongr.lean#L449",
+            "use": "Identifies the ambient image of the two identity permutations."
           }
         ],
-        "approach": "Use the audited Lean 4.37 canonical trace import. Match the reviewed coord at 1 by unfolding canonicalTrace or using canonicalTrace_apply. Obtain the r=s=0 and general finite statements over a commutative ring with unit q, so both the complex and rational function instances follow by specialization. For the tensor clause, evaluate on the tensor product PBW basis. First prove the two castAdd and natAdd images of a reduced product using their generator laws and the disjoint adjacent transpositions. The native finSumPerm length identity and preservation of reduced words show that the product of lifts is exactly Tw(finSumPerm v w). That permutation is the identity iff each component is, also when either size is zero. TensorProduct.lid and the tensor trace on pure basis terms now give matching Kronecker indicators. The actual product-of-blocks trace equality is the remaining local connection, beyond the audited canonical trace declarations. Check the pure tensor identity before asking Lean to elaborate equality of the composite maps."
+        "approach": "The statement names the PBW coordinate at 1 and the finite block tensor inclusion. The proof uses native canonical trace for duality, symmetry and nondegeneracy. Its local blockProduct identifies the transported reduced words with the disjoint-sum permutation, and the tensor trace follows by basis extensionality. HeckeStandardBasisMultiplication is import-only here because the native generator and PBW rules supply these calculations directly. Reviewed statement, source hash and compiled object match the engine receipt. The assigned Lean 4.37.0-rc1 audit reports only propext, Classical.choice and Quot.sound.",
+        "proofHash": "0182f3e31dc33b1d25459c40688ff2d123c3542a44c5441249a4c606f869aae3"
       },
       {
         "id": "SortedHorizontalStripPredecessor",
@@ -2321,85 +2269,85 @@
         "available": [
           {
             "module": "Mathlib.Combinatorics.Young.YoungDiagram",
-            "declaration": "YoungDiagram.rowLen_anti",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Young/YoungDiagram.lean#L296",
-            "use": "Supplies monotonicity of the original padded rows."
-          },
-          {
-            "module": "Mathlib.Combinatorics.Young.YoungDiagram",
-            "declaration": "YoungDiagram.mem_iff_lt_rowLen",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Young/YoungDiagram.lean#L280",
-            "use": "Converts row inequalities into membership and inclusion of cell finsets."
-          },
-          {
-            "module": "Mathlib.Combinatorics.Young.YoungDiagram",
-            "declaration": "YoungDiagram.mem_iff_lt_colLen",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Young/YoungDiagram.lean#L336",
-            "use": "Reads the required height through the presence of the cell in column zero."
-          },
-          {
-            "module": "Mathlib.Combinatorics.Young.YoungDiagram",
             "declaration": "YoungDiagram.ofRowLens",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
             "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Young/YoungDiagram.lean#L429",
-            "use": "Builds the greedy and repaired diagrams from finite decreasing rows."
+            "use": "Checked at Lean 4.37.0-rc1 through the configured kernel imports. Interlacing gives an antitone row function and hence a sorted list on range n. The bounded row formula recovers the original function within the list, and the membership formula forces zero outside it."
+          },
+          {
+            "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+            "declaration": "YoungDiagram.rowLen_ofRowLens",
+            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Young/YoungDiagram.lean#L456",
+            "use": "Checked at Lean 4.37.0-rc1 through the configured kernel imports. Interlacing gives an antitone row function and hence a sorted list on range n. The bounded row formula recovers the original function within the list, and the membership formula forces zero outside it."
           },
           {
             "module": "Mathlib.Combinatorics.Young.YoungDiagram",
             "declaration": "YoungDiagram.mem_ofRowLens",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
             "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Young/YoungDiagram.lean#L444",
-            "use": "Proves the constructed row lengths using nthD and the bounded row sequence."
+            "use": "Checked at Lean 4.37.0-rc1 through the configured kernel imports. Interlacing gives an antitone row function and hence a sorted list on range n. The bounded row formula recovers the original function within the list, and the membership formula forces zero outside it."
           },
           {
             "module": "Mathlib.Combinatorics.Young.YoungDiagram",
             "declaration": "YoungDiagram.sum_rowLens_eq_card",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
             "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Young/YoungDiagram.lean#L387",
-            "use": "Converts row sums to the exact diagram cardinal."
+            "use": "Checked at Lean 4.37.0-rc1 through the configured kernel imports. Identifies the prefix sum at first-column height with diagram cardinality. Zero padding extends this equality to the bounded row lists used to verify the predecessor cardinal and the strip size."
           },
           {
             "module": "Mathlib.Combinatorics.Young.YoungDiagram",
-            "declaration": "YoungDiagram.length_rowLens",
+            "declaration": "YoungDiagram.rowLen_anti",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Young/YoungDiagram.lean#L375",
-            "use": "Matches the finite row support to the first-column height."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Young/YoungDiagram.lean#L296",
+            "use": "Controls the row inequalities in the greedy and repaired predecessor."
+          },
+          {
+            "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+            "declaration": "YoungDiagram.mem_iff_lt_rowLen",
+            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Young/YoungDiagram.lean#L280",
+            "use": "Converts interlacing and cell membership to row inequalities."
+          },
+          {
+            "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+            "declaration": "YoungDiagram.mem_iff_lt_colLen",
+            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Young/YoungDiagram.lean#L336",
+            "use": "Tests the column-zero cell for the required height."
           }
         ],
-        "approach": "Use a bounded finite row sequence and keep the zero-padded row and block prefixes named. Prove first that all rows beyond level n vanish, using dominance at n and the total cardinality. Put c=k_(n−1) and choose the last index i with λᵢ≥c. Implement the greedy sequence λ before i, λᵢ−c+λᵢ₊₁ at i, and λ shifted one row after i. Prove separately its antitonicity, interlacing, telescoping cardinality and the two prefix formulas from the reviewed manuscript. State the greedy existence helper without the forbidden-height premise and keep it available in this endpoint’s module for the full branching proof. If the greedy shape drops below r rows, interlacing forces height(λ)=r and height(μ)=r−1. Use a natural-valued slack defined as the difference of the two prefix sums after proving the lower bound. Find the last tight prefix before r, then the last row of the following equal-length plateau. Positive slack at r follows from n>r and positivity. At the end of the plateau the greedy row exceeds its lower interlacing bound; transfer one cell from this row to row r in one-based notation. Verify that only the corresponding strict-slack prefixes decrease and each can afford one. Build the YoungDiagram from the resulting finite sorted lengths, using zero padding for row/column identities and inclusion plus cardinal subtraction for the strip size. This combinatorial endpoint has no Hecke dependencies."
+        "approach": "The statement comprises the prefix dominance inequalities, row interlacing, removed size and surviving height. The proof constructs the greedy predecessor from a finite antitone row function, uses the last tight prefix and its plateau for the required one-box transfer, and computes the resulting YoungDiagram cardinality. The greedy construction, bounded prefix lemmas and endpoint are independent of the representation theory. Reviewed statement, source hash and compiled object match the engine receipt. The assigned Lean 4.37.0-rc1 audit reports only propext, Classical.choice and Quot.sound.",
+        "proofHash": "c09e7757f70569c25173d9b07619b7f6a57d696da851e8d787f6fff228edb209"
       },
       {
         "id": "MatrixUnitHigmanTrace",
-        "deps": [
-          "SplitSymmetricTraceWeights"
-        ],
+        "deps": [],
         "available": [
-          {
-            "module": "MatrixCasimir",
-            "declaration": "FusedKernelExploration.traceMatrixUnits",
-            "revision": "sha256:54f9a4025426ade288fa9d1ea5e3c13e3534086b15a787f74d12e3f9fac00199",
-            "url": "file:///home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/docs/kernel-generation/lean-coverage/MatrixCasimir.lean#L27",
-            "use": "Checks the pairing of a matrix unit with the scaled reverse unit, before applying the block trace weight."
-          },
-          {
-            "module": "MatrixCasimir",
-            "declaration": "FusedKernelExploration.matrixUnitCasimir",
-            "revision": "sha256:54f9a4025426ade288fa9d1ea5e3c13e3534086b15a787f74d12e3f9fac00199",
-            "url": "file:///home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/docs/kernel-generation/lean-coverage/MatrixCasimir.lean#L10",
-            "use": "Computes the one-block Casimir as s times the ordinary trace times identity, without a dimension factor."
-          },
           {
             "module": "Mathlib.LinearAlgebra.Matrix.StdBasis",
             "declaration": "Matrix.stdBasis_eq_single",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
             "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Matrix/StdBasis.lean#L54",
-            "use": "Identifies basis coordinates with the exact matrix entries."
+            "use": "Identifies each standard-basis vector with the matrix unit used to compare the two linear maps in a block."
+          },
+          {
+            "module": "Mathlib.Data.Matrix.Basis",
+            "declaration": "Matrix.single_mul_mul_single",
+            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Data/Matrix/Basis.lean#L339",
+            "use": "Computes a matrix-unit sandwich in the local matrixUnitCasimir calculation."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Matrix.Trace",
+            "declaration": "Matrix.trace_single_mul",
+            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Matrix/Trace.lean#L290",
+            "use": "Evaluates the trace pairing in the local traceMatrixUnits support."
           }
         ],
-        "approach": "Assume the split equivalence and the supplied trace-weight equation of the reviewed statement. Establish basis independence by two finite expansions using the duality equations and τ(xy)=τ(yx): expand the first basis vectors using the other dual basis, then expand the other dual vectors back against the original basis. Construct the direct product matrix basis indexed by Σ ℓ, d ℓ × d ℓ, pull it through split, and take the reversed unit scaled by sℓ as dual. Check the diagonal and cross-block cases and nonzero scales. Evaluate each block using the checked matrixUnitCasimir. The helper is compiled in the kernel workspace as MatrixCasimir. Import this exact checked module where supported, or retain the two audited short declarations as local support with their source provenance and no embedded #print commands. The full basis-independence and product-block comparison are local obligations. The planned SplitSymmetricTraceWeights result is available should a consumer need to construct the weight equation; the reviewed Higman endpoint already assumes it."
+        "approach": "The statement itself supplies the trace weights and the two pairing equations. The proof compares the two dual expansions, then transports the finite product of standard matrix-unit bases through split. The two private matrix-unit calculations replay the audited MatrixCasimir source locally, and the compiled proof uses the pinned matrix-unit lemmas for them. SplitSymmetricTraceWeights is import-only because its conclusion is already a premise of this endpoint. Reviewed statement, source hash and compiled object match the engine receipt. The assigned Lean 4.37.0-rc1 audit reports only propext, Classical.choice and Quot.sound.",
+        "proofHash": "a13c47969e34a2b3105fcbe3006c2ea5bc2df9e2382126a2e4a7000650b19966"
       },
       {
         "id": "FirstColumnSignRestriction",
@@ -2408,166 +2356,307 @@
         ],
         "available": [
           {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.castAdd_T",
+            "module": "TauCeti.GroupTheory.Coxeter.Restriction",
+            "declaration": "CoxeterSystem.range_parabolicHom",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L471",
-            "use": "Identifies the native adjacent generators on the prefix."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Restriction.lean#L86",
+            "use": "The adjacent prefix inclusion preserves the type-A Coxeter matrix. These results provide the length-preserving equivalence from S_r onto the exact prefix parabolic used to identify the two normalization sums. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Restriction",
+            "declaration": "CoxeterSystem.length_parabolicHom",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Restriction.lean#L141",
+            "use": "The adjacent prefix inclusion preserves the type-A Coxeter matrix. These results provide the length-preserving equivalence from S_r onto the exact prefix parabolic used to identify the two normalization sums. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Restriction",
+            "declaration": "CoxeterSystem.parabolicHom_injective",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Restriction.lean#L148",
+            "use": "The adjacent prefix inclusion preserves the type-A Coxeter matrix. These results provide the length-preserving equivalence from S_r onto the exact prefix parabolic used to identify the two normalization sums. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Parabolic",
+            "declaration": "CoxeterSystem.exists_isReduced_wordProd_eq_of_mem_parabolic",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L202",
+            "use": "Every permutation in the prefix parabolic supplies a reduced word using only prefix generators. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_wordProd",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L96",
+            "use": "Evaluates the native positive basis lift on a common sign eigenvector by its reduced prefix product. Checked through the exact endpoint on Lean 4.37.0-rc1."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic",
             "declaration": "TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_eq_sum",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.lean#L57",
-            "use": "Exposes the weighted prefix sum at the indicated subset of simples."
+            "use": "Expands the exact weighted parabolic element from the endpoint in its parabolic PBW basis. Checked through the exact endpoint on Lean 4.37.0-rc1."
           },
           {
             "module": "TauCeti.GroupTheory.Perm.Poincare",
             "declaration": "TauCeti.sum_pow_permCoxeterSystem_length",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Poincare.lean#L38",
-            "use": "Evaluates the sign normalizer as the q⁻² Poincaré product."
+            "use": "Factors the normalizer at the inverse square of q. Each factor is nonzero by the negative additive-content identity and the supplied regularity. Checked through the exact endpoint on Lean 4.37.0-rc1."
           },
           {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_cast_strandIncl_cornerFunEquiv",
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.additiveJucysMurphy_zero",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Branching.lean#L135",
-            "use": "One-box casted prefix intertwiner that can be iterated by tail cells."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy/Finite.lean#L84",
+            "use": "Computes prefix additive Murphy eigenvalues on every common sign eigenvector, including when q squared is 1. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.additiveJucysMurphy_succ",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy/Finite.lean#L112",
+            "use": "Computes prefix additive Murphy eigenvalues on every common sign eigenvector, including when q squared is 1. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.additiveContent_natCast",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy/Content.lean#L51",
+            "use": "Checks the parameter and factorial hypotheses, evaluates the additive Murphy recursion, and separates label contents at the given regular parameters. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.additiveContent_neg_natCast",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy/Content.lean#L55",
+            "use": "Checks the parameter and factorial hypotheses, evaluates the additive Murphy recursion, and separates label contents at the given regular parameters. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy/Content.lean#L101",
+            "use": "Checks the parameter and factorial hypotheses, evaluates the additive Murphy recursion, and separates label contents at the given regular parameters. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.additiveContent_add",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy/Content.lean#L119",
+            "use": "Checks the parameter and factorial hypotheses, evaluates the additive Murphy recursion, and separates label contents at the given regular parameters. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.additiveContent_neg_eq_zero_iff",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy/Content.lean#L142",
+            "use": "Checks the parameter and factorial hypotheses, evaluates the additive Murphy recursion, and separates label contents at the given regular parameters. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.additiveContent_inj",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy/Content.lean#L148",
+            "use": "Checks the parameter and factorial hypotheses, evaluates the additive Murphy recursion, and separates label contents at the given regular parameters. Checked through the exact endpoint on Lean 4.37.0-rc1."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_T_apply",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_additiveJucysMurphy_apply",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L604",
-            "use": "Computes the actual action for the direct fixed-prefix and tail comparison."
-          },
-          {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_T_single_of_abs_eq_one",
-            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L654",
-            "use": "Gives the same-row and same-column scalar cases on basis functions."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L715",
+            "use": "Reads the additive content on each nonzero coefficient in the actual seminormal tableau module. Checked through the exact endpoint on Lean 4.37.0-rc1."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
             "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_T_single_of_abs_ne_one",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L621",
-            "use": "Gives the two-term swap case, needed for the tail identification."
+            "use": "Matches the tail action on each basis vector using invariance of axial distance and the translated swap. Also gives the sign action along the attached first column. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_T_single_of_abs_eq_one",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L654",
+            "use": "Matches the tail action on each basis vector using invariance of axial distance and the translated swap. Also gives the sign action along the attached first column. Checked through the exact endpoint on Lean 4.37.0-rc1."
           },
           {
             "module": "TauCeti.Combinatorics.Young.StandardTableau.Content",
             "declaration": "TauCeti.YoungTableau.axialDistance_def",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Content.lean#L75",
-            "use": "Common shift of cell contents preserves their difference after removing the first column."
+            "use": "Computes the distance from two label contents and checks equivariance of the allowed adjacent swap under column attachment. Checked through the exact endpoint on Lean 4.37.0-rc1."
           },
           {
-            "module": "TauCeti.Combinatorics.Young.StandardTableau.Reading",
-            "declaration": "TauCeti.StandardYoungTableau.rowSuperstandard_apply_val",
+            "module": "TauCeti.Combinatorics.Young.StandardTableau.Content",
+            "declaration": "TauCeti.StandardYoungTableau.swap_apply",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Reading.lean#L150",
-            "use": "Exhibits the same-row pair for a noncolumn prefix shape."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Content.lean#L279",
+            "use": "Computes the distance from two label contents and checks equivariance of the allowed adjacent swap under column attachment. Checked through the exact endpoint on Lean 4.37.0-rc1."
           },
           {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Irreducible",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_surjective",
+            "module": "TauCeti.LinearAlgebra.ExtendByZero",
+            "declaration": "Function.ExtendByZero.linearMap_apply_of_injective",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Irreducible.lean#L202",
-            "use": "Promotes vanishing on one nonzero vector to zero for a commuting element of the full block."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/LinearAlgebra/ExtendByZero.lean#L31",
+            "use": "Realizes the included column tableaux as the full image on functions and maps each tail basis vector to its attached tableau basis vector. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.LinearAlgebra.ExtendByZero",
+            "declaration": "Function.ExtendByZero.linearMap_apply_of_notMem_range",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/LinearAlgebra/ExtendByZero.lean#L36",
+            "use": "Realizes the included column tableaux as the full image on functions and maps each tail basis vector to its attached tableau basis vector. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.LinearAlgebra.ExtendByZero",
+            "declaration": "Function.ExtendByZero.linearMap_single",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/LinearAlgebra/ExtendByZero.lean#L47",
+            "use": "Realizes the included column tableaux as the full image on functions and maps each tail basis vector to its attached tableau basis vector. Checked through the exact endpoint on Lean 4.37.0-rc1."
           }
         ],
-        "approach": "Keep the endpoint’s two parameter instances and prove the structural argument in a generic regular-parameter helper. First prove nonvanishing of p by the symmetric-group Poincaré product at q⁻² (inversion of the parameter plus a unit power preserves nonvanishing). Identify the native prefix eigen-sum with castAdd of the full sign sum using reduced words, and show that p⁻¹a projects onto the simultaneous −q⁻¹ eigenspace: eigenrelations give containment and direct evaluation on reduced products proves that it fixes that eigenspace. Slice tableaux by their first r labels as a down-closed shape and by fixed tail filling. On each slice the prefix action is the actual seminormal representation of that prefix shape, proved on basis functions from the formula, or by iterating the checked one-box branching coordinates. For a noncolumn prefix, a row-superstandard basis vector has a same-row pair; the sign sum kills it since q+q⁻¹≠0, and the full matrix action makes the sign image zero on the slice. For a column prefix the unique prefix filling contributes the full surviving slice. Below height r that slice is empty. At equality, deleting the first column and translating cells left by one, and subtracting r from the labels, gives a bijection with tableaux of the displayed ν; prove its inverse and cardinality and the row-length formula. Tail axial distances are preserved, including swaps and the ±1 cases, so extend the basis equivalence linearly to get the exact intertwiner on the range. This prefix/tail equivalence is new Lean work despite one-box branching. Export reusable support for the primitive B-idempotent ranks if possible."
+        "approach": "The statement fixes the sign range and the shifted tail-generator intertwiner. The proof uses ParabolicAntisymmetrizer for the normalized prefix eigenaction and uses the additive Jucys–Murphy recursion and diagonal content eigenvalues to force the first labels into the first column. Its local removal and gluing of that column give a tableau equivalence at equality of heights. The generator formulas and preservation of axial distance and swaps give the exact tail intertwiner. Reviewed statement, source hash and compiled object match the engine receipt. The assigned Lean 4.37.0-rc1 audit reports only propext, Classical.choice and Quot.sound.",
+        "proofHash": "b8e1593a096d93d490d7b4ebc689d003e5544ace4609014f50f7ff95b1288cc8"
       },
       {
         "id": "RelativeNormCharacterFormula",
         "deps": [
           "MatrixUnitHigmanTrace",
           "HeckeCanonicalTraceDuality",
-          "ParabolicLengthAdditiveDecomposition",
           "SplitSymmetricTraceWeights"
         ],
         "available": [
           {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv",
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_Tw_mul_Tw",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean#L201",
-            "use": "Gives the actual product of matrix algebras with the reviewed quantum-integer hypothesis."
-          },
-          {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv_apply",
-            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean#L211",
-            "use": "Identifies each H block with the actual casted seminormal action."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L122",
+            "use": "Apply the checked PBW product formula with arguments v and w⁻¹. The condition v * w⁻¹ = 1 gives the exact indicator of v = w."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_apply",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_mul_comm",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L43",
-            "use": "Connects the trace to the coordinate convention used by the planned trace supplier."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L102",
+            "use": "Supplies symmetry of the multiplication pairing for arbitrary elements of the native Hecke algebra."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.forall_canonicalTrace_mul_eq_zero_iff",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L187",
+            "use": "Supplies the exact reviewed vanishing test for the left radical."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.castAdd_T",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L471",
+            "use": "Identifies the unshifted indices of the left-block images of the generators."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.natAdd_T",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L489",
+            "use": "Identifies the shifted indices of the right-block images of the generators."
           },
           {
             "module": "TauCeti.GroupTheory.Perm.Parabolic",
-            "declaration": "TauCeti.permCoxeterSystem_parabolic_blockParabolicSet",
+            "declaration": "Equiv.Perm.finSumPerm_transposition_one",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L182",
-            "use": "Identifies the disjoint (r,s) subgroup hence the underlying B PBW labels."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L75",
+            "use": "Matches the left permutation embedding on adjacent transpositions to the left algebra inclusion."
           },
           {
-            "module": "TauCeti.GroupTheory.Coxeter.Parabolic",
-            "declaration": "CoxeterSystem.minimalCosetRepProdParabolicEquiv",
+            "module": "TauCeti.GroupTheory.Perm.Parabolic",
+            "declaration": "Equiv.Perm.finSumPerm_one_transposition",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L396",
-            "use": "Reindexes W by right minima and the parabolic subgroup; multiplication has the d*u order."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L91",
+            "use": "Matches the right permutation embedding on adjacent transpositions to the shifted algebra inclusion."
           },
           {
-            "module": "TauCeti.GroupTheory.Coxeter.Parabolic",
-            "declaration": "CoxeterSystem.length_mul_of_isMinimalCosetRep",
+            "module": "TauCeti.GroupTheory.Perm.Parabolic",
+            "declaration": "Equiv.Perm.permCoxeterSystem_length_finSumPerm",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L317",
-            "use": "Supplies the exact additivity for each factorization."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L128",
+            "use": "Establishes length preservation for each block and length additivity for the product of the two embedded permutations, also at zero block size."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_wordProd",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L96",
+            "use": "Unfolds the source and target PBW lifts into products once the original reducedness and reindexed reducedness proofs are supplied."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord",
             "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_mul_Tw",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L119",
-            "use": "Turns length additivity and its inverse mirror into the two products of Hecke lifts."
+            "use": "Multiplies the embedded block lifts after establishing length additivity for the two embedded permutations."
           },
           {
-            "module": "Mathlib.LinearAlgebra.TensorProduct.Basis",
-            "declaration": "Module.Basis.tensorProduct_apply",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/TensorProduct/Basis.lean#L48",
-            "use": "Gives the pure tensor PBW basis of B."
+            "module": "TauCeti.GroupTheory.Perm.SumCongr",
+            "declaration": "Equiv.Perm.finSumPermHom_injective",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/SumCongr.lean#L392",
+            "use": "Deduces that both component permutations are the identity when the ambient block permutation is the identity."
           },
           {
-            "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
-            "declaration": "Matrix.kroneckerBilinear",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Matrix/Kronecker.lean#L287",
-            "use": "Matches the reviewed blockB on pure tensors."
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean#L201",
+            "use": "Supplies the actual reviewed split equivalence for H and for each factor of B under the regularity contained in the exact endpoint."
           },
           {
-            "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
-            "declaration": "Matrix.mul_kronecker_mul",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Matrix/Kronecker.lean#L381",
-            "use": "Supplies multiplicativity of the Kronecker comparison after expanding on pure tensors."
+            "module": "TauCeti.GroupTheory.Perm.Parabolic",
+            "declaration": "TauCeti.permCoxeterSystem_parabolic_blockParabolicSet",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L182",
+            "use": "Identifies the range of the juxtaposition homomorphism with the exact parabolic subgroup of the reviewed two-block split."
           },
           {
-            "module": "Mathlib.LinearAlgebra.Matrix.Trace",
-            "declaration": "Matrix.trace_mul_comm",
+            "module": "TauCeti.GroupTheory.Coxeter.Parabolic",
+            "declaration": "CoxeterSystem.minimalCosetRepProdParabolicEquiv",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L396",
+            "use": "Reindexes all permutations by the unique product d*u where d is minimal in dJ, in the orientation used by the relative norm."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Parabolic",
+            "declaration": "CoxeterSystem.length_mul_of_isMinimalCosetRep",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L317",
+            "use": "Checks the length hypothesis for the two Hecke products in the Casimir sum, using inversion invariance for the reversed one."
+          },
+          {
+            "module": "Mathlib.RingTheory.TensorProduct.Pi",
+            "declaration": "Algebra.TensorProduct.piRight",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Matrix/Trace.lean#L169",
-            "use": "Makes trace independent of the basis change when computing the idempotent rank."
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/TensorProduct/Pi.lean#L52",
+            "use": "Distributes the two finite products of matrix algebras in the explicit split equivalence of B."
+          },
+          {
+            "module": "Mathlib.RingTheory.MatrixAlgebra",
+            "declaration": "Matrix.kroneckerAlgEquiv",
+            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/MatrixAlgebra.lean#L283",
+            "use": "Combines each tensor matrix block and proves the coefficient map is the reviewed Kronecker coordinate."
+          },
+          {
+            "module": "Mathlib.LinearAlgebra.Trace",
+            "declaration": "LinearMap.IsProj.trace",
+            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Trace.lean#L328",
+            "use": "Computes the trace of the image idempotent as the dimension of its range, with the finite free range and kernel instances over K."
           }
         ],
-        "approach": "First construct the actual block inclusion on PBW monomials at r and s by the same castAdd/natAdd comparison as the tensor trace endpoint. Use the two-block group identification and the right-minimum bijection to reindex the H PBW basis as d,u with u in the subgroup and identify the dual basis in reversed order: Tw(d*u)=Tw d·ι(Tu) and Tw((d*u)⁻¹)=ι(Tu⁻¹)·Tw(d⁻¹). B has the tensor PBW dual pair under τB. Build its concrete split equivalence by distributing the two finite products and converting each matrix tensor product by Kronecker; check its coordinate on pure tensors is exactly blockB and that the designated primitiveB is a single rank-one unit. Use SplitSymmetricTraceWeights with the nondegenerate trace in H and B, and identify the resulting units via the traces of the designated primitive elements. Apply MatrixUnitHigmanTrace to a primitive B idempotent pμ. The coset reindexing says the H Casimir on ι(pμ) is the relative norm of the B Casimir on pμ, which is sB(μ) times the central block identity. In the λ block, the trace of the image idempotent is the dimension of its range, by choosing a basis of image plus kernel and computing the diagonal projection. Summing the block identities with the central scalars cScalar yields the reviewed formula without a spectator dimension. Keep r,s symbolic, in particular s=0; the concrete Kronecker and coset comparisons are not supplied by matrix traces alone."
+        "approach": "The reviewed formula uses the actual finite block inclusion, chosen primitive tests and matrix-action ranks. The proof builds the Kronecker splitting of B, proves perfect tensor PBW duality, and reindexes the ambient dual pair by the exact right-minimum factorization. HeckeCanonicalTraceDuality identifies the block trace, SplitSymmetricTraceWeights provides the nonzero weights, and MatrixUnitHigmanTrace evaluates both Casimir sides. The rank in the displayed formula is obtained from the trace of the image projection. ParabolicLengthAdditiveDecomposition is import-only because the native two-interval subgroup and right-coset APIs already give the factorization needed at r and s. Reviewed statement, source hash and compiled object match the engine receipt. The assigned Lean 4.37.0-rc1 audit reports only propext, Classical.choice and Quot.sound.",
+        "proofHash": "63e4f9559cad61f26b7117c2c88318c7f3073a4b09278eda335822cba4e5242f"
       },
       {
         "id": "SignSchurNormalization",
@@ -2578,63 +2667,162 @@
         ],
         "available": [
           {
+            "module": "TauCeti.Combinatorics.Young.Partitions",
+            "declaration": "YoungDiagram.rowLen_ofPartition_ones_le_one",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/Partitions.lean#L90",
+            "use": "Shows that every cell of the all-ones shape lies in column zero."
+          },
+          {
             "module": "TauCeti.Combinatorics.Young.StandardTableau.Reading",
             "declaration": "TauCeti.StandardYoungTableau.subsingleton_of_rowLen_le_one",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Reading.lean#L217",
-            "use": "The column shape has only one standard tableau, so its block identity is the primitive diagonal unit."
+            "use": "Identifies the column matrix identity with the selected primitive diagonal unit and makes its single entry an algebra character."
           },
           {
-            "module": "TauCeti.Combinatorics.Young.StandardTableau.Reading",
-            "declaration": "TauCeti.StandardYoungTableau.rowSuperstandard_apply_val",
+            "module": "TauCeti.Combinatorics.Young.StandardTableau.Content",
+            "declaration": "TauCeti.StandardYoungTableau.axialDistance_eq_neg_one_iff",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Reading.lean#L150",
-            "use": "Finds the consecutive same-row pair in a noncolumn shape."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Content.lean#L233",
+            "use": "Identifies the axial distance of consecutive labels of the column tableau as −1."
           },
           {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_T_single_of_abs_eq_one",
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L654",
-            "use": "Computes the row and column scalar values."
-          },
-          {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalDiag_one",
-            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L134",
-            "use": "Identifies the native same-row scalar with q."
-          },
-          {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalDiag_neg_one",
-            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L140",
-            "use": "Identifies the native same-column scalar with −q⁻¹."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean#L201",
+            "use": "Uses the checked partition-indexed splitting and transports the sign generator calculation to the exact block in the reviewed type."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
             "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv_apply",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean#L211",
-            "use": "Transfers these operator checks to the actual split matrix blocks."
+            "use": "Uses the checked partition-indexed splitting and transports the sign generator calculation to the exact block in the reviewed type."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalDiag_neg_one",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L140",
+            "use": "Evaluates the seminormal coefficient at axial distance −1, including the allowed specializations with q² = 1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_T_single_of_abs_eq_one",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L654",
+            "use": "Evaluates the generator on the column tableau basis vector, using the computed distance −1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.cast_T",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L319",
+            "use": "Transports the generator across the equality between the partition diagram cardinality and the strand count."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.adjoin_range_T",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L261",
+            "use": "Extends the left generator eigenrelation to multiplication by every algebra element through the sign character."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
             "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_Tw",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L48",
-            "use": "Gives τ(aR)=1 from the identity term."
+            "use": "Evaluates the reviewed identity coefficient on a PBW lift, both for the trace on each algebra and on the three permutations in the block trace calculation."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_mul_comm",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L102",
+            "use": "Supplies symmetry of the multiplication pairing for arbitrary elements of the native Hecke algebra."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.forall_canonicalTrace_mul_eq_zero_iff",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L187",
+            "use": "Supplies the exact reviewed vanishing test for the left radical."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_wordProd",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L96",
+            "use": "Unfolds the source and target PBW lifts into products once the original reducedness and reindexed reducedness proofs are supplied."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
             "declaration": "TauCeti.TypeAHeckeAlgebra.castAdd_T",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L471",
-            "use": "Connects the sign sum to the actual prefix inclusion on reduced words."
+            "use": "Identifies the unshifted indices of the left-block images of the generators."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Restriction",
+            "declaration": "CoxeterSystem.range_parabolicHom",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Restriction.lean#L86",
+            "use": "The adjacent prefix inclusion preserves the type-A Coxeter matrix. These results provide the length-preserving equivalence from S_r onto the exact prefix parabolic used to identify the two normalization sums. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Restriction",
+            "declaration": "CoxeterSystem.length_parabolicHom",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Restriction.lean#L141",
+            "use": "The adjacent prefix inclusion preserves the type-A Coxeter matrix. These results provide the length-preserving equivalence from S_r onto the exact prefix parabolic used to identify the two normalization sums. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Restriction",
+            "declaration": "CoxeterSystem.parabolicHom_injective",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Restriction.lean#L148",
+            "use": "The adjacent prefix inclusion preserves the type-A Coxeter matrix. These results provide the length-preserving equivalence from S_r onto the exact prefix parabolic used to identify the two normalization sums. Checked through the exact endpoint on Lean 4.37.0-rc1."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Basic",
+            "declaration": "CoxeterSystem.parabolicHom_wordProd",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Basic.lean#L285",
+            "use": "Transports the reduced word to the prefix subgroup in the ambient system."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_eq_sum",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.lean#L57",
+            "use": "Matches the registered eigenrelation and the reviewed ambient eigen-sum to their finite PBW sums."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Parabolic",
+            "declaration": "CoxeterSystem.sum_parabolic_univ",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L155",
+            "use": "Reindexes the registered full-prefix eigenrelation on the actual permutation type."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.additiveContent_one",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy/Content.lean#L79",
+            "use": "Discharges regularity at q² = 1 by positive integer casts and in the other cases via the power relation."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy/Content.lean#L101",
+            "use": "Discharges regularity at q² = 1 by positive integer casts and in the other cases via the power relation."
           }
         ],
-        "approach": "Work with the actual normalized T_i. For the all-ones partition, the tableau set is a singleton and each adjacent pair is in one column, so the block evaluates T_i as −q⁻¹. On any other shape, use a same-row adjacent pair in the row-superstandard tableau. The central weighted sign sum kills this nonzero vector by its sign eigenrelation and q+q⁻¹≠0, and the entire block then vanishes by the full matrix action. Evaluate the sign block by the reduced products to get aR=pR·zSign. The coefficient trace is τ(aR)=1 at the identity. Apply the split trace weight identity to zSign, a primitive unit because its tableau is unique, to obtain pR=schur and nonzero Schur denominators. The tensor trace on the primitive pure tensors factors, giving schurB as a product. Connect inclusion(aR⊗1) to the exact embedded prefix eigen-sum by the castAdd PBW identity and the prefix subgroup, so RelativeNormCharacterFormula evaluates its norm. The cScalar is pR in the epsilon blocks and zero elsewhere. Cancel the exact sign factor without dividing by any block dimension."
+        "approach": "The reviewed statement fixes the exact sign shape, pure primitive tensors, Schur scalars and embedded prefix sum. The proof identifies the singleton column action, computes support of the sign element, and uses its identity PBW coefficient and SplitSymmetricTraceWeights to determine the Schur factor. ParabolicAntisymmetrizer supplies the prefix eigenaction, and RelativeNormCharacterFormula evaluates the remaining norm after tensor factorization of the weights. All scheduled internal edges are used. Reviewed statement, source hash and compiled object match the engine receipt. The assigned Lean 4.37.0-rc1 audit reports only propext, Classical.choice and Quot.sound.",
+        "proofHash": "3d020500609d8c13634478d864da2593d93bc38e867cf89fb3eebd0124333bcd"
       },
       {
         "id": "MinimalKernelSpectrum",
@@ -2642,82 +2830,131 @@
           "FirstColumnSignRestriction",
           "SignSchurNormalization",
           "ExactParabolicCompression",
-          "SplitSymmetricTraceWeights",
           "ParabolicSymmetrizer"
         ],
         "available": [
-          {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.Basic",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.parabolicCosetEquivRight",
-            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic/Basic.lean#L187",
-            "use": "Provides unique finite coefficients indexed by minima for the actual block Hecke subalgebra."
-          },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule",
             "declaration": "TauCeti.TypeAHeckeAlgebra.permutationModuleBasis",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic/PermutationModule.lean#L88",
-            "use": "Provides the weighted eigen-sum left-ideal basis before the nonzero scalar normalization."
+            "use": "Constructs the actual parabolic left-ideal basis and evaluates all three simple-generator cases on it."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.T_smul_permutationModuleBasis_of_ascent",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic/PermutationModule.lean#L108",
+            "use": "Constructs the actual parabolic left-ideal basis and evaluates all three simple-generator cases on it."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.T_smul_permutationModuleBasis_of_descent",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic/PermutationModule.lean#L119",
+            "use": "Constructs the actual parabolic left-ideal basis and evaluates all three simple-generator cases on it."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.T_smul_permutationModuleBasis_of_not_minimal",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic/PermutationModule.lean#L133",
+            "use": "Constructs the actual parabolic left-ideal basis and evaluates all three simple-generator cases on it."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Parabolic",
+            "declaration": "CoxeterSystem.minimalCosetRepProdParabolicEquiv",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L396",
+            "use": "Proves the word labels separate minimal representatives, that the orbit is exhausted by them, and that a failed minimality test is exactly the fixed-colour case."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Parabolic",
+            "declaration": "CoxeterSystem.IsMinimalCosetRep.eq_of_inv_mul_mem",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L417",
+            "use": "Proves the word labels separate minimal representatives, that the orbit is exhausted by them, and that a failed minimality test is exactly the fixed-colour case."
           },
           {
             "module": "TauCeti.GroupTheory.Coxeter.Parabolic",
             "declaration": "CoxeterSystem.IsMinimalCosetRep.simple_mul_or_exists_eq_mul_simple",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L498",
-            "use": "Splits a simple operation on the minimal coset representatives."
+            "use": "Proves the word labels separate minimal representatives, that the orbit is exhausted by them, and that a failed minimality test is exactly the fixed-colour case."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Basic",
             "declaration": "TauCeti.TypeAHeckeAlgebra.jimbo_T",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Jimbo/Basic.lean#L71",
-            "use": "Reduces the actual word representation to its explicit generator."
+            "use": "Identifies the actual Hecke generator action in the intertwiner and prefix vanishing proof."
           },
           {
             "module": "TauCeti.KnotTheory.Jimbo.Basic",
             "declaration": "TauCeti.KnotTheory.jimboGenerator_single_one",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/KnotTheory/Jimbo/Basic.lean#L103",
-            "use": "Gives the equal, increasing and decreasing color actions on each basis word."
+            "use": "Evaluates equal, increasing and decreasing colours on word basis vectors, including all swaps used to bring repeated prefix colours together."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_T",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.lean#L166",
+            "use": "Supplies right sign absorption after the sign scalar is checked against the Hecke quadratic."
           },
           {
             "module": "TauCeti.Combinatorics.Young.StandardTableau.Reading",
             "declaration": "TauCeti.StandardYoungTableau.colSuperstandard_apply_val",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Reading.lean#L166",
-            "use": "Places the sign prefix in the first column for the row-bound contradiction."
+            "use": "Places the actual consecutive sign labels in the first column of the selected tableau for the tall-block detection argument."
+          },
+          {
+            "module": "TauCeti.Combinatorics.Young.StandardTableau.Reading",
+            "declaration": "YoungDiagram.readingIndex_zero",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Reading.lean#L69",
+            "use": "Places the actual consecutive sign labels in the first column of the selected tableau for the tall-block detection argument."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.cast_T",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L319",
+            "use": "Identifies the shifted tail generator under the strand inclusion and the two diagram cardinality casts."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.natAdd_T",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L489",
+            "use": "Identifies the shifted tail generator under the strand inclusion and the two diagram cardinality casts."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean#L201",
+            "use": "Uses the checked partition-indexed splitting and transports the sign generator calculation to the exact block in the reviewed type."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
             "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv_apply",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean#L211",
-            "use": "Connects the split matrix and the exact reviewed H m action on tableau functions."
+            "use": "Uses the checked partition-indexed splitting and transports the sign generator calculation to the exact block in the reviewed type."
           },
           {
-            "module": "Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram",
-            "declaration": "YoungDiagram.card_ofPartition",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean#L46",
-            "use": "Provides the cardinality equality for that cast."
-          },
-          {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.additiveContent_natCast",
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_eq_sum",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy/Content.lean#L51",
-            "use": "Checks nonzero geometric factors against the reviewed parameter condition."
-          },
-          {
-            "module": "OwnerReuse.ParabolicOrbitTableClassification",
-            "declaration": "ParabolicOrbitTableClassification",
-            "revision": "sha256:93f2175e2db6cbfe75d0bc79322fff64f2b6187889d0f82abdb969e9055df54e",
-            "url": "file:///home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/OwnerReuse/ParabolicOrbitTableClassification.lean#L217",
-            "use": "Supplies the ordered block-colouring and pair-table classification, with zero parts permitted; specialize to singleton left blocks for the right word/coset model. The Jimbo generator intertwiner still must be checked."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.lean#L57",
+            "use": "Expands the exact weighted parabolic element from the endpoint in its parabolic PBW basis. Checked through the exact endpoint on Lean 4.37.0-rc1."
           }
         ],
-        "approach": "Use exact ParabolicSymmetrizer idempotence so ρ(e) fixes its range. Prove the row bound for the actual corner using a word module with r colours, with k still arbitrary positive and unsorted. Build the left ideal H e basis Tw(d)e over minima for the block subgroup, and the word map taking d to f∘d⁻¹ for the increasing block-coloured word f. Use the owner table supplier with singleton left blocks and these right part sizes for the color data if useful; the needed operator connection is to the actual Jimbo actions. Check every generator case (pair, fixed and descent) on the coset basis. On r+1 positions the sign sum kills all r-colour words by sorting to a repeated adjacent colour, then moving through the orbit using the three generator cases and the unit q+q⁻¹. Keep the tail fixed when embedding this sum in m strands. A too-tall split block has a nonzero column-superstandard sign prefix, contradicting its presence in that word module. Handle m=r directly. Export the fixed-composition word comparison and the prefix word-annihilation argument in this module for MinimalKernelGeneration. For height ≤r, FirstColumnSignRestriction computes the rank of the exact primitive B tests in SignSchurNormalization: zero below height r, and at height r one for the deleted-column label and zero for the rest. Reconcile the two split coordinate maps via seminormalPiEquiv_apply and cardinality casts. Use ExactParabolicCompression with the reviewed Γ and scalar, identify the DJ cut, and restrict to the image of ρ(e). SplitSymmetricTraceWeights supplies nonzero Schur scalars and the quantum-integer condition gives β≠0. Keep the word-height bridge and the compression evaluation as separate helpers; no dominance assumption on k belongs in this endpoint."
+        "approach": "The reviewed statement fixes the native corner, word unit and Schur-ratio scalar. The proof builds the word/coset comparison and prefix word annihilation from the actual Jimbo cases, then proves the height bound for the block projector. FirstColumnSignRestriction identifies the primitive rank tests, SignSchurNormalization supplies the norm spectrum and its Schur nonvanishing helper, and ExactParabolicCompression transfers the value to the corner. ParabolicSymmetrizer supplies the weighted block actions and idempotence. SplitSymmetricTraceWeights is import-only because the Schur-weight fact is obtained through SignSchurNormalization. Reviewed statement, source hash and compiled object match the engine receipt. The assigned Lean 4.37.0-rc1 audit reports only propext, Classical.choice and Quot.sound.",
+        "proofHash": "1ec6222dc9976fadc8ee6d2ecb84f5b5eca056cea12b5061d73875d45f92a517"
       },
       {
         "id": "MinimalKernelGeneration",
@@ -2727,207 +2964,343 @@
         ],
         "available": [
           {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_T_single_of_abs_eq_one",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L654",
+            "use": "Evaluates the generator on the column tableau basis vector, using the computed distance −1."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_wordProd",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L96",
+            "use": "Unfolds the source and target PBW lifts into products once the original reducedness and reindexed reducedness proofs are supplied."
+          },
+          {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Basic",
             "declaration": "TauCeti.TypeAHeckeAlgebra.jimbo_T",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Jimbo/Basic.lean#L71",
-            "use": "Identifies the actual word operator on Hecke generators."
+            "use": "Identifies the actual Hecke generator action in the intertwiner and prefix vanishing proof."
           },
           {
             "module": "TauCeti.KnotTheory.Jimbo.Basic",
             "declaration": "TauCeti.KnotTheory.jimboGenerator_single_one",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/KnotTheory/Jimbo/Basic.lean#L103",
-            "use": "Checks the sorted word and colour-reversal branches without rescaling q."
-          },
-          {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv",
-            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean#L201",
-            "use": "Splits the native algebra into its actual full matrix blocks."
-          },
-          {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Young.PermutationModule",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.T_smul_youngPermutationModuleBasis",
-            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Young/PermutationModule.lean#L289",
-            "use": "Gives the row-comparison generator law for the partition-weight model, after matching the chosen word orbit."
+            "use": "Evaluates equal, increasing and decreasing colours on word basis vectors, including all swaps used to bring repeated prefix colours together."
           },
           {
             "module": "TauCeti.Combinatorics.Young.StandardTableau.Reading",
             "declaration": "TauCeti.StandardYoungTableau.rowSuperstandard_apply_val",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Reading.lean#L150",
-            "use": "Computes the supported row eigenvector for allowed partitions."
-          },
-          {
-            "module": "TauCeti.Combinatorics.Young.StandardTableau.Reading",
-            "declaration": "TauCeti.StandardYoungTableau.colSuperstandard_apply_val",
-            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Reading.lean#L166",
-            "use": "Exhibits the sign-prefix witness for forbidden partitions."
+            "use": "Matches numbered cells in the row-superstandard tableau with the consecutive blocks of the padded row composition."
           },
           {
             "module": "Mathlib.LinearAlgebra.PiTensorProduct.Finsupp",
             "declaration": "PiTensorProduct.ofFinsuppEquiv'_tprod_single",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
             "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/PiTensorProduct/Finsupp.lean#L71",
-            "use": "Identifies actual ordered tensor basis vectors with their word monomials."
-          },
-          {
-            "module": "Mathlib.RingTheory.Idempotents",
-            "declaration": "Subsemigroup.mem_corner_iff",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/Idempotents.lean#L534",
-            "use": "Supplies the two absorption equalities for the restricted action."
-          },
-          {
-            "module": "Mathlib.RingTheory.TwoSidedIdeal.Kernel",
-            "declaration": "TwoSidedIdeal.mem_ker",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/TwoSidedIdeal/Kernel.lean#L46",
-            "use": "Rewrites kernel membership as vanishing of the actual corner action."
-          },
-          {
-            "module": "Mathlib.RingTheory.TwoSidedIdeal.Operations",
-            "declaration": "TwoSidedIdeal.span_le",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/TwoSidedIdeal/Operations.lean#L76",
-            "use": "Gives the ideal inclusion from vanishing of the specific generator."
+            "use": "Identifies ordered pure tensors of colour basis vectors with the actual word monomials."
           },
           {
             "module": "Mathlib.Data.Matrix.Basis",
             "declaration": "Matrix.single_mul_mul_single",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
             "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Data/Matrix/Basis.lean#L339",
-            "use": "Extracts a nonzero matrix entry and generates the other matrix units."
+            "use": "Uses a nonzero entry to recover the diagonal matrix units of the same block inside the ambient kernel."
           }
         ],
-        "approach": "Use the actual Finsupp word representation before conjugating by wordToTensor. Reuse the fixed-composition word/left-ideal comparison and sign-prefix annihilation prepared by MinimalKernelSpectrum. Prove the height cutoff in arbitrary strand size as a named local helper for FullKernelGeneration. For height(λ)≤N, use the row lengths of λ padded with zero colours. The row-superstandard vector is fixed by the normalized row projector, and its nonzero block in the left ideal gives a faithful action of that full matrix block on the actual word subspace. For height(λ)>N the embedded sign sum is zero on all N-colour words and nonzero on the column-superstandard vector; multiplying by matrix units shows the entire forbidden block acts as zero. Transport the cutoff to π by the stated colour-reversal/tensor-basis equivalence. On the displayed corner, x=e*x*e implies action zero on the image of π(e) iff its ambient action is zero. Identify each E·Matrix·E with endomorphisms of range E. MinimalKernelSpectrum now gives the nonzero scalar on each surviving forbidden corner block and zero on every allowed one. Extract units or matrix units inside each corner to prove equality of the two-sided ideals using exact generators. Keep ParabolicSymmetrizer explicit because the reviewed statement itself uses it to define he. Preserve the unordered positive k case."
+        "approach": "In the reviewed type, ParabolicSymmetrizer supplies the proof of idempotence that defines the corner. Its block_poincare helper is also used in the proof. The proof connects the native word action and the exact tensor conjugation, establishes the partition-block cutoff for the actual Jimbo kernel, and restricts it to the block-idempotent image. MinimalKernelSpectrum identifies the supported corner blocks of X, and matrix-unit extraction gives the two-sided span. The auxiliary jimbo_eq_zero_iff is part of the checked support in this module. Reviewed statement, source hash and compiled object match the engine receipt. The assigned Lean 4.37.0-rc1 audit reports only propext, Classical.choice and Quot.sound.",
+        "proofHash": "0187a254374800c746f745dd8545183198893216dc81f3957c33c3428754b79b"
       },
       {
         "id": "FullKernelGeneration",
         "deps": [
           "MinimalKernelGeneration",
           "SortedHorizontalStripPredecessor",
-          "FusedAntisymmetrizerIdentification",
-          "ParabolicSymmetrizer"
+          "ParabolicSymmetrizer",
+          "HeckeCanonicalTraceDuality",
+          "MinimalKernelSpectrum"
         ],
         "available": [
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Embedding",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.toInfinite_injective",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Embedding.lean#L163",
+            "use": "Rewrites the exact stage-based disjoint-block inclusion in the reviewed type with the injective finite-to-infinite map."
+          },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Embedding",
             "declaration": "TauCeti.TypeAHeckeAlgebra.stageEquiv",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Embedding.lean#L177",
-            "use": "Compares the finite quotient with the stage used by the reviewed inclusion."
+            "use": "Rewrites the exact stage-based disjoint-block inclusion in the reviewed type with the injective finite-to-infinite map."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Embedding",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.toInfinite_stageEquiv_symm_apply",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Embedding.lean#L190",
+            "use": "Rewrites the exact stage-based disjoint-block inclusion in the reviewed type with the injective finite-to-infinite map."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Infinite",
             "declaration": "TauCeti.InfiniteTypeAHeckeAlgebra.coe_blockIncl_tmul",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Infinite.lean#L652",
-            "use": "Evaluates the actual block map on a pure stage tensor as a product with the shift."
+            "use": "Evaluates the exact reviewed stage tensor by multiplication with the strand shift."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
             "declaration": "TauCeti.TypeAHeckeAlgebra.toInfinite_castAdd",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L511",
-            "use": "Matches the first finite inclusion after embedding in the stage."
+            "use": "Identifies the two finite placements with the stage product and compares the finite prefix placement after each additional strand."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
             "declaration": "TauCeti.TypeAHeckeAlgebra.toInfinite_natAdd",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L519",
-            "use": "Matches the shifted finite inclusion after embedding in the stage."
+            "use": "Identifies the two finite placements with the stage product and compares the finite prefix placement after each additional strand."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.toInfinite_strandIncl",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L413",
+            "use": "Identifies the two finite placements with the stage product and compares the finite prefix placement after each additional strand."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching",
             "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_cast_strandIncl_cornerFunEquiv",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
             "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Branching.lean#L135",
-            "use": "Supplies the genuine one-box coordinate comparison for iterating the prefix tower."
+            "use": "Used under regularity and the exact strand-count equality to extract a Young subdiagram on which a placed prefix acts nontrivially."
           },
           {
             "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_T_apply",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalDiag_neg",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L604",
-            "use": "Gives actual tail generator coefficients to check the skew projector."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L145",
+            "use": "Derives both ratios for the positive horizontal-strip vector, including Q=1."
           },
           {
-            "module": "TauCeti.Combinatorics.Young.StandardTableau.Content",
-            "declaration": "TauCeti.YoungTableau.abs_axialDistance_lt_card",
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalOffDiag_of_lt_neg_one",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Content.lean#L94",
-            "use": "Bounds the distance for the finite quantum-coefficient checks."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L195",
+            "use": "Derives both ratios for the positive horizontal-strip vector, including Q=1."
           },
           {
-            "module": "TauCeti.Combinatorics.Young.StandardTableau.Content",
-            "declaration": "TauCeti.StandardYoungTableau.swap_apply",
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalOffDiag_of_one_lt",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Content.lean#L279",
-            "use": "Computes relabeling for legal tail swaps."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L199",
+            "use": "Derives both ratios for the positive horizontal-strip vector, including Q=1."
           },
           {
-            "module": "TauCeti.Combinatorics.Young.StandardTableau.Swap",
-            "declaration": "TauCeti.StandardYoungTableau.reflTransGen_swap_rowSuperstandard",
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.add_seminormalDiag_mul_seminormalDiag_neg",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Swap.lean#L137",
-            "use": "Provides the ordinary straight-shape swap proof as a template for a fixed-prefix tail connectivity lemma."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L205",
+            "use": "Derives both ratios for the positive horizontal-strip vector, including Q=1."
           },
           {
-            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
-            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv_apply",
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_q_mul_self",
             "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
-            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean#L211",
-            "use": "Identifies each matrix block with its actual evaluated tableau representation."
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.lean#L247",
+            "use": "Proves normalized block idempotence for every composition, including an empty suffix or a single suffix block."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Coxeter.Parabolic",
+            "declaration": "CoxeterSystem.exists_isReduced_wordProd_eq_of_mem_parabolic",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L202",
+            "use": "Extends the common-q condition on the generators to each summand of the exact block projector."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_wordProd",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L96",
+            "use": "Unfolds the source and target PBW lifts into products once the original reducedness and reindexed reducedness proofs are supplied."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.commute_castAdd_natAdd",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L493",
+            "use": "Supplies the commutation premise for the same tensor algebra lift used in the reviewed statement."
           },
           {
             "module": "Mathlib.Data.Matrix.Basis",
             "declaration": "Matrix.single_mul_mul_single",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
             "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Data/Matrix/Basis.lean#L339",
-            "use": "Turns a nonzero block of the included element into all matrix units in that corner."
-          },
-          {
-            "module": "Mathlib.RingTheory.Idempotents",
-            "declaration": "Subsemigroup.mem_corner_iff",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/Idempotents.lean#L534",
-            "use": "Tests the actual included element for both corner absorptions."
-          },
-          {
-            "module": "Mathlib.RingTheory.TwoSidedIdeal.Kernel",
-            "declaration": "TwoSidedIdeal.ker_ringCon",
-            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
-            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/TwoSidedIdeal/Kernel.lean#L44",
-            "use": "Identifies the congruence attached to the action kernel with equality of action images."
+            "use": "Uses a nonzero entry to recover the diagonal matrix units of the same block inside the ambient kernel."
           },
           {
             "module": "Mathlib.RingTheory.Congruence.Hom",
             "declaration": "RingCon.quotientKerEquivRangeₐ",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
             "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/Congruence/Hom.lean#L568",
-            "use": "Supplies the exact type of the first isomorphism theorem after rewriting the kernel congruence."
+            "use": "Closes the exact quotient-to-image component and its equation on representatives."
           },
           {
             "module": "Mathlib.RingTheory.Congruence.Hom",
             "declaration": "RingCon.coe_quotientKerEquivRangeₐ_mkₐ",
             "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
             "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/Congruence/Hom.lean#L578",
-            "use": "Checks the value of the resulting equivalence on each quotient generator."
+            "use": "Closes the exact quotient-to-image component and its equation on representatives."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.castAdd_T",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L471",
+            "use": "Identifies the unshifted indices of the left-block images of the generators."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.natAdd_T",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L489",
+            "use": "Identifies the shifted tail generator under the strand inclusion and the two diagram cardinality casts."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.adjoin_range_T",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L261",
+            "use": "Extends the left generator eigenrelation to multiplication by every algebra element through the sign character."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalRep_T_apply",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L604",
+            "use": "Evaluates the actual function-coordinate generator at the displayed tableau and its legal swap. The normalization by q⁻¹ turns the scalar tail equation with eigenvalue Q = q² into the required q-eigenvalue equation."
+          },
+          {
+            "module": "TauCeti.Combinatorics.Young.StandardTableau.Content",
+            "declaration": "TauCeti.YoungTableau.axialDistance_eq_of_apply_eq",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Content.lean#L81",
+            "use": "Computes prefix and tail distances from the glued labels, handles same-row and same-column cases, and implements the legal adjacent swap on the fixed-prefix slice."
+          },
+          {
+            "module": "TauCeti.Combinatorics.Young.StandardTableau.Content",
+            "declaration": "TauCeti.StandardYoungTableau.axialDistance_eq_one_iff",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Content.lean#L220",
+            "use": "Computes prefix and tail distances from the glued labels, handles same-row and same-column cases, and implements the legal adjacent swap on the fixed-prefix slice."
+          },
+          {
+            "module": "TauCeti.Combinatorics.Young.StandardTableau.Content",
+            "declaration": "TauCeti.StandardYoungTableau.swap_apply",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Content.lean#L279",
+            "use": "Computes prefix and tail distances from the glued labels, handles same-row and same-column cases, and implements the legal adjacent swap on the fixed-prefix slice."
+          },
+          {
+            "module": "TauCeti.Combinatorics.Young.StandardTableau.Content",
+            "declaration": "TauCeti.StandardYoungTableau.axialDistance_eq_neg_one_iff",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Content.lean#L233",
+            "use": "Computes prefix and tail distances from the glued labels, handles same-row and same-column cases, and implements the legal adjacent swap on the fixed-prefix slice."
+          },
+          {
+            "module": "TauCeti.Combinatorics.Young.StandardTableau.Reading",
+            "declaration": "TauCeti.StandardYoungTableau.rowSuperstandard",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Reading.lean#L132",
+            "use": "Supplies a prefix tableau and the row-reading labels on the outer diagram. Restricting those labels to skew cells and sorting them produces a standard tail of the required size."
+          },
+          {
+            "module": "Mathlib.Data.Finset.Sort",
+            "declaration": "Finset.orderIsoOfFin",
+            "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+            "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/Data/Finset/Sort.lean#L195",
+            "use": "Compacts the finite image of the skew cells under the outer tableau labels into Fin b while preserving row and column order."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+            "declaration": "TauCeti.mem_fiberSubgroup",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L76",
+            "use": "Turns membership into pointwise preservation of the actual ordered block colour."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Perm.SumCongr",
+            "declaration": "Equiv.Perm.finSumPerm_apply_castAdd",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/SumCongr.lean#L378",
+            "use": "Computes the action separately on each half of the ordered strand split."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Perm.SumCongr",
+            "declaration": "Equiv.Perm.finSumPerm_apply_natAdd",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/SumCongr.lean#L385",
+            "use": "Computes the action separately on each half of the ordered strand split."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Perm.SumCongr",
+            "declaration": "Equiv.Perm.mem_range_finSumPermHom_iff",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/SumCongr.lean#L429",
+            "use": "Supplies the factorization of each permutation preserving the cut, including an empty half. The local colour lemmas show that each factor preserves its own fibres."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Perm.SumCongr",
+            "declaration": "Equiv.Perm.finSumPermHom_injective",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/SumCongr.lean#L392",
+            "use": "Deduces that both component permutations are the identity when the ambient block permutation is the identity."
+          },
+          {
+            "module": "TauCeti.GroupTheory.Perm.Parabolic",
+            "declaration": "Equiv.Perm.permCoxeterSystem_length_finSumPerm",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L128",
+            "use": "Establishes length preservation for each block and length additivity for the product of the two embedded permutations, also at zero block size."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Infinite",
+            "declaration": "TauCeti.InfiniteTypeAHeckeAlgebra.shift_shift",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Infinite.lean#L586",
+            "use": "Used in compiled FullKernelTower.placeBlock_assoc to compare nested native block placements after injecting the finite Hecke algebra into the infinite one. The exact support induction and axiom-audited endpoint depend on that comparison."
+          },
+          {
+            "module": "TauCeti.Logic.Equiv.Basic",
+            "declaration": "Equiv.swap_apply_lt_swap_apply",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Logic/Equiv/Basic.lean#L116",
+            "use": "Preserves the comparison of the labels of every cross-row pair away from the exchanged pair."
+          },
+          {
+            "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
+            "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalDiag_one",
+            "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean#L134",
+            "use": "Evaluates the scalar at axial distance one, which gives the same-row generator eigenvalue."
           }
         ],
-        "approach": "Keep the exact finite casts and the stage/tensor inclusion in the statement. Use stageEquiv, coe_blockIncl_tmul and the native finite generator maps to identify the displayed inclusion with multiplication of the two placed finite factors. Prove the image of X⊗e_suffix belongs to the larger corner by comparing e for the disjoint blocks, including the empty suffix at n=r. Reuse MinimalKernelGeneration as the base and its shared actual Jimbo height cutoff in arbitrary strand size, with the reviewed wordToTensor conjugation. Establish fused branching locally, in stages. Use the one-box prefix restriction to slice the actual tableau space by prefix shape and fixed tail. Check that the tail action preserves each prefix filling and compute the normalized last-block projector by solving the q-eigenvector equations with the actual seminormal coefficients. For a horizontal strip, order the rows, put one factor [D+1]/[D] on each inverted cross-row pair with positive content separation D, and check the adjacent-ratio equations and nonvanishing. For a repeated column, choose a skew-poset linear extension with consecutive labels on a vertical cover and force its coefficient to zero using q+q⁻¹≠0. Prove connectedness within the fixed-prefix tail slice by an order-extension or tail-restricted swap argument; the ordinary swap theorem is a template with a different carrier. This gives multiplicity one exactly on horizontal tails after projecting, and applying earlier block symmetrizers yields the actual corner restriction. Derive dominance of visible shapes by reading the prefix path and conversely use the greedy predecessor helper from SortedHorizontalStripPredecessor to build a path. Its forbidden-predecessor conclusion propagates support from level r to all visible forbidden blocks. The included element acts nontrivially on precisely those blocks because restriction carries the level-r action on the retained summand. The actual Jimbo cutoff and corner absorption identify them with ker ρ. Use matrix units for the ideal span and the RingCon first isomorphism theorem for the exact quotient-to-image map. Preserve the reviewed Antitone premise and both parameter specializations. ParabolicSymmetrizer occurs in the reviewed statement’s definition of the block projector and is registered explicitly. One-box branching and the corrected combinatorial predecessor supply separate inputs; the horizontal-strip intertwiner and stage comparison remain local Lean obligations."
+        "approach": "ParabolicSymmetrizer supplies idempotence in the reviewed corner statement and block_poincare in the proof. HeckeCanonicalTraceDuality supplies blockProduct in weighted_split. MinimalKernelSpectrum supplies matrix_rho for the split matrix comparison and weighted_eq_of_parabolic for the weighted projector. The compiled assembly connects the finite and stage inclusions, constructs the nonzero horizontal-tail intertwiner from the seminormal generator coefficients, propagates the supported forbidden blocks using SortedHorizontalStripPredecessor, and uses MinimalKernelGeneration for the base and the actual word and corner kernel. It obtains the quotient through the RingCon first isomorphism theorem. FusedAntisymmetrizerIdentification is import-only because the assembly identifies the exact base word locally. The source differs from the earlier audited proof only by the two registered direct imports. The reviewed statement, updated proof hash, compiled object and separate Lean 4.37.0-rc1 axiom receipt agree. The receipt lists only propext, Classical.choice and Quot.sound.",
+        "proofHash": "f5c25640f694b6c69ea661d16c53a3208b76c0e584828d3cb443c615b0ff1b84"
       }
     ],
     "repairs": [],
     "holds": [],
     "artifacts": [
-      "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/proof-coordinator-d331a98e-0d72-4386-bc08-e9a972158058/proposal.json"
+      "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/proof-coordinator-78b10e6f-1f62-4740-b690-3853668d23e9/proposal.json"
     ]
   }
 }

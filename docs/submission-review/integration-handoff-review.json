@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-01T18:23:02.905352+00:00",
+  "reviewer": "existing GPT-6.1 Sol/high counterexamples assistant",
+  "verdict": "accept",
+  "scope": "Exact original scope, corrected literal math, honest native/site status and maintainer-facing integration route. Final evidence placeholder intentionally pending replay.",
+  "reviewedDraftSha256": "1afa11521a4b5f5b05c346efa6e075194d6a5d615ae7e295560aa5b34a806683",
+  "repairs": "Restored LaTeX escapes and removed control characters; reviewer accepted corrected file. No mathematical statement change."
+}
