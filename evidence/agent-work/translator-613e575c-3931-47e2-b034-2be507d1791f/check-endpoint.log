@@ -1,0 +1,49 @@
+ParabolicDoubleCosetMatrices : Prop
+DoubleCoset.eq.{u_1} {G : Type u_1} [Group G] {H K : Subgroup G} {a b : G} :
+  DoubleCoset.mk H K a = DoubleCoset.mk H K b ↔ ∃ h ∈ H, ∃ k ∈ K, b = h * a * k
+finSigmaFinEquiv_apply {m : ℕ} {n : Fin m → ℕ} (k : (i : Fin m) × Fin (n i)) :
+  ↑(finSigmaFinEquiv k) = ∑ i, n (Fin.castLE ⋯ i) + ↑k.snd
+TauCeti.fiberSubgroup_map_conj.{u_1, u_2, u_3} {α : Type u_1} {ι : Type u_2} {κ : Type u_3} {f : α → ι} {g : α → κ}
+  (e : Equiv.Perm α) (h : ∀ (a b : α), f a = f b ↔ g (e a) = g (e b)) :
+  Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj e)) (TauCeti.fiberSubgroup f) = TauCeti.fiberSubgroup g
+TauCeti.permCoxeterSystem_length_eq_card_inversion {n : ℕ} (σ : Equiv.Perm (Fin n)) :
+  (TauCeti.permCoxeterSystem n).length σ = {p | p.1 < p.2 ∧ σ p.2 < σ p.1}.card
+'ParabolicOrbitTableClassification' depends on axioms: [propext, Classical.choice, Quot.sound]
+fun r k =>
+  let m := Finset.univ.sum k;
+  let beta := fun j => if j = 0 then r else m - r;
+  fun hbeta =>
+  ((ParabolicOrbitTableClassification m).right r 2 r k beta k rfl hbeta
+          rfl).right.right.left : ∀ (r : ℕ) (k : Fin r → ℕ),
+  let m := Finset.univ.sum k;
+  let beta := fun j => if j = 0 then r else m - r;
+  ∀ (hbeta : Finset.univ.sum beta = m),
+    ∃ e,
+      ∀ (σ : Equiv.Perm (Fin m)),
+        ↑(e
+              ((fun H K σ => ⟦↑σ⟧)
+                ((fun {m_1} α hα =>
+                    TauCeti.fiberSubgroup
+                      ((fun {m_2} α hα p => ((finSigmaFinEquiv.trans (finCongr hα)).symm p).fst) α hα))
+                  k ⋯)
+                ((fun {m_1} α hα =>
+                    TauCeti.fiberSubgroup
+                      ((fun {m_2} α hα p => ((finSigmaFinEquiv.trans (finCongr hα)).symm p).fst) α hα))
+                  beta hbeta)
+                σ)) =
+          (fun x y i j =>
+              (fun {ι} [DecidableEq ι] f i => {p | f p = i}.card)
+                ((fun x y p =>
+                    ((fun {m_1} α hα q =>
+                          ↑((TauCeti.quotientFiberSubgroupEquiv
+                                ((fun {m_2} α hα p => ((finSigmaFinEquiv.trans (finCongr hα)).symm p).fst) α hα))
+                              q))
+                        k ⋯ x p,
+                      (fun {m_1} α hα q =>
+                          ↑((TauCeti.quotientFiberSubgroupEquiv
+                                ((fun {m_2} α hα p => ((finSigmaFinEquiv.trans (finCongr hα)).symm p).fst) α hα))
+                              q))
+                        beta hbeta y p))
+                  x y)
+                (i, j))
+            ↑1 ↑σ

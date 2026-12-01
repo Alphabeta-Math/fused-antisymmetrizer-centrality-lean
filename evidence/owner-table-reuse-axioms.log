@@ -1,5 +1,3 @@
-warning: TauCeti: repository has local changes:
-  /home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/packages/TauCeti
 ParabolicOrbitTableClassification (n : ℕ) :
   let G := Equiv.Perm (Fin n);
   have fiberSize := fun {ι} [DecidableEq ι] f i => {p | f p = i}.card;

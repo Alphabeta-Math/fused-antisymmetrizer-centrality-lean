@@ -1,0 +1,43 @@
+warning: TauCeti: repository has local changes:
+  /home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/packages/TauCeti
+ParabolicOrbitTableClassification (n : ℕ) :
+  let G := Equiv.Perm (Fin n);
+  have fiberSize := fun {ι} [DecidableEq ι] f i => {p | f p = i}.card;
+  have block := fun {m} α hα p => ((finSigmaFinEquiv.trans (finCongr hα)).symm p).fst;
+  let young := fun {m} α hα => TauCeti.fiberSubgroup (block α hα);
+  let cosets := fun H => G ⧸ H;
+  let doubleCosets := fun H K => MulAction.orbitRel.Quotient (↥H) (cosets K);
+  have doubleCoset := fun H K σ => ⟦↑σ⟧;
+  have label := fun {m} α hα q => ↑((TauCeti.quotientFiberSubgroupEquiv (block α hα)) q);
+  (∀ (m : ℕ) (α : Fin m → ℕ) (hα : Finset.univ.sum α = n),
+      let OrderedPartitions := { f // ∀ (i : Fin m), fiberSize f i = α i };
+      ∃ e b, ∀ (q : cosets (young α hα)), ↑(e q) = label α hα q ∧ b (e q) = MonoidAlgebra.single q 1) ∧
+    ∀ (r s t : ℕ) (α : Fin r → ℕ) (β : Fin s → ℕ) (γ : Fin t → ℕ) (hα : Finset.univ.sum α = n)
+      (hβ : Finset.univ.sum β = n) (hγ : Finset.univ.sum γ = n),
+      let X := cosets (young α hα);
+      let Y := cosets (young β hβ);
+      let Z := cosets (young γ hγ);
+      have pairLabels := fun x y p => (label α hα x p, label β hβ y p);
+      have cellLabels := fun u p => (label α hα u.1 p, label β hβ u.2.1 p, label γ hγ u.2.2 p);
+      have pairTable := fun x y i j => fiberSize (pairLabels x y) (i, j);
+      have table := fun u i j k => fiberSize (cellLabels u) (i, j, k);
+      let PairTables := { B // (∀ (i : Fin r), Finset.univ.sum (B i) = α i) ∧ ∀ (j : Fin s), ∑ i, B i j = β j };
+      let Tables :=
+        { A //
+          (∀ (i : Fin r), ∑ j, Finset.univ.sum (A i j) = α i) ∧
+            (∀ (j : Fin s), ∑ i, Finset.univ.sum (A i j) = β j) ∧ ∀ (k : Fin t), ∑ i, ∑ j, A i j k = γ k };
+      let Orbits := MulAction.orbitRel.Quotient G (X × Y × Z);
+      (∃ e, ∀ (u : X × Y × Z), ↑(e ⟦u⟧) = table u) ∧
+        (∀ (u : X × Y × Z),
+            have H := TauCeti.fiberSubgroup (cellLabels u);
+            MulAction.stabilizer G u = H ∧
+              Nonempty (↥H ≃* ((c : Fin r × Fin s × Fin t) → Equiv.Perm { p // cellLabels u p = c }))) ∧
+          (∃ e, ∀ (σ : G), ↑(e (doubleCoset (young α hα) (young β hβ) σ)) = pairTable ↑1 ↑σ) ∧
+            ∀ (x : X) (y : Y),
+              have H := TauCeti.fiberSubgroup (pairLabels x y);
+              let Refinements :=
+                { A //
+                  (∀ (i : Fin r) (j : Fin s), Finset.univ.sum (A i j) = pairTable x y i j) ∧
+                    ∀ (k : Fin t), ∑ i, ∑ j, A i j k = γ k };
+              MulAction.stabilizer G (x, y) = H ∧ ∃ e, ∀ (σ : G), ↑(e (doubleCoset H (young γ hγ) σ)) = table (x, y, ↑σ)
+'ParabolicOrbitTableClassification' depends on axioms: [propext, Classical.choice, Quot.sound]

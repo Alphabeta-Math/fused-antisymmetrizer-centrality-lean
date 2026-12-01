@@ -57,3 +57,5 @@ or axiom audit of these new sources has yet been performed here.
 ## Native supplier selection after Step 2
 
 Before any translation or proof, the native package moved to Lean 4.36.0-rc2, mathlib `048fffa1dbcd080d3058fab41d8c188168595c22` and TauCeti `b2350004c40546f72a9ed4f47921b94b9517174e`, matching the owner’s existing Kronecker workspace. This is a different revision from the historical source investigation above. Exact endpoint applicability must be checked at the selected pins. Missing Hecke foundation modules are compiled in this project’s private cache, leaving owner library sources and artifacts unchanged.
+
+The [live site response](site-status-response.json) confirms that the source entry is currently unformalized with no recorded solution. The fuller [open-status dossier](open-status-check.md) records the 2026 source and search limits.

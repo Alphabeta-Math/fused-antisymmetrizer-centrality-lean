@@ -1,11 +1,12 @@
 /- Ian Xiao's existing proof, reused at the owner's explicit direction.
 Original: Alphabeta-Math/kronecker-parabolic-lean/Proofs/ParabolicOrbitTableClassification.lean
 Original source SHA256: 374b5245148e142b791eb2024181291602a6489897c6968bc41e992285c5b394
-Only imports are narrowed; the complete declarations and proof body below are unchanged.
+The imports are selected for this project; the complete declarations and proof body below are unchanged.
 -/
 import TauCeti.GroupTheory.Perm.FiberSubgroup
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 import TauCeti.Data.Sym.Basic
+import Supplementary.PermParabolic
 import Mathlib.Basic.Complex.Basic
 
 set_option maxHeartbeats 2000000

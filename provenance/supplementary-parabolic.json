@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/TauCetiProject/TauCeti",
+  "revision": "f6a70c1b68fb4b512b07b51ae3725c4785d8a768",
+  "license": "Apache-2.0",
+  "originalFile": "TauCeti/GroupTheory/Perm/Parabolic.lean",
+  "originalSha256": "bac6928188562545ff535ee53816160924d096facb1735ca2b5ab03be45e318d",
+  "supplierFile": "TauCeti/GroupTheory/Perm/SumCongr.lean",
+  "supplierDeclaration": "Equiv.Perm.mem_range_finSumPermHom_iff",
+  "adaptation": "Parabolic.lean unchanged except adding the required range characterization from the same revision. Its final proof uses exposed API lemmas instead of unfolding an opaque imported definition; theorem statements unchanged.",
+  "localFile": "Supplementary/PermParabolic.lean",
+  "localSourceSha256": "f5c8e80c3d5078db02d039e4d7337102d276a92531b4c41ddddabdfd6f876c60",
+  "oleanSha256": "8056982ab7c5a83619dcaf1e99127c08fc8f34a49fb543475fb129da43d3b027",
+  "lean": "4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "TauCetiBase": "b2350004c40546f72a9ed4f47921b94b9517174e",
+  "compileLog": "evidence/supplementary-perm-parabolic-build.log",
+  "axiomAudit": "evidence/supplementary-perm-parabolic-axioms.log",
+  "declarationsAudited": 8,
+  "mainEndpointCredit": false
+}

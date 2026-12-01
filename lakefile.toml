@@ -17,3 +17,6 @@ name = "FusedCentrality"
 
 [[lean_lib]]
 name = "OwnerReuse"
+
+[[lean_lib]]
+name = "Supplementary"

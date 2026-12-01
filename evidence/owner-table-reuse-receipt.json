@@ -2,11 +2,12 @@
   "ok": true,
   "origin": "https://github.com/Alphabeta-Math/kronecker-parabolic-lean/blob/main/Proofs/ParabolicOrbitTableClassification.lean",
   "originalSourceSha256": "374b5245148e142b791eb2024181291602a6489897c6968bc41e992285c5b394",
-  "adaptation": "Imports only; complete declarations and proof body unchanged. Owner expressly requested reuse.",
-  "sourceSha256": "d8ba075b64c21749b39578a78b299ef9cd914e20e4fe4041e491926cbf966056",
-  "oleanSha256": "54c184758488c26826b16f2d6ae9b1e791c6962e127e3755b33b33132bc8aa78",
+  "adaptation": "Complete original proof body unchanged; imports selected for native project, including separately checked shuffle supplier.",
+  "sourceSha256": "5b7179e1311354a69182be0dd84f2ee6c291a8ec8ec285c6695ab5b6263aca3a",
+  "oleanSha256": "2800d67a62ca8160341767ac4f8c3f4304a973a0e5cef0b250b8160964767950",
   "lean": "4.36.0-rc2",
   "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
   "compileLog": "owner-table-reuse-build.log",
-  "axiomLog": "owner-table-reuse-axioms.log"
+  "axiomLog": "owner-table-reuse-axioms.log",
+  "history": "owner-table-imports-only-receipt.json retains the earlier imports-only check."
 }

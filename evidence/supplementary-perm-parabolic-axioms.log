@@ -1,0 +1,27 @@
+Equiv.Perm.mem_range_finSumPermHom_iff {m n : ℕ} {π : Equiv.Perm (Fin (m + n))} :
+  π ∈ (Equiv.Perm.finSumPermHom m n).range ↔ ∀ (x : Fin (m + n)), ↑(π x) < m ↔ ↑x < m
+'Equiv.Perm.mem_range_finSumPermHom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Equiv.Perm.finSumPerm_transposition_one {k l : ℕ} (i : Fin (k - 1)) :
+  (TauCeti.BraidGroup.transposition i).finSumPerm 1 = TauCeti.BraidGroup.transposition ⟨↑i, ⋯⟩
+'Equiv.Perm.finSumPerm_transposition_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Equiv.Perm.finSumPerm_one_transposition {k l : ℕ} (j : Fin (l - 1)) :
+  Equiv.Perm.finSumPerm 1 (TauCeti.BraidGroup.transposition j) = TauCeti.BraidGroup.transposition ⟨k + ↑j, ⋯⟩
+'Equiv.Perm.finSumPerm_one_transposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Equiv.Perm.permCoxeterSystem_length_finSumPerm {k l : ℕ} (σ : Equiv.Perm (Fin k)) (τ : Equiv.Perm (Fin l)) :
+  (TauCeti.permCoxeterSystem (k + l)).length (σ.finSumPerm τ) =
+    (TauCeti.permCoxeterSystem k).length σ + (TauCeti.permCoxeterSystem l).length τ
+'Equiv.Perm.permCoxeterSystem_length_finSumPerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.blockParabolicSet (k l : ℕ) : Set (Fin (k + l - 1))
+'TauCeti.blockParabolicSet' does not depend on any axioms
+TauCeti.permCoxeterSystem_parabolic_blockParabolicSet (k l : ℕ) :
+  (TauCeti.permCoxeterSystem (k + l)).parabolic (TauCeti.blockParabolicSet k l) = (Equiv.Perm.finSumPermHom k l).range
+'TauCeti.permCoxeterSystem_parabolic_blockParabolicSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.isMinimalCosetRep_blockParabolicSet_iff {k l : ℕ} {d : Equiv.Perm (Fin (k + l))} :
+  (TauCeti.permCoxeterSystem (k + l)).IsMinimalCosetRep (TauCeti.blockParabolicSet k l) d ↔
+    (StrictMono fun i => d (Fin.castAdd l i)) ∧ StrictMono fun j => d (Fin.natAdd k j)
+'TauCeti.isMinimalCosetRep_blockParabolicSet_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.eq_of_isMinimalCosetRep_blockParabolicSet {k l : ℕ} {d₁ d₂ : Equiv.Perm (Fin (k + l))}
+  (hd₁ : (TauCeti.permCoxeterSystem (k + l)).IsMinimalCosetRep (TauCeti.blockParabolicSet k l) d₁)
+  (hd₂ : (TauCeti.permCoxeterSystem (k + l)).IsMinimalCosetRep (TauCeti.blockParabolicSet k l) d₂)
+  (h : ∀ (x : Fin (k + l)), ↑((Equiv.symm d₁) x) < k ↔ ↑((Equiv.symm d₂) x) < k) : d₁ = d₂
+'TauCeti.eq_of_isMinimalCosetRep_blockParabolicSet' depends on axioms: [propext, Classical.choice, Quot.sound]

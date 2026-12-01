@@ -1,5 +1,5 @@
 {
-  "repository": "https://github.com/lazy-git-dev/open-math-agents",
+  "repository": "https://github.com/lefttosolve2/open-math-agents",
   "localCommit": "4ec80d1bcd26fe27dce11e9aea23ea9ee5adbc4e",
   "file": "data/extra2.json",
   "fileSha256": "d85c52385b56273779f8a604937baa91146000713cdc61dbe7c27d3895c04a7b",
@@ -27,5 +27,6 @@
       0
     ]
   ],
-  "scope": "The catalogue abstract concerns kernel generation. This project solves only the explicitly identified Conjecture9.3 centrality subquestion of the same source."
+  "scope": "The catalogue abstract concerns kernel generation. This project solves only the explicitly identified Conjecture9.3 centrality subquestion of the same source.",
+  "localFork": "https://github.com/Alphabeta-Math/open-math-agents"
 }

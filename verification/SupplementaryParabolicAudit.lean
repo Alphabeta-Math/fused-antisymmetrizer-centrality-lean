@@ -1,0 +1,18 @@
+import Supplementary.PermParabolic
+
+#check Equiv.Perm.mem_range_finSumPermHom_iff
+#print axioms Equiv.Perm.mem_range_finSumPermHom_iff
+#check Equiv.Perm.finSumPerm_transposition_one
+#print axioms Equiv.Perm.finSumPerm_transposition_one
+#check Equiv.Perm.finSumPerm_one_transposition
+#print axioms Equiv.Perm.finSumPerm_one_transposition
+#check Equiv.Perm.permCoxeterSystem_length_finSumPerm
+#print axioms Equiv.Perm.permCoxeterSystem_length_finSumPerm
+#check TauCeti.blockParabolicSet
+#print axioms TauCeti.blockParabolicSet
+#check TauCeti.permCoxeterSystem_parabolic_blockParabolicSet
+#print axioms TauCeti.permCoxeterSystem_parabolic_blockParabolicSet
+#check TauCeti.isMinimalCosetRep_blockParabolicSet_iff
+#print axioms TauCeti.isMinimalCosetRep_blockParabolicSet_iff
+#check TauCeti.eq_of_isMinimalCosetRep_blockParabolicSet
+#print axioms TauCeti.eq_of_isMinimalCosetRep_blockParabolicSet
