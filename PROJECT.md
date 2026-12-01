@@ -2860,7 +2860,7 @@ Files: [reviewed translation](translations/HeckeCanonicalTraceDuality.json), [pr
 
 ## SplitSymmetricTraceWeights: Nonzero Schur weights of a split semisimple symmetric trace
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2904,7 +2904,7 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MathlibSplitTraceSingleMulSame, MathlibSplitTraceSingleMulNe, MathlibSplitTraceStdBasisSingle, MathlibSplitTraceSingleDiagonal, MathlibSplitTraceSingleOffDiagonal (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/SplitSymmetricTraceWeights.json), [proof](FusedCentrality/SplitSymmetricTraceWeights.lean), [compilation evidence](evidence/SplitSymmetricTraceWeights-compile.json).
 
@@ -3130,7 +3130,7 @@ endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
   omega)
 ```
 
-Immediate internal dependencies: MatrixUnitHigmanTrace, HeckeCanonicalTraceDuality, ParabolicLengthAdditiveDecomposition.
+Immediate internal dependencies: MatrixUnitHigmanTrace, HeckeCanonicalTraceDuality, ParabolicLengthAdditiveDecomposition, SplitSymmetricTraceWeights.
 
 Existing repository dependencies: none.
 
@@ -3276,7 +3276,7 @@ endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
   omega)
 ```
 
-Immediate internal dependencies: RelativeNormCharacterFormula, ParabolicAntisymmetrizer.
+Immediate internal dependencies: RelativeNormCharacterFormula, ParabolicAntisymmetrizer, SplitSymmetricTraceWeights.
 
 Existing repository dependencies: none.
 
@@ -3588,7 +3588,7 @@ endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
   omega)
 ```
 
-Immediate internal dependencies: FirstColumnSignRestriction, SignSchurNormalization, ExactParabolicCompression.
+Immediate internal dependencies: FirstColumnSignRestriction, SignSchurNormalization, ExactParabolicCompression, SplitSymmetricTraceWeights, ParabolicSymmetrizer.
 
 Existing repository dependencies: none.
 
@@ -3779,7 +3779,7 @@ endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
   omega)
 ```
 
-Immediate internal dependencies: MinimalKernelSpectrum.
+Immediate internal dependencies: MinimalKernelSpectrum, ParabolicSymmetrizer.
 
 Existing repository dependencies: none.
 
@@ -4138,7 +4138,7 @@ endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
   omega)
 ```
 
-Immediate internal dependencies: MinimalKernelGeneration, SortedHorizontalStripPredecessor, FusedAntisymmetrizerIdentification.
+Immediate internal dependencies: MinimalKernelGeneration, SortedHorizontalStripPredecessor, FusedAntisymmetrizerIdentification, ParabolicSymmetrizer.
 
 Existing repository dependencies: none.
 

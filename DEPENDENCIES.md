@@ -142,20 +142,26 @@ graph TD
   MatrixUnitHigmanTrace --> RelativeNormCharacterFormula
   HeckeCanonicalTraceDuality --> RelativeNormCharacterFormula
   ParabolicLengthAdditiveDecomposition --> RelativeNormCharacterFormula
+  SplitSymmetricTraceWeights --> RelativeNormCharacterFormula
   SignSchurNormalization["SignSchurNormalization"]
   RelativeNormCharacterFormula --> SignSchurNormalization
   ParabolicAntisymmetrizer --> SignSchurNormalization
+  SplitSymmetricTraceWeights --> SignSchurNormalization
   FirstColumnSignRestriction["FirstColumnSignRestriction"]
   ParabolicAntisymmetrizer --> FirstColumnSignRestriction
   MinimalKernelSpectrum["MinimalKernelSpectrum"]
   FirstColumnSignRestriction --> MinimalKernelSpectrum
   SignSchurNormalization --> MinimalKernelSpectrum
   ExactParabolicCompression --> MinimalKernelSpectrum
+  SplitSymmetricTraceWeights --> MinimalKernelSpectrum
+  ParabolicSymmetrizer --> MinimalKernelSpectrum
   MinimalKernelGeneration["MinimalKernelGeneration"]
   MinimalKernelSpectrum --> MinimalKernelGeneration
+  ParabolicSymmetrizer --> MinimalKernelGeneration
   SortedHorizontalStripPredecessor["SortedHorizontalStripPredecessor"]
   FullKernelGeneration["FullKernelGeneration"]
   MinimalKernelGeneration --> FullKernelGeneration
   SortedHorizontalStripPredecessor --> FullKernelGeneration
   FusedAntisymmetrizerIdentification --> FullKernelGeneration
+  ParabolicSymmetrizer --> FullKernelGeneration
 ```
