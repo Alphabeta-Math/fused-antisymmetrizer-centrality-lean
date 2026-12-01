@@ -1,0 +1,2 @@
+import FusedCentrality.BalancedTensorUniversalProperty
+#print axioms BalancedTensorUniversalProperty

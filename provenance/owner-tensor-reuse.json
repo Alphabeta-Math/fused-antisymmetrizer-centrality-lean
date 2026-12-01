@@ -15,5 +15,7 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "nativeStatus": "Queued for exact native endpoint check after Step3; not yet registered proved."
+  "nativeStatus": "Registered proved as BalancedTensorUniversalProperty in native Step4, by direct application.",
+  "nativeReceipt": "evidence/BalancedTensorUniversalProperty-compile.json",
+  "nativeSourceSha256": "6ca67f4079f8f8d22e83e39112a83e2cf072a76128c5dbd6ad5478419d61be58"
 }

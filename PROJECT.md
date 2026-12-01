@@ -94,8 +94,42 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The owner-designated local TeX and matching PDF agree on Theorem 1.1, §1, pp. 1–2, Eqs. (1)–(6), with the scope stated in §7. The type quantifies over commutative unital rings, unit q, and exactly N + 1 ≥ 2 arbitrary positive block sizes with unit Q_P. It uses the native type-A Hecke presentation, right-to-left permutation composition, Coxeter inversion length and the consecutive-block stabilizer in zero-based coordinates. The descending factors in Eq. (5) give the positive lift, and Eq. (6) takes its inverse in the unit group of the Hecke algebra. The conclusion places X in the center of Mathlib’s idempotent corner. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of verified owner proofs and accepts kernel versions with retained compilation evidence. It leaves Theorem 1.1 as stated in the manuscript. The endpoint type elaborated in the shared slot on Lean 4.36.0-rc2. The public PDF URL returned HTTP 503, so the local TeX and PDF were used. The defect-report URL returned HTTP 404, and issue searches by theorem title, number, and internal ID returned no matches. Any correction in the inaccessible report remains unverified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem FullCentrality : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let W := Equiv.Perm (Fin m)
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let Tw : W → H := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let a : H :=
+        TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      let b := fun i : Fin r => Finset.sum (Finset.Iio i) k
+      let word : List (Fin (m - 1)) :=
+        List.flatMap (fun i : Fin r =>
+          List.filter (fun j : Fin (m - 1) => decide (i.val ≤ j.val ∧ j.val < b i))
+            (List.reverse (List.finRange (m - 1)))) (List.finRange r)
+      let Gamma : Units H := List.prod (List.map (TauCeti.TypeAHeckeAlgebra.unitT q) word)
+      let X : H := e * (↑Gamma : H) * a * (↑(Gamma⁻¹) : H) * e
+      ∃ (he : IsIdempotentElem e) (x : IsIdempotentElem.Corner he),
+        (Subtype.val x : H) = X ∧ x ∈ Set.center (IsIdempotentElem.Corner he)
 ```
 
 Immediate internal dependencies: CentralRelativeNorm, ParabolicAntisymmetrizer, ExactParabolicCompression, BlockParameterUnits, ParabolicSymmetrizer, FusedAntisymmetrizerIdentification.
@@ -104,7 +138,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: CornerMembership (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/FullCentrality.lean), [compilation evidence](evidence/FullCentrality-compile.json).
+Files: [reviewed translation](translations/FullCentrality.json), [proof](FusedCentrality/FullCentrality.lean), [compilation evidence](evidence/FullCentrality-compile.json).
 
 ## HeckeStandardBasisMultiplication: Hecke standard basis and multiplication
 
@@ -1597,8 +1631,42 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The local English TeX and matching PDF agree on Lemma 4.2 in §4, p. 5, with the setup and Eqs. (3)–(6) in §1. The translation uses zero-based block coordinates and specifies γ by its ordered first-point images and its increasing restriction to the remaining points. Γ is the unit with value Tγ. The two equalities distinguish the algebra inverse of Γ from the positive basis lift T indexed by γ⁻¹. The supplied defect-report URL returned HTTP 404. The repository issue list and exact lemma-title search returned no correction. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 prioritizes verified owner proofs and accepts kernel versions with retained compilation and axiom evidence. The proposition elaborated against the configured imports through the shared slot on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem InverseReplacementAfterSandwich : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (hk : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let W := Equiv.Perm (Fin m)
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let first := fun i : Fin r => _root_.finSigmaFinEquiv (n := k) ⟨i, ⟨0, hk i⟩⟩
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let a : H :=
+        TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      ∀ gamma : W,
+        (∀ (x : Fin m) (hx : Fin.val x < r), gamma x = first ⟨Fin.val x, hx⟩) →
+        StrictMonoOn gamma {x : Fin m | r ≤ Fin.val x} →
+        let Gamma : Units H :=
+          IsUnit.unit (TauCeti.TypeAHeckeAlgebra.isUnit_Tw (q := q) cs gamma)
+        let X : H := e * (↑Gamma : H) * a * (↑(Gamma⁻¹) : H) * e
+        a * (↑(Gamma⁻¹) : H) * e = a * Tw (gamma⁻¹) * e ∧
+        X = e * Tw gamma * a * Tw (gamma⁻¹) * e
 ```
 
 Immediate internal dependencies: FusedAntisymmetrizerIdentification, InverseLiftLengthTriangularity, UniqueCollisionFreeDoubleCoset, MackeyCollisionCancellation.
@@ -1607,7 +1675,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: SpanLeOfGenerators (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/InverseReplacementAfterSandwich.lean), [compilation evidence](evidence/InverseReplacementAfterSandwich-compile.json).
+Files: [reviewed translation](translations/InverseReplacementAfterSandwich.json), [proof](FusedCentrality/InverseReplacementAfterSandwich.lean), [compilation evidence](evidence/InverseReplacementAfterSandwich-compile.json).
 
 ## InverseLiftLengthTriangularity: Strict length bound for the difference of the inverse lifts
 
@@ -1691,8 +1759,50 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The local English TeX and matching PDF agree on Proposition 5.1, §5, Eq. (10), with the hypotheses of §1 and the relative norm in Eq. (7). The type uses the actual type-A Hecke algebra, the positive standard-basis lift indexed by d⁻¹ in the norm over length minima in dJ, and the algebra inverse of the explicit positive braid word in Eqs. (5)–(6). The supplied defect-report URL returned HTTP 404. Repository issue searches for the proposition title and number found no matches, so any correction in the report remains unverified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s compiled Lean proofs and accepts kernel versions with retained compilation evidence. The proposition type elaborated with the configured native imports in the shared compilation slot on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem ExactParabolicCompression : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let W := Equiv.Perm (Fin m)
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let Tw : W → H := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      let samePart : Fin m → Fin m → Prop :=
+        fun x y => (Fin.val x < r ↔ Fin.val y < r)
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let J : Set (Fin (m - 1)) :=
+        {i | samePart (TauCeti.BraidGroup.strand i) (TauCeti.BraidGroup.strandSucc i)}
+      let a : H :=
+        TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      let isRepresentative := CoxeterSystem.IsMinimalCosetRep cs J
+      letI : DecidablePred isRepresentative := Classical.decPred isRepresentative
+      let DJ := Finset.filter isRepresentative (Finset.univ : Finset W)
+      let Z : H := Finset.sum DJ (fun d => Tw d * a * Tw (d⁻¹))
+      let b := fun i : Fin r => Finset.sum (Finset.Iio i) k
+      let word : List (Fin (m - 1)) :=
+        List.flatMap (fun i : Fin r =>
+          List.filter (fun j : Fin (m - 1) => decide (i.val ≤ j.val ∧ j.val < b i))
+            (List.reverse (List.finRange (m - 1)))) (List.finRange r)
+      let Gamma : Units H := List.prod (List.map (TauCeti.TypeAHeckeAlgebra.unitT q) word)
+      let X : H := e * (↑Gamma : H) * a * (↑(Gamma⁻¹) : H) * e
+      let beta := Finset.prod Finset.univ (fun i : Fin r => qInteger (k i))
+      e * Z * e = beta • X
 ```
 
 Immediate internal dependencies: CentralRelativeNorm, MackeyCollisionCancellation, UniqueCollisionFreeDoubleCoset, SurvivingNormSummand, ParabolicCurlPoincareIndex.
@@ -1701,7 +1811,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/ExactParabolicCompression.lean), [compilation evidence](evidence/ExactParabolicCompression-compile.json).
+Files: [reviewed translation](translations/ExactParabolicCompression.json), [proof](FusedCentrality/ExactParabolicCompression.lean), [compilation evidence](evidence/ExactParabolicCompression-compile.json).
 
 ## SurvivingParabolicIntersection: Surviving parabolic intersection and its right-coset representatives
 
@@ -1790,8 +1900,48 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The local English TeX and PDF agree on the displayed evaluation in §5, p. 6, in the proof of Proposition 5.1, with the definitions in §1, Eqs. (3)–(6). The type expresses the two equalities of that display for d = uγ with u of minimum Coxeter length in uK, where K = P ∩ γJγ⁻¹. It uses zero-based coordinates for the consecutive blocks and preserves the algebra inverse in X and the positive lifts indexed by inverse permutations in the norm summand. The supplied defect-report URL returned HTTP 404. The repository issue list and the summand issue search yielded no correction. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s verified proofs and accepts kernel versions with retained compilation evidence. The proposition elaborated on Lean 4.36.0-rc2 through the shared compilation slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem SurvivingNormSummand : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (hk : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let W := Equiv.Perm (Fin m)
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let first := fun i : Fin r => _root_.finSigmaFinEquiv (n := k) ⟨i, ⟨0, hk i⟩⟩
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let a : H :=
+        TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      ∀ gamma : W,
+        (∀ (x : Fin m) (hx : Fin.val x < r), gamma x = first ⟨Fin.val x, hx⟩) →
+        StrictMonoOn gamma {x : Fin m | r ≤ Fin.val x} →
+        let Gamma : Units H :=
+          IsUnit.unit (TauCeti.TypeAHeckeAlgebra.isUnit_Tw (q := q) cs gamma)
+        let X : H := e * (↑Gamma : H) * a * (↑(Gamma⁻¹) : H) * e
+        let part := fun x : Fin m => if Fin.val x < r then (0 : Fin 2) else 1
+        let J := TauCeti.fiberSubgroup part
+        let K := P ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj gamma)) J
+        ∀ (u : W), u ∈ P → (∀ v : W, v ∈ K → length u ≤ length (u * v)) →
+          let d := u * gamma
+          let summand := e * Tw d * a * Tw (d⁻¹) * e
+          let factored := e * Tw u * Tw gamma * a * Tw (gamma⁻¹) * Tw (u⁻¹) * e
+          summand = factored ∧ factored = (q : R) ^ (2 * length u) • X
 ```
 
 Immediate internal dependencies: SurvivingParabolicIntersection, InverseReplacementAfterSandwich, ParabolicSymmetrizer.
@@ -1800,7 +1950,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: HeckeLengthAdditiveProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/SurvivingNormSummand.lean), [compilation evidence](evidence/SurvivingNormSummand-compile.json).
+Files: [reviewed translation](translations/SurvivingNormSummand.json), [proof](FusedCentrality/SurvivingNormSummand.lean), [compilation evidence](evidence/SurvivingNormSummand-compile.json).
 
 ## ParabolicCurlPoincareIndex: Weighted transversal count and closed parabolic curl index
 
@@ -1916,8 +2066,58 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The local manuscript TeX and matching PDF agree on the displayed stacked-map identity after the proof of Theorem 1.1 in §5, p. 6. The same coefficient ring, unit parameters and arbitrary positive N + 1 ≥ 2 block sizes apply. The range of h ↦ e * h * e is the corner. Each coupon is right multiplication on the left regular Hecke module with right R-scalar action, and each stack applies its lower coupon first. The display uses the actual inverse of the positive braid lift in X and the positive basis lift of d⁻¹ in Z. Ring.inverse beta is the inverse of the unit beta supplied by the manuscript’s block-unit hypotheses. The owner’s input.request retains Xiao’s typed evaluation and distinguishes Hecke coupons from ordinary group-element dots. The post-Step 2 clarification and OWNER-DIRECTION.md items 3–4 authorize reuse of verified owner proofs and accept kernel versions with retained compilation evidence. The supplied defect-report URL returned HTTP 404, and repository issue searches for the endpoint title and internal ID found no matches. Any correction in the inaccessible report remains unverified. The proposition type elaborated in the shared slot on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem EvaluatedStackedMapCommutation : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let W := Equiv.Perm (Fin m)
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let Tw : W → H := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      let samePart : Fin m → Fin m → Prop :=
+        fun x y => (Fin.val x < r ↔ Fin.val y < r)
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let J : Set (Fin (m - 1)) :=
+        {i | samePart (TauCeti.BraidGroup.strand i) (TauCeti.BraidGroup.strandSucc i)}
+      let a : H :=
+        TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      let isRepresentative := CoxeterSystem.IsMinimalCosetRep cs J
+      letI : DecidablePred isRepresentative := Classical.decPred isRepresentative
+      let DJ := Finset.filter isRepresentative (Finset.univ : Finset W)
+      let Z : H := Finset.sum DJ (fun d => Tw d * a * Tw (d⁻¹))
+      let b := fun i : Fin r => Finset.sum (Finset.Iio i) k
+      let word : List (Fin (m - 1)) :=
+        List.flatMap (fun i : Fin r =>
+          List.filter (fun j : Fin (m - 1) => decide (i.val ≤ j.val ∧ j.val < b i))
+            (List.reverse (List.finRange (m - 1)))) (List.finRange r)
+      let Gamma : Units H := List.prod (List.map (TauCeti.TypeAHeckeAlgebra.unitT q) word)
+      let X : H := e * (↑Gamma : H) * a * (↑(Gamma⁻¹) : H) * e
+      let beta := Finset.prod Finset.univ (fun i : Fin r => qInteger (k i))
+      let Rmul := LinearMap.mulRight H
+      let eZe := e * Z * e
+      ∀ y ∈ Set.range (fun h : H => e * h * e),
+        LinearMap.comp (Rmul y) (Rmul X) =
+          Ring.inverse beta • LinearMap.comp (Rmul y) (Rmul eZe) ∧
+        Ring.inverse beta • LinearMap.comp (Rmul y) (Rmul eZe) =
+          Ring.inverse beta • LinearMap.comp (Rmul eZe) (Rmul y) ∧
+        Ring.inverse beta • LinearMap.comp (Rmul eZe) (Rmul y) =
+          LinearMap.comp (Rmul X) (Rmul y)
 ```
 
 Immediate internal dependencies: FullCentrality, TypedHeckeCurlEvaluation, ExactParabolicCompression, BlockParameterUnits.
@@ -1926,7 +2126,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: RightMultiplicationLinearMap (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/EvaluatedStackedMapCommutation.lean), [compilation evidence](evidence/EvaluatedStackedMapCommutation-compile.json).
+Files: [reviewed translation](translations/EvaluatedStackedMapCommutation.json), [proof](FusedCentrality/EvaluatedStackedMapCommutation.lean), [compilation evidence](evidence/EvaluatedStackedMapCommutation-compile.json).
 
 ## ClassicalCentralSubsetSum: Central sum of classical subset antisymmetrizers
 
@@ -2002,8 +2202,79 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The local English TeX and matching PDF agree on §6, p. 7, through the sentence equating the transversal sandwiches with X at q = 1. The group algebra is over Complex. Zero-based Fin indices represent the consecutive blocks in §1, Q_P specializes to the product of the block factorials, and the generator product in Eq. (5) specializes to the permutation whose group-algebra basis unit and inverse occur in X. The type encodes the signed sums with termwise eligible labels on the regular induction strand from the trivial subgroup, using the prepared owner diagram semantics and transporting the evaluated maps to the complex group algebra. The supplied defect-report URL returned HTTP 404. The public repository issue list was empty and the exact endpoint ID returned no matches in the repository issue search, so any correction in the supplied report remains unverified. The owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s verified Lean work and accepts kernel versions backed by compilation evidence. The type elaborated through the shared compilation slot on the native Lean 4.36.0-rc2 pins. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem ClassicalSubsetSandwich : ∀ (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let QP := Finset.prod Finset.univ (fun i : Fin r => (Nat.factorial (k i) : Complex))
+    ∀ (hQP : IsUnit QP),
+      let m := Finset.sum Finset.univ k
+      let W := Equiv.Perm (Fin m)
+      let A := MonoidAlgebra Complex W
+      let basis := MonoidAlgebra.of Complex W
+      let block := fun x : Fin m => (Equiv.symm (_root_.finSigmaFinEquiv (n := k)) x).1
+      let P := TauCeti.fiberSubgroup block
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : A := (↑((IsUnit.unit hQP)⁻¹) : Complex) •
+        Finset.sum Finset.univ (fun p : ↥P => basis (Subtype.val p))
+      let subsets := Finset.powersetCard r (Finset.univ : Finset (Fin m))
+      let supported := fun S : Finset (Fin m) =>
+        Finset.filter (fun w : W => Equiv.Perm.support w ⊆ S) Finset.univ
+      let sign := fun w : W => ((Equiv.Perm.sign w : Int) : Complex)
+      let A_S : Finset (Fin m) → A := fun S =>
+        Finset.sum (supported S) (fun w => MonoidAlgebra.single w (sign w))
+      let C_r : A := Finset.sum subsets A_S
+      let initial := Finset.filter (fun x : Fin m => x.val < r) Finset.univ
+      let b := fun i : Fin r => Finset.sum (Finset.Iio i) k
+      let word : List (Fin (m - 1)) :=
+        List.flatMap (fun i : Fin r =>
+          List.filter (fun j : Fin (m - 1) => decide (i.val ≤ j.val ∧ j.val < b i))
+            (List.reverse (List.finRange (m - 1)))) (List.finRange r)
+      let gamma : W :=
+        List.prod (List.map (CoxeterSystem.simple (TauCeti.permCoxeterSystem m)) word)
+      let X : A := e * basis gamma * A_S initial * basis (gamma⁻¹) * e
+      let act := fun (g : W) (S : Finset (Fin m)) => Finset.image (fun x => g x) S
+      let collision := fun S : Finset (Fin m) =>
+        ∃ x ∈ S, ∃ y ∈ S, x ≠ y ∧ block x = block y
+      let transversal := fun S : Finset (Fin m) =>
+        ∀ i : Fin r, ∃! x : Fin m, x ∈ S ∧ block x = i
+      let G : Subgroup W := ⊤
+      let regular : MackeyDiagrams.ConjEmbedding (⊥ : Subgroup W) G :=
+        MackeyDiagrams.ConjEmbedding.ofConjugator (1 : W) (fun _ => Subgroup.mem_top _)
+      let subsetLabel : Finset (Fin m) → MackeyDiagrams.DotLabel Complex regular regular :=
+        fun S => Finset.sum (supported S) (fun w =>
+          Finsupp.single (OwnerReuse.regularSourceDot regular ⟨w, Subgroup.mem_top w⟩) (sign w))
+      let totalLabel := Finset.sum subsets subsetLabel
+      let transport : (↥G →₀ Complex) ≃ₗ[Complex] A :=
+        LinearEquiv.trans
+          (Finsupp.domLCongr (R := Complex) (MulEquiv.toEquiv (Subgroup.topEquiv (G := W))))
+          (LinearEquiv.symm (MonoidAlgebra.coeffLinearEquiv Complex))
+      let toAlgebra : (↥G →₀ Complex) →ₗ[Complex] A := LinearEquiv.toLinearMap transport
+      let fromAlgebra : A →ₗ[Complex] (↥G →₀ Complex) :=
+        LinearEquiv.toLinearMap (LinearEquiv.symm transport)
+      let evaluate : MackeyDiagrams.DotLabel Complex regular regular → A →ₗ[Complex] A :=
+        fun label =>
+          let drawing := MackeyDiagrams.DotLabel.upDrawing label
+          let eval : (↥G →₀ Complex) →ₗ[Complex] (↥G →₀ Complex) :=
+            MackeyDiagrams.Biset.Hom.toLinearMap
+              (MackeyDiagrams.ScopedDiagram.eval (MackeyDiagrams.LabelledDrawing.interpret drawing))
+          LinearMap.comp toAlgebra (LinearMap.comp eval fromAlgebra)
+      let compress := fun label =>
+        LinearMap.comp (LinearMap.mulRight Complex e)
+          (LinearMap.comp (evaluate label) (LinearMap.mulRight Complex e))
+      (∀ S ∈ subsets, evaluate (subsetLabel S) = LinearMap.mulRight Complex (A_S S)) ∧
+      evaluate totalLabel = LinearMap.mulRight Complex C_r ∧
+      (∀ (g : W) (S : Finset (Fin m)), S ∈ subsets →
+        basis g * A_S S * basis (g⁻¹) = A_S (act g S)) ∧
+      (∀ x : A, Commute C_r x) ∧
+      (∀ S ∈ subsets, collision S → e * A_S S * e = 0) ∧
+      (∀ S ∈ subsets, ¬ collision S → transversal S) ∧
+      (∀ S T : Finset (Fin m), transversal S → transversal T →
+        ∃ p : ↥P, act (Subtype.val p) S = T) ∧
+      (∀ S ∈ subsets, transversal S →
+        e * A_S S * e = X ∧ compress (subsetLabel S) = LinearMap.mulRight Complex X)
 ```
 
 Immediate internal dependencies: ClassicalCentralSubsetSum, FusedAntisymmetrizerIdentification, ParabolicSymmetrizer.
@@ -2012,7 +2283,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: PermutationSignSwap, GroupAlgebraBasisProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/ClassicalSubsetSandwich.lean), [compilation evidence](evidence/ClassicalSubsetSandwich-compile.json).
+Files: [reviewed translation](translations/ClassicalSubsetSandwich.json), [proof](FusedCentrality/ClassicalSubsetSandwich.lean), [compilation evidence](evidence/ClassicalSubsetSandwich-compile.json).
 
 ## ClassicalParabolicCompression: Classical parabolic compression
 
@@ -2043,8 +2314,51 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The local English TeX and matching PDF agree in §6, p. 7, on the classical compression identity. The type uses the complex group algebra at q = 1, with r = N + 1 ≥ 2, positive consecutive block sizes, and the §1 denominator specialized to the product of block factorials. The signed sum uses permutations supported on each r-element subset. The permutation in X is the group specialization of the ordered generator product in Eq. (5). The scalar is the stated transversal count and ordinary finite curl index. The Mackey intersection fixes the first point in each block within P, as in §5. The defect-report URL returned HTTP 404. The public issue list was empty and an exact endpoint ID search found no issue. Any correction in the supplied report remains unverified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s verified Lean proofs and accepts any kernel version backed by compilation and axiom evidence. Lean 4.36.0-rc2 elaborated the proposition through the shared compilation slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem ClassicalParabolicCompression : ∀ (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (hk : ∀ i : Fin r, 0 < k i),
+    let QP := Finset.prod Finset.univ (fun i : Fin r => (Nat.factorial (k i) : Complex))
+    ∀ (hQP : IsUnit QP),
+      let m := Finset.sum Finset.univ k
+      let W := Equiv.Perm (Fin m)
+      let A := MonoidAlgebra Complex W
+      let basis := MonoidAlgebra.of Complex W
+      let block := fun x : Fin m => (Equiv.symm (_root_.finSigmaFinEquiv (n := k)) x).1
+      let firstPoint := fun i : Fin r => _root_.finSigmaFinEquiv (n := k) ⟨i, ⟨0, hk i⟩⟩
+      let P := TauCeti.fiberSubgroup block
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : A := (↑((IsUnit.unit hQP)⁻¹) : Complex) •
+        Finset.sum Finset.univ (fun p : ↥P => basis (Subtype.val p))
+      let subsets := Finset.powersetCard r (Finset.univ : Finset (Fin m))
+      let supported := fun S : Finset (Fin m) =>
+        Finset.filter (fun w : W => Equiv.Perm.support w ⊆ S) Finset.univ
+      let sign := fun w : W => ((Equiv.Perm.sign w : Int) : Complex)
+      let A_S : Finset (Fin m) → A := fun S =>
+        Finset.sum (supported S) (fun w => MonoidAlgebra.single w (sign w))
+      let C_r : A := Finset.sum subsets A_S
+      let initial := Finset.filter (fun x : Fin m => x.val < r) Finset.univ
+      let b := fun i : Fin r => Finset.sum (Finset.Iio i) k
+      let word : List (Fin (m - 1)) :=
+        List.flatMap (fun i : Fin r =>
+          List.filter (fun j : Fin (m - 1) => decide (i.val ≤ j.val ∧ j.val < b i))
+            (List.reverse (List.finRange (m - 1)))) (List.finRange r)
+      let gamma : W :=
+        List.prod (List.map (CoxeterSystem.simple (TauCeti.permCoxeterSystem m)) word)
+      let X : A := e * basis gamma * A_S initial * basis (gamma⁻¹) * e
+      let part := fun x : Fin m => if x.val < r then (0 : Fin 2) else 1
+      let J := TauCeti.fiberSubgroup part
+      let K := P ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj gamma)) J
+      let transversal := fun S : Finset (Fin m) =>
+        ∀ i : Fin r, ∃! x : Fin m, x ∈ S ∧ block x = i
+      letI : DecidablePred transversal := Classical.decPred transversal
+      let beta := Finset.prod Finset.univ k
+      e * C_r * e = (beta : Complex) • X ∧
+      K = P ⊓ _root_.fixingSubgroup W (Set.range firstPoint) ∧
+      Subgroup.relIndex K P = beta ∧
+      Finset.card (Finset.filter transversal subsets) = beta
 ```
 
 Immediate internal dependencies: ClassicalSubsetSandwich, ParabolicCurlPoincareIndex.
@@ -2053,7 +2367,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/ClassicalParabolicCompression.lean), [compilation evidence](evidence/ClassicalParabolicCompression-compile.json).
+Files: [reviewed translation](translations/ClassicalParabolicCompression.json), [proof](FusedCentrality/ClassicalParabolicCompression.lean), [compilation evidence](evidence/ClassicalParabolicCompression-compile.json).
 
 ## OneDimensionalIdealNormalization: One-dimensional ideal generator normalization correction
 
@@ -2409,7 +2723,7 @@ Files: [reviewed translation](translations/ParabolicHeckeSubalgebra.json), [proo
 
 ## BalancedTensorUniversalProperty: Universal property of the tensor product for balanced maps into abelian groups
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 

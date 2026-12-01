@@ -12,3 +12,4 @@ sources/*.txt
 workflow-controller.log
 
 .cache/
+.lean-workflow-teams
