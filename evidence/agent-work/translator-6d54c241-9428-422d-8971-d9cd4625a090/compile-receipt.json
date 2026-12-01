@@ -1,0 +1,27 @@
+{
+  "endpoint": "FirstColumnSignRestriction",
+  "check": "elaboration and recursive axiom check of the proposition expression",
+  "lean": "leanprover/lean4:v4.37.0-rc1",
+  "leanCommit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+  "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "TauCeti": "91605393c18907b1fc127e1cd437538ba3767ebd",
+  "slot": "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+  "exitCode": 0,
+  "imports": [
+    "Mathlib.Analysis.Complex.Basic",
+    "Mathlib.FieldTheory.RatFunc.AsPolynomial",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
+    "FusedCentrality.ParabolicAntisymmetrizer"
+  ],
+  "checkedSupplierOleanSha256": {
+    "ParabolicAntisymmetrizer": "019d10fc7f6228eefbf08b2a1d59f7c3188f49fcc13e5be197514cb67533bf8e"
+  },
+  "sha256": {
+    "EndpointCheck.lean": "359acf5f2f996bd226f5a420fb31743071cb638f6c16d25deb1590d7fd02e7ab",
+    "EndpointCheck.olean": "8bdbab8dcc19def805de2b979398fb7527a6090d938d9fb80f4222c5753fb3f5",
+    "compile.log": "9fae070ea27c7abe4b6a3002a2f6321afea94f5a39918683a82be969cf2c6cda",
+    "endpoint-type.txt": "5e3e22be4748f44eea989df97a8df6e87af92c47f8e39ac395c46221050e9be1",
+    "defect-report.raw.md": "aca10301907f94281890469c00df2ae823717e21dcb7a3a3e0981833a3c8fc5f"
+  }
+}

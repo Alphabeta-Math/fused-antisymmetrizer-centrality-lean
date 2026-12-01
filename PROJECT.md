@@ -3113,8 +3113,74 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. Lemma 7.3 on page 9 agrees in the reviewed local TeX and PDF. The supplied defect-report page returned HTTP 503. Its raw GitHub copy matched the local report and records no statement correction for this lemma. The current owner clarification in input.request, recorded in article-extension-ee94a607e80c7753, selects the kernel manuscript and the pinned Lean 4.37.0-rc1 workspace. The type keeps N ≥ 2 and arbitrary positive base-level block sizes. It covers the actual rational-function indeterminate and all admitted complex units, including q = ±1. The sign-isotypic part is the image of the normalized prefix antisymmetrizer. The isomorphism covers that entire image and intertwines the actual prefix and shifted spectator generators, expressing one copy of the sign tensor the column-deleted seminormal module. When m = r the spectator diagram is empty and the generator conditions give the scalar H₀ case. The shared-slot check elaborated the proposition with the checked ParabolicAntisymmetrizer import and recorded only standard axioms. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=9 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md https://raw.githubusercontent.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/main/docs/kernel-generation/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+
 ```lean
--- pending
+theorem FirstColumnSignRestriction : let endpoint := fun (K : Type) [Field K] (q : Units K)
+    (regular : ∀ d : Nat, 0 < d →
+      TauCeti.TypeAHeckeAlgebra.additiveContent ((q : K) ^ 2) (d : Int) ≠ 0) =>
+  ∀ (N : Nat) (_ : 2 ≤ N),
+    let r := N + 1
+    ∀ (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+      let m := Finset.sum Finset.univ k
+      ∀ (shape : YoungDiagram) (hsize : shape.card = m),
+        let V := TauCeti.StandardYoungTableau shape → K
+        let ρ := TauCeti.TypeAHeckeAlgebra.seminormalRep q shape
+          (fun d hd _ => regular d hd)
+        let prefixIndices : Set (Fin (shape.card - 1)) :=
+          {i | Fin.val i + 1 < r}
+        let signScalar : K := -((q⁻¹ : Units K) : K)
+        let a := TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q)
+          (TauCeti.permCoxeterSystem shape.card) prefixIndices signScalar
+        let p := Finset.sum (Finset.univ : Finset (Equiv.Perm (Fin r)))
+          (fun w => ((q⁻¹ : Units K) : K) ^ (2 * (TauCeti.permCoxeterSystem r).length w))
+        let signPart : Submodule K V := LinearMap.range (ρ (p⁻¹ • a))
+        (shape.colLen 0 < r → signPart = ⊥) ∧
+        (shape.colLen 0 = r →
+          ∃ (ν : YoungDiagram) (hν : ν.card = m - r),
+            (∀ row : Nat, ν.rowLen row = shape.rowLen row - 1) ∧
+            let U := TauCeti.StandardYoungTableau ν → K
+            let σ := TauCeti.TypeAHeckeAlgebra.seminormalRep q ν
+              (fun d hd _ => regular d hd)
+            ∃ f : U ≃ₗ[K] signPart,
+              let includeSign : U → V := fun u => (f u : V)
+              (∀ (i : Fin (shape.card - 1)) (_ : i ∈ prefixIndices) (u : U),
+                ρ (TauCeti.TypeAHeckeAlgebra.T q i) (includeSign u) =
+                  signScalar • includeSign u) ∧
+              (∀ (j : Fin (ν.card - 1)) (u : U),
+                ρ (TauCeti.TypeAHeckeAlgebra.T q
+                  (⟨r + Fin.val j, by
+                    have hj := j.isLt
+                    omega⟩ : Fin (shape.card - 1))) (includeSign u) =
+                  includeSign (σ (TauCeti.TypeAHeckeAlgebra.T q j) u)))
+(∀ (q : Units Complex)
+    (hq : (q : Complex) ^ 2 = 1 ∨
+      ∀ d : Nat, 0 < d → ((q : Complex) ^ 2) ^ d ≠ 1),
+  endpoint Complex q (by
+    intro d hd
+    rcases hq with h | h
+    · simpa [h, TauCeti.TypeAHeckeAlgebra.additiveContent_one] using
+        (Nat.cast_ne_zero.mpr (Nat.ne_of_gt hd) : (d : Complex) ≠ 0)
+    · intro hz
+      have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+        (pow_ne_zero 2 q.ne_zero) (d : Int)
+      rw [hz, mul_zero, zpow_natCast] at hmul
+      exact h d hd (sub_eq_zero.mp hmul.symm))) ∧
+endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
+  intro d hd hz
+  have hpow : ((RatFunc.X : RatFunc Complex) ^ 2) ^ d = 1 := by
+    have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+      (pow_ne_zero 2 (RatFunc.X_ne_zero (K := Complex))) (d : Int)
+    change TauCeti.TypeAHeckeAlgebra.additiveContent
+      ((RatFunc.X : RatFunc Complex) ^ 2) (d : Int) = 0 at hz
+    rw [hz, mul_zero, zpow_natCast] at hmul
+    exact sub_eq_zero.mp hmul.symm
+  rw [← pow_mul, ← RatFunc.algebraMap_X, ← map_pow,
+    ← map_one (algebraMap (Polynomial Complex) (RatFunc Complex))] at hpow
+  have hdeg := congrArg (Polynomial.natDegree : Polynomial Complex → Nat)
+    ((RatFunc.algebraMap_injective Complex) hpow)
+  rw [Polynomial.natDegree_X_pow, Polynomial.natDegree_one] at hdeg
+  omega)
 ```
 
 Immediate internal dependencies: ParabolicAntisymmetrizer.
@@ -3123,7 +3189,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/FirstColumnSignRestriction.lean), [compilation evidence](evidence/FirstColumnSignRestriction-compile.json).
+Files: [reviewed translation](translations/FirstColumnSignRestriction.json), [proof](FusedCentrality/FirstColumnSignRestriction.lean), [compilation evidence](evidence/FirstColumnSignRestriction-compile.json).
 
 ## MinimalKernelSpectrum: Nonzero fused antisymmetrizer scalar on every minimal kernel block
 
@@ -3341,8 +3407,27 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The reviewed TeX and PDF agree on Lemma 7.6 and the definition of a predecessor in §7.3, p. 10. Entries 4 and 5 of the defect report correct intermediate assertions in the proof of CP Theorem 8.3(3). The reviewed manuscript incorporates the proof corrections and retains the statement of Lemma 7.6. The owner direction in input.request selects the combined manuscript and retains its kernel convention r = N + 1 with N ≥ 2. The Lean type uses zero-based indices, all zero-padded prefix sums, first-column lengths for the row counts, and interlacing with the exact skew cardinality for the horizontal strip. The proposition elaborated through the shared slot on Lean 4.36.0-rc2 and on the assigned kernel workspace pins, Lean 4.37.0-rc1. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=10 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+
 ```lean
--- pending
+theorem SortedHorizontalStripPredecessor : ∀ (N n : Nat) (_ : 2 ≤ N),
+  let r := N + 1
+  ∀ (_ : r < n) (k : Fin n → Nat),
+    let blockSize := fun i : Nat => if h : i < n then k ⟨i, h⟩ else 0
+    let blockPrefix := fun a : Nat => Finset.sum (Finset.range a) blockSize
+    let rowPrefix := fun (shape : YoungDiagram) (a : Nat) =>
+      Finset.sum (Finset.range a) (YoungDiagram.rowLen shape)
+    ∀ (_ : Antitone k) (_ : ∀ i : Fin n, 0 < k i) (lam : YoungDiagram),
+      YoungDiagram.card lam = blockPrefix n →
+      (∀ a : Nat, blockPrefix a ≤ rowPrefix lam a) →
+      r ≤ YoungDiagram.colLen lam 0 →
+      ∃ mu : YoungDiagram,
+        YoungDiagram.card mu = blockPrefix (n - 1) ∧
+        (∀ a : Nat, blockPrefix (Nat.min a (n - 1)) ≤ rowPrefix mu a) ∧
+        (∀ i : Nat, YoungDiagram.rowLen lam (i + 1) ≤ YoungDiagram.rowLen mu i ∧
+          YoungDiagram.rowLen mu i ≤ YoungDiagram.rowLen lam i) ∧
+        Finset.card (YoungDiagram.cells lam \ YoungDiagram.cells mu) = blockSize (n - 1) ∧
+        r ≤ YoungDiagram.colLen mu 0
 ```
 
 Immediate internal dependencies: none.
@@ -3351,7 +3436,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/SortedHorizontalStripPredecessor.lean), [compilation evidence](evidence/SortedHorizontalStripPredecessor-compile.json).
+Files: [reviewed translation](translations/SortedHorizontalStripPredecessor.json), [proof](FusedCentrality/SortedHorizontalStripPredecessor.lean), [compilation evidence](evidence/SortedHorizontalStripPredecessor-compile.json).
 
 ## FullKernelGeneration: Full kernel generation in the original parameter range
 

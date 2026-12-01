@@ -1,0 +1,2 @@
+'FusedKernelExploration.matrixUnitCasimir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FusedKernelExploration.traceMatrixUnits' depends on axioms: [propext, Classical.choice, Quot.sound]

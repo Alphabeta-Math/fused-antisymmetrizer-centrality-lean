@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "utc": "2026-12-01T14:32:30.487702+00:00",
+  "sourceSha256": "54f9a4025426ade288fa9d1ea5e3c13e3534086b15a787f74d12e3f9fac00199",
+  "oleanSha256": "c6e74b39e8de5e201a4c693f10e4240ca054e6b74f86089c52f1ba7b1dfe4089",
+  "lean": "leanprover/lean4:v4.37.0-rc1",
+  "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "command": [
+    "lake",
+    "env",
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean",
+    "-j1",
+    "-R",
+    "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/docs/kernel-generation/lean-coverage",
+    "-o",
+    "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/build/lib/lean/MatrixCasimir.olean",
+    "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/docs/kernel-generation/lean-coverage/MatrixCasimir.lean"
+  ],
+  "axioms": {
+    "FusedKernelExploration.matrixUnitCasimir": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FusedKernelExploration.traceMatrixUnits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "scope": "Exact unchanged earlier local matrix helper source rechecked at new pins; no new native kernel endpoint credit."
+}

@@ -29,6 +29,6 @@
     "output": "'EvaluatedStackedMapCommutation' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
   },
   "ok": true,
-  "workspace_sha256": "0ab753d9161fa66da6bfb5e59245c66a2cc922470b86df4d1c86e384e03be01e",
+  "workspace_sha256": "76612b2fd311ac7694d59641047156e260ce8474adca0dec7b3486692406e965",
   "olean_sha256": "50501519fab3c719dc0a849965484a29aa9a3bebf2ec40d7d456b927716bb974"
 }

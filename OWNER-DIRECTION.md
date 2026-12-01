@@ -2,6 +2,13 @@
 
 The owner clarified during this run:
 
+**Live kernel-extension progress and compiler routing:** read
+[docs/kernel-generation/NEXT.md](docs/kernel-generation/NEXT.md) and current
+native state/logs. The selected modern suppliers and exact24-source connection
+have now passed compilation and axiom checks; historical source-lead notes below
+do not describe their current evidence. Step3 for the ten additional kernel
+results is active; new kernel-generation proof credit remains pending.
+
 1. The English proof must use Ian Xiao's string-diagram language wherever
    appropriate. The manuscript's typed curl, Mackey resolution and stacked
    map equalities have been reviewed with that requirement.
@@ -65,7 +72,7 @@ The native coordinator subsequently chose local helper repairs for the three tra
 
 The owner clarified that the original LeftToSolve target is **CP Conjecture 9.2 (kernel generation)**, not just the separate centrality Conjecture 9.3. The existing 33-endpoint formalization and published PDF establish Conjecture 9.3 only. Do not describe them as resolving the original catalogue question. Work toward a complete proof of Conjecture 9.2 in its original range, retaining the decreasing-positive-block hypothesis for propagation.
 
-The owner explicitly directs: **withhold every LeftToSolve PR until the original question is fully resolved**. No PR has been opened. A proposal branch was pushed to the owner's fork before this hold; it must remain unsubmitted. Do not file a centrality-only proposal as a substitute for the original target.
+The owner explicitly directs: **withhold every LeftToSolve PR until the original question is fully resolved**. No PR has been opened. The task-created centrality proposal branch and worktree were removed after the hold; their preparation remains archived here. Do not recreate or submit a centrality-only proposal as a substitute for the original target.
 
 The user also requested that bibliography reference [3] visibly link to the owner's GitHub diagram repository. The revised eight-page centrality PDF is already published on getcurious.cc with the exact hyperlink checked; this editorial change does not extend its mathematical scope.
 
