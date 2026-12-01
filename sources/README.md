@@ -1,5 +1,9 @@
 # Source provenance and exact problem scope
 
+**Read [the current owner directions](../OWNER-DIRECTION.md) before Lean
+planning or proof work.** Existing owner proofs have priority, and compiler
+versions are acceptable when their exact compilation evidence is retained.
+
 The endpoint is Crampé–Poulain d’Andecy **Conjecture 9.3**, centrality of the fused antisymmetrizer at `r=N+1` blocks. Its normalization is the signed Hecke sum in §9, equations (39)–(40) and Proposition 9.4, using the algebra inverse of the positive braid lift. The conjecture occurs on PDF page 42 of [arXiv:2001.11372v1](https://arxiv.org/abs/2001.11372v1). The entire paper was downloaded; source inspection concentrated on §3.1, Remark 3.3 and §9.
 
 [Guilhot–Poulain d’Andecy, arXiv:2602.20861v1](https://arxiv.org/abs/2602.20861v1), Remark 6.12 (PDF page 34), still describes centrality as conjectural. Definition 6.8 and Proposition 6.13 were checked for exact lift conventions. Their antisymmetrizer normalization differs by `q^(r(r−1)/2)`, an invertible scalar.
