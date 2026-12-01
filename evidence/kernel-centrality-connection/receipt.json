@@ -1,0 +1,280 @@
+{
+  "ok": true,
+  "utc": "2026-12-01T14:25:37.284584+00:00",
+  "lean": "leanprover/lean4:v4.37.0-rc1",
+  "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "sourceBodiesChanged": false,
+  "oldSourceIDs": [
+    "TypeACoxeterPresentationAndLength",
+    "HeckeStandardBasisMultiplication",
+    "ParabolicMinimalRepresentatives",
+    "RightCosetShuffleDichotomy",
+    "BalancedTensorUniversalProperty",
+    "ParabolicHeckeSubalgebra",
+    "CentralRelativeNorm",
+    "ParabolicDoubleCosetMatrices",
+    "ParabolicLengthAdditiveDecomposition",
+    "CollisionSimpleIntertwining",
+    "BlockParameterUnits",
+    "ParabolicSymmetrizer",
+    "ParabolicAntisymmetrizer",
+    "HeckeInversionAntiAutomorphism",
+    "MackeyCollisionCancellation",
+    "UniqueCollisionFreeDoubleCoset",
+    "SurvivingParabolicIntersection",
+    "FusedAntisymmetrizerIdentification",
+    "InverseLiftLengthTriangularity",
+    "InverseReplacementAfterSandwich",
+    "SurvivingNormSummand",
+    "ParabolicCurlPoincareIndex",
+    "ExactParabolicCompression",
+    "FullCentrality"
+  ],
+  "endpoints": [
+    {
+      "id": "TypeACoxeterPresentationAndLength",
+      "sourceSha256": "671a88f70d82d6aaff964cfca0a7c0c8f38ab5acc2daf392f9c84ce2eefb7b19",
+      "oleanSha256": "4d4f779e5804b8c83bc2d53328d1655bb93d2c493791e3f24a1e19ac986d37cb"
+    },
+    {
+      "id": "HeckeStandardBasisMultiplication",
+      "sourceSha256": "3b80efb6b0907f733500818ffff7e5681ea76a5dfbc80e3eaece7a985cbe99af",
+      "oleanSha256": "70e37ae1f77f433a6c74ce0805cadd9cc5904f86059691addc71fcb589fd135f"
+    },
+    {
+      "id": "ParabolicMinimalRepresentatives",
+      "sourceSha256": "631f07235136f86af769f0ca0a2654f9692c24f914c41bdff026f4d5469f65e4",
+      "oleanSha256": "7210a6d148ce93702cb85bfa113daded1b784ba6565c37c8347ce97833e9205c"
+    },
+    {
+      "id": "RightCosetShuffleDichotomy",
+      "sourceSha256": "5173c2f294ec37cf59fedf704660ef8a53c7813093c23ca48cf365970f3a779c",
+      "oleanSha256": "5fecdeb6f9b7fe7f360a31ece351499e664d325380c554dfd8d4ff3a6165902b"
+    },
+    {
+      "id": "BalancedTensorUniversalProperty",
+      "sourceSha256": "6ca67f4079f8f8d22e83e39112a83e2cf072a76128c5dbd6ad5478419d61be58",
+      "oleanSha256": "e0b6dc832be60e84171d5234e222a284e784b259ae9fd5a2d8c0b8668ea5f18c"
+    },
+    {
+      "id": "ParabolicHeckeSubalgebra",
+      "sourceSha256": "e37d341d75f32a25e9b1fe9faa5c329c2ef661e8b531853250ac656bcf3718ce",
+      "oleanSha256": "51eb547a8744b973051a7a1fa1a0ea610c2ab3485bc0249ae52ea9c5492383f7"
+    },
+    {
+      "id": "CentralRelativeNorm",
+      "sourceSha256": "6bdbdffe39a065315c67592e59d2bb5aee4eddba63a33284549e314ed10eb981",
+      "oleanSha256": "cfdd1fabdc5af7a84f00e77d4c520e1cc9c7dad1f2bb09525996bb72e356a8a8"
+    },
+    {
+      "id": "ParabolicDoubleCosetMatrices",
+      "sourceSha256": "d041d495b60ed63f5d5228d53da0b0a494590d79c6b8e66dc25b035a3dde0b20",
+      "oleanSha256": "1cf8bc5f21f305708ec4aa0c5a0b4da9873f8c887b856e073cb2d87a4c3088fe"
+    },
+    {
+      "id": "ParabolicLengthAdditiveDecomposition",
+      "sourceSha256": "3d8d7f24beb58aed9ab960bacbd3037f1fe72f9c5ea1831edcc507e889e6fb03",
+      "oleanSha256": "b628e0a30831a1b16d7dba8b44119d57ae717a25568ff4008a96b7b303f6e40a"
+    },
+    {
+      "id": "CollisionSimpleIntertwining",
+      "sourceSha256": "1d0d6867b95b4d7d9e6f23ba2d42eac2b7f08c157515bc4fa4fea38edaf1e657",
+      "oleanSha256": "c38d32b680ff188ec64402ae2a5ea23606cb47d78708dc26567113e1b44daa1f"
+    },
+    {
+      "id": "BlockParameterUnits",
+      "sourceSha256": "d14a6c3df1d4ddb346045362e16aa88a5a77c44d07f24bde2ce5551d51e90dd3",
+      "oleanSha256": "8b46d19bc1c6e559489023f3213c43d75f858c77684d6d2c7f0cb5c592e7c93e"
+    },
+    {
+      "id": "ParabolicSymmetrizer",
+      "sourceSha256": "89d42d91e042f3b36c2f67a0757c577a08f82f04ce98391e407e19427957b4d4",
+      "oleanSha256": "513078b26b27c521d3845479c019709a9dccec660f95c322d2ad6145ae671edd"
+    },
+    {
+      "id": "ParabolicAntisymmetrizer",
+      "sourceSha256": "59b3838fcda1d228b669b71f083036d2238c42bb459c79392093729edb0fdb54",
+      "oleanSha256": "019d10fc7f6228eefbf08b2a1d59f7c3188f49fcc13e5be197514cb67533bf8e"
+    },
+    {
+      "id": "HeckeInversionAntiAutomorphism",
+      "sourceSha256": "2a2a00c3ccdb472d73aefe5d0f674e0f1cfcdd9e38a71c1e2ddf67b24d23fded",
+      "oleanSha256": "76df8012831e91e2dd6677508f4b4d1e95c87f49f47928193fa1acf0073c7a71"
+    },
+    {
+      "id": "MackeyCollisionCancellation",
+      "sourceSha256": "e8eea3cf198415802c1c2ff17bd2313e451cce8e5a49706c49cf984c726bd616",
+      "oleanSha256": "b050a077e6bc2625da6ffd70d6945fd04dd75dd3755d2239eea70c7102f9afd2"
+    },
+    {
+      "id": "UniqueCollisionFreeDoubleCoset",
+      "sourceSha256": "24defbb80c098e9996e4a88a93bdf48b7cd716df3ad5afcc1c4e0cd9d76172a1",
+      "oleanSha256": "76e03a7152f3b28c5aaeefe8e1f9623519b5e13b0bc3cf6dc69787ed4f92e2b5"
+    },
+    {
+      "id": "SurvivingParabolicIntersection",
+      "sourceSha256": "e01d5c9764e5b63b98b1c853110e094554ec4f4fe6dacb180000785960d3f0d8",
+      "oleanSha256": "070834b257ed2361140e5408327b1fc0666d57ada9c653ea182e39dd476635ec"
+    },
+    {
+      "id": "FusedAntisymmetrizerIdentification",
+      "sourceSha256": "416fe67a7e700e7536b48acb95975bd95e292f7096ff5358ac96a36bc722776d",
+      "oleanSha256": "7ee066ad93a15810acd0d46eaece2abbf0addf5ad35c723881717121a2e563be"
+    },
+    {
+      "id": "InverseLiftLengthTriangularity",
+      "sourceSha256": "27c0d9ea501197b20e563c43f7006d60e4e43e132cf294a3903506aa2758b770",
+      "oleanSha256": "56fc0eae8a481220817877c32f09b64e41d2292b88cfd2ce2ed577439afc1881"
+    },
+    {
+      "id": "InverseReplacementAfterSandwich",
+      "sourceSha256": "a2acdc2da4ca952943d1e5cc2051082d8d6f31cc662c41508710ae93099d7038",
+      "oleanSha256": "0745a16e25c87568551f7c3d604c67965924c3dc5e7507b8ded25d8fbeb02217"
+    },
+    {
+      "id": "SurvivingNormSummand",
+      "sourceSha256": "0c7021ca4aa26d84f40a798cf98cb861ec49c845f139b2677d7bbb21c7e184c4",
+      "oleanSha256": "15a25903767df00b29220cdecd4db08cb59fc038355ae124702cdf26011478b7"
+    },
+    {
+      "id": "ParabolicCurlPoincareIndex",
+      "sourceSha256": "ff43bec9adc1a590264aac64d9b630c66ca67ea4aff08ed42e40b325cf71e128",
+      "oleanSha256": "07edafacbe1db11ba823edec4dccfa3ce5785937d07345794e812b3d240053c6"
+    },
+    {
+      "id": "ExactParabolicCompression",
+      "sourceSha256": "9ce38f154d8926367e485812007fceeaeef0913f72213f0f233044f082133266",
+      "oleanSha256": "c1c9b577e04171eeee9e8da086e0f100451afd928237851fba2672819d15575a"
+    },
+    {
+      "id": "FullCentrality",
+      "sourceSha256": "4c43d858d193412b4bae4a5572f44704f6435155323e0cc7795cd0a5ba45052a",
+      "oleanSha256": "f69df03413066b63d7e386ce4e483aee4e7d303a0c0bcd59fdaa82ca618db850"
+    }
+  ],
+  "exactAuditSourceSha256": "3e092166ae45cbad980a472d0da0c774970ecb3f72e48733e3f17bebf7bc0581",
+  "exactAuditOleanSha256": "dfb8a08cfd41597043fa83dfb3448c7f4c6b743fe3be24e5b156aa8a8f54d992",
+  "axioms": {
+    "KernelConnection_TypeACoxeterPresentationAndLength": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_HeckeStandardBasisMultiplication": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_ParabolicMinimalRepresentatives": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_RightCosetShuffleDichotomy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_BalancedTensorUniversalProperty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_ParabolicHeckeSubalgebra": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_CentralRelativeNorm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_ParabolicDoubleCosetMatrices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_ParabolicLengthAdditiveDecomposition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_CollisionSimpleIntertwining": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_BlockParameterUnits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_ParabolicSymmetrizer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_ParabolicAntisymmetrizer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_HeckeInversionAntiAutomorphism": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_MackeyCollisionCancellation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_UniqueCollisionFreeDoubleCoset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_SurvivingParabolicIntersection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_FusedAntisymmetrizerIdentification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_InverseLiftLengthTriangularity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_InverseReplacementAfterSandwich": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_SurvivingNormSummand": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_ParabolicCurlPoincareIndex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_ExactParabolicCompression": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "KernelConnection_FullCentrality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "scope": "Reverified source-level compression/centrality connection at the new kernel. No new kernel-generation endpoint proof credit."
+}

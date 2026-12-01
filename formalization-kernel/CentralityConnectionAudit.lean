@@ -1,0 +1,912 @@
+import FusedCentrality.TypeACoxeterPresentationAndLength
+import FusedCentrality.HeckeStandardBasisMultiplication
+import FusedCentrality.ParabolicMinimalRepresentatives
+import FusedCentrality.RightCosetShuffleDichotomy
+import FusedCentrality.BalancedTensorUniversalProperty
+import FusedCentrality.ParabolicHeckeSubalgebra
+import FusedCentrality.CentralRelativeNorm
+import FusedCentrality.ParabolicDoubleCosetMatrices
+import FusedCentrality.ParabolicLengthAdditiveDecomposition
+import FusedCentrality.CollisionSimpleIntertwining
+import FusedCentrality.BlockParameterUnits
+import FusedCentrality.ParabolicSymmetrizer
+import FusedCentrality.ParabolicAntisymmetrizer
+import FusedCentrality.HeckeInversionAntiAutomorphism
+import FusedCentrality.MackeyCollisionCancellation
+import FusedCentrality.UniqueCollisionFreeDoubleCoset
+import FusedCentrality.SurvivingParabolicIntersection
+import FusedCentrality.FusedAntisymmetrizerIdentification
+import FusedCentrality.InverseLiftLengthTriangularity
+import FusedCentrality.InverseReplacementAfterSandwich
+import FusedCentrality.SurvivingNormSummand
+import FusedCentrality.ParabolicCurlPoincareIndex
+import FusedCentrality.ExactParabolicCompression
+import FusedCentrality.FullCentrality
+
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 4096
+
+theorem KernelConnection_TypeACoxeterPresentationAndLength :
+∀ (n : Nat), 2 ≤ n →
+  let M := CoxeterMatrix.A (n - 1)
+  let cs := CoxeterMatrix.toCoxeterSystem M
+  let invCount := fun σ : Equiv.Perm (Fin n) =>
+    Finset.card (Finset.filter
+      (fun p : Fin n × Fin n => p.1 < p.2 ∧ σ p.2 < σ p.1) Finset.univ)
+  ∃ φ : CoxeterMatrix.Group M ≃* Equiv.Perm (Fin n),
+    (∀ i : Fin (n - 1),
+      φ (CoxeterSystem.simple cs i) =
+        Equiv.swap (TauCeti.BraidGroup.strand i) (TauCeti.BraidGroup.strandSucc i)) ∧
+    (∀ w : CoxeterMatrix.Group M, CoxeterSystem.length cs w = invCount (φ w)) ∧
+    (∀ word : List (Fin (n - 1)), CoxeterSystem.IsReduced cs word ↔
+      List.length word = invCount (φ (CoxeterSystem.wordProd cs word)))
+  := @TypeACoxeterPresentationAndLength
+#print axioms KernelConnection_TypeACoxeterPresentationAndLength
+
+theorem KernelConnection_HeckeStandardBasisMultiplication :
+∀ (R : Type _) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun a => ((q : R) ^ 2) ^ a)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    IsUnit QP →
+    let H := TauCeti.TypeAHeckeAlgebra R q m
+    let cs := TauCeti.permCoxeterSystem m
+    let s := CoxeterSystem.simple cs
+    let T := TauCeti.TypeAHeckeAlgebra.T (n := m) q
+    let Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs
+    let c : R := (q : R) - (↑(q⁻¹) : R)
+    let length := fun w : Equiv.Perm (Fin m) =>
+      Finset.card (Finset.filter
+        (fun p : Fin m × Fin m => p.1 < p.2 ∧ w p.2 < w p.1) Finset.univ)
+    (∀ i : Fin (m - 1),
+      (T i - algebraMap R H (q : R)) * (T i + algebraMap R H (↑(q⁻¹) : R)) = 0 ∧
+      T i ^ 2 = 1 + c • T i) ∧
+    (∀ i j : Fin (m - 1), (i : Nat) + 1 = j ∨ (j : Nat) + 1 = i →
+      T i * T j * T i = T j * T i * T j) ∧
+    (∀ i j : Fin (m - 1), (i : Nat) + 2 ≤ j ∨ (j : Nat) + 2 ≤ i →
+      T i * T j = T j * T i) ∧
+    (∀ (A : Type _) [Ring A] [Algebra R A] (f : Fin (m - 1) → A),
+      (∀ i, f i ^ 2 = 1 + c • f i) →
+      (∀ i j : Fin (m - 1), (i : Nat) + 1 = j → f i * f j * f i = f j * f i * f j) →
+      (∀ i j : Fin (m - 1), (i : Nat) + 2 ≤ j → f i * f j = f j * f i) →
+      ∃! F : H →ₐ[R] A, ∀ i, F (T i) = f i) ∧
+    (∃ b : Module.Basis (Equiv.Perm (Fin m)) R H, ∀ w, b w = Tw w) ∧
+    (∀ word : List (Fin (m - 1)), CoxeterSystem.IsReduced cs word →
+      Tw (CoxeterSystem.wordProd cs word) = List.prod (List.map T word)) ∧
+    (∀ (i : Fin (m - 1)) (w : Equiv.Perm (Fin m)),
+      (length (s i * w) = length w + 1 → T i * Tw w = Tw (s i * w)) ∧
+      (length (s i * w) + 1 = length w → T i * Tw w = Tw (s i * w) + c • Tw w) ∧
+      (length (w * s i) = length w + 1 → Tw w * T i = Tw (w * s i)) ∧
+      (length (w * s i) + 1 = length w → Tw w * T i = Tw (w * s i) + c • Tw w))
+  := @HeckeStandardBasisMultiplication
+#print axioms KernelConnection_HeckeStandardBasisMultiplication
+
+theorem KernelConnection_ParabolicMinimalRepresentatives :
+∀ {S W : Type*} [Finite S] [Group W] {M : CoxeterMatrix S}
+    (cs : CoxeterSystem M W),
+  let length := CoxeterSystem.length cs
+  let V := Finsupp S Real
+  let rho := CoxeterSystem.geometricRepresentation cs
+  let e : S → V := fun s => Finsupp.single s 1
+  let roots : Set V := {a | ∃ (w : W) (s : S), rho w (e s) = a}
+  let positiveRoots : Set V := {a | a ∈ roots ∧ ∀ s : S, 0 ≤ a s}
+  let parabolic := CoxeterSystem.parabolic cs
+  let _parabolicSpace : Set S → Submodule Real V :=
+    fun J => Submodule.span Real (e '' J)
+  let parabolicRoots : Set S → Set V :=
+    fun J => {a | ∃ (u : W) (i : S), u ∈ parabolic J ∧ i ∈ J ∧ rho u (e i) = a}
+  let _positiveParabolicRoots : Set S → Set V :=
+    fun J => parabolicRoots J ∩ positiveRoots
+  ∀ (I : Set S) (x : W),
+    let coset : Set W := {y | ∃ u : W, u ∈ parabolic I ∧ y = x * u}
+    let isMinimum : W → Prop :=
+      fun d => d ∈ coset ∧ ∀ y : W, y ∈ coset → length d ≤ length y
+    ∃ d : W, isMinimum d ∧
+      (∀ y : W, isMinimum y → y = d) ∧
+      ∃ u : W, u ∈ parabolic I ∧ x = d * u ∧ length x = length d + length u
+  := @ParabolicMinimalRepresentatives
+#print axioms KernelConnection_ParabolicMinimalRepresentatives
+
+theorem KernelConnection_RightCosetShuffleDichotomy :
+∀ (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ b : Fin r, 0 < k b),
+    let m := Finset.sum Finset.univ k
+    let cs := TauCeti.permCoxeterSystem m
+    let samePart : Fin m → Fin m → Prop := fun x y => (Fin.val x < r ↔ Fin.val y < r)
+    let J : Set (Fin (m - 1)) := {j |
+      samePart (TauCeti.BraidGroup.strand j) (TauCeti.BraidGroup.strandSucc j)}
+    let D := CoxeterSystem.IsMinimalCosetRep cs J
+    ∀ (i : Fin (m - 1)) (d : Equiv.Perm (Fin m)), D d →
+      let s := CoxeterSystem.simple cs i
+      let a := TauCeti.BraidGroup.strand i
+      let b := TauCeti.BraidGroup.strandSucc i
+      (∀ (x y : Fin m), x < y → samePart x y → d x < d y) ∧
+      (¬ samePart (Equiv.symm d a) (Equiv.symm d b) →
+        D (s * d) ∧ s * d ≠ d ∧ s * (s * d) = d) ∧
+      (samePart (Equiv.symm d a) (Equiv.symm d b) →
+        ∃ j ∈ J,
+          let t := CoxeterSystem.simple cs j
+          d (TauCeti.BraidGroup.strand j) = a ∧
+          d (TauCeti.BraidGroup.strandSucc j) = b ∧
+          s * d = d * t ∧
+          CoxeterSystem.length cs (s * d) = CoxeterSystem.length cs (d * t) ∧
+          CoxeterSystem.length cs (d * t) = CoxeterSystem.length cs d + 1)
+  := @RightCosetShuffleDichotomy
+#print axioms KernelConnection_RightCosetShuffleDichotomy
+
+theorem KernelConnection_BalancedTensorUniversalProperty :
+∀ (R : Type*) (M : Type*) (N : Type*) [Ring R]
+  [AddCommGroup M] [AddCommGroup N] [Module (MulOpposite R) M] [Module R N],
+  let F := Finsupp (Prod M N) Int
+  let gen : Prod M N → F := fun p => Finsupp.single p 1
+  let H : AddSubgroup F := AddSubgroup.closure
+    { x | (∃ (m m' : M) (n : N),
+        x = gen (m + m', n) - gen (m, n) - gen (m', n)) ∨
+      (∃ (m : M) (n n' : N),
+        x = gen (m, n + n') - gen (m, n) - gen (m, n')) ∨
+      (∃ (r : R) (m : M) (n : N),
+        x = gen (MulOpposite.op r • m, n) - gen (m, r • n)) }
+  let T := HasQuotient.Quotient F H
+  let τ : Prod M N → T := fun p => QuotientAddGroup.mk' H (gen p)
+  ((∀ (m m' : M) (n : N), τ (m + m', n) = τ (m, n) + τ (m', n)) ∧
+    (∀ (m : M) (n n' : N), τ (m, n + n') = τ (m, n) + τ (m, n')) ∧
+    (∀ (r : R) (m : M) (n : N), τ (MulOpposite.op r • m, n) = τ (m, r • n))) ∧
+  (∀ (A : Type*) [AddCommGroup A],
+    let Bal := { b : Prod M N → A //
+      (∀ (m m' : M) (n : N), b (m + m', n) = b (m, n) + b (m', n)) ∧
+      (∀ (m : M) (n n' : N), b (m, n + n') = b (m, n) + b (m, n')) ∧
+      (∀ (r : R) (m : M) (n : N), b (MulOpposite.op r • m, n) = b (m, r • n)) }
+    (∀ b : Bal, ∃! lift : AddMonoidHom T A, ∀ m n, lift (τ (m, n)) = b.val (m, n)) ∧
+    (∃ e : Equiv (AddMonoidHom T A) Bal, ∀ f p, (e f).val p = f (τ p)))
+  := @BalancedTensorUniversalProperty
+#print axioms KernelConnection_BalancedTensorUniversalProperty
+
+noncomputable def KernelConnection_ParabolicHeckeSubalgebra :
+∀ (S : Type _) [Finite S] (matrix : CoxeterMatrix S) (J : Set S),
+  let oddClasses := Relation.EqvGen.setoid
+    (fun i j : S => i ≠ j ∧ Odd (CoxeterMatrix.M matrix i j))
+  let components := Quotient oddClasses
+  let R := AddMonoidAlgebra Int (Finsupp components Int)
+  let exponent := fun i : S => Finsupp.single (Quotient.mk oddClasses i) (1 : Int)
+  let v := fun i : S => (AddMonoidAlgebra.single (exponent i) (1 : Int) : R)
+  let vInv := fun i : S => (AddMonoidAlgebra.single (-exponent i) (1 : Int) : R)
+  let relations := fun (U : Type _) (matrixU : CoxeterMatrix U) (index : U → S)
+      (x y : FreeAlgebra R U) =>
+    (∃ i : U,
+      x = (FreeAlgebra.ι R i - algebraMap R (FreeAlgebra R U) (v (index i))) *
+        (FreeAlgebra.ι R i + algebraMap R (FreeAlgebra R U) (vInv (index i))) ∧ y = 0) ∨
+    (∃ i j : U, i ≠ j ∧ CoxeterMatrix.M matrixU i j ≠ 0 ∧
+      x = List.prod (List.map (FreeAlgebra.ι R) (CoxeterSystem.braidWord matrixU i j)) ∧
+      y = List.prod (List.map (FreeAlgebra.ι R) (CoxeterSystem.braidWord matrixU j i)))
+  let rel := relations S matrix (id : S → S)
+  let H := RingQuot rel
+  let T : S → H := fun i => RingQuot.mkAlgHom R rel (FreeAlgebra.ι R i)
+  let W := CoxeterMatrix.Group matrix
+  let cs := CoxeterMatrix.toCoxeterSystem matrix
+  let WJ := CoxeterSystem.parabolic cs J
+  let Tw : W → H := fun w =>
+    List.prod (List.map T (Classical.choose (CoxeterSystem.exists_isReduced cs w)))
+  let JType := {j : S // j ∈ J}
+  let matrixJ : CoxeterMatrix JType :=
+    { M := Matrix.of (fun i j : JType => CoxeterMatrix.M matrix i.val j.val)
+      isSymm := Matrix.IsSymm.submatrix (CoxeterMatrix.isSymm matrix) Subtype.val
+      diagonal := fun i => CoxeterMatrix.diagonal matrix i.val
+      off_diagonal := fun i j h =>
+        CoxeterMatrix.off_diagonal matrix i.val j.val (fun e => h (Subtype.ext e)) }
+  let relJ : FreeAlgebra R JType → FreeAlgebra R JType → Prop :=
+    relations JType matrixJ (fun j : JType => j.val)
+  let Hrestricted := RingQuot relJ
+  let Trestricted : JType → Hrestricted := fun j =>
+    RingQuot.mkAlgHom R relJ (FreeAlgebra.ι R j)
+  let generators : Set H := Set.range (fun j : JType => T j.val)
+  let parabolicBasisVectors : Set H := Set.range (fun u : WJ => Tw u.val)
+  let DR := {d : W // ∀ j : JType,
+    CoxeterSystem.length cs d < CoxeterSystem.length cs (CoxeterSystem.simple cs j.val * d)}
+  let DL := {d : W // ∀ j : JType,
+    CoxeterSystem.length cs d < CoxeterSystem.length cs (d * CoxeterSystem.simple cs j.val)}
+  Σ Hj : Subalgebra R H, Σ embedding : Hrestricted →ₐ[R] H,
+    PProd
+    (
+      (∀ j : JType, embedding (Trestricted j) = T j.val) ∧
+      Function.Injective embedding ∧
+      AlgHom.range embedding = Hj ∧
+      Hj = Algebra.adjoin R generators ∧
+      Subalgebra.toSubmodule Hj = Submodule.span R parabolicBasisVectors ∧
+      (∃ basis : Module.Basis W R H, ∀ w : W, basis w = Tw w) ∧
+      (∀ word : List S, CoxeterSystem.IsReduced cs word →
+        Tw (CoxeterSystem.wordProd cs word) = List.prod (List.map T word)) ∧
+      (∃ basis : Module.Basis WJ R Hj, ∀ u : WJ, (basis u).val = Tw u.val) ∧
+      (∀ x : H, ∃! coefficients : Finsupp DR Hj,
+        Finsupp.sum coefficients (fun d k => k.val * Tw d.val) = x) ∧
+      (∀ x : H, ∃! coefficients : Finsupp DL Hj,
+        Finsupp.sum coefficients (fun d k => Tw d.val * k.val) = x)
+    )
+    ((∀ (M : Type _) [AddCommGroup M] [Module Hj M],
+        Σ I : Type _, Σ addI : AddCommGroup I,
+          letI : AddCommGroup I := addI
+          Σ actI : Module H I,
+            letI : Module H I := actI
+            { pure : H → M → I //
+              (∀ (h h' : H) (m : M), pure (h + h') m = pure h m + pure h' m) ∧
+              (∀ (h : H) (m m' : M), pure h (m + m') = pure h m + pure h m') ∧
+              (∀ (h : H) (k : Hj) (m : M), pure (h * k.val) m = pure h (k • m)) ∧
+              (∀ (a h : H) (m : M), a • pure h m = pure (a * h) m) ∧
+              (∀ (A : Type _) [AddCommGroup A] (b : H → M → A),
+                (∀ (h h' : H) (m : M), b (h + h') m = b h m + b h' m) →
+                (∀ (h : H) (m m' : M), b h (m + m') = b h m + b h m') →
+                (∀ (h : H) (k : Hj) (m : M), b (h * k.val) m = b h (k • m)) →
+                ∃! lift : AddMonoidHom I A, ∀ (h : H) (m : M), lift (pure h m) = b h m) }) ×
+     (∀ (N : Type _) [AddCommGroup N] [Module H N],
+        letI : Module R N := Module.compHom N (algebraMap R H)
+        Σ actN : Module Hj N,
+          letI : Module Hj N := actN
+          PLift ((∀ (k : Hj) (n : N), k • n = k.val • n) ∧
+            (∀ (r : R) (n : N), (algebraMap R Hj r) • n = r • n))))
+  := @ParabolicHeckeSubalgebra
+#print axioms KernelConnection_ParabolicHeckeSubalgebra
+
+theorem KernelConnection_CentralRelativeNorm :
+∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun a => ((q : R) ^ 2) ^ a)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    IsUnit QP →
+    let cs := TauCeti.permCoxeterSystem m
+    let samePart : Fin m → Fin m → Prop :=
+      fun x y => (Fin.val x < r ↔ Fin.val y < r)
+    let J : Set (Fin (m - 1)) := {j |
+      samePart (TauCeti.BraidGroup.strand j) (TauCeti.BraidGroup.strandSucc j)}
+    let Hj := TauCeti.TypeAHeckeAlgebra.parabolic q J
+    let D := CoxeterSystem.IsMinimalCosetRep cs J
+    letI : DecidablePred D := Classical.decPred D
+    let DJ := Finset.filter D (Finset.univ : Finset (Equiv.Perm (Fin m)))
+    let Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs
+    ∀ (c : Hj), (∀ b : Hj, Commute c b) →
+      let norm := Finset.sum DJ (fun d => Tw d * c.val * Tw (d⁻¹))
+      ∀ h : TauCeti.TypeAHeckeAlgebra R q m, Commute norm h
+  := @CentralRelativeNorm
+#print axioms KernelConnection_CentralRelativeNorm
+
+theorem KernelConnection_ParabolicDoubleCosetMatrices :
+∀ (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let W := Equiv.Perm (Fin m)
+    let blockCoordinates := Equiv.symm (finSigmaFinEquiv (n := k))
+    let block := fun x : Fin m => (blockCoordinates x).1
+    let part := fun x : Fin m => if x.val < r then (0 : Fin 2) else 1
+    let B := fun i : Fin r => Finset.filter (fun x => block x = i) Finset.univ
+    let A := fun j : Fin 2 => Finset.filter (fun x => part x = j) Finset.univ
+    let P := TauCeti.fiberSubgroup block
+    let J := TauCeti.fiberSubgroup part
+    let length := CoxeterSystem.length (TauCeti.permCoxeterSystem m)
+    let Counts := {α : Fin r → Nat //
+      (∀ i : Fin r, α i ≤ k i) ∧ Finset.sum Finset.univ α = r}
+    let entry := fun (α : Counts) (j : Fin 2) (i : Fin r) =>
+      if j = 0 then α.val i else k i - α.val i
+    let selected := fun (α : Counts) (i : Fin r) =>
+      Finset.filter (fun x => (blockCoordinates x).2.val < α.val i) (B i)
+    ∃ classify : Equiv (DoubleCoset.Quotient (P : Set W) (J : Set W)) Counts,
+      (∀ (w : W) (j : Fin 2) (i : Fin r),
+        entry (classify (DoubleCoset.mk P J w)) j i =
+          Finset.card (B i ∩ Finset.map (Equiv.toEmbedding w) (A j))) ∧
+      ∀ α : Counts, ∃ d : W,
+        DoubleCoset.mk P J d = Equiv.symm classify α ∧
+        (∀ j : Fin 2, StrictMonoOn d (A j : Set (Fin m))) ∧
+        (∀ i : Fin r,
+          B i ∩ Finset.map (Equiv.toEmbedding d) (A 0) = selected α i ∧
+          B i ∩ Finset.map (Equiv.toEmbedding d) (A 1) = B i \ selected α i) ∧
+        (∀ w : W, DoubleCoset.mk P J w = DoubleCoset.mk P J d →
+          length d ≤ length w ∧ (length w = length d → w = d)) ∧
+        let K := P ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj d)) J
+        K = TauCeti.fiberSubgroup (fun x : Fin m => (block x, part (Equiv.symm d x))) ∧
+        Nonempty (MulEquiv (↥K)
+          (∀ i : Fin r, Equiv.Perm (Fin (α.val i)) × Equiv.Perm (Fin (k i - α.val i))))
+  := @ParabolicDoubleCosetMatrices
+#print axioms KernelConnection_ParabolicDoubleCosetMatrices
+
+theorem KernelConnection_ParabolicLengthAdditiveDecomposition :
+∀ (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let W := Equiv.Perm (Fin m)
+    let cs := TauCeti.permCoxeterSystem m
+    let length := CoxeterSystem.length cs
+    let blockCoordinates := Equiv.symm (finSigmaFinEquiv (n := k))
+    let block := fun x : Fin m => (blockCoordinates x).1
+    let part := fun x : Fin m => if x.val < r then (0 : Fin 2) else 1
+    let B := fun i : Fin r => Finset.filter (fun x => block x = i) Finset.univ
+    let A := fun j : Fin 2 => Finset.filter (fun x => part x = j) Finset.univ
+    let P := TauCeti.fiberSubgroup block
+    let J := TauCeti.fiberSubgroup part
+    let PIndices : Set (Fin (m - 1)) :=
+      {i | block (TauCeti.BraidGroup.strand i) = block (TauCeti.BraidGroup.strandSucc i)}
+    let JIndices : Set (Fin (m - 1)) :=
+      {i | part (TauCeti.BraidGroup.strand i) = part (TauCeti.BraidGroup.strandSucc i)}
+    let Counts := {α : Fin r → Nat //
+      (∀ i : Fin r, α i ≤ k i) ∧ Finset.sum Finset.univ α = r}
+    let selected := fun (α : Counts) (i : Fin r) =>
+      Finset.filter (fun x => (blockCoordinates x).2.val < α.val i) (B i)
+    let cell := fun (w : W) (j : Fin 2) (i : Fin r) =>
+      B i ∩ Finset.map (Equiv.toEmbedding w) (A j)
+    let doubleCoset : W → DoubleCoset.Quotient (P : Set W) (J : Set W) := DoubleCoset.mk P J
+    let K := fun d : W => P ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj d)) J
+    let isMinimum := fun (L : Subgroup W) (u : W) =>
+      ∀ v : W, v ∈ L → length u ≤ length (u * v)
+    let isFactorization := fun (d w p j : W) =>
+      p ∈ P ∧ isMinimum (K d) p ∧ j ∈ J ∧
+      w = p * d * j ∧ length w = length p + length d + length j
+    P = CoxeterSystem.parabolic cs PIndices ∧
+    J = CoxeterSystem.parabolic cs JIndices ∧
+    ∃ d : Counts → W,
+      (∀ α : Counts,
+        (∀ j : Fin 2, StrictMonoOn (d α) (A j : Set (Fin m))) ∧
+        (∀ i : Fin r, cell (d α) 0 i = selected α i ∧ cell (d α) 1 i = B i \ selected α i) ∧
+        (∀ w : W, doubleCoset w = doubleCoset (d α) ↔
+          ∀ i : Fin r, Finset.card (cell w 0 i) = α.val i) ∧
+        (∀ w : W, doubleCoset w = doubleCoset (d α) →
+          length (d α) ≤ length w ∧ (length w = length (d α) → w = d α)) ∧
+        (∀ w : W, doubleCoset w = doubleCoset (d α) →
+          ∃ p j : W, isFactorization (d α) w p j) ∧
+        (∀ w : W, (doubleCoset w = doubleCoset (d α) ∧ isMinimum J w) ↔
+          ∃ u : W, u ∈ P ∧ isMinimum (K (d α)) u ∧
+            w = u * d α ∧ length w = length u + length (d α))) ∧
+      ∀ (R : Type*) [CommRing R] (q : Units R),
+        let qInteger := fun j : Nat =>
+          Finset.sum (Finset.range j) (fun a => ((q : R) ^ 2) ^ a)
+        let QP := Finset.prod Finset.univ (fun i : Fin r =>
+          Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+        IsUnit QP →
+        let H := TauCeti.TypeAHeckeAlgebra R q m
+        let Tw : W → H := TauCeti.TypeAHeckeAlgebra.Tw q cs
+        let HP : Subalgebra R H := TauCeti.TypeAHeckeAlgebra.parabolic q PIndices
+        let HJ : Subalgebra R H := TauCeti.TypeAHeckeAlgebra.parabolic q JIndices
+        let summand : Counts → Submodule R H := fun α =>
+          Submodule.span R (Set.image Tw {w : W | doubleCoset w = doubleCoset (d α)})
+        (∀ (α : Counts) (w p j : W), isFactorization (d α) w p j →
+          Tw w = Tw p * Tw (d α) * Tw j) ∧
+        ((q : R) ≠ 1 →
+          iSupIndep summand ∧ iSup summand = (⊤ : Submodule R H) ∧
+          ∀ (α : Counts) (x : H), x ∈ summand α →
+            (∀ a : H, a ∈ HP → a * x ∈ summand α) ∧
+            (∀ b : H, b ∈ HJ → x * b ∈ summand α))
+  := @ParabolicLengthAdditiveDecomposition
+#print axioms KernelConnection_ParabolicLengthAdditiveDecomposition
+
+theorem KernelConnection_CollisionSimpleIntertwining :
+∀ (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let W := Equiv.Perm (Fin m)
+    let blockCoordinates := Equiv.symm (finSigmaFinEquiv (n := k))
+    let block := fun x : Fin m => (blockCoordinates x).1
+    let part := fun x : Fin m => if Fin.val x < r then (0 : Fin 2) else 1
+    let B := fun i : Fin r => Finset.filter (fun x => block x = i) Finset.univ
+    let A := fun j : Fin 2 => Finset.filter (fun x => part x = j) Finset.univ
+    let P := TauCeti.fiberSubgroup block
+    let S := TauCeti.fiberSubgroup (fun x : Fin m =>
+      if Fin.val x < r then (Option.none : Option (Fin m)) else Option.some x)
+    let cs := TauCeti.permCoxeterSystem m
+    let length := CoxeterSystem.length cs
+    ∀ (α : {α : Fin r → Nat // (∀ i : Fin r, α i ≤ k i) ∧ Finset.sum Finset.univ α = r}),
+      let selected := fun i : Fin r =>
+        Finset.filter (fun x => Fin.val (blockCoordinates x).2 < Subtype.val α i) (B i)
+      ∀ (d : W),
+        (∀ j : Fin 2, StrictMonoOn d (A j : Set (Fin m))) →
+        (∀ i : Fin r,
+          B i ∩ Finset.map (Equiv.toEmbedding d) (A 0) = selected i ∧
+          B i ∩ Finset.map (Equiv.toEmbedding d) (A 1) = B i \ selected i) →
+        ∀ (i : Fin r), 2 ≤ Subtype.val α i →
+          ∃ (u v : Fin (m - 1)),
+            let x := TauCeti.BraidGroup.strand u
+            let y := TauCeti.BraidGroup.strandSucc u
+            let s := CoxeterSystem.simple cs u
+            let t := CoxeterSystem.simple cs v
+            x ∈ selected i ∧ y ∈ selected i ∧
+            d (TauCeti.BraidGroup.strand v) = x ∧
+            d (TauCeti.BraidGroup.strandSucc v) = y ∧
+            s ∈ P ∧ t ∈ S ∧ s * d = d * t ∧
+            length (s * d) = length s + length d ∧
+            length (d * t) = length d + length t
+  := @CollisionSimpleIntertwining
+#print axioms KernelConnection_CollisionSimpleIntertwining
+
+theorem KernelConnection_BlockParameterUnits :
+∀ (R : Type _) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    IsUnit QP →
+      (∀ (i : Fin r) (j : Nat), 1 ≤ j → j ≤ k i → IsUnit (qInteger j)) ∧
+      (∀ i : Fin r, IsUnit (qInteger (k i))) ∧
+      ((∃ i : Fin r, 2 ≤ k i) →
+        IsUnit (1 + (q : R) ^ 2) ∧ IsUnit ((q : R) + (↑(q⁻¹) : R)))
+  := @BlockParameterUnits
+#print axioms KernelConnection_BlockParameterUnits
+
+theorem KernelConnection_ParabolicSymmetrizer :
+∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let blockCoordinates := Equiv.symm (finSigmaFinEquiv (n := k))
+    let block := fun x : Fin m => (blockCoordinates x).1
+    let P := TauCeti.fiberSubgroup block
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun a => ((q : R) ^ 2) ^ a)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let T := TauCeti.TypeAHeckeAlgebra.T (n := m) q
+      let Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      (∀ i : Fin (m - 1), CoxeterSystem.simple cs i ∈ P →
+        T i * e = (q : R) • e ∧ e * T i = (q : R) • e) ∧
+      (∀ p : Equiv.Perm (Fin m), p ∈ P →
+        Tw p * e = (q : R) ^ length p • e ∧
+        e * Tw p = (q : R) ^ length p • e) ∧
+      ∃ he : IsIdempotentElem e,
+        (Subtype.val (1 : IsIdempotentElem.Corner he) : H) = e
+  := @ParabolicSymmetrizer
+#print axioms KernelConnection_ParabolicSymmetrizer
+
+theorem KernelConnection_ParabolicAntisymmetrizer :
+∀ (R : Type _) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun a => ((q : R) ^ 2) ^ a)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    IsUnit QP →
+    let H := TauCeti.TypeAHeckeAlgebra R q m
+    let cs := TauCeti.permCoxeterSystem m
+    let samePart : Fin m → Fin m → Prop :=
+      fun x y => (Fin.val x < r ↔ Fin.val y < r)
+    let I : Set (Fin (m - 1)) :=
+      {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+    let J : Set (Fin (m - 1)) :=
+      {i | samePart (TauCeti.BraidGroup.strand i) (TauCeti.BraidGroup.strandSucc i)}
+    let HJ := TauCeti.TypeAHeckeAlgebra.parabolic q J
+    let T := TauCeti.TypeAHeckeAlgebra.T (n := m) q
+    let signWeight : R := -(↑(q⁻¹) : R)
+    let a : H := TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I signWeight
+    (∀ i ∈ I, T i * a = signWeight • a ∧ a * T i = signWeight • a) ∧
+    a ∈ HJ ∧ (∀ b : HJ, Commute a (b : H))
+  := @ParabolicAntisymmetrizer
+#print axioms KernelConnection_ParabolicAntisymmetrizer
+
+theorem KernelConnection_HeckeInversionAntiAutomorphism :
+∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun b => ((q : R) ^ 2) ^ b)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let W := Equiv.Perm (Fin m)
+      let cs := TauCeti.permCoxeterSystem m
+      let Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      let blockCoordinates := Equiv.symm (finSigmaFinEquiv (n := k))
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (blockCoordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ CoxeterSystem.length cs (Subtype.val p) • Tw (Subtype.val p))
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let a : H :=
+        TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      ∃ reverse : AlgEquiv R H (MulOpposite H),
+        (∀ w : W, reverse (Tw w) = MulOpposite.op (Tw w⁻¹)) ∧
+        reverse a = MulOpposite.op a ∧ reverse e = MulOpposite.op e
+  := @HeckeInversionAntiAutomorphism
+#print axioms KernelConnection_HeckeInversionAntiAutomorphism
+
+theorem KernelConnection_MackeyCollisionCancellation :
+∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let W := Equiv.Perm (Fin m)
+    let blockCoordinates := Equiv.symm (finSigmaFinEquiv (n := k))
+    let block := fun x : Fin m => (blockCoordinates x).1
+    let part := fun x : Fin m => if Fin.val x < r then (0 : Fin 2) else 1
+    let B := fun i : Fin r => Finset.filter (fun x => block x = i) Finset.univ
+    let A := fun j : Fin 2 => Finset.filter (fun x => part x = j) Finset.univ
+    let P := TauCeti.fiberSubgroup block
+    let J := TauCeti.fiberSubgroup part
+    let inDoubleCoset := fun (L K : Subgroup W) (d w : W) =>
+      ∃ p ∈ L, ∃ j ∈ K, w = p * d * j
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let Tw : W → H := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let a : H :=
+        TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      let Counts := {α : Fin r → Nat //
+        (∀ i : Fin r, α i ≤ k i) ∧ Finset.sum Finset.univ α = r}
+      ∀ (α : Counts) (d : W),
+        let selected := fun i : Fin r =>
+          Finset.filter (fun x => Fin.val (blockCoordinates x).2 < Subtype.val α i) (B i)
+        (∀ j : Fin 2, StrictMonoOn d (A j : Set (Fin m))) →
+        (∀ i : Fin r,
+          B i ∩ Finset.map (Equiv.toEmbedding d) (A 0) = selected i ∧
+          B i ∩ Finset.map (Equiv.toEmbedding d) (A 1) = B i \ selected i) →
+        (∃ i : Fin r, 2 ≤ Subtype.val α i) →
+        (∀ w : W, inDoubleCoset P J d w →
+          e * Tw w * a = 0) ∧
+        (∀ v : W, inDoubleCoset J P d⁻¹ v →
+          a * Tw v * e = 0)
+  := @MackeyCollisionCancellation
+#print axioms KernelConnection_MackeyCollisionCancellation
+
+theorem KernelConnection_UniqueCollisionFreeDoubleCoset :
+∀ (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (hk : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let W := Equiv.Perm (Fin m)
+    let blockCoordinates := Equiv.symm (finSigmaFinEquiv (n := k))
+    let block := fun x : Fin m => (blockCoordinates x).1
+    let part := fun x : Fin m => if x.val < r then (0 : Fin 2) else 1
+    let B := fun i : Fin r => Finset.filter (fun x => block x = i) Finset.univ
+    let A := fun j : Fin 2 => Finset.filter (fun x => part x = j) Finset.univ
+    let P := TauCeti.fiberSubgroup block
+    let J := TauCeti.fiberSubgroup part
+    let length := CoxeterSystem.length (TauCeti.permCoxeterSystem m)
+    let doubleCoset : W → DoubleCoset.Quotient (P : Set W) (J : Set W) :=
+      DoubleCoset.mk P J
+    let firstRow := fun (w : W) (i : Fin r) =>
+      Finset.card (B i ∩ Finset.map (Equiv.toEmbedding w) (A 0))
+    let Counts := {α : Fin r → Nat //
+      (∀ i : Fin r, α i ≤ k i) ∧ Finset.sum Finset.univ α = r}
+    (∀ α : Counts, (∀ i : Fin r, α.val i ≤ 1) ↔ (∀ i : Fin r, α.val i = 1)) ∧
+    ∃ gamma : W,
+      (∀ (x : Fin m) (hx : x.val < r),
+        gamma x = finSigmaFinEquiv (n := k) ⟨⟨x.val, hx⟩, ⟨0, hk ⟨x.val, hx⟩⟩⟩) ∧
+      (∀ j : Fin 2, StrictMonoOn gamma (A j : Set (Fin m))) ∧
+      (∀ w : W, doubleCoset w = doubleCoset gamma ↔ ∀ i : Fin r, firstRow w i ≤ 1) ∧
+      (∀ w : W, doubleCoset w = doubleCoset gamma →
+        length gamma ≤ length w ∧ (length w = length gamma → w = gamma))
+  := @UniqueCollisionFreeDoubleCoset
+#print axioms KernelConnection_UniqueCollisionFreeDoubleCoset
+
+theorem KernelConnection_SurvivingParabolicIntersection :
+∀ (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (hk : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let W := Equiv.Perm (Fin m)
+    let blockCoordinates := Equiv.symm (finSigmaFinEquiv (n := k))
+    let firstPoint := fun i : Fin r => finSigmaFinEquiv (n := k) ⟨i, ⟨0, hk i⟩⟩
+    let block := fun x : Fin m => (blockCoordinates x).1
+    let part := fun x : Fin m => if x.val < r then (0 : Fin 2) else 1
+    let A := fun j : Fin 2 => Finset.filter (fun x => part x = j) Finset.univ
+    let P := TauCeti.fiberSubgroup block
+    let J := TauCeti.fiberSubgroup part
+    let length := CoxeterSystem.length (TauCeti.permCoxeterSystem m)
+    let doubleCoset : W → DoubleCoset.Quotient (P : Set W) (J : Set W) :=
+      DoubleCoset.mk P J
+    let isMinimum := fun (L : Subgroup W) (u : W) =>
+      ∀ v : W, v ∈ L → length u ≤ length (u * v)
+    ∃ gamma : W,
+      (∀ (x : Fin m) (hx : x.val < r), gamma x = firstPoint ⟨x.val, hx⟩) ∧
+      (∀ j : Fin 2, StrictMonoOn gamma (A j : Set (Fin m))) ∧
+      let K := P ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj gamma)) J
+      K = P ⊓ fixingSubgroup W (Set.range firstPoint) ∧
+      (∀ d : W, (doubleCoset d = doubleCoset gamma ∧ isMinimum J d) ↔
+        ∃ u : W, u ∈ P ∧ isMinimum K u ∧ d = u * gamma) ∧
+      ∀ u : W, u ∈ P → isMinimum K u →
+        length (u * gamma) = length u + length gamma
+  := @SurvivingParabolicIntersection
+#print axioms KernelConnection_SurvivingParabolicIntersection
+
+theorem KernelConnection_FusedAntisymmetrizerIdentification :
+∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (hk : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let first := fun i : Fin r => _root_.finSigmaFinEquiv (n := k) ⟨i, ⟨0, hk i⟩⟩
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let S := CoxeterSystem.parabolic cs I
+      letI : Fintype ↥S := Fintype.ofFinite ↥S
+      let weight := fun w : ↥S => (-(↑(q⁻¹) : R)) ^ length (Subtype.val w)
+      let a : H := TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      let b := fun i : Fin r => Finset.sum (Finset.Iio i) k
+      let word : List (Fin (m - 1)) :=
+        List.flatMap (fun i : Fin r =>
+          List.filter (fun j : Fin (m - 1) => decide (i.val ≤ j.val ∧ j.val < b i))
+            (List.reverse (List.finRange (m - 1)))) (List.finRange r)
+      let braidLift : Units H :=
+        List.prod (List.map (TauCeti.TypeAHeckeAlgebra.unitT q) word)
+      let sourceFused : H := Finset.sum Finset.univ (fun w : ↥S =>
+        weight w • (e * (↑braidLift : H) * Tw (Subtype.val w) * (↑(braidLift⁻¹) : H) * e))
+      let longestLength := r * (r - 1) / 2
+      let laterAntisymmetrizer : H := Finset.sum Finset.univ (fun w : ↥S =>
+        let l := length (Subtype.val w)
+        ((-1 : R) ^ l * (q : R) ^ (longestLength - l)) • Tw (Subtype.val w))
+      let laterFused : H :=
+        e * (↑braidLift : H) * laterAntisymmetrizer * (↑(braidLift⁻¹) : H) * e
+      ∃ gamma : Equiv.Perm (Fin m),
+        (∀ (x : Fin m) (hx : x.val < r), gamma x = first ⟨x.val, hx⟩) ∧
+        StrictMonoOn gamma {x : Fin m | r ≤ x.val} ∧
+        Tw gamma = (↑braidLift : H) ∧
+        let Gamma : Units H :=
+          IsUnit.unit (TauCeti.TypeAHeckeAlgebra.isUnit_Tw (q := q) cs gamma)
+        let X : H := e * (↑Gamma : H) * a * (↑(Gamma⁻¹) : H) * e
+        sourceFused = X ∧
+        laterAntisymmetrizer = (q : R) ^ longestLength • a ∧
+        ((∀ h : H, Commute laterFused (e * h * e)) ↔
+          (∀ h : H, Commute X (e * h * e)))
+  := @FusedAntisymmetrizerIdentification
+#print axioms KernelConnection_FusedAntisymmetrizerIdentification
+
+theorem KernelConnection_InverseLiftLengthTriangularity :
+∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (hk : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    IsUnit QP →
+    let H := TauCeti.TypeAHeckeAlgebra R q m
+    let W := Equiv.Perm (Fin m)
+    let cs := TauCeti.permCoxeterSystem m
+    let length := CoxeterSystem.length cs
+    let Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs
+    let first := fun i : Fin r => _root_.finSigmaFinEquiv (n := k) ⟨i, ⟨0, hk i⟩⟩
+    ∀ gamma : W,
+      (∀ (x : Fin m) (hx : Fin.val x < r), gamma x = first ⟨Fin.val x, hx⟩) →
+      StrictMonoOn gamma {x : Fin m | r ≤ Fin.val x} →
+      let Gamma : Units H :=
+        IsUnit.unit (TauCeti.TypeAHeckeAlgebra.isUnit_Tw (q := q) cs gamma)
+      (↑(Gamma⁻¹) : H) - Tw (gamma⁻¹) ∈
+        Submodule.span R (Tw '' {v : W | length v < length gamma})
+  := @InverseLiftLengthTriangularity
+#print axioms KernelConnection_InverseLiftLengthTriangularity
+
+theorem KernelConnection_InverseReplacementAfterSandwich :
+∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (hk : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let W := Equiv.Perm (Fin m)
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let first := fun i : Fin r => _root_.finSigmaFinEquiv (n := k) ⟨i, ⟨0, hk i⟩⟩
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let a : H :=
+        TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      ∀ gamma : W,
+        (∀ (x : Fin m) (hx : Fin.val x < r), gamma x = first ⟨Fin.val x, hx⟩) →
+        StrictMonoOn gamma {x : Fin m | r ≤ Fin.val x} →
+        let Gamma : Units H :=
+          IsUnit.unit (TauCeti.TypeAHeckeAlgebra.isUnit_Tw (q := q) cs gamma)
+        let X : H := e * (↑Gamma : H) * a * (↑(Gamma⁻¹) : H) * e
+        a * (↑(Gamma⁻¹) : H) * e = a * Tw (gamma⁻¹) * e ∧
+        X = e * Tw gamma * a * Tw (gamma⁻¹) * e
+  := @InverseReplacementAfterSandwich
+#print axioms KernelConnection_InverseReplacementAfterSandwich
+
+theorem KernelConnection_SurvivingNormSummand :
+∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (hk : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let W := Equiv.Perm (Fin m)
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let first := fun i : Fin r => _root_.finSigmaFinEquiv (n := k) ⟨i, ⟨0, hk i⟩⟩
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let a : H :=
+        TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      ∀ gamma : W,
+        (∀ (x : Fin m) (hx : Fin.val x < r), gamma x = first ⟨Fin.val x, hx⟩) →
+        StrictMonoOn gamma {x : Fin m | r ≤ Fin.val x} →
+        let Gamma : Units H :=
+          IsUnit.unit (TauCeti.TypeAHeckeAlgebra.isUnit_Tw (q := q) cs gamma)
+        let X : H := e * (↑Gamma : H) * a * (↑(Gamma⁻¹) : H) * e
+        let part := fun x : Fin m => if Fin.val x < r then (0 : Fin 2) else 1
+        let J := TauCeti.fiberSubgroup part
+        let K := P ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj gamma)) J
+        ∀ (u : W), u ∈ P → (∀ v : W, v ∈ K → length u ≤ length (u * v)) →
+          let d := u * gamma
+          let summand := e * Tw d * a * Tw (d⁻¹) * e
+          let factored := e * Tw u * Tw gamma * a * Tw (gamma⁻¹) * Tw (u⁻¹) * e
+          summand = factored ∧ factored = (q : R) ^ (2 * length u) • X
+  := @SurvivingNormSummand
+#print axioms KernelConnection_SurvivingNormSummand
+
+theorem KernelConnection_ParabolicCurlPoincareIndex :
+∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (hk : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun t => ((q : R) ^ 2) ^ t)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    IsUnit QP →
+      let W := Equiv.Perm (Fin m)
+      let blockCoordinates := Equiv.symm (finSigmaFinEquiv (n := k))
+      let firstPoint := fun i : Fin r => finSigmaFinEquiv (n := k) ⟨i, ⟨0, hk i⟩⟩
+      let block := fun x : Fin m => (blockCoordinates x).1
+      let P := TauCeti.fiberSubgroup block
+      let K := P ⊓ fixingSubgroup W (Set.range firstPoint)
+      let length := CoxeterSystem.length (TauCeti.permCoxeterSystem m)
+      let isRepresentative := fun u : W =>
+        u ∈ P ∧ ∀ v : W, v ∈ K → length u ≤ length (u * v)
+      letI : DecidablePred isRepresentative := Classical.decPred isRepresentative
+      let representatives := Finset.filter isRepresentative (Finset.univ : Finset W)
+      let weightedIndex := Finset.sum representatives (fun u => (q : R) ^ (2 * length u))
+      let β := Finset.prod Finset.univ (fun i : Fin r => qInteger (k i))
+      weightedIndex = β ∧
+        Subgroup.relIndex K P = Finset.prod Finset.univ k ∧
+        ((q : R) = 1 → weightedIndex = (Subgroup.relIndex K P : R))
+  := @ParabolicCurlPoincareIndex
+#print axioms KernelConnection_ParabolicCurlPoincareIndex
+
+theorem KernelConnection_ExactParabolicCompression :
+∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let W := Equiv.Perm (Fin m)
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let Tw : W → H := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      let samePart : Fin m → Fin m → Prop :=
+        fun x y => (Fin.val x < r ↔ Fin.val y < r)
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let J : Set (Fin (m - 1)) :=
+        {i | samePart (TauCeti.BraidGroup.strand i) (TauCeti.BraidGroup.strandSucc i)}
+      let a : H :=
+        TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      let isRepresentative := CoxeterSystem.IsMinimalCosetRep cs J
+      letI : DecidablePred isRepresentative := Classical.decPred isRepresentative
+      let DJ := Finset.filter isRepresentative (Finset.univ : Finset W)
+      let Z : H := Finset.sum DJ (fun d => Tw d * a * Tw (d⁻¹))
+      let b := fun i : Fin r => Finset.sum (Finset.Iio i) k
+      let word : List (Fin (m - 1)) :=
+        List.flatMap (fun i : Fin r =>
+          List.filter (fun j : Fin (m - 1) => decide (i.val ≤ j.val ∧ j.val < b i))
+            (List.reverse (List.finRange (m - 1)))) (List.finRange r)
+      let Gamma : Units H := List.prod (List.map (TauCeti.TypeAHeckeAlgebra.unitT q) word)
+      let X : H := e * (↑Gamma : H) * a * (↑(Gamma⁻¹) : H) * e
+      let beta := Finset.prod Finset.univ (fun i : Fin r => qInteger (k i))
+      e * Z * e = beta • X
+  := @ExactParabolicCompression
+#print axioms KernelConnection_ExactParabolicCompression
+
+theorem KernelConnection_FullCentrality :
+∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun n => ((q : R) ^ 2) ^ n)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    ∀ (hQP : IsUnit QP),
+      let H := TauCeti.TypeAHeckeAlgebra R q m
+      let W := Equiv.Perm (Fin m)
+      let cs := TauCeti.permCoxeterSystem m
+      let length := CoxeterSystem.length cs
+      let Tw : W → H := TauCeti.TypeAHeckeAlgebra.Tw q cs
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H := (↑((IsUnit.unit hQP)⁻¹) : R) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : R) ^ length (Subtype.val p) • Tw (Subtype.val p))
+      let I : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let a : H :=
+        TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs I (-(↑(q⁻¹) : R))
+      let b := fun i : Fin r => Finset.sum (Finset.Iio i) k
+      let word : List (Fin (m - 1)) :=
+        List.flatMap (fun i : Fin r =>
+          List.filter (fun j : Fin (m - 1) => decide (i.val ≤ j.val ∧ j.val < b i))
+            (List.reverse (List.finRange (m - 1)))) (List.finRange r)
+      let Gamma : Units H := List.prod (List.map (TauCeti.TypeAHeckeAlgebra.unitT q) word)
+      let X : H := e * (↑Gamma : H) * a * (↑(Gamma⁻¹) : H) * e
+      ∃ (he : IsIdempotentElem e) (x : IsIdempotentElem.Corner he),
+        (Subtype.val x : H) = X ∧ x ∈ Set.center (IsIdempotentElem.Corner he)
+  := @FullCentrality
+#print axioms KernelConnection_FullCentrality

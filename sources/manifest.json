@@ -30,9 +30,21 @@
       "path": "english/fused-antisymmetrizer-centrality.pdf",
       "sha256": "427523be7883eba590a169e16f64ed91bd2b909675bec5e22a17b3e800a93491",
       "bytes": 367752
+    },
+    {
+      "path": "english/fused-antisymmetrizer-kernel-and-centrality.tex",
+      "sha256": "8c1b6ace521271daaee995b7075e1b80154568ab0fff752b47b17f8ddde14ed1",
+      "bytes": 41914
+    },
+    {
+      "path": "english/fused-antisymmetrizer-kernel-and-centrality.pdf",
+      "sha256": "2b70c804ffda37eab21b6221b88b0179ee286ae272f999415d1f221e717a6cfb",
+      "bytes": 450525
     }
   ],
   "external_pdfs": "Cached locally only; not redistributed or relicensed.",
   "citation_update_utc": "2026-12-01T12:56:53.142494+00:00",
-  "citation_update": "Reference [3] now visibly links to the owner GitHub source/Lean repository; mathematical text unchanged."
+  "citation_update": "Reference [3] now visibly links to the owner GitHub source/Lean repository; mathematical text unchanged.",
+  "kernel_extension_manifest_utc": "2026-12-01T14:17:46.989711+00:00",
+  "kernel_english_receipt": "docs/kernel-generation/english-receipt.json"
 }

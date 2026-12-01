@@ -1,6 +1,9 @@
 name = "fused_antisymmetrizer_kernel"
 version = "0.1.0"
 defaultTargets = ["KernelGeneration"]
+# These preserved owner sources intentionally use Lean's legacy module format.
+# This suppresses only Lake's repeated migration warning, not Lean checks.
+allowNonModules = true
 
 [[require]]
 name = "mathlib"
@@ -14,8 +17,26 @@ rev = "91605393c18907b1fc127e1cd437538ba3767ebd"
 
 [[lean_lib]]
 name = "FusedCentrality"
+allowNonModules = true
 defaultFacets = ["elabArts"]
 
 [[lean_lib]]
 name = "KernelGeneration"
+allowNonModules = true
+defaultFacets = ["elabArts"]
+
+[[lean_lib]]
+name = "OwnerReuse"
+allowNonModules = true
+defaultFacets = ["elabArts"]
+
+[[lean_lib]]
+name = "Supplementary"
+allowNonModules = true
+defaultFacets = ["elabArts"]
+
+[[lean_lib]]
+name = "MackeyDiagrams"
+allowNonModules = true
+srcDir = "vendor/mackey-core"
 defaultFacets = ["elabArts"]

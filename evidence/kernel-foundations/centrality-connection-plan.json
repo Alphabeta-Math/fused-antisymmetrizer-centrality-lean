@@ -1,0 +1,31 @@
+{
+  "purpose": "Recompile only the needed old proof source closure at the new kernel; no incompatible olean imports.",
+  "unchangedOldSourceIDs": [
+    "TypeACoxeterPresentationAndLength",
+    "HeckeStandardBasisMultiplication",
+    "ParabolicMinimalRepresentatives",
+    "RightCosetShuffleDichotomy",
+    "BalancedTensorUniversalProperty",
+    "ParabolicHeckeSubalgebra",
+    "CentralRelativeNorm",
+    "ParabolicDoubleCosetMatrices",
+    "ParabolicLengthAdditiveDecomposition",
+    "CollisionSimpleIntertwining",
+    "BlockParameterUnits",
+    "ParabolicSymmetrizer",
+    "ParabolicAntisymmetrizer",
+    "HeckeInversionAntiAutomorphism",
+    "MackeyCollisionCancellation",
+    "UniqueCollisionFreeDoubleCoset",
+    "SurvivingParabolicIntersection",
+    "FusedAntisymmetrizerIdentification",
+    "InverseLiftLengthTriangularity",
+    "InverseReplacementAfterSandwich",
+    "SurvivingNormSummand",
+    "ParabolicCurlPoincareIndex",
+    "ExactParabolicCompression",
+    "FullCentrality"
+  ],
+  "count": 24,
+  "sourceLayout": "Canonical proof sources remain at root; this nested package uses relative symlinks."
+}

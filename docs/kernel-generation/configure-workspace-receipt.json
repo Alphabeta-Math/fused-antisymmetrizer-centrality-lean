@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-01T14:26:06.086922+00:00",
+  "phase": "configure-workspace",
+  "connectionReceiptSha256": "3b7759e1f5a593fb6909b27a7bdbbfde37ac6d19a065b320fa7c26a6a7ae9f89",
+  "existingProofCreditUnchanged": true,
+  "scope": "Compiler/input configuration only; no translation/proof/graph acceptance."
+}

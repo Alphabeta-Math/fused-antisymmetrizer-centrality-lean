@@ -1,48 +1,84 @@
-# Centrality of fused antisymmetrizers by parabolic Mackey compression
+# Kernel generation and centrality in fused Hecke algebras
 
-The complete English proof of **Crampé–Poulain d’Andecy Conjecture 9.3** is available as [PDF](english/fused-antisymmetrizer-centrality.pdf) and [LaTeX](english/fused-antisymmetrizer-centrality.tex). It proves centrality of the fused antisymmetrizer on exactly N+1 blocks, for arbitrary positive block sizes and every commutative coefficient ring where q and the block Poincaré denominator are units. No ambient semisimplicity is assumed.
+The combined [English PDF](english/fused-antisymmetrizer-kernel-and-centrality.pdf) and [LaTeX](english/fused-antisymmetrizer-kernel-and-centrality.tex) give a complete proof of **Crampé–Poulain d’Andecy Conjecture 9.2 (kernel generation)** in its original parameter and decreasing-positive-block range, together with **Conjecture 9.3 (centrality)**. Two independent English reviews accepted the kernel argument. **Kernel-generation Lean verification is still in progress; it is not certified by the earlier centrality evidence.**
 
-Ian Xiao’s induction/restriction strings, eligible dots, parabolic Mackey resolution and evaluated curls organize the proof. The Hecke relative norm and collision calculation establish `e Z e = (∏ [kᵢ]q²) X`. The manuscript proves the Hecke identities and the algebra-inverse lift connection explicitly.
+Ian Xiao’s induction/restriction strings, eligible dots, parabolic Mackey resolution and evaluated curls organize the identity `e Z e = (∏ [kᵢ]q²) X`. The added argument evaluates the trace-dual curl on simple blocks, proves the scalar is nonzero at every original parameter, and propagates ideal generation using the corrected sorted horizontal-strip argument. The [source notes and corrections](sources/README.md) retain exact scope and provenance.
 
-**Native Lean Steps 2–4 are complete. All 33 endpoints are compiled and the continuing coordinator has verified their actual proof connections.** The pins are Lean **4.36.0-rc2**, mathlib `048fffa1dbcd080d3058fab41d8c188168595c22`, and Tau Ceti `b2350004c40546f72a9ed4f47921b94b9517174e`. Only `propext`, `Classical.choice` and `Quot.sound` occur in the proof audits. The owner’s existing tensor, parabolic orbit-table and diagram proofs are actually applied; see [reuse evidence](verification/OWNER_PROOF_REUSE.md) and [verification](verification/README.md).
+The existing **33 centrality/compression endpoints completed native Lean Steps 2–4** at Lean4.36.0-rc2/mathlib048fffa/TauCeti b235000. Their [verification evidence](verification/README.md) and exact proof sources remain preserved. The owner’s tensor, parabolic orbit-table and diagram proofs are actually used; see [reuse evidence](verification/OWNER_PROOF_REUSE.md). The additional kernel work uses a focused Lean4.37 workspace within this same repository; [supplier evidence and remaining obligations](docs/kernel-generation/lean-coverage/VERIFIED-COVERAGE-UPDATE.md) distinguish compiled library foundations from new theorem credit. Only the standard `propext`, `Classical.choice`, `Quot.sound` are permitted; no additional axioms.
 
-The [source/status dossier](sources/open-status-check.md) records the 2026 paper still stating centrality as conjectural and the live catalogue checks. This result concerns **centrality, Conjecture 9.3**. It does not settle the separate **kernel-generation Conjecture 9.2** summarized by the existing catalogue entry. [Submission files](submission/README.md) prepare a separate source-scoped statement; no site acceptance or PR is claimed.
+All work stays on the sole `main` branch of this public repository. **Every LeftToSolve PR remains withheld until the original kernel-generation question and its required verification are fully resolved.** The old centrality-only [submission preparation](submission/README.md) is historical, not a substitute for that target.
 
-A harmless normalization wording correction in the source’s proof of Proposition 9.5(1) is recorded in [sources/README.md](sources/README.md).
+Formal verification in progress.
 
-The original LeftToSolve question is **Conjecture 9.2 (kernel generation)** and remains the active objective. This repository currently verifies the separate centrality result. At the owner's direction, **no LeftToSolve PR will be filed until the original question is fully resolved**. [Current scope and hold](docs/kernel-generation/status.json).
+[Article](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf) · [Alphabeta Math](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean)
 
-The [combined 12-page English proof](english/fused-antisymmetrizer-kernel-and-centrality.pdf), with [LaTeX](english/fused-antisymmetrizer-kernel-and-centrality.tex), now proves the original kernel-generation Conjecture 9.2 in its full source scope and the centrality result. Two independent [manuscript reviews](docs/kernel-generation/english-receipt.json) accepted it. **Kernel-generation Lean verification is still pending; the 33 existing compiled endpoints certify the centrality/compression part. The PR remains withheld.**
+## Dependency overview
 
-## Main files
-
-- [English PDF](english/fused-antisymmetrizer-centrality.pdf) and [LaTeX](english/fused-antisymmetrizer-centrality.tex), with a precise abstract and typed string diagrams.
-- [Main Lean theorem](FusedCentrality/FullCentrality.lean), [exact compression](FusedCentrality/ExactParabolicCompression.lean) and [central relative norm](FusedCentrality/CentralRelativeNorm.lean).
-- [Verification and replay commands](verification/README.md), including the exact-type and built-artifact audits.
-- [Complete English–Lean map](verification/ENGLISH_LEAN_MAP.md), [planned dependency graph](DEPENDENCIES.md), [verified actual proof graph](proof-graph.json) and [statement inventory](PROJECT.md).
-- [Closed statement and proof candidates](submission/README.md) and [draft PR body](submission/PR_BODY.md).
+20 landmark definitions and results. Arrows follow dependency paths, with intermediate items omitted. [Full dependency graph](DEPENDENCIES.md) · [Exact proof graph and suppliers](proof-graph.json).
 
 ```mermaid
 graph TD
-  Owner["Owner parabolic orbit-table proof"] --> Collision["Collision cancellation"]
-  Collision --> Compression["Exact parabolic compression"]
-  Inverse["Algebra-inverse lift connection"] --> Compression
-  Weighted["Weighted transversal count"] --> Compression
-  Norm["Central Hecke relative norm"] --> Central["Fused antisymmetrizer is central"]
-  Compression --> Central
+  HeckeStandardBasisMultiplication["Hecke standard basis and<br/>multiplication"]
+  ParabolicSymmetrizer["Parabolic symmetrizer and corner<br/>unit"]
+  ParabolicAntisymmetrizer["Antisymmetrizer sign action and<br/>parabolic centrality"]
+  FusedAntisymmetrizerIdentification["Positive braid lift and the<br/>source fused antisymmetrizer"]
+  BlockParameterUnits["Units from the block denominators"]
+  ParabolicDoubleCosetMatrices["Parabolic double-coset matrices<br/>and block intersections"]
+  ParabolicLengthAdditiveDecomposition["Length-additive parabolic<br/>decomposition and minimal<br/>representatives"]
+  MackeyCollisionCancellation["Mackey collision cancellation"]
+  HeckeInversionAntiAutomorphism["Hecke inversion anti-automorphism<br/>fixes e and a"]
+  UniqueCollisionFreeDoubleCoset["Unique collision-free double<br/>coset and its minimum length"]
+  InverseReplacementAfterSandwich["Inverse replacement after the<br/>sandwich"]
+  InverseLiftLengthTriangularity["Strict length bound for the<br/>difference of the inverse lifts"]
+  ExactParabolicCompression["Exact parabolic compression"]
+  SurvivingParabolicIntersection["Surviving parabolic intersection<br/>and its right-coset<br/>representatives"]
+  SurvivingNormSummand["Evaluation of an individual<br/>surviving norm summand"]
+  ParabolicCurlPoincareIndex["Weighted transversal count and<br/>closed parabolic curl index"]
+  TypeACoxeterPresentationAndLength["Type-A Coxeter presentation and<br/>inversion length"]
+  ParabolicMinimalRepresentatives["Unique one-sided parabolic coset<br/>minima and length additivity"]
+  ParabolicHeckeSubalgebra["Parabolic Hecke subalgebras,<br/>induction, and restriction"]
+  BalancedTensorUniversalProperty["Universal property of the tensor<br/>product for balanced maps into<br/>abelian groups"]
+  TypeACoxeterPresentationAndLength --> HeckeStandardBasisMultiplication
+  BlockParameterUnits --> ParabolicSymmetrizer
+  ParabolicHeckeSubalgebra --> ParabolicSymmetrizer
+  ParabolicHeckeSubalgebra --> ParabolicAntisymmetrizer
+  ParabolicSymmetrizer --> FusedAntisymmetrizerIdentification
+  ParabolicAntisymmetrizer --> FusedAntisymmetrizerIdentification
+  UniqueCollisionFreeDoubleCoset --> FusedAntisymmetrizerIdentification
+  TypeACoxeterPresentationAndLength --> ParabolicDoubleCosetMatrices
+  ParabolicDoubleCosetMatrices --> ParabolicLengthAdditiveDecomposition
+  ParabolicMinimalRepresentatives --> ParabolicLengthAdditiveDecomposition
+  ParabolicHeckeSubalgebra --> ParabolicLengthAdditiveDecomposition
+  ParabolicLengthAdditiveDecomposition --> MackeyCollisionCancellation
+  HeckeInversionAntiAutomorphism --> MackeyCollisionCancellation
+  ParabolicSymmetrizer --> HeckeInversionAntiAutomorphism
+  ParabolicAntisymmetrizer --> HeckeInversionAntiAutomorphism
+  ParabolicLengthAdditiveDecomposition --> UniqueCollisionFreeDoubleCoset
+  MackeyCollisionCancellation --> InverseReplacementAfterSandwich
+  InverseLiftLengthTriangularity --> InverseReplacementAfterSandwich
+  FusedAntisymmetrizerIdentification --> InverseLiftLengthTriangularity
+  SurvivingNormSummand --> ExactParabolicCompression
+  ParabolicCurlPoincareIndex --> ExactParabolicCompression
+  UniqueCollisionFreeDoubleCoset --> SurvivingParabolicIntersection
+  InverseReplacementAfterSandwich --> SurvivingNormSummand
+  SurvivingParabolicIntersection --> SurvivingNormSummand
+  SurvivingParabolicIntersection --> ParabolicCurlPoincareIndex
+  HeckeStandardBasisMultiplication --> ParabolicHeckeSubalgebra
+  BalancedTensorUniversalProperty --> ParabolicHeckeSubalgebra
 ```
 
-## Build
+[Proof dependency graph](proof-graph.json) includes exact Lean suppliers and coverage.
 
-In a fresh checkout with elan installed:
+## External proofs
 
-```sh
-lake update
-lake exe cache get
-python3 scripts/build-verified-project.py
-python3 scripts/audit-verified-project.py
-```
+The proofs use [mathlib](https://github.com/leanprover-community/mathlib4); see the [full list of external proofs](EXTERNAL_PROOFS.md).
 
-The serial replay builds the necessary import closure, all 33 endpoint modules and the aggregate library. Both it and the final exact-type/axiom audit have passed; [receipts and artifacts](verification/README.md) are included. Native Step 5 remains explicitly deferred because the requested native scope was Steps 2–4.
+## Navigation and verification
 
-Existing Lean proofs from mathlib, Tau Ceti and the owner's repositories are itemized in the [current supplier ledger](EXTERNAL_PROOFS.md), with exact provenance and actual uses.
+- [PROJECT.md](PROJECT.md): statements, sources, translations and dependencies.
+- [EXTERNAL_PROOFS.md](EXTERNAL_PROOFS.md): external proof ledger.
+- FusedCentrality/: Lean declarations and proofs.
+- translations/: independently reviewed types and definition values.
+- evidence/: reviews, compiler diagnostics and axiom audits.
+
+Run `lake update`, `lake exe cache get`, then `lake build`. The workflow additionally checks each declaration's axioms, permitting only propext, Classical.choice and Quot.sound.

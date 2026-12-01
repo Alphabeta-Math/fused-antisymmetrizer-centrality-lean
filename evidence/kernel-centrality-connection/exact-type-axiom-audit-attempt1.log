@@ -1,0 +1,242 @@
+'KernelConnection_TypeACoxeterPresentationAndLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_HeckeStandardBasisMultiplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_ParabolicMinimalRepresentatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_RightCosetShuffleDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_BalancedTensorUniversalProperty' depends on axioms: [propext, Classical.choice, Quot.sound]
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/CentralityConnectionAudit.lean:250:5: error: Type mismatch
+  ParabolicHeckeSubalgebra
+has type
+  (S : Type ?u.543) →
+    [Finite S] →
+      (matrix : CoxeterMatrix S) →
+        (J : Set S) →
+          have oddClasses := Relation.EqvGen.setoid fun i j => i ≠ j ∧ Odd (matrix.M i j);
+          let components := Quotient oddClasses;
+          let R := AddMonoidAlgebra ℤ (components →₀ ℤ);
+          have exponent := fun i => fun₀ | ⟦i⟧ => 1;
+          have v := fun i => AddMonoidAlgebra.single (exponent i) 1;
+          have vInv := fun i => AddMonoidAlgebra.single (-exponent i) 1;
+          have relations := fun U matrixU index x y =>
+            (∃ i,
+                x =
+                    (FreeAlgebra.ι R i - (algebraMap R (FreeAlgebra R U)) (v (index i))) *
+                      (FreeAlgebra.ι R i + (algebraMap R (FreeAlgebra R U)) (vInv (index i))) ∧
+                  y = 0) ∨
+              ∃ i j,
+                i ≠ j ∧
+                  matrixU.M i j ≠ 0 ∧
+                    x = (List.map (FreeAlgebra.ι R) (CoxeterSystem.braidWord matrixU i j)).prod ∧
+                      y = (List.map (FreeAlgebra.ι R) (CoxeterSystem.braidWord matrixU j i)).prod;
+          have rel := relations S matrix id;
+          let H := RingQuot rel;
+          have T := fun i => (RingQuot.mkAlgHom R rel) (FreeAlgebra.ι R i);
+          let W := matrix.Group;
+          have cs := matrix.toCoxeterSystem;
+          have WJ := cs.parabolic J;
+          have Tw := fun w => (List.map T (Classical.choose ⋯)).prod;
+          let JType := { j // j ∈ J };
+          have matrixJ := { M := Matrix.of fun i j => matrix.M ↑i ↑j, isSymm := ⋯, diagonal := ⋯, off_diagonal := ⋯ };
+          have relJ := relations JType matrixJ fun j => ↑j;
+          let Hrestricted := RingQuot relJ;
+          have Trestricted := fun j => (RingQuot.mkAlgHom R relJ) (FreeAlgebra.ι R j);
+          have generators := Set.range fun j => T ↑j;
+          have parabolicBasisVectors := Set.range fun u => Tw ↑u;
+          let DR := { d // ∀ (j : JType), cs.length d < cs.length (cs.simple ↑j * d) };
+          let DL := { d // ∀ (j : JType), cs.length d < cs.length (d * cs.simple ↑j) };
+          (Hj : Subalgebra R H) ×
+            (embedding : Hrestricted →ₐ[R] H) ×
+              ((∀ (j : JType), embedding (Trestricted j) = T ↑j) ∧
+                  Function.Injective ⇑embedding ∧
+                    embedding.range = Hj ∧
+                      Hj = Algebra.adjoin R generators ∧
+                        Subalgebra.toSubmodule Hj = Submodule.span R parabolicBasisVectors ∧
+                          (∃ basis, ∀ (w : W), basis w = Tw w) ∧
+                            (∀ (word : List S), cs.IsReduced word → Tw (cs.wordProd word) = (List.map T word).prod) ∧
+                              (∃ basis, ∀ (u : ↥WJ), ↑(basis u) = Tw ↑u) ∧
+                                (∀ (x : H), ∃! coefficients, (coefficients.sum fun d k => ↑k * Tw ↑d) = x) ∧
+                                  ∀ (x : H), ∃! coefficients, (coefficients.sum fun d k => Tw ↑d * ↑k) = x) ×'
+                ((M : Type ?u.541) →
+                    [inst : AddCommGroup M] →
+                      [inst_1 : Module (↥Hj) M] →
+                        (I : Type (max ?u.543 ?u.541)) ×
+                          (addI : AddCommGroup I) ×
+                            (actI : Module H I) ×
+                              { pure //
+                                (∀ (h h' : H) (m : M), pure (h + h') m = pure h m + pure h' m) ∧
+                                  (∀ (h : H) (m m' : M), pure h (m + m') = pure h m + pure h m') ∧
+                                    (∀ (h : H) (k : ↥Hj) (m : M), pure (h * ↑k) m = pure h (k • m)) ∧
+                                      (∀ (a h : H) (m : M), a • pure h m = pure (a * h) m) ∧
+                                        ∀ (A : Type ?u.540) [inst_2 : AddCommGroup A] (b : H → M → A),
+                                          (∀ (h h' : H) (m : M), b ⋯ m = b h m + b h' m) →
+                                            (∀ (h : H) (m m' : M), b h (m + m') = b h m + b h m') →
+                                              (∀ (h : H) (k : ⋯), ⋯) → ∃! lift, ⋯ }) ×
+                  ((N : Type ?u.542) →
+                    [inst : AddCommGroup N] →
+                      [inst_1 : Module H N] →
+                        (_ : Module (↥Hj) N) ×
+                          PLift
+                            ((∀ (k : ↥Hj) (n : N), k • n = ↑k • n) ∧
+                              ∀ (r : R) (n : N), (algebraMap R ↥Hj) r • n = r • n))
+but is expected to have type
+  (S : Type u_1) →
+    [Finite S] →
+      (matrix : CoxeterMatrix S) →
+        (J : Set S) →
+          let oddClasses := Relation.EqvGen.setoid fun i j => i ≠ j ∧ Odd (matrix.M i j);
+          let components := Quotient oddClasses;
+          let R := AddMonoidAlgebra ℤ (components →₀ ℤ);
+          let exponent := fun i => fun₀ | ⟦i⟧ => 1;
+          let v := fun i => AddMonoidAlgebra.single (exponent i) 1;
+          let vInv := fun i => AddMonoidAlgebra.single (-exponent i) 1;
+          let relations := fun U matrixU index x y =>
+            (∃ i,
+                x =
+                    (FreeAlgebra.ι R i - (algebraMap R (FreeAlgebra R U)) (v (index i))) *
+                      (FreeAlgebra.ι R i + (algebraMap R (FreeAlgebra R U)) (vInv (index i))) ∧
+                  y = 0) ∨
+              ∃ i j,
+                i ≠ j ∧
+                  matrixU.M i j ≠ 0 ∧
+                    x = (List.map (FreeAlgebra.ι R) (CoxeterSystem.braidWord matrixU i j)).prod ∧
+                      y = (List.map (FreeAlgebra.ι R) (CoxeterSystem.braidWord matrixU j i)).prod;
+          let rel := relations S matrix id;
+          let H := RingQuot rel;
+          let T := fun i => (RingQuot.mkAlgHom R rel) (FreeAlgebra.ι R i);
+          let W := matrix.Group;
+          let cs := matrix.toCoxeterSystem;
+          let WJ := cs.parabolic J;
+          let Tw := fun w => (List.map T (Classical.choose ⋯)).prod;
+          let JType := { j // j ∈ J };
+          let matrixJ := { M := Matrix.of fun i j => matrix.M ↑i ↑j, isSymm := ⋯, diagonal := ⋯, off_diagonal := ⋯ };
+          let relJ := relations JType matrixJ fun j => ↑j;
+          let Hrestricted := RingQuot relJ;
+          let Trestricted := fun j => (RingQuot.mkAlgHom R relJ) (FreeAlgebra.ι R j);
+          let generators := Set.range fun j => T ↑j;
+          let parabolicBasisVectors := Set.range fun u => Tw ↑u;
+          let DR := { d // ∀ (j : JType), cs.length d < cs.length (cs.simple ↑j * d) };
+          let DL := { d // ∀ (j : JType), cs.length d < cs.length (d * cs.simple ↑j) };
+          (Hj : Subalgebra R H) ×
+            (embedding : Hrestricted →ₐ[R] H) ×
+              ((∀ (j : JType), embedding (Trestricted j) = T ↑j) ∧
+                  Function.Injective ⇑embedding ∧
+                    embedding.range = Hj ∧
+                      Hj = Algebra.adjoin R generators ∧
+                        Subalgebra.toSubmodule Hj = Submodule.span R parabolicBasisVectors ∧
+                          (∃ basis, ∀ (w : W), basis w = Tw w) ∧
+                            (∀ (word : List S), cs.IsReduced word → Tw (cs.wordProd word) = (List.map T word).prod) ∧
+                              (∃ basis, ∀ (u : ↥WJ), ↑(basis u) = Tw ↑u) ∧
+                                (∀ (x : H), ∃! coefficients, (coefficients.sum fun d k => ↑k * Tw ↑d) = x) ∧
+                                  ∀ (x : H), ∃! coefficients, (coefficients.sum fun d k => Tw ↑d * ↑k) = x) ×'
+                ((M : Type u_3) →
+                    [inst : AddCommGroup M] →
+                      [inst_1 : Module (↥Hj) M] →
+                        (I : Type u_4) ×
+                          (addI : AddCommGroup I) ×
+                            (actI : Module H I) ×
+                              { pure //
+                                (∀ (h h' : H) (m : M), pure (h + h') m = pure h m + pure h' m) ∧
+                                  (∀ (h : H) (m m' : M), pure h (m + m') = pure h m + pure h m') ∧
+                                    (∀ (h : H) (k : ↥Hj) (m : M), pure (h * ↑k) m = pure h (k • m)) ∧
+                                      (∀ (a h : H) (m : M), a • pure h m = pure (a * h) m) ∧
+                                        ∀ (A : Type u_5) [inst_2 : AddCommGroup A] (b : H → M → A),
+                                          (∀ (h h' : H) (m : M), b ⋯ m = b h m + b h' m) →
+                                            (∀ (h : H) (m m' : M), b h (m + m') = b h m + b h m') →
+                                              (∀ (h : H) (k : ⋯), ⋯) → ∃! lift, ⋯ }) ×
+                  ((N : Type u_2) →
+                    [inst : AddCommGroup N] →
+                      [inst_1 : Module H N] →
+                        (_ : Module (↥Hj) N) ×
+                          PLift
+                            ((∀ (k : ↥Hj) (n : N), k • n = ↑k • n) ∧
+                              ∀ (r : R) (n : N), (algebraMap R ↥Hj) r • n = r • n))
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/CentralityConnectionAudit.lean:169:0: error: type of theorem `KernelConnection_ParabolicHeckeSubalgebra` is not a proposition
+  (S : Type u_1) →
+    [Finite S] →
+      (matrix : CoxeterMatrix S) →
+        (J : Set S) →
+          let oddClasses := Relation.EqvGen.setoid fun i j => i ≠ j ∧ Odd (matrix.M i j);
+          let components := Quotient oddClasses;
+          let R := AddMonoidAlgebra ℤ (components →₀ ℤ);
+          let exponent := fun i => fun₀ | ⟦i⟧ => 1;
+          let v := fun i => AddMonoidAlgebra.single (exponent i) 1;
+          let vInv := fun i => AddMonoidAlgebra.single (-exponent i) 1;
+          let relations := fun U matrixU index x y =>
+            (∃ i,
+                x =
+                    (FreeAlgebra.ι R i - (algebraMap R (FreeAlgebra R U)) (v (index i))) *
+                      (FreeAlgebra.ι R i + (algebraMap R (FreeAlgebra R U)) (vInv (index i))) ∧
+                  y = 0) ∨
+              ∃ i j,
+                i ≠ j ∧
+                  matrixU.M i j ≠ 0 ∧
+                    x = (List.map (FreeAlgebra.ι R) (CoxeterSystem.braidWord matrixU i j)).prod ∧
+                      y = (List.map (FreeAlgebra.ι R) (CoxeterSystem.braidWord matrixU j i)).prod;
+          let rel := relations S matrix id;
+          let H := RingQuot rel;
+          let T := fun i => (RingQuot.mkAlgHom R rel) (FreeAlgebra.ι R i);
+          let W := matrix.Group;
+          let cs := matrix.toCoxeterSystem;
+          let WJ := cs.parabolic J;
+          let Tw := fun w => (List.map T (Classical.choose ⋯)).prod;
+          let JType := { j // j ∈ J };
+          let matrixJ := { M := Matrix.of fun i j => matrix.M ↑i ↑j, isSymm := ⋯, diagonal := ⋯, off_diagonal := ⋯ };
+          let relJ := relations JType matrixJ fun j => ↑j;
+          let Hrestricted := RingQuot relJ;
+          let Trestricted := fun j => (RingQuot.mkAlgHom R relJ) (FreeAlgebra.ι R j);
+          let generators := Set.range fun j => T ↑j;
+          let parabolicBasisVectors := Set.range fun u => Tw ↑u;
+          let DR := { d // ∀ (j : JType), cs.length d < cs.length (cs.simple ↑j * d) };
+          let DL := { d // ∀ (j : JType), cs.length d < cs.length (d * cs.simple ↑j) };
+          (Hj : Subalgebra R H) ×
+            (embedding : Hrestricted →ₐ[R] H) ×
+              ((∀ (j : JType), embedding (Trestricted j) = T ↑j) ∧
+                  Function.Injective ⇑embedding ∧
+                    embedding.range = Hj ∧
+                      Hj = Algebra.adjoin R generators ∧
+                        Subalgebra.toSubmodule Hj = Submodule.span R parabolicBasisVectors ∧
+                          (∃ basis, ∀ (w : W), basis w = Tw w) ∧
+                            (∀ (word : List S), cs.IsReduced word → Tw (cs.wordProd word) = (List.map T word).prod) ∧
+                              (∃ basis, ∀ (u : ↥WJ), ↑(basis u) = Tw ↑u) ∧
+                                (∀ (x : H), ∃! coefficients, (coefficients.sum fun d k => ↑k * Tw ↑d) = x) ∧
+                                  ∀ (x : H), ∃! coefficients, (coefficients.sum fun d k => Tw ↑d * ↑k) = x) ×'
+                ((M : Type u_3) →
+                    [inst : AddCommGroup M] →
+                      [inst_1 : Module (↥Hj) M] →
+                        (I : Type u_4) ×
+                          (addI : AddCommGroup I) ×
+                            (actI : Module H I) ×
+                              { pure //
+                                (∀ (h h' : H) (m : M), pure (h + h') m = pure h m + pure h' m) ∧
+                                  (∀ (h : H) (m m' : M), pure h (m + m') = pure h m + pure h m') ∧
+                                    (∀ (h : H) (k : ↥Hj) (m : M), pure (h * ↑k) m = pure h (k • m)) ∧
+                                      (∀ (a h : H) (m : M), a • pure h m = pure (a * h) m) ∧
+                                        ∀ (A : Type u_5) [inst_2 : AddCommGroup A] (b : H → M → A),
+                                          (∀ (h h' : H) (m : M), b ⋯ m = b h m + b h' m) →
+                                            (∀ (h : H) (m m' : M), b h (m + m') = b h m + b h m') →
+                                              (∀ (h : H) (k : ⋯), ⋯) → ∃! lift, ⋯ }) ×
+                  ((N : Type u_2) →
+                    [inst : AddCommGroup N] →
+                      [inst_1 : Module H N] →
+                        (_ : Module (↥Hj) N) ×
+                          PLift
+                            ((∀ (k : ↥Hj) (n : N), k • n = ↑k • n) ∧
+                              ∀ (r : R) (n : N), (algebraMap R ↥Hj) r • n = r • n))
+'KernelConnection_ParabolicHeckeSubalgebra' does not depend on any axioms
+'KernelConnection_CentralRelativeNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_ParabolicDoubleCosetMatrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_ParabolicLengthAdditiveDecomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_CollisionSimpleIntertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_BlockParameterUnits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_ParabolicSymmetrizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_ParabolicAntisymmetrizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_HeckeInversionAntiAutomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_MackeyCollisionCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_UniqueCollisionFreeDoubleCoset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_SurvivingParabolicIntersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_FusedAntisymmetrizerIdentification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_InverseLiftLengthTriangularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_InverseReplacementAfterSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_SurvivingNormSummand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_ParabolicCurlPoincareIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_ExactParabolicCompression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelConnection_FullCentrality' depends on axioms: [propext, Classical.choice, Quot.sound]

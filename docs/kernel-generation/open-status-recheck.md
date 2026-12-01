@@ -1,0 +1,7 @@
+# Kernel-generation status recheck
+
+The current target is CP Conjecture9.2, not merely Conjecture9.3. A renewed bounded public search used the exact conjecture number and both antisymmetrizer/antisymmetriser spellings. It located no general resolution in the inspected results; earlier special-case work does not settle the stated decreasing-block problem. This is a bounded literature check, not a guarantee of worldwide priority.
+
+The directly re-read [2026 primary source](https://arxiv.org/html/2602.20861v1#S6.SS3.SSS3), Conjecture6.11(a), still conjectures that the exact conjugated antisymmetrizer generates the kernel. Its following paragraph identifies this as the CP§9 conjecture and distinguishes previously proved special cases. Remark6.12 separately records centrality as conjectural. Section6.3 explicitly retains the necessary partition (decreasing-order) condition for propagation. The arXiv abstract/history pages for 2001.11372 and 2602.20861 each still list only v1 when re-read in this check.
+
+A new direct request to https://lefttosolve.com/api/problems/arxiv-2001.11372 returned HTTP403; the web retrieval tool also could not access that endpoint. Therefore this check does not claim a refreshed live catalogue verdict. The successful dated API records under sources/ remain historical. The previously inspected PRs under the same catalogue ID concern the skew-tableau lemma, not the target kernel-generation conjecture. No PR has been opened by this project, and the owner’s hold remains in force.

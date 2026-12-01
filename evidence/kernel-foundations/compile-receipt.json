@@ -1,0 +1,1187 @@
+{
+  "ok": true,
+  "utc": "2026-12-01T13:49:06.669873+00:00",
+  "lean": "leanprover/lean4:v4.37.0-rc1",
+  "pins": {
+    "TauCeti": "91605393c18907b1fc127e1cd437538ba3767ebd",
+    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+  },
+  "selected": [
+    "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Young.PermutationModule",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Basic",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.Basic",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization",
+    "TauCeti.Combinatorics.Young.StandardTableau.Reading"
+  ],
+  "modules": [
+    {
+      "module": "TauCeti.Algebra.Algebra.Subalgebra.Prefix",
+      "sourceSha256": "a9ac98783f65a60563dc04f7c9b4dc01526b447999c201fafe8a83a094d8f076",
+      "oleanSha256": "1cb0e31eb4a992f542280b0ffb71a75efa8557bf9fbef2b39abbcc47b9635936"
+    },
+    {
+      "module": "TauCeti.Data.Fin.Basic",
+      "sourceSha256": "295a1e6234065875afe3835763ac2d6177440569c78120762e6808bd2f8ea690",
+      "oleanSha256": "7dfa608f926361310f21b940b61303a3ceed63f9b1b89a8c5e281596ef515b89"
+    },
+    {
+      "module": "TauCeti.Logic.Equiv.Basic",
+      "sourceSha256": "b3e4ef01e88b1e9f544036f95edb076e8d239888a0772efefe364730de2eac84",
+      "oleanSha256": "a611666bbe0b635c3b71752d72d2eaa4ef3b77e41af79e7fd203c60de5a8be92"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Basic",
+      "sourceSha256": "5e6347f6c0ae075b33a217e074fa357cc2917fa0db18b36dab2847bed68e26bf",
+      "oleanSha256": "7050b76e70408ac911334a0349ee99acc7cdfece8871c0b2709a35be79e9356a"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Artin",
+      "sourceSha256": "98062589891f08c61a7c64ff892531955640aa0859a962beebd6575d74e3622c",
+      "oleanSha256": "4e1bff6cf5e1fc15191f07001d8ea46094b8aacf3f2aee1565758df249d23b40"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Matrix",
+      "sourceSha256": "ad4a428cef054307c0dbe275d8797ca5cd1b87f4c4aa38ead91a844475e2cfce",
+      "oleanSha256": "04a668addd1ddebbbf0b8aa67874cb047de302b214c20d3db47225cca052987c"
+    },
+    {
+      "module": "TauCeti.Data.Int.Cast.Basic",
+      "sourceSha256": "eb4c1ec6ea087b9815fc8bbf99405882b1d265d0c8bbf594ddaf5e13777adb92",
+      "oleanSha256": "b2b67491e584c01193533cbc52c97e3b6c21127aef6835f84a5e0f4f70739a8a"
+    },
+    {
+      "module": "TauCeti.Data.Multiset.Fintype",
+      "sourceSha256": "7c115cd2804b6c0c362cdc722e467d3f9ac90b1b4eeb91ad83c16e1d1afba645",
+      "oleanSha256": "431c837e85dc076c235087d09b967d1873985a6c0364b32276c22aac9c363ed0"
+    },
+    {
+      "module": "TauCeti.Dynamics.ForwardOrbit",
+      "sourceSha256": "53c46088925d3a8dc7c6436942d9e14e13d1ead1df94f5267d55ec022cbf6c0b",
+      "oleanSha256": "2ae424bc915d199c3bc1310606350c187a8a0086ddbee231bc8fbb8a5f23a2a8"
+    },
+    {
+      "module": "TauCeti.GroupTheory.GroupAction.Orbit.Basic",
+      "sourceSha256": "4ad3a30e760e6b37eabcf577ea21a70dff2d451e5384f659592b46a7209ef303",
+      "oleanSha256": "6989164e7a17066531bf717b33358469231c5375ca6dbbcf0aca481579260ce7"
+    },
+    {
+      "module": "TauCeti.Algebra.Group.Subgroup.Map",
+      "sourceSha256": "9c463db3b2a82bfa32bf340e5dc805d53c613c232e0ca687e439affeefecbd3d",
+      "oleanSha256": "538da092e8af9aef2a7c9074026a360a05030d51e073c30a8dcb47ba966c634c"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Index.Basic",
+      "sourceSha256": "a3d75c2d2557103b508e160ce9e1f7842d2822820202f857fbfc75d850256a95",
+      "oleanSha256": "18fb423024b22e169b06a649db517355991b5e9ebc567d4788cab129567b474e"
+    },
+    {
+      "module": "TauCeti.GroupTheory.GroupAction.Orbit.Card",
+      "sourceSha256": "ecf88518ba3551b4a85dc9c2cb24e0fa36539f8afdcbd23ac75fa5dc08476381",
+      "oleanSha256": "9a42502929e76d117b795825ccf5c3c2c95ce41ef31ea4b1f38665b6e0cf63fa"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Basic",
+      "sourceSha256": "7e03cac6d69d25fc7c3c84af96026549b6115a7682e5a84d092f34cbd903bfec",
+      "oleanSha256": "1b968c006c126650f7e8a382d42c5e37adb0e4b9480294543a7fc1913a66b43e"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Fin",
+      "sourceSha256": "d307678e86b2aeea532d3ed9aeb370113131cb9935646c5b4e7d5d35abf3a48b",
+      "oleanSha256": "9407e3ac9f1cd5452efd5a61c2801967d619bd200f4d0de2b7577f3fb5241a65"
+    },
+    {
+      "module": "TauCeti.GroupTheory.QuotientGroup.KerEquiv",
+      "sourceSha256": "e24bcfb0d80784a99d6880e176e92cbf1775d7fb1033326a9cea48128c3130e3",
+      "oleanSha256": "7810a4d762b421cc1010479ff6d5bbb164b9a424831fb965870b300a91959d41"
+    },
+    {
+      "module": "TauCeti.GroupTheory.SpecificGroups.Braid.Basic",
+      "sourceSha256": "a2ac7b71defac51613f5c2093647a61de8406593633fe9c952fe5a839c9a3a7b",
+      "oleanSha256": "7139e5e5b9c6c32e0ec666d2b3f6e29fe24ca95386276bea5d41fbf311acb349"
+    },
+    {
+      "module": "TauCeti.Algebra.Algebra.Subalgebra.Lattice",
+      "sourceSha256": "16ba8c29a98cf9ce471ae9125601cd27157ff1bb4666fcc49ee65eb1fc2627fc",
+      "oleanSha256": "501dd935f0f95bf9c5ff1fde93e8883276c55bd613f3c03a7c4d04d375d2975a"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Infinite",
+      "sourceSha256": "a3e47de2e9e1c95f17c5b2aae74d3832fe759d81b5cf8f1d703a67b6b2016cb2",
+      "oleanSha256": "50e46038fea7685798d5bdb8a471f20fccba87b21922768fca09ec484bb16719"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Finite",
+      "sourceSha256": "7f96ec9b321e8887a914bf77e7a403b63e4e0bfa66d46bd4ec0d1d7ea00e2887",
+      "oleanSha256": "b5a65bfcec54e0f96732a1f08b3609bdf9a353705ff09844c20c0fc8105c3168"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.BraidEquivalence",
+      "sourceSha256": "62e4342533ee2ac57fbf17be11ef3fa365e3596313f7c620a3c66013236b7d9f",
+      "oleanSha256": "a9fac9a94635eb70327bd1580cb1eb711a1c725c4be0e8aed84569b74e0f89c1"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.StrongExchange",
+      "sourceSha256": "f9130f0a1608180a12f7ab9f03131e57b14920fd593c979c346353e87702868c",
+      "oleanSha256": "904bee98b74acdbbe1bb7ee51336908d3342146ce3ac6e17265fc6a36b4c8d0a"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Parabolic",
+      "sourceSha256": "93dea6730dc393473bb3e51822ff899e7795ab5ec03a77b1d50185fbe0b0c39b",
+      "oleanSha256": "29491b05677e97d9362a6f632e128705f689b242f1f21ff1439fadab6ea50bec"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Dihedral",
+      "sourceSha256": "f5be8480fb3d4f5ca2f54357cf7756806c3a32dbc7ce4ba7041f99c45fb19e60",
+      "oleanSha256": "44b34392ccdd6af07546db17eea2a904c2d7470cf8d907ce32d566fff889d78d"
+    },
+    {
+      "module": "TauCeti.Algebra.Module.Torsion.Basic",
+      "sourceSha256": "74ab0f8a369c415ac1d3bc59938537812a3dc7518cbe80f465f086b91a4049d6",
+      "oleanSha256": "1b6fe7acf6e73e31667e79c4aaa617f7e04f6912a2dc7a9e44f1998589ece19e"
+    },
+    {
+      "module": "TauCeti.Algebra.AddCircle",
+      "sourceSha256": "f889492a74641b2a5c4ec6129c3517b7ce0af9df954f8e80dbf9292ab4e76a3c",
+      "oleanSha256": "f14838c49f60699693eccccb4cf1382dc07f36664ccb4ad0f0db5c047503e55c"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.Trigonometric.Angle",
+      "sourceSha256": "09ddd4749c170e3135d0c5f3e4a966b1504766ba0720275eaa579a572ec8014d",
+      "oleanSha256": "1fc71c2bd406b12bbe45e2ca0129e2729219b838ca0f573dbf7efd8fdeb50ecc"
+    },
+    {
+      "module": "TauCeti.Data.Nat.Factorial.Basic",
+      "sourceSha256": "e45c38bea8a5e5b4967cda2c5ce253154a0cd56fd460219b47e6ced903d3c8e4",
+      "oleanSha256": "7df1903550c97eb09da9f3aea2f6042fa2fc9ef43c53d143958ef0e9bf40e795"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.Hyperbolic",
+      "sourceSha256": "5bc4e43d117ac72449f0560f3de8c6c244d7d86230e19215b8c32a47a086ac95",
+      "oleanSha256": "577177e5c708736a4aedb6a83e53e8b7f028f7ce3223606dc48d22e345e06706"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds",
+      "sourceSha256": "f4ffb5889af63dfd3355b6e5d5960ce9f14b8815830014fea23daf649c20b793",
+      "oleanSha256": "eb68cafbde04f41f57c025b5fadf2d1c195e51bb4f6eadb28e1f62fa41f05aa5"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Geometric.Basic",
+      "sourceSha256": "6d6ad86e152fadce726c00f3d077e7eb852df2dbab63bb0163d7788b23c57f1a",
+      "oleanSha256": "eeff5b31148aad089a3f282754e75838e1d76471e17225619fd325dce59d5558"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Matsumoto",
+      "sourceSha256": "64892e2cdee487ad98c98b4e9ca0f078ca3529d7eca2121187e0d3ed9df3f627",
+      "oleanSha256": "108721ca314505ed86aa30efc5bc6d674ddcaf866396e0024232cdb7c410c611"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Hecke.Basic",
+      "sourceSha256": "cc4a6292c077ca655139a75b7bcb9736ec3d6899e43f941fde09d1b5c6e876ab",
+      "oleanSha256": "ac1e9fa6bb70fa4cc81d103523861a5ac5f9050e0b025284a9ca6cb18c35f0d3"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Coxeter",
+      "sourceSha256": "aa022398ffface44e51d913146b0f32515807c29fe9b705dc8e311204db2d5c4",
+      "oleanSha256": "90b2335fa4ca84dfe0860255663c74460813ffd55873da38a03846d145016f66"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord",
+      "sourceSha256": "b0568323bdb3f32aa7392ceae41de39c4a3470923472f56ad67369969fe8ed35",
+      "oleanSha256": "67da3a651c14f560a49a32bb7d288505b39fef6284300e1962c9e746f5fc3f14"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Hecke.Operator",
+      "sourceSha256": "3004925a228c7659e90c988438d436c420c1bc97001696b9d27d586bd35cc59b",
+      "oleanSha256": "a83bf4064657b46b62202ff45242ced38b763dc3265e6ea0331b0ab861ec4612"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Hecke.Basis",
+      "sourceSha256": "ae2e576b942940150f09cc0b864749132c375cd2458ed80af75eaa45d19b7ae5",
+      "oleanSha256": "0c50edd3ccb9ffbc2d083d0184c6af926771f17c6761d8a6146bcdab07fefe35"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Basis",
+      "sourceSha256": "d2cd97e75644c9f9b8583ccc3a7c15f730bb8033a21539e23e8dab1eb23bea29",
+      "oleanSha256": "341a7bf989725bda24b581d58b47f09df1fa624288ab9046bfc612d9c84a8fd2"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Length",
+      "sourceSha256": "f5528959344bd9f89cc1b7633c6571c804e075be33a657ba1a33476f73422cf6",
+      "oleanSha256": "00123e3b7b653fb107a7e36f93b15e54ae49ec0ffd50c63eaceab58bd56f5866"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
+      "sourceSha256": "af188f8c617247d1ff3286f67e88214e7f8d4e5d2227fe8c1a60e86d1cf56b55",
+      "oleanSha256": "91b81986bc23ba54c5db82a4d707755d62372b73a331b65d65a1693b33b33292"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Basic",
+      "sourceSha256": "ba7ecdd95b0a432a5ba24bde203557d5b4cbe88cc6f9af3e80d26b8cec595ad3",
+      "oleanSha256": "e83de27584831c47cd301731fc4449c07841af6512d6c72669dad9a4497a7d26"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.Diagram",
+      "sourceSha256": "33fe0d9f6a11a32ac64fe04b6eefa3e65c0ba8e593a24e2a925a1539d08c1f39",
+      "oleanSha256": "64b95d603b2c2f2836e91b027dc3c88e66fca1a1e5b5f3e09369a548af24aabb"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.Corner",
+      "sourceSha256": "1f5f1cc08be664031c6206a04d3d347cd232c7bcac894ad62764414890576e86",
+      "oleanSha256": "8d2e0d67a2867a489ba7ac8e6278fac58bf49798116d90ea48b25d34d85b8038"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.HookLength.Basic",
+      "sourceSha256": "4f40b37e7dd424e77ae118f5f163fecd2d0da0010c83a4ee3682b28f40ca6aed",
+      "oleanSha256": "7d7b55b5c07241a4a81e95358d3d24c8aa86de47ae702a9e2f81896859337a16"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.Addable",
+      "sourceSha256": "50bdeef493169ccfdc6e9132c6fd75a5537b7ffcab2ddd0e80fe18d108249bb8",
+      "oleanSha256": "1a31cb3f29cf3e88424cdc95d3995573215f5ee07d334139b3c34c03471051c5"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content",
+      "sourceSha256": "76f9d8a36a74ee8c41acfa6c9c34ae6d3c77ae8736ce65fa54a3494448363fbc",
+      "oleanSha256": "b91c380249795843f0153670e9f55656ff8c3ab22716d77d41f2a4bf6730acf2"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Bruhat",
+      "sourceSha256": "23f630749c346a51761dda0cc1c8fb39615fae0290557954e9a0b2721ef5c8aa",
+      "oleanSha256": "c140fc76d1738f85d840979b8b9897b1b3405f5b2ee64d9de0bed1fbc71a0437"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.ExchangeCondition",
+      "sourceSha256": "4dbe0a49d2a33ba8e3ada46a273e0e41096e5a45269a9f7f333d82aea1f7f357",
+      "oleanSha256": "c681c51160f90e551e908184cf309d6ea28ddd159244fb850a37efb47cab313b"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Restriction",
+      "sourceSha256": "c0eb7016fe350f04ebafbd827bba1398bd47c94082ab98945f51c7f55a4ad30d",
+      "oleanSha256": "60878ffff970c604d0540e18288a0e46999c229b49cd01f600bf5220330bf4b1"
+    },
+    {
+      "module": "TauCeti.Data.Fin.Sum",
+      "sourceSha256": "892f66229f8155691a66d377db714a3e4e37cf17d408871a4455a4585fb75a55",
+      "oleanSha256": "195100ba2a7829db6438caca5951f6f6c00b9018c745397e1e05683495b19538"
+    },
+    {
+      "module": "TauCeti.Data.Finset.Inversions",
+      "sourceSha256": "38563192f3a2f8fdeedfcdf859d66bb8ec9bb77bb94ed84acba92c87880f31bf",
+      "oleanSha256": "e2abc16333cb6a6442dc01ffa10a02a0d18593592009232d61dd98603a92a0e5"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Inversion",
+      "sourceSha256": "cb87df4a105f4c38a9047c3048078f79a35723cdbe838a75329f99990ce57153",
+      "oleanSha256": "7fc8f99cdf6b08f1c83f096a8578703259a22a5e5eb7854a4e0fcfb4ceffb86f"
+    },
+    {
+      "module": "TauCeti.Data.List.Rotate",
+      "sourceSha256": "37b4e0128013112c83b000958ca30c38ec3734c23754a4e77d8ce6badc5c1659",
+      "oleanSha256": "171d2593bf305c48c19f507b0d009858d2559426016ae1c57234b3de2e98a9b8"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Coxeter",
+      "sourceSha256": "d4e2bf7525d47a774ce1ec8a7f4b977c77a3946c8cafe920fca8681b2b2eb757",
+      "oleanSha256": "8418b43da99b802d9619ea61d7805a05516d98d7a04309871cc39f8fe8527e60"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Embedding",
+      "sourceSha256": "99f1ca50c0e311c5820451a227b8eead1d47b5e7caa33fa7cc637c488360db57",
+      "oleanSha256": "96390c4f69e8e01ba38aca7faab98a5a5758bf22a7e4bb7b103a0156dbf8506a"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Finite",
+      "sourceSha256": "1dac6e2626235161278e1907deac3b17907413d97a17c6a2437728f81a345278",
+      "oleanSha256": "28682452da0f7bc8604c13455d5d7c1cfe7481cb4a9c1ef433f809c48215bf81"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.Tableau",
+      "sourceSha256": "369f1cfd3980c357c34753f1d308b95b3751cf7bbe0694aee271e3a77fa3f2b9",
+      "oleanSha256": "cb18b72a274a048b6d8d41c039c3843f4002e4d337c8df7ae324f6fee14d21cf"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.StandardTableau.Basic",
+      "sourceSha256": "41363931e084971caa3c2b745be4c0c81bf5116d4db384f8891e7f8ae93db425",
+      "oleanSha256": "70dd3f5d6b2f7a030f958204be7ffbb7e175db2b863568efbd4543743817b0a0"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.StandardTableau.Corner.Basic",
+      "sourceSha256": "f1b1d87575b2161975a98bb3c8f0090fdbd6c282c54670153cd76bfbd9523cf2",
+      "oleanSha256": "27c78894e0800a2692971801fd96b04de29fced9b369b504c45995ccb12b8dd4"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.Sublevel",
+      "sourceSha256": "b36b561cdf368c3493c21ff0e1c465a84ca02fb70af33ed38a60daa6f84f1b6d",
+      "oleanSha256": "3a343c25127f9249494a70bb62843bbeb19b62fae1b5325c77108b0904d44b04"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.StandardTableau.Order",
+      "sourceSha256": "1b7c9990cc33262e5bc3aaefc1970d323a44ead39e18a20d7361bdddf16da389",
+      "oleanSha256": "1e445da703f093a918eb372cbe870300b34419f07cbafd2795942a5d70542df8"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Enumerative.Partition.Basic",
+      "sourceSha256": "a26f44ce0aba0ee5bccdf3263db4957c04a45313d3b2511bd71a85d99358eb37",
+      "oleanSha256": "bd88d13f3f05c8c9f9a5f1ea34a3d7b230115ce01b69562b89c6043eefb5354a"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.Partitions",
+      "sourceSha256": "4af755fde63984b353754d906c21990bd5558be994144cd02b7800a8aea4543f",
+      "oleanSha256": "778ee1f7b8f48d763e65f513318b3003209d0e51fd4baca0c2a94892fcc046ed"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.StandardTableau.Separation",
+      "sourceSha256": "2989e7f3c0f28755b12f2f37bc4ed951f3b84528d35d54738278b622da84bd32",
+      "oleanSha256": "9904a556c3493aa510cde3b57d18c91e45521a3daa4dc988d9b885a1ddbb3d92"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.StandardTableau.Content",
+      "sourceSha256": "b5e63db8f51777775b9434ebfe38db12ccceee21615457ead9bce107aab858ed",
+      "oleanSha256": "3452c003ca7fd7d02ad4bd24ac1dbef70822e2d1ca2e35683fbbae378b2fbf07"
+    },
+    {
+      "module": "TauCeti.Logic.Function.Extend",
+      "sourceSha256": "a563e03eba0861a8a305e2718aa78079ad5eb3ffd09b0dc607d04499b2d880ae",
+      "oleanSha256": "856726afffb568244487735c4224d7932c8e3622dce70fcb1bee7177c95e9201"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.ExtendByZero",
+      "sourceSha256": "ecb1a972b86324d42f56e1618c89d88fb28dd50aadc836f2b00ef60a013812cd",
+      "oleanSha256": "65705c3010e6f06e92487c692594ed2f5b40c98da39920accac6e6dafdbac4e6"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal",
+      "sourceSha256": "c9342396958294aa6849092b3cc122efd12818e76ff01e14d7334524c8153468",
+      "oleanSha256": "2b232bad637ff1c6918bad1e14b977540dc7df94f90ef4df5b5480317fa0e60d"
+    },
+    {
+      "module": "TauCeti.Algebra.Module.LocalizedModule.Submodule",
+      "sourceSha256": "490831ea3d049ba7a54dc0c9f805f24c1036722a2f96b340fccfba89d1ec20b4",
+      "oleanSha256": "dda79008db3feba6becfd2c34c883dd997cdd97b001fafb063bc1b43ac38190f"
+    },
+    {
+      "module": "TauCeti.Algebra.Ring.Subgroup",
+      "sourceSha256": "353c55592e34b8bfa105d75d047c7eb6023c2873901e0855ce0225882db16314",
+      "oleanSha256": "e15a466e4f7193e79f11febb78f0e1582a7f8578c2156ca913bc007519678393"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.TensorProduct.ScalarExtension",
+      "sourceSha256": "413c61ca6500fa666ea271bfcc78afae78c84f8f8a1ac3e6e17ce986f05f18ab",
+      "oleanSha256": "c33a353eddefe1dc00008053f1e61f08b35102d6260f899bae1b332d4d32fa30"
+    },
+    {
+      "module": "TauCeti.Algebra.Module.Submodule.Map",
+      "sourceSha256": "95d3807b7e4c5bb4b7c98d6674abfded65c251804c63c76bfd572a1a1a8cac67",
+      "oleanSha256": "25315e85eac7cafa519cfe4e4db0541435c417402880a8d020b141572a46c8d4"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Index.Exact",
+      "sourceSha256": "7aa03a0b5a1c35efc98aae37495dc531b120254c7b2b318101a660ce92163697",
+      "oleanSha256": "c3170d01842dfe76113f351525a518d3c0dca071b7214bc99471056fba4b6a8c"
+    },
+    {
+      "module": "TauCeti.Algebra.Module.Submodule.Pointwise",
+      "sourceSha256": "5b66e0fb99cd7cc959d5f3a057e8a47ecb9f1c7a24e792655c90fe16f463f2be",
+      "oleanSha256": "78701fbb6634c0a1b478fa4920b1f09f2dcab4d05cd41930c2f4b95f904741d8"
+    },
+    {
+      "module": "TauCeti.Algebra.Module.Equiv.Basic",
+      "sourceSha256": "185e926410b64583c87ee6d2fe64ffbcc6a110d58a50062c1672282fb234c142",
+      "oleanSha256": "9efd5be30db4c71726a4dd6917dfb5f492e7fc8020f90e61acfe6c72e361cab2"
+    },
+    {
+      "module": "TauCeti.Algebra.Module.LinearMap.End",
+      "sourceSha256": "ceb687b0f1acc9f7bd206a4635f56331b1292c928687ad78041b84e479b2f1e6",
+      "oleanSha256": "945734f79b1cb6e5514470822059df4d9cf425f7fa9ee66e5b16c5f67a7beea2"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Span.Basic",
+      "sourceSha256": "400ae337e98d4851ae3e08f64a4e523dd15c5d4ed85be6fe9fc4e824a6789179",
+      "oleanSha256": "cc782c12c96c0750380f3937a48e58d5bcb7c6e88d1bbca0d544148bd197794f"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.LinearEquiv.Basic",
+      "sourceSha256": "861ab469773eddb78dd33c0697c81775cfc263d9d6f5c5c3aa6d8f36f8926778",
+      "oleanSha256": "c1561d67292c7945b824092736cb659b3a36849a37dbdd600377a04792361e8a"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis",
+      "sourceSha256": "9dedcdb4089e3de0d9e6169db5d929ed48b08365d1a2b07527be8a1dc215f979",
+      "oleanSha256": "b1773804d4604c922c172a889f9e7201b45ea976112d1eb0c42c8cc0e2e28573"
+    },
+    {
+      "module": "TauCeti.Algebra.Module.Lattice",
+      "sourceSha256": "f3020fd2583dd985336f7feb724102ebed139fb040d1a78ddfe0cf76963e340d",
+      "oleanSha256": "69222383a65514eaf2df58277103b716177388663ca84467ecde729eabd0b44e"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice",
+      "sourceSha256": "224ae2e1d1d16ca79e3371939c918f80c5194a21450e9061bd22eb1316536bc0",
+      "oleanSha256": "90766862b77455321ae10542034181947ed005a344f5aad9c32758420340de5c"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Matrix.Trace.IsIntegral",
+      "sourceSha256": "25a04052a4953687ff6a4cf8a53d4c7a62de6467493ebed564ec895c410f4e80",
+      "oleanSha256": "fad92ad5295f0cc456b6c02f600dd4d04395330b2dc1bc3cfdbc102db5c4d554"
+    },
+    {
+      "module": "TauCeti.RingTheory.Trace.Regular",
+      "sourceSha256": "12c3fee6b5018be6a58a16c381dc2dc7bf8729d5c11d171708220819b82d6ad3",
+      "oleanSha256": "0342c071e1754ee6f57ba54fbd7ec53faa135c8d0e89180e9c5e8c8f5eaa7512"
+    },
+    {
+      "module": "TauCeti.RingTheory.IntegralClosure.TensorProduct",
+      "sourceSha256": "ec1e16e317d63595a88f85d00e73db1797a4c1b63d818deeb68cd72398c94af2",
+      "oleanSha256": "57b700174d4a47a14a8c34f4b00373ff95570ad90ae721f9baa1456d25a9035b"
+    },
+    {
+      "module": "TauCeti.RingTheory.IntegralOrder.Basic",
+      "sourceSha256": "f617779fb2f64f7622366eccde497c30217b26e989edc7e858f66e72759e01b5",
+      "oleanSha256": "40c8acae34d3f08b03467ae556ec68fc5b37468a557f5177ec3c9869b5fa5f1f"
+    },
+    {
+      "module": "TauCeti.RingTheory.IntegralOrder.LeftOrder",
+      "sourceSha256": "23024e3643b2c3bd712dc17ad99111e47608075ba02f5b958398e7cb8b836c2a",
+      "oleanSha256": "0fb584ec1d83ec4384c7e8fabbe0be0b3e7b54f39e478b2ca5317ab3f7d40b25"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.End.Restrict",
+      "sourceSha256": "40b5ab03cc7652b86ef3fc229af1dd69ff637274b17e41fba9d3e3a3bc20e7e5",
+      "oleanSha256": "c93330dfed901b7bffa9f841ef05a82d37797de1aa482f90b3450b4730ca2635"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Submodule.Quotient",
+      "sourceSha256": "38208541de8532883f0e516775f883d41ff4cb69e287a1ef87f3d37e60d82fb2",
+      "oleanSha256": "da57a35a64013a0da0f93d31a2f02312cf8a7d2d409b192c6c5d0f6573244450"
+    },
+    {
+      "module": "TauCeti.RingTheory.Regular.Pair",
+      "sourceSha256": "8d9d759704d3d964bf2cc592d6fa0744133e4af88775dbc5868d7f132dbcd00c",
+      "oleanSha256": "74f39289a3a4842ed4e1a951ace64f138320b5b3274b00aaa62289b67cfe1d03"
+    },
+    {
+      "module": "TauCeti.RingTheory.Ideal.Operations",
+      "sourceSha256": "773f970ba5924087c14999ff7b74d7e5f6f08532c1518f59a982105ef84552a5",
+      "oleanSha256": "1e985aa6f3fe522a0ce15e29256bf530e6da13941b117b7daf7bbeecaa12340c"
+    },
+    {
+      "module": "TauCeti.RingTheory.Ideal.Extended",
+      "sourceSha256": "714d9b8a34de154304b205a5ef700724d2e8388f1d08db8c624a2ebae3edc76f",
+      "oleanSha256": "8b6c38ca223e8d41266722536ead9e4c9f7a4a31db94945b5e5555cd9f7734e7"
+    },
+    {
+      "module": "TauCeti.Algebra.Module.Submodule.MultiplierRing",
+      "sourceSha256": "e3be72f91bf3b4e9ddde3a91689e6cbb149f4ee0091889fd4c2cff2bc6d41b4f",
+      "oleanSha256": "34cc1c4ef4fa46ca18010f17c2d9f734b0187206b27b0a30f35d622028a12193"
+    },
+    {
+      "module": "TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic",
+      "sourceSha256": "3555276af50a4b41bdd4f166e088a33690df4eecd481b42b7387208db1337b65",
+      "oleanSha256": "354c063540cae7abd4f063f3f6d15b3a966660e27e44a624840c38a88469d37c"
+    },
+    {
+      "module": "TauCeti.Algebra.Algebra.Subalgebra.Pi",
+      "sourceSha256": "803a96e6673c6e3a3255891d6ad67341b128317c0499c484203f02ea278d02ab",
+      "oleanSha256": "5d86df95bf38ea2933d92b94f32054f8480c80bb9e83ad91b0630837827640f5"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.StandardTableau.Reading",
+      "sourceSha256": "272bf6d73b434b95eb03c8124f22cd9ce047b3ce3bb4ba65f1e198d6eef319ad",
+      "oleanSha256": "d8f00fd61feb2acdb6dcadc05bd90d18a227528be486b320a05b753eeab1dadb"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.StandardTableau.Swap",
+      "sourceSha256": "e222f98f7f1b172317e4d8846916fc5bf12fe719ba4c243d86d6d8a2164f6917",
+      "oleanSha256": "40629d71aa0b0ea40adff81358cfb9e0048ed695d5e0a9e8614d0ab3981b99a6"
+    },
+    {
+      "module": "TauCeti.Data.Matrix.Basis",
+      "sourceSha256": "81aaab069ecc660cacbfc9ccfec2bd3f06182c0991148a4ca841cc26e12623fc",
+      "oleanSha256": "1df15bc2be7c9cccde6f928521e379b6912ebcc87c2ef35d16eab0e62df34fb9"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Irreducible",
+      "sourceSha256": "01bd540fd8fbbc08f44039e3940d9751bb0537385968c15e1a4f6e04130b737b",
+      "oleanSha256": "f78684fa9934f1714889a31f77910b4f469f8929e3b6aa7563020129710f572b"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.RowInsertion",
+      "sourceSha256": "53a7f6950ef8bd8a2299a4d54d654695e260da7dda215e6b431857b793252444",
+      "oleanSha256": "04294aea9b55e7fec31707608f273d9055c8e2bfeb1bc5250cf26cc23372e455"
+    },
+    {
+      "module": "TauCeti.Data.List.GetD",
+      "sourceSha256": "748de4fd918347084a607c7b7d1dba7cd247fc273c62043b316e85bbb47635f3",
+      "oleanSha256": "4511b86d56450819fc745136e716366486ae0368a331ee2d063c54c81d0c6aec"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.Schensted.Basic",
+      "sourceSha256": "d5ab52941a8ce89f3d3dfa3c36443c8ffc61f9376143a99901dce048a37e29e9",
+      "oleanSha256": "ee8c92cb190064244ef2da18b71018da80771290efd05026121fa705f1380de9"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.Schensted.Shape",
+      "sourceSha256": "622995e174ebeeacfcc785feb564458ff28722be3a1f7f228a3a1dad82bab7ca",
+      "oleanSha256": "42011b3a5efb2c24beb5d482eca81eba0f486dd2312079bad5ba73007b84c96e"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.RobinsonSchensted",
+      "sourceSha256": "7fc9e0cec9ce8fd82b200fadf46ac99eac3f74fee697813da1aacae9550c2c89",
+      "oleanSha256": "7677ffac19d548c1c6ee32aae2263fc55d3771bf0fb2429550658fe103492f46"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.StandardTableau.LatticeWord",
+      "sourceSha256": "786dd120a9636bddcf5cd057f3dff82768aad6b001288b69cf909de2cd9de680",
+      "oleanSha256": "c20cbbd109228d83e32d5bf7f6b8b689949e97c39f54f150f7c3e85ad0e76a56"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.StandardTableau.Rows",
+      "sourceSha256": "a4945d1f1dff2bdbe443c6cc04e19b8ac39494ea00ec52aaf212bfa9577fd318",
+      "oleanSha256": "38027dbdd49da3359bec8ce4f3c1bf1d68777f4942483365826ddbeeaa5babfb"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.List",
+      "sourceSha256": "e1770412cac4a5b64bce2d229053e1cdb195d3ac7c31cb8a689c54b24c6d6d0d",
+      "oleanSha256": "b412b2a2fba0442941e24b6ffb4253b0f17d578c18fa94610d2aa9f93399a128"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.RSK",
+      "sourceSha256": "2b36998d52b740ab645f1eef8a6ec6f996e067e3f329346e23d184c36416d9a8",
+      "oleanSha256": "f8875d1c836e73397172f50b315ffb0b18c966482fb2ddbfd553ca3defe88c77"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
+      "sourceSha256": "e027ce6f8f8d51ad2dc6427f247f3e646d98dc7c291bb0f705cc2378d1218007",
+      "oleanSha256": "ceb3cb679e404671a5cba500a089ee22b8e367b57f235a9ff89248f43267c15e"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.StandardTableau.Corner.Fun",
+      "sourceSha256": "0e8334b7f9f89fd4eff202e208c3567e04bcfd3f5119bc6b66692df57308fd8f",
+      "oleanSha256": "df281147f2d1cea145e5f54b64ffae38c44899574405c8824374fda1cb6acafd"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching",
+      "sourceSha256": "7f9d9a1e4a497724c8e6c4262a2088856cfd036505aa8c3e1c3bbe16061c0a61",
+      "oleanSha256": "89970173ee25b9f9142bc4dd409ed5d8a4dd15a0a39b487913e8d96111da1c61"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.Basic",
+      "sourceSha256": "52613628a67dcebd1aac7c9dcf128ebd8403af53b9f8465b2f5b1aee98f147a5",
+      "oleanSha256": "a0d3cfe4fce77d5eff4e1d1db7cb937d3134521e8f0958a0e051f86d4d217715"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Hecke.Reverse",
+      "sourceSha256": "98fc43b49108e518d56034ec11c0f532f2721ff24ae56f8f85fd53ca84c6159a",
+      "oleanSha256": "92fd572c2e9f70dd7591ddf9e5748554c845dda4d2f584829857bd210669c916"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Reverse",
+      "sourceSha256": "4f2a1f3bb16e2e2bcea9916799a9cadb0f3de22267624dcf64205672d987abf8",
+      "oleanSha256": "9c8d7dc7bd15ffbb605f2bcde2df64932937af43ee12b97b791d3ef54d7b35e4"
+    },
+    {
+      "module": "TauCeti.Algebra.Ring.QuadraticPow",
+      "sourceSha256": "5759a9c2fa64b9135e557a85d91b404ae7cfbabb114893313bd8d75cffbfde5a",
+      "oleanSha256": "89bc8656f5c61936bcf1196b1be73328e23fb54c8276bc0ed598345e6a52fadc"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic",
+      "sourceSha256": "23cc8d6f4fdbebe9809ab45abd322ae09aee958d53aae4a8b6e5bd59fa1ff054",
+      "oleanSha256": "a0c5f553ef95099f8a52fc20feebdd10d9172beb9cc3cd262b32d3ae9a4802db"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule",
+      "sourceSha256": "f7c5541ce9697d8331de234d1e91a282367fbac17ebebe17b543762182c8d7af",
+      "oleanSha256": "a3ea13367f0c04616af4f4e425d7f38d0be6c159a810c8ba5adf07d53b190a88"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.GroupAlgebra",
+      "sourceSha256": "584e120bbc472f07500cea85c64d665bc5680e2555ecaf2dbc1e2bce555b6768",
+      "oleanSha256": "4fedf49a68536c1223765aa85347ee78fbbe672590fabe144e4ca9e29007fb6f"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.TensorProduct.Basic",
+      "sourceSha256": "8e2e322b5a3980311b6a6f17e2022b4df28beb9eec12ac45d74132417ff3740d",
+      "oleanSha256": "d909a08b523c74aa473c7516d03ab28339c7daffaefe500db0304098042a6204"
+    },
+    {
+      "module": "TauCeti.Algebra.Coalgebra.Convolution",
+      "sourceSha256": "a5926da26cff8a80d1fa5c5ed8126c6260e556e844cbd0253d32b1035c53a282",
+      "oleanSha256": "0e519a60bd8ef884d4e2bba5b5a08314bfb32ccab7690e547b43b45c8e8102ec"
+    },
+    {
+      "module": "TauCeti.Algebra.HopfAlgebra.Antipode",
+      "sourceSha256": "6d55263539fc81bbb75edc678ad1a76ab8bcc7f4648022f0f7ddc1088ad5df7a",
+      "oleanSha256": "d62fc63957e51583ac7ecf4c382bea6b67a88a5f86d68b6a8f5f683cd512f363"
+    },
+    {
+      "module": "TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum",
+      "sourceSha256": "1f0501d466f05ba408865772f6d67355ec5740451529c7b3b42c5d08d4f51093",
+      "oleanSha256": "31bc75b759c7d9bbbe10a0fc5da4b1d33c5db4921c07b6bd816e8da9ca307b9a"
+    },
+    {
+      "module": "TauCeti.Algebra.MonoidAlgebra.Antipode",
+      "sourceSha256": "423660d65833e618aa8cf6c58ef4bfcc6d1c84e6b73c9f29a51ba0de0901fc04",
+      "oleanSha256": "298dfe8c89b9f43cd5c02173530be509d475ff4dfb104d25a738e0204e8967cc"
+    },
+    {
+      "module": "TauCeti.Algebra.MonoidAlgebra.RightInvariant",
+      "sourceSha256": "5fd82dfb2ee9688a861441c20e3638b2ea46d15d3598828b246721c978d7bb03",
+      "oleanSha256": "043f16f86ee1580738cd8b9b68525e2746853746d2ae60ef28f2de7d86a7baf8"
+    },
+    {
+      "module": "TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic",
+      "sourceSha256": "3863577fd73c44becba8c88fa01bf9d56787a8c6cadc2a375e611f696e652952",
+      "oleanSha256": "3ddbf9c3748de9207ce02bd82985c7905526da41e0d7f785bcdf8d9c053586ad"
+    },
+    {
+      "module": "TauCeti.Data.Finsupp.MapDomain",
+      "sourceSha256": "f0cc715e2258b857835336be52f11a98e53cb7662e83d15300322b55c11a9563",
+      "oleanSha256": "97f3ca9ff11613d5b0b1ff1b020d2656e64af15132c7ffe23a322f2316e6c466"
+    },
+    {
+      "module": "TauCeti.Algebra.MonoidAlgebra.MapDomain",
+      "sourceSha256": "a37a2c97543fa94ca6ebaf067a6382c69271dc6ea8d85d92f5cd9fa9ca46abf4",
+      "oleanSha256": "9c7249dd413dfd6eba595460dd4c33694b72fb2b352079829fee2bbc10675359"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Intertwining",
+      "sourceSha256": "73314ae0f86a381417e823b63efe177b32e350bbeb971241f721072dc551a17b",
+      "oleanSha256": "cd10cd6a08dd7b912618111002c5d26594ee04894fd69daa48df2292a72a9b5a"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.AsAlgebraHom",
+      "sourceSha256": "5c3962c1d2d3fa816d9324c3aaf9bb4c17d94d2fb8add244c5c6d951d83d5b97",
+      "oleanSha256": "64548315349d6012d762940bafd0a1b63dc085ab5f53e9356a5f27dd06b0a510"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.SubgroupCharSum",
+      "sourceSha256": "65b69b7f239eb22f2ddf6857f12b6897f4e0039903737aefab2c75949ccee8ca",
+      "oleanSha256": "f5f77f660402d6a9a2457ac67c2f9110f46252ca819e51a2ccac4c6700027879"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+      "sourceSha256": "bd1eda6b6266beab53355c7f439fd0aefa20008cec9b5da691019275484633b6",
+      "oleanSha256": "cc76a8d6066660cdbe5cde96ea36ab6a7786a743f3bb6d8440dd5646c7aa26c2"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.RowColumnSubgroup",
+      "sourceSha256": "744079499735d3bfa492cda2cfdd6db8c7e351248f8b13c4fe50b437a0e9647a",
+      "oleanSha256": "cf4e2d739d78fb8b938cae73771ad56b2ad005d576de41b3d33b699173ad4226"
+    },
+    {
+      "module": "TauCeti.Algebra.MonoidAlgebra.CharacterTwist",
+      "sourceSha256": "cb9735553a1f7469b33d41b4f02f279ae42aaab877cfaa25904f21acd262553e",
+      "oleanSha256": "a71ce2071b6aceedfd757760e81a4e3c295a510da625db6b254777b19d2faecc"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Partition",
+      "sourceSha256": "8ccd1f01251375750bd86a91e513e3081581ee3c61a030150f2de5a7a35df4ff",
+      "oleanSha256": "5459e23090ce1d70200cc6108d427ec32fc5d930aaab8d0475a594453b289e40"
+    },
+    {
+      "module": "TauCeti.GroupTheory.GroupAction.Closure",
+      "sourceSha256": "533f4efff41d0ce9317355e9cd993c4009a2a1088d75fd61678de45810698c0b",
+      "oleanSha256": "57276d79161dd7674891cb062d73f3d28a89761172fe23cd5c9e7d6fd36b100f"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Cycle.Colouring",
+      "sourceSha256": "2ef763f39ced44208aa03cfaef41d9b478659e01637cef26e8f2330c6d2d2a01",
+      "oleanSha256": "b7c80d488139574b7dab9901632821ff7d39191f3d6a1267988454e6a4b5d342"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.ProdCongr",
+      "sourceSha256": "9bd809dc366adcec76a0b6b4eecb5e9a50a11f89b1aaabf47b19d9d0c976c2a3",
+      "oleanSha256": "da20454cde1d7265227b352a0d2f6e4c3f0643096bfffc20a9a3fa181511c55a"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.OrbitCount.Basic",
+      "sourceSha256": "73fab1bbf61c73f884672954db118006dd729fa9607f5ce7e80da641237986ef",
+      "oleanSha256": "deafd0aa3b82712717be700484ee1cbedaee0ea3ccfe5ed715530894a8510f1b"
+    },
+    {
+      "module": "TauCeti.Algebra.Group.NormalizerQuotient.Basic",
+      "sourceSha256": "bd219c8fdf0b187abc4eeecf7e8ba3d0ba8ea01279f370f4a51f2e57c8968d51",
+      "oleanSha256": "103d316cdac4c018a29201235439231f19f32f4820bf672b177054710ef65392"
+    },
+    {
+      "module": "TauCeti.Data.Setoid.Basic",
+      "sourceSha256": "adf3d3a3cd3e154d61d31c785d43e65db2f5d94d0b19acab29764af945ead06f",
+      "oleanSha256": "b16168eed539e9d6bf805bf91ac660ef1125d339c67cc755d673e4402435d2c9"
+    },
+    {
+      "module": "TauCeti.Algebra.GroupAction.OrbitRelQuotient",
+      "sourceSha256": "657f8ead59bbb15679c8606f04a5a0f67eae9b15c844fa6684b7a7899572990d",
+      "oleanSha256": "b2c2de4773d25de96cc8f41fcd1731e9e2eea782a93e00c6d8b8a82c66ae1d07"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.SwapFactors",
+      "sourceSha256": "31e018e071d48619c192ae1549848c0a5d630919f6fd5b0a009391ad55cc2d60",
+      "oleanSha256": "f0cdf6a3d962396c78efd826d2af695334de6bd913cfd59957839eda7f5a7d38"
+    },
+    {
+      "module": "TauCeti.Algebra.Group.Action.End",
+      "sourceSha256": "f4711b7576110af79e503bc97bd6aa78b9cac34ca424e38fe23c784e071c1ada",
+      "oleanSha256": "580a13aa3e4171141cac89d4db61042ecab0116c183a2956b684045a0b8a309a"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+      "sourceSha256": "88d59a9478febb95632061688ec51b8bfc22e00b4531cba4b82fb52615b09682",
+      "oleanSha256": "a775aa741b7d9553a52d22e38fd1ae8a35e73b5836d6eccfe9a5c26fdba7e07c"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.SumCongr",
+      "sourceSha256": "0754ec7404fbe0cb4a41569ee9c0ca0dda0b0821cf82af3e82ab18d030d97bcd",
+      "oleanSha256": "3cd8146121e2dd9ef173db43d0b4e652a706513ca90c70f0b861f2d7c35574d0"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.SignCharacter",
+      "sourceSha256": "a983648977b93c9fe8f819baf66ee325de2853e7512029ce6b61ad126c4d8e48",
+      "oleanSha256": "b3cc9c60331d20a26fe3e4c3ba9df44d344cf919408509fe5bc01b1d9570f7cf"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.Symmetrizer",
+      "sourceSha256": "129be9ee364702be1bd544e2647cd7af72557c7db166317cbbc4ace81ef94b65",
+      "oleanSha256": "098edb50fc29953f03b2304df172374494e87e10ed8a7e4426a4a1e8c183308a"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Basic",
+      "sourceSha256": "ec96342593d423a1f3a0931280db71194e64045f4ebac4a7692eaf8f3e1a3648",
+      "oleanSha256": "d1f2d9b1933522cbb95c9cd95d7d1acba201b29af3801423265e8a1662becaa4"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.TableauSubgroupConjugacy",
+      "sourceSha256": "9eea73eb3c51e415a4b1c1abbe1367adbb23de9844497faf74591aaa9466dfa8",
+      "oleanSha256": "18322e89c9177dc8f6f31ad47406920cac1a8caada64bc32c98ad4680c23d569"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Coxeter.Poincare",
+      "sourceSha256": "ceb05e822d56c693dc111a590ad5266240fc5f2a35c1c5dbd18c9228427d2129",
+      "oleanSha256": "be0aa346e7dd50d3e8ce9cf490ebe9430dd82b029d29dacd06073f8ec67fb5cf"
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Poincare",
+      "sourceSha256": "e1ae747ec7ea1b056f743f85a15e1fb7e0b666920bd74568f915196f0f126659",
+      "oleanSha256": "a476e18f5306b3c27fe850daa72cdaefa75cb1299630d2495d47e241ffe0a991"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic",
+      "sourceSha256": "45b2387f4b5c32a7f41574ca84349b771aaeba72cd8fa0db17b5a68f29ffb5ac",
+      "oleanSha256": "e364787e5cb4db01cfa839538cb5ea1d93ad631ed0b74124831aed866a3c3cab"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Young.Symmetrizer",
+      "sourceSha256": "381d088a7dc74f0d8a2ee64ee76cd86e8aa74999e63bb75db8142457c23111b6",
+      "oleanSha256": "a3508173a094f261e225900421b06b5dcb78e3625020960a6e34a8534e5eb15a"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Young.RowStandardTableau",
+      "sourceSha256": "6e441ea51141a3f079bc0bb85b5e3460144962dc1b39d5d0a55322b2b6e907fe",
+      "oleanSha256": "09443bef5473c700a1ee6c9135de47a6a24b5f5d0b63571f928503c8c835e50d"
+    },
+    {
+      "module": "TauCeti.Algebra.Order.BigOperators.Sum.Min",
+      "sourceSha256": "bbae6c9fea6ad14531b4710dd6e659cd8ab00701975e61a5445d23d35e910ce5",
+      "oleanSha256": "a380bd1962c10a5a68186f0bba604013bd87377b82493ca96ce407d00c24733f"
+    },
+    {
+      "module": "TauCeti.Data.List.Lex",
+      "sourceSha256": "e267d07a987406c7163d659663e38abccfd04232e65702fbba433699d15e9788",
+      "oleanSha256": "c604ce9573647131f245a4b5ab629b44e3eef699085264d17b67d9a151741928"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Enumerative.Partition.Dominance",
+      "sourceSha256": "d8b622d0d527ae55f22f3b45bef8b0d614b1a08ebcc76360925d388f2bc033d0",
+      "oleanSha256": "48cac6c4d7eae4813ffcdc39fe9607e14171ff1f9e7e5b5023b0e2ab9b588ece"
+    },
+    {
+      "module": "TauCeti.Combinatorics.Enumerative.Partition.Conjugate",
+      "sourceSha256": "79fc9f28136ff2d573d39c2c257c26e5260246c575b558eedb1789971a8509af",
+      "oleanSha256": "a906c1168a7f51c4eb4153164f777411018d09cf512f5da85d7c9b0e9b5940ca"
+    },
+    {
+      "module": "TauCeti.Algebra.BigOperators.Group.List",
+      "sourceSha256": "550979f56acb15c318bd8c79cd9564b898e07faec722bd2cff83f668b69b2d60",
+      "oleanSha256": "f98ebdc1e716c0428ba4558aa3f3595113e3bfc11dd81e4aaf6b017f044fbd25"
+    },
+    {
+      "module": "TauCeti.Algebra.Group.Subgroup.Finite",
+      "sourceSha256": "37cf2c64b3a79fc1eac993c6550026cf5edc33ee672b5e2647af0717920050ef",
+      "oleanSha256": "52a10c8ea49df55e75abf4a03f56381528055c41cbc49e09b6c4ceb91d81bdc9"
+    },
+    {
+      "module": "TauCeti.Algebra.Group.Subgroup.Pointwise",
+      "sourceSha256": "5ef8bb62ef8f5e67472c3b3aa6def143368733dfd5c74a3543df6bb0ef785648",
+      "oleanSha256": "63bee71f5dad4f85af14e9b13a7d7301174c6b2d065a6facf8e251ed77562350"
+    },
+    {
+      "module": "TauCeti.GroupTheory.QuotientGroup.Basic",
+      "sourceSha256": "454b80ab992eb382c63750ad2883706bed7968e0187e9b6fe6b7b56536a6b189",
+      "oleanSha256": "6918a349d402cfe5c58d3ca10519226845b00280c50f93804c3f92c33af27559"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Subrepresentation",
+      "sourceSha256": "8d178906a4808a3826e52d61a0a27680d1d28acde3b15726fe0aa545df2df80d",
+      "oleanSha256": "148726fcb9f9ba038b7771544c1df6119c0ce616249a50b070984494a02346ab"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.PermutationForm",
+      "sourceSha256": "f9f8086a06c298dc010bc0dc445040236ee3a215de21791f440fb35f424a85c0",
+      "oleanSha256": "5a3a26ca7b08b0bbdec16ff4495dedd2a2501a9efb2eed4347fe190406ccd787"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Induction.Projection",
+      "sourceSha256": "eefa1700589fcf220dacb04ab09365b2ba3f2e9fa0ca438f5b89d88eca8a5533",
+      "oleanSha256": "56b6f715dfd2fa0f9bcb7c6a7ad66479ada8ecf4619618861e845bb97aff6ff6"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Trace.Basic",
+      "sourceSha256": "77484e7d6928b6a0baed94a5c0f8a10e37fe9811a40a432e3f4736c88ced0b1c",
+      "oleanSha256": "320a37b0c7c0fd3f32146483d8a33ab45c28f1b322c217299b228e965b21a2b7"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+      "sourceSha256": "69e4906e56e2658a99dacea9fba23b39d0c5a12a9dd032ee49bccd1aa10a0e1a",
+      "oleanSha256": "0128ee17bb33104b2c12be150b49c528632a09109aafba78806028784e3d975c"
+    },
+    {
+      "module": "TauCeti.Algebra.Module.LinearMap.UnitSMul",
+      "sourceSha256": "e09bd70044093eb57d3935d469c80d20f826844e5e5defc2d97cd7c014f8de2d",
+      "oleanSha256": "78d11fde9d3a128bcb48aa2c86f630b893c15dfd2269139f44e9f75173672972"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Span.FiniteRange",
+      "sourceSha256": "d178ae149d1bdae64614a6849b090d72ea7407fee858cee6b32f948cb348a711",
+      "oleanSha256": "13c2cbc5e3a46940ddce236e088b4141721189a0bbfadec6219346feb88aa528"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.GFinite",
+      "sourceSha256": "0b418106fc10f6cea363cfdf05017298e828b4184bca709e5225e3817b9fc52d",
+      "oleanSha256": "3cba7f9ec83f2b10cbc52d6fb13e05d86c36d1b8c3c987f04bc9c3a153fba1ec"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.End.Basic",
+      "sourceSha256": "a76ecb05ffb46399212121e0c3ab8034dd66553e7ad60a149023d1dd70f0bd37",
+      "oleanSha256": "fc51d1c9e222c31ceba3bce924363c7f516065f289c71209fbcd6a0b680dc392"
+    },
+    {
+      "module": "TauCeti.RingTheory.LocalRing.Basic",
+      "sourceSha256": "d65aa916dae73006ec6064a01839ec1f314dc3f05898434f624fc673b23d865d",
+      "oleanSha256": "5939c5b9a7b43298cb5c07020b495ce816e1e39a3af50c134d031719a55a7bcd"
+    },
+    {
+      "module": "TauCeti.RingTheory.KrullSchmidt.Indecomposable",
+      "sourceSha256": "218566329e0bffb955cdc397d2c8566f3212f59807bc046fbe898f4c87569542",
+      "oleanSha256": "14b04fd01e6eec49aed8c8a03a838ba15633233236ceb73c6c99a347036fa363"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.End.Centralizer",
+      "sourceSha256": "e0ec3dc93896874fbd402d2799636408816892ea430ceb0375c5b1e9071fb115",
+      "oleanSha256": "622eee3fcd7abaf392ac3bcfadccf22bb6f186ced1c48172938da4b89d4a91ae"
+    },
+    {
+      "module": "TauCeti.Algebra.Module.Generator",
+      "sourceSha256": "ca7f39be2e60e16815ce706e0c69d8474270129ba3ea213c9b224ccba3255174",
+      "oleanSha256": "2aac62e4d8459f1feaf12b496e7c55d9aa51de319b80157367289283b9283496"
+    },
+    {
+      "module": "TauCeti.RingTheory.SimpleModule.Basic",
+      "sourceSha256": "90827dbc1edd0bd6f1f729a8e01328d3fb2c6e3f88a47ca27d0aa805c1d0b374",
+      "oleanSha256": "9f82dc15b8f959a6c363684f25425cea0d9ca061978a9a9d7fecd9d12cf19fbe"
+    },
+    {
+      "module": "TauCeti.RingTheory.Semisimple.DoubleCentralizer",
+      "sourceSha256": "147bbce67b04c65753c932c866988ffb68a19c6b802911f6a6908a81ae9a16bf",
+      "oleanSha256": "0567534a3f35f4b126e9bf33f02f5450907d35ba21b69a664aee2fe70cb84980"
+    },
+    {
+      "module": "TauCeti.RingTheory.Semisimple.Schur",
+      "sourceSha256": "d950e23a7ce0ce3db3f04ae48d2605055f8aeeb601d9d105a620dd55017d5845",
+      "oleanSha256": "cb1cad1edb507041ef628cd65cd79e388c1c6e9515d89cd744aec65b7dfdf4c5"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.TensorProduct.Basis",
+      "sourceSha256": "808902730388bb79eb344f3797ef82a34d3f837784eb6ef5602b1bc8cbb13d04",
+      "oleanSha256": "bb259f4cea1e25c6133a1765ebcd2dfa948b74529f28da260b38a3850d16c3aa"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.TensorProduct.Separation",
+      "sourceSha256": "0b1841421fabd92347938c09eecdacd2bdbb216ba88cccadb31f2e5e8f7af3fa",
+      "oleanSha256": "c73518fd150ba2c035bf1a946c48718e8ac6d01557fab6298c527d1faa353a51"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Irreducible",
+      "sourceSha256": "bad7b672f9b040e2f341e9e713d28ab621379cad83dfc17c47b8aa65884a4dea",
+      "oleanSha256": "9c6016fac538b2f49a010de429f3355d4579ed65f70b5a7caa0d80dd174eb485"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.AsModule",
+      "sourceSha256": "a67fc713646fa7f633713a7ef767c9f0a4705565c0e55f24aaad206625bc9de6",
+      "oleanSha256": "854418ed3ab2f8e2e192fd26d568988c1082004fa7a66d4d10e6638494c56e2b"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Finsupp",
+      "sourceSha256": "d5e3bf464f5212ffffad158543853f59b95d0f071799b71b2fbaae55b14d6d69",
+      "oleanSha256": "da01c0dd8e347b2d226bbdc66176ba7bd79222bedff4a1aeb3e2c125ea6effb1"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Invariants",
+      "sourceSha256": "12606112f443f85477607ca69e5199f0cc50f4829979ad334a602c5d22c341fa",
+      "oleanSha256": "7e89968556de7c77a461dee93aaa30cc1301d6ff502e08e5dddc5e556f5d918f"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.FiniteDimensional.LinearMap",
+      "sourceSha256": "6191c1703611a723a9fbcfd03e989de8a7e06aec26f69282f2a675c10bec38e5",
+      "oleanSha256": "20f252e510aae3537bb8677407eb76f9be43766193b0060846a4f3a939240acb"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Character.Basic",
+      "sourceSha256": "b3c69b715a58904b0faa07f4f46165ef5fe0aca5128b12569dd3a2283bf4201e",
+      "oleanSha256": "d40e32df6bacd43f39d2283cdf54c6078da1cb335d48c883ec2d22c87550591d"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+      "sourceSha256": "1a04905be93d59a919110f836296f3664f413c73ea0417ae81cd3db5386dfb04",
+      "oleanSha256": "cb5243d19c40d5189f6699f369759ea7b58b342f3cf7e5c1727cc16681144398"
+    },
+    {
+      "module": "TauCeti.CategoryTheory.Linear.FullyFaithful",
+      "sourceSha256": "a9e2e840f951a10cacbf575c3f749554bd2596fd67a3055cca293fb782226d6e",
+      "oleanSha256": "bf53720e28b4c4648a3b3f6e2bc9d6ce5b83326bea776552d39a257daaf60e49"
+    },
+    {
+      "module": "TauCeti.CategoryTheory.Action.Restriction",
+      "sourceSha256": "4ba88adc78b1ac453b6c82b6742592c145233fa041b79be93e5ff25a939ec733",
+      "oleanSha256": "badef22d0c83a5b57f53c6594b0701df459174b411e3c033f4d73229778ed0dc"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Rep.ChangeOfGroup",
+      "sourceSha256": "42e58f8b2d7635c7cb046d7e1cce0f5811c62cb030c44b26143b66ff61ddcede",
+      "oleanSha256": "936ae9bda530bbc46b4b11be144f57c3a9f51ce9d2fd4b6b36f20cb3d971f363"
+    },
+    {
+      "module": "TauCeti.CategoryTheory.Skeletal",
+      "sourceSha256": "e826263c7eab66ce3688890510a0746bfb4cfdfb8b50b3995ebac664394a01b5",
+      "oleanSha256": "396d94262bbf3efba0414fec92df35a4b5862f25552ba3e57fc3ec5c7a3aa0f4"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Rep.Subrepresentation",
+      "sourceSha256": "5ef6b6896f5afa18ca038a971ef5affde158308bbf4515261b1e1b5bbc4675d7",
+      "oleanSha256": "efd1f2bdf5bbc44a63fe4172d16b5efb2b669069483a9257a1f7ff4a8edfb3dd"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Simple.Basic",
+      "sourceSha256": "9937d221a1f4713222a2757ef1a4ee7b204c6db37461e22167bfa9be899d36de",
+      "oleanSha256": "86e4ef6c114c8bcbc45456edfd4cbe7b57a48ed0b0ed77109d0498413f65f62c"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Quotient",
+      "sourceSha256": "788cc134626603d15279ffbf40868c584ae756c4b2177ebecc2f6c038c425bb2",
+      "oleanSha256": "1601b8075980e126d3eb962d9fe397935cfeccd56e9a070e9e3518cee95d7bd1"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Induction.Restriction",
+      "sourceSha256": "38a8ff9169945a4092f55b3b54ccc93ab991accd0c156eb7e0b69fdbebac4f66",
+      "oleanSha256": "f3761b4a96b6249e352974fb2549ce4cc23d31da8a90b34f1f8198540a8bb7a4"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.OfMulAction",
+      "sourceSha256": "ee153251fcf5964901c86fab4fbf7b1556083c554d2d19b5f096a029bc00f4b7",
+      "oleanSha256": "740a78f1bb1f25cab2e87b532c47350b647551b1844d2472e72700453459498c"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Trace.Prod",
+      "sourceSha256": "bdd46ad85287c9a370438e808ba1b7e55ec05a3053de206ef01e5f9ef1f8004c",
+      "oleanSha256": "9f7adfce6bc48330d214ad9815b85131ec035679841a48632f5e66eef5592f4b"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Trace.Exact",
+      "sourceSha256": "02869524c53e71571eff6914ae90bd0681c1eb189ca5a8d19d8c185455687629",
+      "oleanSha256": "46b641c482be20b91f2ba5533fc9e93e492759da991fe68bbf34692b1e108aa2"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Coset",
+      "sourceSha256": "4769c4cb6187bbefaed70782d683ae8c57bf1a488c1fe1cf91840869c004c73e",
+      "oleanSha256": "c1eb4a85e10b8620d0ed8b0ecbc69b5408654c2d6c3a51accc613c0b149fac20"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.WeightSpace",
+      "sourceSha256": "1602a5c68ca4ef7043b81d1a8b7b104d2b8d35d9b55fe727cdd5def2f061d772",
+      "oleanSha256": "3794acb9cc048eabef694abefc5a9b0baa1b9770fe44a24cad2d1b77d73ac176"
+    },
+    {
+      "module": "TauCeti.GroupTheory.GroupAction.PiTransport",
+      "sourceSha256": "5486f02a47ab439723945ba2a00553a2c741aaa901dd828e246be9f8b3ea5aad",
+      "oleanSha256": "544cd7cd97b3c494456da58a37df391fd062e983ef59ebf6b1c208cda3584cb5"
+    },
+    {
+      "module": "TauCeti.Topology.LocallyConstant.Basic",
+      "sourceSha256": "c8fba9fa86dde195a9dd31dd840fa858aba52b503ebf6e06a7afe9d3d189656c",
+      "oleanSha256": "9fa251ae26e3ccf18abf9f5770b0a5e7d248021f7f7cf73b36c97a444292037e"
+    },
+    {
+      "module": "TauCeti.Topology.LocallyConstant.Compact",
+      "sourceSha256": "b5f662e70d30a70236d4c86bd8e8c54400d41981824ecc444bb54519c49d6bc7",
+      "oleanSha256": "f33af4d79f51854fe71ff60358bcf6c3b890d922d793fb3d0520627152eb2371"
+    },
+    {
+      "module": "TauCeti.Topology.ContinuousMap.LocallyConstant",
+      "sourceSha256": "bdd3a1c2868559dd1bd035ac31c4761194229848d3799ac40c7087098dc96db1",
+      "oleanSha256": "4ac94ae7af69bb2dd5c494512d28a86a20a74a37f504d514ef38e26c08a9fee4"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.Group.LocallyConstant",
+      "sourceSha256": "383adf261ed71bf2d53202bb91c6e6a27a8244aa81b88a05cae162c0690163bc",
+      "oleanSha256": "7ef5b1a6bfd6f420d124003edfbbb4c2c3256b42edab953b39a9016ffdfe2f57"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Coinduced",
+      "sourceSha256": "64187476ddf69c340e55c6e7ad2d52063a5f1a4d1b0acb72855def14d87d4da2",
+      "oleanSha256": "64a9cbbae77c1d97fbb0e71189c0625856bde7bdaf2d9b2359558dc973be6190"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Induction.Transitivity",
+      "sourceSha256": "e4ceb09006681b14f46946e522cc8e8bbd243cb18d9af983e0308a4d63cf5e52",
+      "oleanSha256": "0f7a1ebc9fbadcc783dfc69b4ed80e89bb25fdddae31a5ef08c96b79c42ce564"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.FreeOfBasis",
+      "sourceSha256": "ac6d2f95273fd692d2f986658ed1959c97bb45afd33a6e45567c6c928340c0d8",
+      "oleanSha256": "e307c0db673ab27ac053974c58029ad81029718075656d73870b310cefd40714"
+    },
+    {
+      "module": "TauCeti.GroupTheory.GroupAction.Free",
+      "sourceSha256": "7c702d367c020bc960c166859e2327da11a410409dee6324b94373ef6f2e1d93",
+      "oleanSha256": "f75fb3e356c2da51a64a8bbdbdfdd1939ce6d0568624d60b501359957cacf8f5"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Rep.OfMulAction",
+      "sourceSha256": "c3e47bd58722c903538614056c24a2558806b0e796a12b67fafcf7f15fe37302",
+      "oleanSha256": "ef367a9a693f7e8032a1ad66acd4cba634a213f4ca4586105921cc6756a03063"
+    },
+    {
+      "module": "TauCeti.Algebra.MonoidAlgebra.Basis",
+      "sourceSha256": "9296e160c0fbe8b34672a889420f47bc522a7db5c050b44f82736062c65a1736",
+      "oleanSha256": "24bb40eef0f419d5bc3e4c18f0f45e2f369b3fdca42ff0ffd751bd96055132fa"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Coinvariants",
+      "sourceSha256": "be18277cb85b3fbe420cb909ab010c4197fc22714f17611dc95e6b9e9a362fa7",
+      "oleanSha256": "58aec494291c963a34e61d679151e7a7c6d1d39309e7a258f64b9c6fd43b6acc"
+    },
+    {
+      "module": "TauCeti.Algebra.Exact.Pi",
+      "sourceSha256": "1c53f9b1df4f7b604a4827e04bee160b2fbe38eec36779199f7295be906ec86a",
+      "oleanSha256": "66df635895991351becbc3d6d851f5872c707df489319b09c9bc885e251ec3cb"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Rep.TensorShortExact",
+      "sourceSha256": "1ab38d03f3b08e59176b7b1cba3ce3f22ff0580dddad4b14f32f5cec1a69c5e5",
+      "oleanSha256": "97aacb923ba173efaa6268f7481923682b270dc3510e7346e729a309a931c58f"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Pi.Basic",
+      "sourceSha256": "9055e402c08c6a74c480b1cdf256886a00af42f8ea0b506d8880772862881555",
+      "oleanSha256": "48fc955e10f828b0db41f244af95ef709cb547a7424a9cc827f544f11e16b8bf"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Stabilizer",
+      "sourceSha256": "ffb3238507ff72feb1c0198d233fc160426274458c0caebf470af9affc8afaa7",
+      "oleanSha256": "b0e7d044ef174e15cab95f3c5e4257bfe1ffad7f0cdca21308373699c23280c7"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.OfMulAction.Coset.Lift",
+      "sourceSha256": "4013f9bad5529ff090ad5fc8deb665618a7738736adeefc2aa9e5142f11f8f88",
+      "oleanSha256": "86627f7beb0a50e8923db8366608e32b616f1c8b11c642a11c22049f8dc35731"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Induction.Permutation",
+      "sourceSha256": "58c3ee7da2ff5e5b65076148dac28dc968e1a219abb800b4a968a150098e5b1d",
+      "oleanSha256": "ceb3c93464835a4dbf40d1200fee9d185855fb0450cefa8100270b260f2fc9e9"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.PermutationModule.Basic",
+      "sourceSha256": "951ae5b68969c06c033aea85957ffba26b781818156d219ce5cec02d7c23413f",
+      "oleanSha256": "49accc98c28e319232546bcbe38673292f6c6e1096398302c1517d817f6dfc6f"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.PermutationModule.Form",
+      "sourceSha256": "daa040a690172942d4af1dbc2025b833f3621585831a0ea2fcd91f8c3c2d0e24",
+      "oleanSha256": "b044e7899418f4a195f6ea2d9a6088498aa4c9056e2fbe8908096996ae3bc9a0"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Trace.Pi",
+      "sourceSha256": "28bb68d67994bf36e10189cc80bba453ffcce01e465cda890dde56726f433372",
+      "oleanSha256": "1535178b1e339ba394c3651274966647b5b44b37d938084f9e32596d7c6c3652"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.OfModule",
+      "sourceSha256": "af809c7517add7ff49a970a56e332c953012fc76510a46f7a0d3c64cb55e0933",
+      "oleanSha256": "bb6ca9696fbd7c9d2f4b2640424d7375493384940f0cfe733f2b17833f4bc54e"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Basic",
+      "sourceSha256": "fdbc80e809c18c59bb156a9cb9f3b6692d530d40a26be7ae1c1243d80ef9f276",
+      "oleanSha256": "a23a80776788bcf14e8a18fc7eb1cba6ca32eeb748fc5fc454cce9922724a7a1"
+    },
+    {
+      "module": "TauCeti.Algebra.MonoidAlgebra.Basic",
+      "sourceSha256": "d4de48cfc4c9c06da3f8071515a8a3691f1c5c5c5f2c6a64a54729dca0a22340",
+      "oleanSha256": "a59419659cc6975799b3f1f6d492d7e4eec10bba7d8cd99a1f6307ce92ec1164"
+    },
+    {
+      "module": "TauCeti.Algebra.Group.Submonoid.Units",
+      "sourceSha256": "4b1f7dd11e6bf658ed383b5c7ab8b3a4a4bd5351099b8d81dbdc75f46bea8efc",
+      "oleanSha256": "b8bc2d7437033cd27dfab89cf2b03a04c6af1cfa015b71245e73fe9f4e56a25d"
+    },
+    {
+      "module": "TauCeti.Algebra.Group.UniqueProds.Submonoid",
+      "sourceSha256": "e222cd1dd875c0bf56ec04b1d5231c49aa4fdabc3e390b06093739cceba4fe03",
+      "oleanSha256": "53bdc8f7a1e9af7c67b3a5e23f5bb6c17e18faa18877a5f7d6f608e900902367"
+    },
+    {
+      "module": "TauCeti.Algebra.MonoidAlgebra.Units",
+      "sourceSha256": "9d67d3a86ba1f38875e1d0c5650071a4e4d7d199e154e58de85c003b0496c8f1",
+      "oleanSha256": "a5e8fecf9985b250fa8a15c1cf8b7b5a9de92461e64992e44caaf8facc065aec"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.Relabel",
+      "sourceSha256": "5f6723029ddd9beca4982911da9c7f94b473de82d5f8cf4c1ee72648afcf331e",
+      "oleanSha256": "2830affa2e81beaeefb977d46d1ad53349fb440b400649255e3a111cb3f3f84d"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+      "sourceSha256": "34b8eba5def7dbbde64e1467acc39645a4c82cba1415b55d4e94aee1655fe6fb",
+      "oleanSha256": "a329e5c19298b7ae919bd13b6a2a3139eb908d0377f0d6365ed32c693bf6a4bf"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.RowStandardTableau",
+      "sourceSha256": "135172a413b78edc975f971a4d48fe21dfacfa7a37658447d357e91d2cefcd73",
+      "oleanSha256": "d48a1bc0a4cd165a3170e6b63519a82b039570f4347a11eaed6edfdbf599ebc7"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Young.PermutationModule",
+      "sourceSha256": "bb9e419601a14f193f7dcc125ea5fe3994d99dc5118c42de1f7d359e6cf17544",
+      "oleanSha256": "e9a565165595a760f5bc28fefa8608d43b2b88738606d7d0a393333d145a33ec"
+    },
+    {
+      "module": "TauCeti.KnotTheory.Jimbo.Basic",
+      "sourceSha256": "581b41b809de9f89687abf3949f28bd5ca2d31c097c27e6b79684c5002861c3d",
+      "oleanSha256": "ee6c0875115724071eebb6e0783a12817d334166f7fa4ce8c0287c836cf9697d"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Basic",
+      "sourceSha256": "c556eae3c19161a852b8b74332d8602c22e94620affb0186975ac175bb0abf0b",
+      "oleanSha256": "d984bff0fff22ce401dbb8d96fc19d66f898be072e413c5a75db12edc813d9ae"
+    },
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization",
+      "sourceSha256": "379af6e6c4034a410e5b738e2591d0f51271920c2aff36441c5f016d0b1923e0",
+      "oleanSha256": "b3982fc4e9cb6808f16eae653cbbfea85a95676212df2b4f0fac0284c5487a59"
+    }
+  ],
+  "scope": "Selected supplier closure compiled; no new kernel-generation endpoint credit. Axiom/type audit is a separate required check."
+}

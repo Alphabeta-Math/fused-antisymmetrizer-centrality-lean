@@ -1,0 +1,168 @@
+{
+  "reason": "Owner clarified that the original LeftToSolve target is CP Conjecture9.2 kernel generation, explicitly requested a full solution and Lean Steps2\u20134, and withheld every PR until that original question is fully resolved. The reviewed combined twelve-page manuscript extends the earlier centrality article. Preserve all original33 endpoints and their existing proof credit, and admit these ten exact new manuscript results through native translation, two independent endpoint reviews, proof compilation and axiom audits. No additional axioms or uninstantiated kernel-classification assumptions are authorized.",
+  "items": [
+    {
+      "id": "HeckeCanonicalTraceDuality",
+      "title": "Canonical Hecke trace, exact dual bases and nondegeneracy",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "In this section $K$ and the parameters are as in\nTheorem~\\ref{thm:kernel}. The ordinary Hecke algebras and their Young\nparabolic subalgebras are split semisimple in this range\n\\cite[\\S\\S3.1,4.2]{CP}. Their simple modules are the seminormal\nmodules $V_\\lambda$ indexed by partitions; $\\ell(\\lambda)$ denotes the number of nonzero rows. We use only the elementary\nrestriction calculation below, not a conjectural generator theorem.\n\nWrite $\\tau_m(T_w)=\\delta_{w,1}$. Its multiplication pairing satisfies\n\\begin{equation}\\label{eq:trace-dual}\n \\tau_m(T_vT_{w^{-1}})=\\delta_{v,w}.\n\\end{equation}\nFor completeness, give the standard basis the symmetric bilinear form\n$(T_v,T_w)=\\delta_{v,w}$. The matrix of left multiplication by a\nsimple generator on each ascent/descent pair is\n$\\left(\\begin{smallmatrix}0&1\\\\1&q-q^{-1}\\end{smallmatrix}\\right)$,\nso it is self-adjoint for this \\emph{bilinear} form; no positivity or\ncomplex conjugation is used. Reversing a reduced word gives\n$(ab,c)=(b,a^*c)$, where $T_w^*=T_{w^{-1}}$.\nTaking $c=1$ proves \\eqref{eq:trace-dual}.\nIt also proves $\\tau_m(xy)=\\tau_m(yx)$ and nondegeneracy.\nThe restriction to $B=\\HH_r\\otimes\\HH_{m-r}$ is exactly\n$\\tau_r\\otimes\\tau_{m-r}$.",
+        "locator": "Section7.1, Eq.(11) and its proof, pp.7\u20138",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=7"
+      },
+      "portal": null,
+      "deps": [
+        "HeckeStandardBasisMultiplication"
+      ],
+      "external": []
+    },
+    {
+      "id": "SplitSymmetricTraceWeights",
+      "title": "Nonzero Schur weights of a split semisimple symmetric trace",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "Let $A$ be any finite-dimensional split semisimple $K$-algebra with a\nnondegenerate symmetric trace $\\tau$. Write\n\\[\n A\\cong\\bigoplus_\\lambda\\End_K(V_\\lambda),\\qquad\n \\tau=\\sum_\\lambda s_\\lambda^{-1}\\operatorname{tr}_{V_\\lambda}.\n\\]\nA trace functional on a full matrix algebra is a scalar multiple of its\nmatrix trace: off-diagonal matrix units are commutators and all diagonal\nmatrix units have the same trace. Nondegeneracy forces each coefficient\nto be nonzero. Thus the Schur elements $s_\\lambda$ are units in $K$.\nThis observation supplies all their nonvanishing needed here; no hook\nproduct formula is being assumed.",
+        "locator": "Section7.1, unnumbered split trace and nonvanishing result, p.8",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=8"
+      },
+      "portal": null,
+      "deps": [],
+      "external": []
+    },
+    {
+      "id": "MatrixUnitHigmanTrace",
+      "title": "Matrix-unit evaluation of the closed trace coupon",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "Let $A$ be any finite-dimensional split semisimple $K$-algebra with a\nnondegenerate symmetric trace $\\tau$. Write\n\\[\n A\\cong\\bigoplus_\\lambda\\End_K(V_\\lambda),\\qquad\n \\tau=\\sum_\\lambda s_\\lambda^{-1}\\operatorname{tr}_{V_\\lambda}.\n\\]\nA trace functional on a full matrix algebra is a scalar multiple of its\nmatrix trace: off-diagonal matrix units are commutators and all diagonal\nmatrix units have the same trace. Nondegeneracy forces each coefficient\nto be nonzero. Thus the Schur elements $s_\\lambda$ are units in $K$.\nThis observation supplies all their nonvanishing needed here; no hook\nproduct formula is being assumed.\n\n\\begin{lemma}[Matrix-unit evaluation of a closed trace coupon]\\label{lem:higman}\nFor any $\\tau$-dual bases $(x_j),(y_j)$ put\n$C_A(b)=\\sum_jx_jby_j$. This expression is independent of the chosen\ndual bases and satisfies\n\\[\n C_A(b)|_{V_\\lambda}\n   =s_\\lambda\\operatorname{tr}_{V_\\lambda}(b)\\Id_{V_\\lambda}.\n\\]\n\\end{lemma}\n\\begin{proof}\nThe tensor $\\sum_jx_j\\otimes y_j$ is the inverse tensor of the\nnondegenerate trace pairing, so it is basis independent. In the\n$\\lambda$ block choose matrix units $E_{ij}$. Their trace-duals are\n$s_\\lambda E_{ji}$, and\n$\\sum_{i,j}E_{ij}bE_{ji}=\\operatorname{tr}(b)\\Id$.\n\\end{proof}\nThis is a direct evaluation of a cup, an insertion coupon, and a cap,\nin the typed sense of Section~\\ref{sec:diagrams}. We compute the evaluated\nmap; no additional graphical slide is postulated.",
+        "locator": "Lemma7.1 and proof, p.8",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=8"
+      },
+      "portal": null,
+      "deps": [
+        "SplitSymmetricTraceWeights"
+      ],
+      "external": []
+    },
+    {
+      "id": "RelativeNormCharacterFormula",
+      "title": "Relative-norm character formula with primitive matrix idempotents",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "In this section $K$ and the parameters are as in\nTheorem~\\ref{thm:kernel}. The ordinary Hecke algebras and their Young\nparabolic subalgebras are split semisimple in this range\n\\cite[\\S\\S3.1,4.2]{CP}. Their simple modules are the seminormal\nmodules $V_\\lambda$ indexed by partitions; $\\ell(\\lambda)$ denotes the number of nonzero rows. We use only the elementary\nrestriction calculation below, not a conjectural generator theorem.\n\n\\begin{lemma}[Relative-norm character formula]\\label{lem:norm-character}\nLet $H=\\HH_m$, $B=\\HH_r\\otimes\\HH_{m-r}$, and let $D$ be the\nminimal representatives of the right cosets $dJ$. For $c\\in Z(B)$\nwrite $c_\\mu$ for its scalar on a simple $B$-module $U_\\mu$, and\nwrite $s^B_\\mu$ for its Schur element. If $m_{\\lambda\\mu}$ is the\nmultiplicity of $U_\\mu$ in $V_\\lambda|_B$, then\n\\[\n \\left(\\sum_{d\\in D}T_dcT_{d^{-1}}\\right)\\Big|_{V_\\lambda}\n  =s_\\lambda\\sum_\\mu\n     \\frac{m_{\\lambda\\mu}c_\\mu}{s^B_\\mu}\\Id_{V_\\lambda}.\n\\]\n\\end{lemma}\n\\begin{proof}\nEvery $w\\in\\Sym_m$ factors uniquely and length-additively as $w=du$\nwith $d\\in D$, $u\\in J$. Equation~\\eqref{eq:trace-dual} gives, for\n$b\\in B$,\n\\[\n C_H(b)=\\sum_{d,u}T_dT_ubT_{u^{-1}}T_{d^{-1}}\n       =\\Norm_B^H(C_B(b)).\n\\]\nChoose a primitive \\emph{matrix} idempotent $f_\\mu=E_{11}$ in the\n$\\mu$ block of $B$, and denote its central block identity by $z_\\mu$.\nLemma~\\ref{lem:higman} gives $C_B(f_\\mu)=s^B_\\mu z_\\mu$.\nOn $V_\\lambda$ the trace of $f_\\mu$ is $m_{\\lambda\\mu}$, since\nit has rank one on each copy of $U_\\mu$ and rank zero on every\nother constituent. A second application of the lemma proves\n$\\Norm_B^H(z_\\mu)|_{V_\\lambda}=\n(s_\\lambda/s^B_\\mu)m_{\\lambda\\mu}\\Id$.\nExpand $c=\\sum_\\mu c_\\mu z_\\mu$.\nNotice that no factor $\\dim U_\\mu$ remains.\nAll $T_{d^{-1}}$ here are positive basis lifts, not algebra inverses.\n\\end{proof}",
+        "locator": "Lemma7.2 and proof, p.8",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=8"
+      },
+      "portal": null,
+      "deps": [
+        "MatrixUnitHigmanTrace",
+        "HeckeCanonicalTraceDuality",
+        "ParabolicLengthAdditiveDecomposition"
+      ],
+      "external": []
+    },
+    {
+      "id": "SignSchurNormalization",
+      "title": "Sign Schur normalization and the relative-norm spectrum",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "In this section $K$ and the parameters are as in\nTheorem~\\ref{thm:kernel}. The ordinary Hecke algebras and their Young\nparabolic subalgebras are split semisimple in this range\n\\cite[\\S\\S3.1,4.2]{CP}. Their simple modules are the seminormal\nmodules $V_\\lambda$ indexed by partitions; $\\ell(\\lambda)$ denotes the number of nonzero rows. We use only the elementary\nrestriction calculation below, not a conjectural generator theorem.\n\nLet $\\varepsilon=(1^r)$ denote the sign-labelled $\\HH_r$-module,\non which each $T_i$ acts as $-q^{-1}$.\nThe two eigenrelations for $a_r$ show that it vanishes on every\nother simple $\\HH_r$-module: any nonzero image would give a\none-dimensional sign submodule. Consequently\n$a_r=p_rz_\\varepsilon$, where\n$p_r=\\sum_{w\\in\\Sym_r}q^{-2\\ell(w)}$.\nSince $\\tau_r(a_r)=1$ and $\\dim V_\\varepsilon=1$, one has\n$p_r=s_\\varepsilon$. The product trace on $B$ has Schur elements\n$s^B_{(\\alpha,\\nu)}=s_\\alpha s_\\nu$. Thus the sign factor cancels\nin Lemma~\\ref{lem:norm-character}, giving\n\\begin{equation}\\label{eq:norm-spectrum}\n Z|_{V_\\lambda}\n   =s_\\lambda\\sum_{\\nu\\vdash m-r}\n       \\frac{m_{\\lambda;(\\varepsilon,\\nu)}}{s_\\nu}\\Id.\n\\end{equation}",
+        "locator": "Section7.2, unnumbered sign normalization and Eq.(12), pp.8\u20139",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=8"
+      },
+      "portal": null,
+      "deps": [
+        "RelativeNormCharacterFormula",
+        "ParabolicAntisymmetrizer"
+      ],
+      "external": []
+    },
+    {
+      "id": "FirstColumnSignRestriction",
+      "title": "First-column sign restriction and multiplicity one",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "Let $r=N+1\\ge2$ and let $\\mathbf k=(k_1,\\ldots,k_r)$ be positive integers.\nPut $m=\\sum_i k_i$, $b_i=\\sum_{j<i}k_j$, and\n$B_i=\\{b_i+1,\\ldots,b_i+k_i\\}$. The Young parabolic subgroup is\n$P=\\prod_i\\Sym(B_i)\\le W=\\Sym_m$. Products of permutations act from\nright to left. Their Coxeter length $\\ell(w)$ is the number of inversions.\n\nFor the original kernel question take $N\\ge2$, as in \\cite[\\S5]{CP}, and work over\n$K=\\C(q)$ with $q$ indeterminate, or over $K=\\C$ with $q\\ne0$\nand $q^2$ not a nontrivial root of unity; the specializations $q=\\pm1$\nare included.\n\nIn this section $K$ and the parameters are as in\nTheorem~\\ref{thm:kernel}. The ordinary Hecke algebras and their Young\nparabolic subalgebras are split semisimple in this range\n\\cite[\\S\\S3.1,4.2]{CP}. Their simple modules are the seminormal\nmodules $V_\\lambda$ indexed by partitions; $\\ell(\\lambda)$ denotes the number of nonzero rows. We use only the elementary\nrestriction calculation below, not a conjectural generator theorem.\n\n\\begin{lemma}[First-column restriction]\\label{lem:first-column}\nIf $\\ell(\\lambda)<r$, no $V_\\varepsilon\\otimes V_\\nu$ occurs in\n$V_\\lambda|_B$. If $\\ell(\\lambda)=r$, its entire sign-isotypic part is\n\\[\n z_\\varepsilon V_\\lambda\n  \\cong V_\\varepsilon\\otimes V_{\\lambda-(1^r)},\n\\]\nwith multiplicity one.\n\\end{lemma}\n\\begin{proof}\nIn the seminormal standard-tableau basis, the boxes containing\n$1,\\ldots,r$ form a Young subdiagram $\\alpha\\subseteq\\lambda$.\nFixing all positions of the later labels gives an $\\HH_r$-stable\nsubspace isomorphic to $V_\\alpha$; its generator matrices are exactly\nthe matrices on the prefix tableau. Partitioning the basis in this\nway is an actual direct sum. Only $\\alpha=(1^r)$ carries the sign\ncharacter, by the irreducible classification. Equivalently, the\nsign-isotypic part is precisely the span of tableaux whose first\n$r$ entries fill the first column.\nIf $\\lambda$ has fewer than $r$ rows there are no such tableaux.\nIf it has exactly $r$ rows, deleting that column and translating the\nremaining boxes one place left produces the ordinary partition\n$\\nu=\\lambda-(1^r)$. Translation preserves all axial content differences.\nHence the spectator generators $T_{r+1},\\ldots,T_{m-1}$ have precisely\nthe matrices of $V_\\nu$ on the remaining standard tableaux, with labels\nshifted by $r$. This is the intertwiner, and proves multiplicity one.\nThese are direct instances of \\cite[(15)--(16), (31)--(32)]{CP}.\nFormula (16) also has the stated $q^2=1$ specializations, so the proof\nholds at $q=\\pm1$ as well as at all other original parameters.\nWhen $m=r$, the spectator is $\\HH_0=K$ and $\\nu=\\varnothing$;\nits dimension and Schur element are both $1$.\n\\end{proof}\n\nSource scope clarification after Theorem1.2: The proof at n=r does not require the block sizes to be ordered.",
+        "locator": "Lemma7.3 and proof, p.9",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=9"
+      },
+      "portal": null,
+      "deps": [
+        "ParabolicAntisymmetrizer"
+      ],
+      "external": []
+    },
+    {
+      "id": "MinimalKernelSpectrum",
+      "title": "Nonzero fused antisymmetrizer scalar on every minimal kernel block",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "Let $r=N+1\\ge2$ and let $\\mathbf k=(k_1,\\ldots,k_r)$ be positive integers.\nPut $m=\\sum_i k_i$, $b_i=\\sum_{j<i}k_j$, and\n$B_i=\\{b_i+1,\\ldots,b_i+k_i\\}$. The Young parabolic subgroup is\n$P=\\prod_i\\Sym(B_i)\\le W=\\Sym_m$. Products of permutations act from\nright to left. Their Coxeter length $\\ell(w)$ is the number of inversions.\n\nFor the original kernel question take $N\\ge2$, as in \\cite[\\S5]{CP}, and work over\n$K=\\C(q)$ with $q$ indeterminate, or over $K=\\C$ with $q\\ne0$\nand $q^2$ not a nontrivial root of unity; the specializations $q=\\pm1$\nare included.\n\nIn this section $K$ and the parameters are as in\nTheorem~\\ref{thm:kernel}. The ordinary Hecke algebras and their Young\nparabolic subalgebras are split semisimple in this range\n\\cite[\\S\\S3.1,4.2]{CP}. Their simple modules are the seminormal\nmodules $V_\\lambda$ indexed by partitions; $\\ell(\\lambda)$ denotes the number of nonzero rows. We use only the elementary\nrestriction calculation below, not a conjectural generator theorem.\n\n\\begin{proposition}[Nonzero scalar on every minimal-level kernel block]\n\\label{prop:kernel-spectrum}\nFor every nonzero corner module $W_{\\mathbf k,\\lambda}=eV_\\lambda$\nat $r=N+1$ blocks, $\\ell(\\lambda)\\le r$, and\n\\[\n X|_{W_{\\mathbf k,\\lambda}}=\n \\begin{cases}\n 0,&\\ell(\\lambda)<r,\\\\[2pt]\n \\displaystyle\\frac{s_\\lambda}{\\beta s_{\\lambda-(1^r)}}\\Id,\n     &\\ell(\\lambda)=r.\n \\end{cases}\n\\]\nThe scalar in the second line is nonzero for every original parameter.\n\\end{proposition}\n\\begin{proof}\nThe nonzero corner labels are the partitions dominating\n$\\operatorname{sort}(k_1,\\ldots,k_r)$\n\\cite[Theorem 6.5(2)]{CP}. Summing dominance through row $r$ forces\nall later rows to be zero. Apply Lemma~\\ref{lem:first-column} to\n\\eqref{eq:norm-spectrum}. There is no contribution when the length\nis smaller than $r$, and precisely the single constituent\n$\\nu=\\lambda-(1^r)$ when its length is $r$.\nProposition~\\ref{prop:compression} gives $eZe=\\beta X$.\nOn $eV_\\lambda$, compression preserves the ambient scalar, so the\nclaimed formula follows. Both Schur elements are nonzero by the\nnondegenerate trace and split semisimplicity. Also\n$\\beta=\\prod_i\\br{k_i}$ is a unit. This proves nonvanishing directly,\nwithout inferring anything about specializations from a generic value.\n\\end{proof}\n\nSource scope clarification after Theorem1.2: The proof at n=r does not require the block sizes to be ordered.",
+        "locator": "Proposition7.4 and proof, p.9",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=9"
+      },
+      "portal": null,
+      "deps": [
+        "FirstColumnSignRestriction",
+        "SignSchurNormalization",
+        "ExactParabolicCompression"
+      ],
+      "external": []
+    },
+    {
+      "id": "MinimalKernelGeneration",
+      "title": "Kernel generation on the first N+1 blocks",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "Let $r=N+1\\ge2$ and let $\\mathbf k=(k_1,\\ldots,k_r)$ be positive integers.\nPut $m=\\sum_i k_i$, $b_i=\\sum_{j<i}k_j$, and\n$B_i=\\{b_i+1,\\ldots,b_i+k_i\\}$. The Young parabolic subgroup is\n$P=\\prod_i\\Sym(B_i)\\le W=\\Sym_m$. Products of permutations act from\nright to left. Their Coxeter length $\\ell(w)$ is the number of inversions.\n\nFor the original kernel question take $N\\ge2$, as in \\cite[\\S5]{CP}, and work over\n$K=\\C(q)$ with $q$ indeterminate, or over $K=\\C$ with $q\\ne0$\nand $q^2$ not a nontrivial root of unity; the specializations $q=\\pm1$\nare included.\n\n\\begin{theorem}[Generation at the first failure level]\\label{thm:base-kernel}\nFor arbitrary positive block sizes on $r=N+1$ blocks,\n\\[\n A_r X A_r=\\ker\\rho_{N,r}.\n\\]\n\\end{theorem}\n\\begin{proof}\nThe semisimple corner decomposes as\n$A_r\\cong\\bigoplus_{\\lambda:eV_\\lambda\\ne0}\\End_K(eV_\\lambda)$.\nIts Schur--Weyl kernel is exactly the sum of blocks with\n$\\ell(\\lambda)>N$ \\cite[Theorem 8.3(1)]{CP}.\nSince all corner labels have length at most $r=N+1$, those blocks\nare exactly the ones of length $r$.\nProposition~\\ref{prop:kernel-spectrum} says that $X$ is zero on all\nother blocks and a nonzero scalar on each of these blocks.\nMultiply $X$ by the central identity of a chosen block and by the\ninverse scalar to obtain that block identity. It generates the entire\nmatrix block as a two-sided ideal. Hence $X$ generates exactly the\nwhole kernel.\n\\end{proof}\n\nSource scope clarification after Theorem1.2: The proof at n=r does not require the block sizes to be ordered.",
+        "locator": "Theorem7.5 and proof, pp.9\u201310",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=9"
+      },
+      "portal": null,
+      "deps": [
+        "MinimalKernelSpectrum"
+      ],
+      "external": []
+    },
+    {
+      "id": "SortedHorizontalStripPredecessor",
+      "title": "A forbidden predecessor survives in the decreasing block tower",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "A predecessor of a visible shape lambda at level n is a partition mu dominating (k_1,...,k_(n-1)) such that lambda/mu is a horizontal strip of k_n boxes.\n\n\\begin{lemma}[A forbidden predecessor survives]\\label{lem:sorted-predecessor}\nLet $n>r$, $k_1\\ge\\cdots\\ge k_n>0$, and let\n$\\lambda\\vdash\\sum_{i\\le n}k_i$ dominate $(k_1,\\ldots,k_n)$.\nIf $\\ell(\\lambda)\\ge r$, there is a predecessor $\\widetilde\\mu$\nwith $\\ell(\\widetilde\\mu)\\ge r$.\n\\end{lemma}\n\\begin{proof}\nPut $c=k_n$ and pad all partitions by zeros. Let $i$ be the last\nrow with $\\lambda_i\\ge c$; it exists because $\\lambda_1\\ge k_1\\ge c$.\nDefine the greedy predecessor (compare \\cite[Lemma 6.2]{CP}) by\n\\[\n \\mu_a=\\begin{cases}\n \\lambda_a,&a<i,\\\\\n \\lambda_i-c+\\lambda_{i+1},&a=i,\\\\\n \\lambda_{a+1},&a>i.\n \\end{cases}\n\\]\nThe interlacing inequalities $\\lambda_a\\ge\\mu_a\\ge\\lambda_{a+1}$\nshow that $\\mu$ is a partition and $\\lambda/\\mu$ is a horizontal strip\nof $c$ boxes. Its prefix sums are $\\sum_{b\\le a}\\lambda_b$ for $a<i$\nand $\\sum_{b\\le a+1}\\lambda_b-c$ for $a\\ge i$.\nFor $a<i$ dominance follows from that of $\\lambda$.\nFor $i\\le a\\le n-1$ it follows from\n$\\sum_{b\\le a+1}\\lambda_b-c\\ge\n \\sum_{b\\le a+1}k_b-c\\ge\\sum_{b\\le a}k_b$.\nFor later prefixes both sides equal the total size\n$\\sum_{b<n}k_b$. Thus $\\mu$ is a visible predecessor.\nHere and below dominance means all prefix-sum inequalities.\nA horizontal strip removes at most one entire row, since two removed\nrows would have two removed boxes in column $1$.\nThus if $\\ell(\\lambda)>r$, every predecessor has at least $r$ rows.\nIf $\\ell(\\lambda)=r$ and $\\ell(\\mu)=r$, use $\\mu$ itself.\nIt remains to treat $\\ell(\\lambda)=r$ and $\\ell(\\mu)=r-1$.\n\nWrite $\\Delta_a=\\sum_{b\\le a}(\\lambda_b-k_b)$ and $\\Delta_0=0$.\nDominance gives $\\Delta_a\\ge0$, and positivity of the remaining parts\nwith $n>r$ gives $\\Delta_r>0$.\nChoose $j-1$ to be the last zero among $\\Delta_0,\\ldots,\\Delta_{r-1}$,\nand let $j'$ be the last row of the constant plateau beginning at $j$.\nThen $\\Delta_a>0$ for $j\\le a\\le r$, and\n$\\lambda_{j'}=\\lambda_j>k_j\\ge c$.\nIf $j'=r$, the greedy last row would remain positive, contrary to\n$\\ell(\\mu)=r-1$. Hence $j'<r$.\nThe explicit formula gives the crucial bound\n\\[\n \\mu_{j'}\\ge\\lambda_{j'+1}+1:\n\\]\nif $j'<i$ use $\\lambda_{j'}>\\lambda_{j'+1}$; if $j'=i$ use\n$\\lambda_{j'}-c\\ge1$.\n\nMove one box from the end of row $j'$ of $\\mu$ to a new row $r$.\nThe bound just proved preserves the partition and the interlacing\n$\\widetilde\\mu_a\\ge\\lambda_{a+1}$, and its last row has\nlength $1\\le\\lambda_r$. Thus $\\lambda/\\widetilde\\mu$ is still a\nhorizontal strip of size $c$, with $\\ell(\\widetilde\\mu)=r$.\nPrecisely the prefix sums with $j'\\le a<r$ decrease by one.\nFor those $a$, the first possible greedy prefix has slack $\\Delta_a>0$.\nThe second has slack\n$\\Delta_{a+1}+k_{a+1}-c>0$, using the decreasing order.\nBoth are integer slacks of at least one, so the modified prefix still\ndominates the required one. All other prefixes are unchanged.\nTherefore $\\widetilde\\mu$ is a visible forbidden predecessor.\n\\end{proof}",
+        "locator": "Lemma7.6 and its corrected proof, p.10",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=10"
+      },
+      "portal": null,
+      "deps": [],
+      "external": []
+    },
+    {
+      "id": "FullKernelGeneration",
+      "title": "Full kernel generation in the original parameter range",
+      "kind": "theorem",
+      "main": true,
+      "article": {
+        "statement": "For the original kernel question take $N\\ge2$, as in \\cite[\\S5]{CP}, and work over\n$K=\\C(q)$ with $q$ indeterminate, or over $K=\\C$ with $q\\ne0$\nand $q^2$ not a nontrivial root of unity; the specializations $q=\\pm1$\nare included. Let $n\\ge r=N+1$, and let\n$k_1\\ge\\cdots\\ge k_n>0$. For $s\\le n$ put\n$m_s=\\sum_{i\\le s}k_i$, let $e_s$ be the block symmetrizer for the\nfirst $s$ blocks, and set $A_s=e_s\\HH_{m_s}(K,q)e_s$.\nThe natural tower inclusion is\n$x\\mapsto x\\otimes e_{k_{s+1}}$; denote its iterates by\n$\\iota_{s,t}:A_s\\to A_t$.\nLet $\\rho_{N,s}$ be the fused tensor action on\n$L^N_{(k_1)}\\otimes\\cdots\\otimes L^N_{(k_s)}$, equivalently the\nrestriction of the usual Hecke tensor action to the image of $e_s$.\nIts image is the centralizer denoted $H^N_{\\mathbf k,s}(q)$ in\n\\cite[Theorem 5.1]{CP}.\n\n\\begin{theorem}[Full kernel generation]\\label{thm:kernel}\nUnder these original parameter and decreasing-positive-block hypotheses,\nfor every $n>N$,\n\\[\n \\ker\\rho_{N,n}=A_n\\,\\iota_{r,n}(X)\\,A_n,\n \\qquad\n A_n/\\langle\\iota_{r,n}(X)\\rangle\\cong H^N_{\\mathbf k,n}(q).\n\\]\nHere $X=e_r\\Gamma a_r\\Gamma^{-1}e_r$ is the element defined in\n\\eqref{eq:X} for the first $r$ blocks. Thus the defining relation\nis exactly $AS_{\\mathbf k,N+1}(q)=0$ of\n\\cite[Conjecture 9.2]{CP}.\n\\end{theorem}\nThe proof at $n=r$ does not require the block sizes to be ordered.\nThe decreasing condition is retained for propagation to $n>r$;\nwe do not replace the original conjecture with an unordered-tower claim.\nTheorems~\\ref{thm:centrality} and \\ref{thm:kernel} have different\ncoefficient-ring scopes, as stated.",
+        "locator": "Theorem1.2, p.2; proof following Lemma7.6, pp.10\u201311",
+        "url": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=2"
+      },
+      "portal": null,
+      "deps": [
+        "MinimalKernelGeneration",
+        "SortedHorizontalStripPredecessor",
+        "FusedAntisymmetrizerIdentification"
+      ],
+      "external": []
+    }
+  ]
+}

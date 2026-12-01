@@ -1,0 +1,247 @@
+[
+  {
+    "original": "MackeyDiagrams.Mixed.log",
+    "rawSha256": "d80f114af30b67815ec22d1290a0f53b20511168e2b579173ddfa40fdab80961",
+    "rawBytes": 262383,
+    "retained": "MackeyDiagrams.Mixed.historical.log.gz",
+    "compressedBytes": 4246
+  },
+  {
+    "original": "MackeyDiagrams.Identities.log",
+    "rawSha256": "2e01d54e6a3f3f40180432154934f9411641292936690d1fe951d1acfb3d3158",
+    "rawBytes": 1282326,
+    "retained": "MackeyDiagrams.Identities.historical.log.gz",
+    "compressedBytes": 16627
+  },
+  {
+    "original": "MackeyDiagrams.DrawingShape.log",
+    "rawSha256": "e5f10d17060fdcf2a55b48ae7e3179f6bc9a7cb503c5ec27a6f515ac095d7a73",
+    "rawBytes": 1147119075,
+    "retained": "MackeyDiagrams.DrawingShape.historical.log.gz",
+    "compressedBytes": 12787382
+  },
+  {
+    "original": "MackeyDiagrams.Biset.log",
+    "rawSha256": "d8546d5305f26e967ba3d4f4d54b48181b6a6e81d4f04a4727767b0f34465292",
+    "rawBytes": 1990,
+    "retained": "MackeyDiagrams.Biset.historical.log.gz",
+    "compressedBytes": 369
+  },
+  {
+    "original": "MackeyDiagrams.Boundary.log",
+    "rawSha256": "b404657ba92f0799c94c9b3b29491d28dce2909006a44dab1efd57b65079922b",
+    "rawBytes": 1282329,
+    "retained": "MackeyDiagrams.Boundary.historical.log.gz",
+    "compressedBytes": 16628
+  },
+  {
+    "original": "MackeyDiagrams.LinearDots.log",
+    "rawSha256": "0e04c7a6d781daf67d9e9fdb63d6ee37f3101c2382f49d031a0f0e71bb61aeeb",
+    "rawBytes": 2626352,
+    "retained": "MackeyDiagrams.LinearDots.historical.log.gz",
+    "compressedBytes": 31538
+  },
+  {
+    "original": "MackeyDiagrams.LinearDotComposition.log",
+    "rawSha256": "aae2dd935d0f556dc86596638a159e14c1bc84bca7d071824801978b2325bbd6",
+    "rawBytes": 5329151,
+    "retained": "MackeyDiagrams.LinearDotComposition.historical.log.gz",
+    "compressedBytes": 62749
+  },
+  {
+    "original": "MackeyDiagrams.RightCurlLabels.log",
+    "rawSha256": "d2df6d396c1f9bbeff5011fde93add5cf4a84962cc57ea1842cf34a9f7699e5d",
+    "rawBytes": 25123080,
+    "retained": "MackeyDiagrams.RightCurlLabels.historical.log.gz",
+    "compressedBytes": 285021
+  },
+  {
+    "original": "MackeyDiagrams.Parallel.log",
+    "rawSha256": "648b7cbf817ff9e0d80610e5d38d6940aa8ee4051806fc8aee676e152ac7e6e7",
+    "rawBytes": 2626350,
+    "retained": "MackeyDiagrams.Parallel.historical.log.gz",
+    "compressedBytes": 31896
+  },
+  {
+    "original": "MackeyDiagrams.ScopedCupEquivariance.log",
+    "rawSha256": "edc092c6144725eb81ac70242ab94d3b65b017d0b0076886fdbad704de3bdf93",
+    "rawBytes": 25122850,
+    "retained": "MackeyDiagrams.ScopedCupEquivariance.historical.log.gz",
+    "compressedBytes": 284834
+  },
+  {
+    "original": "MackeyDiagrams.DotChain.log",
+    "rawSha256": "77ee918aed58bb6ed1fb0439c9414fd1c77c836e94994859b79b1529bd36909d",
+    "rawBytes": 5329132,
+    "retained": "MackeyDiagrams.DotChain.historical.log.gz",
+    "compressedBytes": 62724
+  },
+  {
+    "original": "MackeyDiagrams.ProjectionDotChain.log",
+    "rawSha256": "05f706fd24d08384feb2d23f83e0611f9cc3c2db2f65001114d6b9bed6b719de",
+    "rawBytes": 459823822,
+    "retained": "MackeyDiagrams.ProjectionDotChain.historical.log.gz",
+    "compressedBytes": 5129342
+  },
+  {
+    "original": "MackeyDiagrams.Linear.log",
+    "rawSha256": "eb4838051a341364ce07d7a508d065cdcbe6777bf125e35e36421afbada3614d",
+    "rawBytes": 6360,
+    "retained": "MackeyDiagrams.Linear.historical.log.gz",
+    "compressedBytes": 507
+  },
+  {
+    "original": "MackeyDiagrams.Diagram.log",
+    "rawSha256": "36d5679a9ef53ab689037bb440bad19bc9796620d9a24bdb8c5ab419631953c4",
+    "rawBytes": 617683,
+    "retained": "MackeyDiagrams.Diagram.historical.log.gz",
+    "compressedBytes": 8646
+  },
+  {
+    "original": "MackeyDiagrams.Unitors.log",
+    "rawSha256": "2cc991386afcf874d455c12aac1b628138e6dd0a347ff21f49da942ee9f2f2ea",
+    "rawBytes": 39186,
+    "retained": "MackeyDiagrams.Unitors.historical.log.gz",
+    "compressedBytes": 981
+  },
+  {
+    "original": "MackeyDiagrams.ParallelDown.log",
+    "rawSha256": "77836696850d74c86ff64a626513cee8efb3505ac7ec7b8b9bcf1f10c3f23111",
+    "rawBytes": 5329136,
+    "retained": "MackeyDiagrams.ParallelDown.historical.log.gz",
+    "compressedBytes": 62726
+  },
+  {
+    "original": "MackeyDiagrams.BoundaryEvaluation.log",
+    "rawSha256": "c6f60abab0b2359c04539da076efea9fca0717790b35c6ec5980ca4b8eabd769",
+    "rawBytes": 2648987,
+    "retained": "MackeyDiagrams.BoundaryEvaluation.historical.log.gz",
+    "compressedBytes": 32335
+  },
+  {
+    "original": "MackeyDiagrams.Associator.log",
+    "rawSha256": "298ff604e531122c7785919e6d7e3d8e23ff905cb6a72935513d01b8729da581",
+    "rawBytes": 16585,
+    "retained": "MackeyDiagrams.Associator.historical.log.gz",
+    "compressedBytes": 688
+  },
+  {
+    "original": "MackeyDiagrams.HorizontalComposition.log",
+    "rawSha256": "a7b437b92b72288fc70ec5b34c796e3b491ccca56059f88d2593e43a71cde908",
+    "rawBytes": 16601,
+    "retained": "MackeyDiagrams.HorizontalComposition.historical.log.gz",
+    "compressedBytes": 719
+  },
+  {
+    "original": "MackeyDiagrams.Generators.log",
+    "rawSha256": "6bbc22cd9e16883bee9d5494f3a1959f8b1d90683099653054a180f4758d77a7",
+    "rawBytes": 21175,
+    "retained": "MackeyDiagrams.Generators.historical.log.gz",
+    "compressedBytes": 771
+  },
+  {
+    "original": "MackeyDiagrams.Dot.log",
+    "rawSha256": "2787d714c0ab83a42ec3c17ec9c6b5e5402cdf2376071c16adff0f115676e077",
+    "rawBytes": 2213,
+    "retained": "MackeyDiagrams.Dot.historical.log.gz",
+    "compressedBytes": 392
+  },
+  {
+    "original": "MackeyDiagrams.ScopedCup.log",
+    "rawSha256": "acd75e93c815feb0a98f6562e9c92947cc0dbb901b3bd62dc5ef28b5ddd1674b",
+    "rawBytes": 12093473,
+    "retained": "MackeyDiagrams.ScopedCup.historical.log.gz",
+    "compressedBytes": 138804
+  },
+  {
+    "original": "MackeyDiagrams.MixedProjectionExpansion.log",
+    "rawSha256": "a4591f82618ed592fca01526a3703d80f12ae3a5e2b5cd21ec133e5166b54080",
+    "rawBytes": 51739836,
+    "retained": "MackeyDiagrams.MixedProjectionExpansion.historical.log.gz",
+    "compressedBytes": 582204
+  },
+  {
+    "original": "MackeyDiagrams.BentVertices.log",
+    "rawSha256": "bfc13ff975a72f6a977c9db9f1ab3c190303c957b34eda161a08bf341a77d4e1",
+    "rawBytes": 1282328,
+    "retained": "MackeyDiagrams.BentVertices.historical.log.gz",
+    "compressedBytes": 16632
+  },
+  {
+    "original": "MackeyDiagrams.DotLabels.log",
+    "rawSha256": "231187f23555f8c8fcf7b16b557fe5ae9876c22a22535fa6a2eeae45fb76ff2c",
+    "rawBytes": 2449515200,
+    "retained": "MackeyDiagrams.DotLabels.historical.log.gz",
+    "compressedBytes": 27285940
+  },
+  {
+    "original": "MackeyDiagrams.Replacement.log",
+    "rawSha256": "f5b4c737e2904753ec724364b8b25143125f429c543c409a7087d4436363af69",
+    "rawBytes": 29231890,
+    "retained": "MackeyDiagrams.Replacement.historical.log.gz",
+    "compressedBytes": 332360
+  },
+  {
+    "original": "MackeyDiagrams.MixedIdentities.log",
+    "rawSha256": "cc50d4ca150942b1e7b0b6f9dbd89463516591a0d35b88e861d330ae03084f56",
+    "rawBytes": 2626362,
+    "retained": "MackeyDiagrams.MixedIdentities.historical.log.gz",
+    "compressedBytes": 31911
+  },
+  {
+    "original": "MackeyDiagrams.Trivalent.log",
+    "rawSha256": "ca2ff5ab8470998892c61141c2cc4b19e8d6ed88af5e58c3327c0035875db7e2",
+    "rawBytes": 105532011,
+    "retained": "MackeyDiagrams.Trivalent.historical.log.gz",
+    "compressedBytes": 1182570
+  },
+  {
+    "original": "MackeyDiagrams.Trace.log",
+    "rawSha256": "29a5522fd22fb8252636afa7889386c8b1a5031bbaf4a0d30482298799c3afb8",
+    "rawBytes": 53206,
+    "retained": "MackeyDiagrams.Trace.historical.log.gz",
+    "compressedBytes": 1327
+  },
+  {
+    "original": "MackeyDiagrams.Transfer.log",
+    "rawSha256": "e2d6c6326566acee57c8b9cfe15ed36f92db150850ff35cbc8544c48da441840",
+    "rawBytes": 122129,
+    "retained": "MackeyDiagrams.Transfer.historical.log.gz",
+    "compressedBytes": 2479
+  },
+  {
+    "original": "MackeyDiagrams.ProjectionFiber.log",
+    "rawSha256": "11f3094da868e019893aaa534889bc21b6a2258e2aa858f19257c318c6da28d9",
+    "rawBytes": 223429041,
+    "retained": "MackeyDiagrams.ProjectionFiber.historical.log.gz",
+    "compressedBytes": 2497094
+  },
+  {
+    "original": "MackeyDiagrams.Embedding.log",
+    "rawSha256": "9cfdf7093c37e2f1ee9037a16cab8f093e49545710d17a91c8a407a1aa76be46",
+    "rawBytes": 542,
+    "retained": "MackeyDiagrams.Embedding.historical.log.gz",
+    "compressedBytes": 312
+  },
+  {
+    "original": "MackeyDiagrams.StructuralBasis.log",
+    "rawSha256": "910e67b03e4556b51e8fa002f748b44fcdfb29bd815eaa04f67a9750ef84bdb6",
+    "rawBytes": 108234799,
+    "retained": "MackeyDiagrams.StructuralBasis.historical.log.gz",
+    "compressedBytes": 1212824
+  },
+  {
+    "original": "MackeyDiagrams.AlgebraDot.log",
+    "rawSha256": "82405a07bfafd174c51b101d61476f0ead1219e0e0145890a9030f4fbc999343",
+    "rawBytes": 5329138,
+    "retained": "MackeyDiagrams.AlgebraDot.historical.log.gz",
+    "compressedBytes": 62719
+  },
+  {
+    "original": "MackeyDiagrams.ParallelDotChain.log",
+    "rawSha256": "b7adbc7323ac95fd26e7da467d6972be7fb888945e53dd48d33e4c211e7ac109",
+    "rawBytes": 33245929,
+    "retained": "MackeyDiagrams.ParallelDotChain.historical.log.gz",
+    "compressedBytes": 376677
+  }
+]

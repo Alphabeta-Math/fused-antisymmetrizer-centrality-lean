@@ -14,6 +14,7 @@ rev = "b2350004c40546f72a9ed4f47921b94b9517174e"
 
 [[lean_lib]]
 name = "FusedCentrality"
+globs = ["FusedCentrality"]
 
 [[lean_lib]]
 name = "OwnerReuse"

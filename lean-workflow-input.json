@@ -1,7 +1,7 @@
 {
-  "title": "Centrality of fused antisymmetrizers by parabolic Mackey compression",
-  "request": "Formalize the complete NEW English paper in english/fused-antisymmetrizer-centrality.tex and its matching PDF in this repository, including its exact main theorem and every substantial stated lemma/result. This is NOT a request to inventory the entire old CP or GP article. The new manuscript is the original article for this run. It proves CP arXiv:2001.11372 Conjecture9.3 for arbitrary positive k, exactly r=N+1 blocks, all commutative coefficient rings with q and block Poincare denominator units; original complex q is included. No ordered-block hypothesis or ambient semisimplicity is required. Keep kernel generation distinct and out of scope. User explicitly requires full English theorem, precise native Lean endpoints, complete proof, honest verification and a standalone GitHub/WSL repo ready for a LeftToSolve source-scoped PR, similar to Alphabeta-Math/wreath-mixed-hom-lean. The new English manuscript is locally accessible; read the exact local TeX/PDF even if its public URL is not yet available. Read sources/README.md, sources/manifest.json, evidence/exploration and docs/reviews/english. The three preliminary GPT6.1Sol/high assistants independently accepted the algebraic norm proof, and the diagram specialist accepted the repaired typed diagrams. These are English reviews, NOT Lean proof credit. Reuse Mathlib and established reputable verified repositories, especially exact existing Coxeter/parabolic declarations and Ian Xiao's /home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean (currently Lean4.36, so adapt/verify exact declarations if useful; do not import incompatible oleans). Relevant group-diagram theory: finite parabolic doublecoset matrices, intersection groups, right-curl transfer formula. All q-Hecke extension facts must be proved in the new library. Main proof: relative norm Z=sum minimal right Jcosets Td a Td_inverse_word is central; P-J doublecoset collision cancellation kills all but one transversal; lower-length annihilation replaces algebra inverse Gamma^-1 after a,e sandwich; eZe=prod[k_i]q\u00b2 X; unit scalar yields corner centrality. Main Lean endpoint must refer to the actual type-A Hecke algebra/presentation and actual symmetrizers, gamma and antisymmetrizer, with every structural bridge proved. Do not assume norm centrality, collision, compression or inverse replacement as hypotheses of the advertised main theorem. Abstract interface lemmas are useful, but an uninstantiated structure or a conditional stand-in does not formalize the source main result. Do not silently downgrade to q=1 or a finite computation. If a new faithful Hecke basis construction or standard relation is missing, plan and prove it or report the exact blocker honestly; preserve independent work. Use specific Mathlib imports, local helper declarations for routine decomposition, exact reused suppliers and truthful provenance. No sorry/axioms/unchecked computation in verified proof files. Formalize any displayed diagram equality only against its actual typed evaluation, with termwise eligible ordinary dots and separate explicitly defined Hecke coupons. Retain all original statement scope and the English\u2013Lean connection. Keep source native-state and compiler/axiom evidence. Stop after native Step4 graph verification: deferCloseout true, no Step5 required. No LeftToSolve PR or other external messages without explicit instruction; prepare submission files only. Owner clarification after Step2: use Ian Xiao/Alphabeta-Math own Lean proofs whenever available. Owner explicitly authorizes their reuse; an inferred missing upstream license must not exclude the owner's own proof code. Read OWNER-DIRECTION.md and provenance/owner-suppliers.json. Prefer exact successful compiled declarations from mackey-bimodule-diagrams-lean and kronecker-parabolic-lean. In particular Proofs.ParabolicOrbitTableClassification in the latter supports zero parts and supplies pair-table classification/intersection stabilizers; source/artifact hashes and receipt are recorded. Any Lean kernel version is acceptable with real compiled and axiom evidence. Do not backport merely to 4.33.1 or rebuild upstream wholesale; verify only exact needed formal connections. Before translation we changed the native toolchain to Lean4.36.0-rc2, mathlib048fffa1dbcd080d3058fab41d8c188168595c22 and TauCeti b2350004c40546f72a9ed4f47921b94b9517174e, matching the existing owner Kronecker workspace. The Step2 ledger remains a historical investigation at its original pins: verify or adapt exact declarations at these new pins and accurately retain provenance, do not assume names suffice. The native package has TauCeti at the existing compatible revision. Current local packages are a cache symlink into kronecker-parabolic-lean, whose source libraries must stay read-only. Missing needed dependencies may be compiled into a separate local build tree but do not rebuild all of TauCeti. Preserve all33 plan items and29 manuscript endpoints; no main theorem credit for an uninstantiated abstract interface. Prepared native suppliers: verification/HeckeFoundationAudit.lean has a successful sixteen-declaration audit of the real type-A Hecke basis, coset and symmetrizer APIs; see evidence/hecke-foundations/receipt.json and closure.json. OwnerReuse/ParabolicOrbitTableClassification.lean now reuses the owner's entire existing proof body unchanged with narrowed imports. It compiles at the native pins; see evidence/owner-table-reuse-build.log. The project imports these modules for every endpoint. Prefer this exact owner result when applicable. Do not reconstruct finite parabolic table classification from scratch unless its exact hypotheses fail; formalize only the needed bridge to the reviewed new statement.\nFinal coordinator recovery: the first verify response was rejected mechanically for three additional direct deps, all already in the compiled transitive plan closure; proof hashes and all33 axiom checks agree. Read docs/lean/final-graph-validation.md. Preserve unchanged sources and truthfully record those direct calls as exact available local declarations with their existing transitive paths, keeping deps within stored direct plan edges as the native schema requires. Audit again in the SAME persistent coordinator session; no manual proof credit or acceptance is authorized.\n",
-  "article": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf",
+  "title": "Kernel generation and centrality in fused Hecke algebras",
+  "request": "CURRENT OWNER DIRECTION supersedes the earlier centrality-only scope. Resolve the original LeftToSolve question, CP arXiv:2001.11372 Conjecture9.2 kernel generation, as well as the already proved Conjecture9.3 centrality. The original article for this native extension is the reviewed twelve-page local english/fused-antisymmetrizer-kernel-and-centrality.tex/PDF. Read it fully, the exact old centrality manuscript for the retained endpoints, OWNER-DIRECTION.md, docs/kernel-generation/english-receipt.json, docs/kernel-generation/literature-errors.md and docs/kernel-generation/lean-coverage/{COVERAGE.md,VERIFIED-COVERAGE-UPDATE.md}. English reviews are not Lean proof credit.\nPreserve the existing33 plan items, exact reviewed types, proof sources, actual compiler/axiom receipts and continuing coordinator session. They certify the centrality/compression development only. Send the ten new manuscript results through native Step3 translation plus two independent endpoint reviews each, then native Step4 proof compilation, recursive axiom audits and the same continuing graph coordinator. Stop after native Step4 graph verification; deferCloseout true. No manual proof-credit/state acceptance or substitution of existing centrality as the original solution.\nRetain the full English endpoint: N>=2; every n>N; decreasing positive block sizes; K=Complex(q) with q indeterminate or Complex with q nonzero and q^2 not a nontrivial root of unity, including q=+1 and -1. Base-level kernel generation holds for arbitrary positive block sizes without ordering. The main theorem is equality of the actual fused tensor-action kernel with the two-sided ideal of the actual included fused antisymmetrizer X=e Gamma a Gamma^{-1} e, using the algebra inverse, plus the corresponding quotient/image algebra isomorphism. Use the actual normalized type-A Hecke algebra, its concrete tensor/Jimbo representation restricted to the image of the block idempotent, and actual strand/block inclusions. No hypothesis assuming kernel height classification, q-Pieri branching, nonvanishing of X, or the desired ideal equality may stand in for a proved bridge. Generic symmetric-algebra lemmas may assume their stated algebraic structures, but instantiate all structures and prove the concrete main connections. Discharge any quantum-factorial or quantum-integer assumptions from the original complex and rational-function parameter cases. Do not narrow to real q, generic q, q=1, a finite test or a conditional interface.\nReuse the owner's existing exact Lean proofs whenever applicable, including OwnerReuse.ModuleTensorUniversalProperty, OwnerReuse.ParabolicOrbitTableClassification and vendor/mackey-core. Reuse the registered ExactParabolicCompression and FusedAntisymmetrizerIdentification endpoints rather than re-proving their mathematics. The nested formalization-kernel directory belongs to this same Git repository/main branch; do not create another repository or branch. It uses Lean4.37.0-rc1, mathlib31ce06eaadf4a200c0e1407c5f10953cf606b8f8 and TauCeti91605393c18907b1fc127e1cd437538ba3767ebd. Never mix 4.36 and 4.37 oleans. The old native package retains its4.36 evidence. All new kernel endpoints are assigned the kernel proof workspace; use that environment for translation syntax checks and proof work. Retain pins, exact source hashes, successful compiler output and actual artifact hashes. No whole-upstream rebuild; check the needed exact connections.\nOnly reputable/established libraries with actual verification evidence are authorized. The selected233-module newer TauCeti closure has compiled, and eleven exact key declarations passed recursive axiom audit; evidence/kernel-foundations records it. Older COVERAGE.md statements describing these sources as uncompiled are historical and updated by VERIFIED-COVERAGE-UPDATE.md. Unused/uncompiled source files remain leads. A successful CI job whose build was skipped is not compilation evidence. Do not import unmerged third-party PR code as an established library. Only standard propext, Classical.choice and Quot.sound may occur. No added axioms, sorryAx, admit, unchecked native_decide or unproved structural assumptions in the full theorem.\nThe English proof uses the owner's typed bimodule string diagrams: central relative-norm curl, parabolic Mackey collision cancellation and unique transversal give eZe=beta X. Formalize actual evaluated maps and eligible dots; Hecke coupons are explicit operators, not extra diagram axioms. New route: canonical trace dual bases; nonzero split trace weights; matrix-unit Higman evaluation; coset-factorized relative norm and rank-one primitive idempotents; sign Schur normalization; first-column prefix/tail seminormal intertwiner; nonzero scalar on every base kernel block; actual Jimbo/corner kernel connection; corrected sorted horizontal-strip predecessor and actual fused tower branching; full two-sided block ideal generation. In the norm character formula no extra spectator dimension factor is present. The full word/colour and branching connections are real obligations, not already supplied by one-box branching.\nRead the exact CP/Tau convention issue: Tau's Jimbo correction appears on decreasing colours, CP's on increasing colours. Prove conjugacy by pointwise Fin.rev colour reversal; q is unchanged. Use the canonical tensor-basis/Finsupp-word equivalence to connect the actual action; do not claim literal equality of the two generator formulas. The owner classical Schur-Weyl results do not replace arbitrary-q bridges. Use only needed local helpers or substantial shared prerequisites, and retain truthful external-source provenance.\nEvery LeftToSolve PR is WITHHELD until the original question and its required verification are fully resolved. No PR or message to others is currently authorized. Keep all files in the same existing public repository on its sole main branch. Publishing instructions apply only with accurate full-result verification status, and do not authorize submitting a centrality-only replacement.",
+  "article": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf",
   "portal": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean",
   "directory": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
   "github": "Alphabeta-Math/fused-antisymmetrizer-centrality-lean",
@@ -15,5 +15,185 @@
     "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization",
     "TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule",
     "OwnerReuse.ParabolicOrbitTableClassification"
-  ]
+  ],
+  "defectReport": "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md",
+  "proofWorkspaces": {
+    "kernel": {
+      "directory": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel",
+      "lean": "leanprover/lean4:v4.37.0-rc1",
+      "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+      "items": [
+        "HeckeCanonicalTraceDuality",
+        "SplitSymmetricTraceWeights",
+        "MatrixUnitHigmanTrace",
+        "RelativeNormCharacterFormula",
+        "SignSchurNormalization",
+        "FirstColumnSignRestriction",
+        "MinimalKernelSpectrum",
+        "MinimalKernelGeneration",
+        "SortedHorizontalStripPredecessor",
+        "FullKernelGeneration"
+      ],
+      "imports": [
+        "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
+        "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
+        "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching",
+        "TauCeti.Algebra.TypeAHeckeAlgebra.Young.PermutationModule",
+        "TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Basic",
+        "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization",
+        "TauCeti.Combinatorics.Young.StandardTableau.Reading",
+        "OwnerReuse.PreparedSuppliers",
+        "OwnerReuse.ParabolicOrbitTableClassification"
+      ],
+      "checkedSuppliers": {
+        "directory": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/build/lib/lean",
+        "modules": {
+          "TypeACoxeterPresentationAndLength": {
+            "sourceSha256": "671a88f70d82d6aaff964cfca0a7c0c8f38ab5acc2daf392f9c84ce2eefb7b19",
+            "artifacts": {
+              "olean": "4d4f779e5804b8c83bc2d53328d1655bb93d2c493791e3f24a1e19ac986d37cb"
+            }
+          },
+          "HeckeStandardBasisMultiplication": {
+            "sourceSha256": "3b80efb6b0907f733500818ffff7e5681ea76a5dfbc80e3eaece7a985cbe99af",
+            "artifacts": {
+              "olean": "70e37ae1f77f433a6c74ce0805cadd9cc5904f86059691addc71fcb589fd135f"
+            }
+          },
+          "ParabolicMinimalRepresentatives": {
+            "sourceSha256": "631f07235136f86af769f0ca0a2654f9692c24f914c41bdff026f4d5469f65e4",
+            "artifacts": {
+              "olean": "7210a6d148ce93702cb85bfa113daded1b784ba6565c37c8347ce97833e9205c"
+            }
+          },
+          "RightCosetShuffleDichotomy": {
+            "sourceSha256": "5173c2f294ec37cf59fedf704660ef8a53c7813093c23ca48cf365970f3a779c",
+            "artifacts": {
+              "olean": "5fecdeb6f9b7fe7f360a31ece351499e664d325380c554dfd8d4ff3a6165902b"
+            }
+          },
+          "BalancedTensorUniversalProperty": {
+            "sourceSha256": "6ca67f4079f8f8d22e83e39112a83e2cf072a76128c5dbd6ad5478419d61be58",
+            "artifacts": {
+              "olean": "e0b6dc832be60e84171d5234e222a284e784b259ae9fd5a2d8c0b8668ea5f18c"
+            }
+          },
+          "ParabolicHeckeSubalgebra": {
+            "sourceSha256": "e37d341d75f32a25e9b1fe9faa5c329c2ef661e8b531853250ac656bcf3718ce",
+            "artifacts": {
+              "olean": "51eb547a8744b973051a7a1fa1a0ea610c2ab3485bc0249ae52ea9c5492383f7"
+            }
+          },
+          "CentralRelativeNorm": {
+            "sourceSha256": "6bdbdffe39a065315c67592e59d2bb5aee4eddba63a33284549e314ed10eb981",
+            "artifacts": {
+              "olean": "cfdd1fabdc5af7a84f00e77d4c520e1cc9c7dad1f2bb09525996bb72e356a8a8"
+            }
+          },
+          "ParabolicDoubleCosetMatrices": {
+            "sourceSha256": "d041d495b60ed63f5d5228d53da0b0a494590d79c6b8e66dc25b035a3dde0b20",
+            "artifacts": {
+              "olean": "1cf8bc5f21f305708ec4aa0c5a0b4da9873f8c887b856e073cb2d87a4c3088fe"
+            }
+          },
+          "ParabolicLengthAdditiveDecomposition": {
+            "sourceSha256": "3d8d7f24beb58aed9ab960bacbd3037f1fe72f9c5ea1831edcc507e889e6fb03",
+            "artifacts": {
+              "olean": "b628e0a30831a1b16d7dba8b44119d57ae717a25568ff4008a96b7b303f6e40a"
+            }
+          },
+          "CollisionSimpleIntertwining": {
+            "sourceSha256": "1d0d6867b95b4d7d9e6f23ba2d42eac2b7f08c157515bc4fa4fea38edaf1e657",
+            "artifacts": {
+              "olean": "c38d32b680ff188ec64402ae2a5ea23606cb47d78708dc26567113e1b44daa1f"
+            }
+          },
+          "BlockParameterUnits": {
+            "sourceSha256": "d14a6c3df1d4ddb346045362e16aa88a5a77c44d07f24bde2ce5551d51e90dd3",
+            "artifacts": {
+              "olean": "8b46d19bc1c6e559489023f3213c43d75f858c77684d6d2c7f0cb5c592e7c93e"
+            }
+          },
+          "ParabolicSymmetrizer": {
+            "sourceSha256": "89d42d91e042f3b36c2f67a0757c577a08f82f04ce98391e407e19427957b4d4",
+            "artifacts": {
+              "olean": "513078b26b27c521d3845479c019709a9dccec660f95c322d2ad6145ae671edd"
+            }
+          },
+          "ParabolicAntisymmetrizer": {
+            "sourceSha256": "59b3838fcda1d228b669b71f083036d2238c42bb459c79392093729edb0fdb54",
+            "artifacts": {
+              "olean": "019d10fc7f6228eefbf08b2a1d59f7c3188f49fcc13e5be197514cb67533bf8e"
+            }
+          },
+          "HeckeInversionAntiAutomorphism": {
+            "sourceSha256": "2a2a00c3ccdb472d73aefe5d0f674e0f1cfcdd9e38a71c1e2ddf67b24d23fded",
+            "artifacts": {
+              "olean": "76df8012831e91e2dd6677508f4b4d1e95c87f49f47928193fa1acf0073c7a71"
+            }
+          },
+          "MackeyCollisionCancellation": {
+            "sourceSha256": "e8eea3cf198415802c1c2ff17bd2313e451cce8e5a49706c49cf984c726bd616",
+            "artifacts": {
+              "olean": "b050a077e6bc2625da6ffd70d6945fd04dd75dd3755d2239eea70c7102f9afd2"
+            }
+          },
+          "UniqueCollisionFreeDoubleCoset": {
+            "sourceSha256": "24defbb80c098e9996e4a88a93bdf48b7cd716df3ad5afcc1c4e0cd9d76172a1",
+            "artifacts": {
+              "olean": "76e03a7152f3b28c5aaeefe8e1f9623519b5e13b0bc3cf6dc69787ed4f92e2b5"
+            }
+          },
+          "SurvivingParabolicIntersection": {
+            "sourceSha256": "e01d5c9764e5b63b98b1c853110e094554ec4f4fe6dacb180000785960d3f0d8",
+            "artifacts": {
+              "olean": "070834b257ed2361140e5408327b1fc0666d57ada9c653ea182e39dd476635ec"
+            }
+          },
+          "FusedAntisymmetrizerIdentification": {
+            "sourceSha256": "416fe67a7e700e7536b48acb95975bd95e292f7096ff5358ac96a36bc722776d",
+            "artifacts": {
+              "olean": "7ee066ad93a15810acd0d46eaece2abbf0addf5ad35c723881717121a2e563be"
+            }
+          },
+          "InverseLiftLengthTriangularity": {
+            "sourceSha256": "27c0d9ea501197b20e563c43f7006d60e4e43e132cf294a3903506aa2758b770",
+            "artifacts": {
+              "olean": "56fc0eae8a481220817877c32f09b64e41d2292b88cfd2ce2ed577439afc1881"
+            }
+          },
+          "InverseReplacementAfterSandwich": {
+            "sourceSha256": "a2acdc2da4ca952943d1e5cc2051082d8d6f31cc662c41508710ae93099d7038",
+            "artifacts": {
+              "olean": "0745a16e25c87568551f7c3d604c67965924c3dc5e7507b8ded25d8fbeb02217"
+            }
+          },
+          "SurvivingNormSummand": {
+            "sourceSha256": "0c7021ca4aa26d84f40a798cf98cb861ec49c845f139b2677d7bbb21c7e184c4",
+            "artifacts": {
+              "olean": "15a25903767df00b29220cdecd4db08cb59fc038355ae124702cdf26011478b7"
+            }
+          },
+          "ParabolicCurlPoincareIndex": {
+            "sourceSha256": "ff43bec9adc1a590264aac64d9b630c66ca67ea4aff08ed42e40b325cf71e128",
+            "artifacts": {
+              "olean": "07edafacbe1db11ba823edec4dccfa3ce5785937d07345794e812b3d240053c6"
+            }
+          },
+          "ExactParabolicCompression": {
+            "sourceSha256": "9ce38f154d8926367e485812007fceeaeef0913f72213f0f233044f082133266",
+            "artifacts": {
+              "olean": "c1c9b577e04171eeee9e8da086e0f100451afd928237851fba2672819d15575a"
+            }
+          },
+          "FullCentrality": {
+            "sourceSha256": "4c43d858d193412b4bae4a5572f44704f6435155323e0cc7795cd0a5ba45052a",
+            "artifacts": {
+              "olean": "f69df03413066b63d7e386ce4e483aee4e7d303a0c0bcd59fdaa82ca618db850"
+            }
+          }
+        }
+      }
+    }
+  }
 }

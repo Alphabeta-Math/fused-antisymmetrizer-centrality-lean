@@ -1,0 +1,56 @@
+TauCeti.TypeAHeckeAlgebra.canonicalTrace_mul_comm.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (x y : TauCeti.TypeAHeckeAlgebra R q n) :
+  (TauCeti.TypeAHeckeAlgebra.canonicalTrace cs) (x * y) = (TauCeti.TypeAHeckeAlgebra.canonicalTrace cs) (y * x)
+'TauCeti.TypeAHeckeAlgebra.canonicalTrace_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.canonicalTrace_Tw_mul_Tw.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (v w : W) :
+  (TauCeti.TypeAHeckeAlgebra.canonicalTrace cs)
+      (TauCeti.TypeAHeckeAlgebra.Tw q cs v * TauCeti.TypeAHeckeAlgebra.Tw q cs w) =
+    if v * w = 1 then 1 else 0
+'TauCeti.TypeAHeckeAlgebra.canonicalTrace_Tw_mul_Tw' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.forall_canonicalTrace_mul_eq_zero_iff.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (x : TauCeti.TypeAHeckeAlgebra R q n) :
+  (∀ (y : TauCeti.TypeAHeckeAlgebra R q n), (TauCeti.TypeAHeckeAlgebra.canonicalTrace cs) (x * y) = 0) ↔ x = 0
+'TauCeti.TypeAHeckeAlgebra.forall_canonicalTrace_mul_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv.{u_1} {K : Type u_1} [Field K] {q : Kˣ} {n : ℕ}
+  (hn : ∀ (d : ℕ), 0 < d → d ≤ n → TauCeti.TypeAHeckeAlgebra.additiveContent (↑q ^ 2) ↑d ≠ 0) :
+  TauCeti.TypeAHeckeAlgebra K q n ≃ₐ[K]
+    (μ : n.Partition) →
+      Matrix (TauCeti.StandardYoungTableau (YoungDiagram.ofPartition μ))
+        (TauCeti.StandardYoungTableau (YoungDiagram.ofPartition μ)) K
+'TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.nonempty_algEquiv_pi_matrix_of_prod_ne_zero.{u_1} {K : Type u_1} [Field K] (q : Kˣ) (n : ℕ)
+  (h : ∏ r ∈ Finset.range n, ∑ j ∈ Finset.range (r + 1), (↑q ^ 2) ^ j ≠ 0) :
+  Nonempty
+    (TauCeti.TypeAHeckeAlgebra K q n ≃ₐ[K]
+      (μ : n.Partition) →
+        Matrix (Fin (TauCeti.standardCount (YoungDiagram.ofPartition μ)))
+          (Fin (TauCeti.standardCount (YoungDiagram.ofPartition μ))) K)
+'TauCeti.TypeAHeckeAlgebra.nonempty_algEquiv_pi_matrix_of_prod_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TauCeti.TypeAHeckeAlgebra.seminormalRep.{u_1} {K : Type u_1} [Field K] (q : Kˣ) (μ : YoungDiagram)
+  (hμ : ∀ (d : ℕ), 0 < d → d < μ.card → TauCeti.TypeAHeckeAlgebra.additiveContent (↑q ^ 2) ↑d ≠ 0) :
+  TauCeti.TypeAHeckeAlgebra K q μ.card →ₐ[K] Module.End K (TauCeti.StandardYoungTableau μ → K)
+'TauCeti.TypeAHeckeAlgebra.seminormalRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.seminormalRep_T_single_of_abs_eq_one.{u_1} {K : Type u_1} [Field K] {μ : YoungDiagram}
+  {q : Kˣ} {hμ : ∀ (d : ℕ), 0 < d → d < μ.card → TauCeti.TypeAHeckeAlgebra.additiveContent (↑q ^ 2) ↑d ≠ 0}
+  (i : Fin (μ.card - 1)) (U : TauCeti.StandardYoungTableau μ) (h : |U.toTableau.axialDistance ↑i ⋯| = 1) :
+  ((TauCeti.TypeAHeckeAlgebra.seminormalRep q μ hμ) (TauCeti.TypeAHeckeAlgebra.T q i)) (Pi.single U 1) =
+    (↑q⁻¹ * TauCeti.TypeAHeckeAlgebra.seminormalDiag (↑q ^ 2) (U.toTableau.axialDistance ↑i ⋯)) • Pi.single U 1
+'TauCeti.TypeAHeckeAlgebra.seminormalRep_T_single_of_abs_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TauCeti.TypeAHeckeAlgebra.youngPermutationModuleBasis.{u_1} {R : Type u_1} [CommRing R] (q : Rˣ) (μ : YoungDiagram) :
+  Module.Basis (TauCeti.RowStandardTableau μ) R
+    ↥(TauCeti.TypeAHeckeAlgebra.youngPermutationModule q (TauCeti.shapePartition μ))
+'TauCeti.TypeAHeckeAlgebra.youngPermutationModuleBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.jimbo.{u_1, u_2} {R : Type u_1} [CommRing R] (ι : Type u_2) [LinearOrder ι] (q : Rˣ) {n : ℕ} :
+  TauCeti.TypeAHeckeAlgebra R q n →ₐ[R] Module.End R ((Fin n → ι) →₀ R)
+'TauCeti.TypeAHeckeAlgebra.jimbo' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.StandardYoungTableau.rowSuperstandard (μ : YoungDiagram) : TauCeti.StandardYoungTableau μ
+'TauCeti.StandardYoungTableau.rowSuperstandard' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.StandardYoungTableau.colSuperstandard (μ : YoungDiagram) : TauCeti.StandardYoungTableau μ
+'TauCeti.StandardYoungTableau.colSuperstandard' depends on axioms: [propext, Classical.choice, Quot.sound]

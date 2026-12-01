@@ -1,6 +1,6 @@
 # Full dependency graph
 
-All 33 active endpoints and their planned immediate dependencies. The [verified proof graph](proof-graph.json) separately records actual uses, including planned edges that were unnecessary.
+Every active planned endpoint and its immediate dependencies. [Exact proof suppliers and verification](proof-graph.json).
 
 ```mermaid
 graph TD
@@ -133,4 +133,29 @@ graph TD
   HeckeStandardBasisMultiplication --> ParabolicHeckeSubalgebra
   BalancedTensorUniversalProperty --> ParabolicHeckeSubalgebra
   BalancedTensorUniversalProperty["BalancedTensorUniversalProperty"]
+  HeckeCanonicalTraceDuality["HeckeCanonicalTraceDuality"]
+  HeckeStandardBasisMultiplication --> HeckeCanonicalTraceDuality
+  SplitSymmetricTraceWeights["SplitSymmetricTraceWeights"]
+  MatrixUnitHigmanTrace["MatrixUnitHigmanTrace"]
+  SplitSymmetricTraceWeights --> MatrixUnitHigmanTrace
+  RelativeNormCharacterFormula["RelativeNormCharacterFormula"]
+  MatrixUnitHigmanTrace --> RelativeNormCharacterFormula
+  HeckeCanonicalTraceDuality --> RelativeNormCharacterFormula
+  ParabolicLengthAdditiveDecomposition --> RelativeNormCharacterFormula
+  SignSchurNormalization["SignSchurNormalization"]
+  RelativeNormCharacterFormula --> SignSchurNormalization
+  ParabolicAntisymmetrizer --> SignSchurNormalization
+  FirstColumnSignRestriction["FirstColumnSignRestriction"]
+  ParabolicAntisymmetrizer --> FirstColumnSignRestriction
+  MinimalKernelSpectrum["MinimalKernelSpectrum"]
+  FirstColumnSignRestriction --> MinimalKernelSpectrum
+  SignSchurNormalization --> MinimalKernelSpectrum
+  ExactParabolicCompression --> MinimalKernelSpectrum
+  MinimalKernelGeneration["MinimalKernelGeneration"]
+  MinimalKernelSpectrum --> MinimalKernelGeneration
+  SortedHorizontalStripPredecessor["SortedHorizontalStripPredecessor"]
+  FullKernelGeneration["FullKernelGeneration"]
+  MinimalKernelGeneration --> FullKernelGeneration
+  SortedHorizontalStripPredecessor --> FullKernelGeneration
+  FusedAntisymmetrizerIdentification --> FullKernelGeneration
 ```

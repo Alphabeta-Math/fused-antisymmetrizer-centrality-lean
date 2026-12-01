@@ -8,7 +8,9 @@ successful receipts for six relevant owner declarations; see
 [`provenance/owner-suppliers.json`](../provenance/owner-suppliers.json).
 Applicability to the new endpoints remains a separate native connection check.
 
-The endpoint is Crampé–Poulain d’Andecy **Conjecture 9.3**, centrality of the fused antisymmetrizer at `r=N+1` blocks. Its normalization is the signed Hecke sum in §9, equations (39)–(40) and Proposition 9.4, using the algebra inverse of the positive braid lift. The conjecture occurs on PDF page 42 of [arXiv:2001.11372v1](https://arxiv.org/abs/2001.11372v1). The entire paper was downloaded; source inspection concentrated on §3.1, Remark 3.3 and §9.
+The current target is Crampé–Poulain d’Andecy **Conjecture 9.2**, kernel generation, in its original parameter and decreasing-positive-block range. The combined [English manuscript](../english/fused-antisymmetrizer-kernel-and-centrality.pdf) gives the full argument and has two accepted English reviews; its additional Lean verification remains pending. The [coverage update](../docs/kernel-generation/lean-coverage/VERIFIED-COVERAGE-UPDATE.md) distinguishes compiled suppliers from remaining proof obligations. The kernel source audit and corrections are recorded in [the literature-error report](../docs/kernel-generation/literature-errors.md).
+
+The earlier 33-endpoint development resolves **Conjecture 9.3**, centrality of the fused antisymmetrizer at `r=N+1` blocks. Its normalization is the signed Hecke sum in §9, equations (39)–(40) and Proposition 9.4, using the algebra inverse of the positive braid lift. The conjecture occurs on PDF page 42 of [arXiv:2001.11372v1](https://arxiv.org/abs/2001.11372v1). The entire paper was downloaded; the initial centrality inspection concentrated on §3.1, Remark 3.3 and §9.
 
 [Guilhot–Poulain d’Andecy, arXiv:2602.20861v1](https://arxiv.org/abs/2602.20861v1), Remark 6.12 (PDF page 34), still describes centrality as conjectural. Definition 6.8 and Proposition 6.13 were checked for exact lift conventions. Their antisymmetrizer normalization differs by `q^(r(r−1)/2)`, an invertible scalar.
 
@@ -22,7 +24,7 @@ In arXiv:2001.11372v1, proof of Proposition 9.5(1), a generator of a one-dimensi
 
 ## Submission boundary
 
-The Left to Solve entry `arxiv-2001.11372` summarizes the separate kernel-generation question. A source-scoped centrality submission must identify Conjecture 9.3 explicitly; neither a future Lean proof nor this manuscript would alone settle Conjecture 9.2. No site acceptance, credited solve or worldwide priority is asserted.
+The Left to Solve entry `arxiv-2001.11372` summarizes kernel generation. The earlier centrality-only manuscript and its 33 Lean endpoints do not settle that question. The current combined manuscript addresses Conjecture 9.2, but the owner withholds every PR until the original target and its requested verification are complete. The old centrality-only submission preparation is retained as history and must not be submitted as a substitute. No site acceptance, credited solve or worldwide priority is asserted.
 
 ## Historical Lean coverage leads for native Step 2
 
@@ -59,4 +61,4 @@ and their receipts are listed in [verification/FOUNDATIONS.md](../verification/F
 
 Before any translation or proof, the native package moved to Lean 4.36.0-rc2, mathlib `048fffa1dbcd080d3058fab41d8c188168595c22` and TauCeti `b2350004c40546f72a9ed4f47921b94b9517174e`, matching the owner’s existing Kronecker workspace. This is a different revision from the historical source investigation above. Exact endpoint applicability must be checked at the selected pins. Missing Hecke foundation modules are compiled in this project’s private cache, leaving owner library sources and artifacts unchanged.
 
-The [live site response](site-status-response.json) confirms that the source entry is currently unformalized with no recorded solution. The fuller [open-status dossier](open-status-check.md) records the 2026 source and search limits.
+The [saved site response](site-status-response.json) records the initial check, when the source entry was unformalized with no recorded solution. The [open-status dossier](open-status-check.md) records the 2026 source and search limits. These dated records are not a claim of an exhaustive worldwide status check.

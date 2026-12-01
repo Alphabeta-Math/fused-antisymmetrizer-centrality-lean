@@ -1,0 +1,30 @@
+import TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.PermutationModule
+import TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Basic
+import TauCeti.Combinatorics.Young.StandardTableau.Reading
+
+-- Supplier evidence only. This is not a proof of the original kernel theorem.
+#check TauCeti.TypeAHeckeAlgebra.canonicalTrace_mul_comm
+#print axioms TauCeti.TypeAHeckeAlgebra.canonicalTrace_mul_comm
+#check TauCeti.TypeAHeckeAlgebra.canonicalTrace_Tw_mul_Tw
+#print axioms TauCeti.TypeAHeckeAlgebra.canonicalTrace_Tw_mul_Tw
+#check TauCeti.TypeAHeckeAlgebra.forall_canonicalTrace_mul_eq_zero_iff
+#print axioms TauCeti.TypeAHeckeAlgebra.forall_canonicalTrace_mul_eq_zero_iff
+#check TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv
+#print axioms TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv
+#check TauCeti.TypeAHeckeAlgebra.nonempty_algEquiv_pi_matrix_of_prod_ne_zero
+#print axioms TauCeti.TypeAHeckeAlgebra.nonempty_algEquiv_pi_matrix_of_prod_ne_zero
+#check TauCeti.TypeAHeckeAlgebra.seminormalRep
+#print axioms TauCeti.TypeAHeckeAlgebra.seminormalRep
+#check TauCeti.TypeAHeckeAlgebra.seminormalRep_T_single_of_abs_eq_one
+#print axioms TauCeti.TypeAHeckeAlgebra.seminormalRep_T_single_of_abs_eq_one
+#check TauCeti.TypeAHeckeAlgebra.youngPermutationModuleBasis
+#print axioms TauCeti.TypeAHeckeAlgebra.youngPermutationModuleBasis
+#check TauCeti.TypeAHeckeAlgebra.jimbo
+#print axioms TauCeti.TypeAHeckeAlgebra.jimbo
+#check TauCeti.StandardYoungTableau.rowSuperstandard
+#print axioms TauCeti.StandardYoungTableau.rowSuperstandard
+#check TauCeti.StandardYoungTableau.colSuperstandard
+#print axioms TauCeti.StandardYoungTableau.colSuperstandard

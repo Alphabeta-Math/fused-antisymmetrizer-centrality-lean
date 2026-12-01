@@ -1,0 +1,66 @@
+{
+  "ok": true,
+  "utc": "2026-12-01T13:52:46.254160+00:00",
+  "actualLean": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "sourceSha256": "3e1da595f93ccaf638cfb11a01cd462eba4408fca4bc51ed5a90a7826bd26c3e",
+  "oleanSha256": "7b8db72febc14423c007dffbb980cfc4ea2e029456f8a2236619ee0f9ecc936c",
+  "compileReceiptSha256": "54209701f2fe7f2c24fb762122dbe21014d3ac65b2ce438f204ff8ad261b6abc",
+  "axioms": {
+    "TauCeti.TypeAHeckeAlgebra.canonicalTrace_mul_comm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TauCeti.TypeAHeckeAlgebra.canonicalTrace_Tw_mul_Tw": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TauCeti.TypeAHeckeAlgebra.forall_canonicalTrace_mul_eq_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TauCeti.TypeAHeckeAlgebra.nonempty_algEquiv_pi_matrix_of_prod_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TauCeti.TypeAHeckeAlgebra.seminormalRep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TauCeti.TypeAHeckeAlgebra.seminormalRep_T_single_of_abs_eq_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TauCeti.TypeAHeckeAlgebra.youngPermutationModuleBasis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TauCeti.TypeAHeckeAlgebra.jimbo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TauCeti.StandardYoungTableau.rowSuperstandard": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TauCeti.StandardYoungTableau.colSuperstandard": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "scope": "Eleven exact supplier declarations compiled/audited. This does not prove kernel generation."
+}

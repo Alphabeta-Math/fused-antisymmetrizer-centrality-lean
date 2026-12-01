@@ -1,14 +1,24 @@
 {
-  "utc": "2026-12-01T13:34:07.342579+00:00",
+  "utc": "2026-12-01T14:27:16.843536+00:00",
   "originalTarget": "CP2001.11372v1 Conjecture9.2: kernel generation",
   "verifiedExistingResult": "Conjecture9.3 only;33 endpoints compiled and verified",
   "prHold": true,
   "prOpened": false,
   "forkBranch": "Alphabeta-Math/open-math-agents:submit/fused-antisymmetrizer-centrality",
-  "currentWork": "Audit relative-norm Schur eigenvalues and minimal-level support, then sorted Bratteli propagation.",
+  "currentWork": "Step3 extension run launched: native controller revalidates existing credit, then translates/reviews ten new article endpoints.",
   "englishProof": "Complete combined proof; two independent reviews ACCEPT",
   "englishReceipt": "docs/kernel-generation/english-receipt.json",
-  "kernelLeanStatus": "Not yet verified; modern candidate suppliers require compilation and axiom evidence",
+  "kernelLeanStatus": "43 planned items;33 prior endpoints retained. Ten new kernel-generation endpoints admitted by native CLI, no new translations/proofs accepted yet.",
   "forkBranchStatus": "Task-created unsubmitted branch and worktree removed; preparation preserved in this repository",
-  "branch": "main"
+  "branch": "main",
+  "libraryGate": "233 selected TauCeti modules compiled; eleven supplier declarations recursively axiom-audited; exact24-endpoint unchanged existing-source connection passed at4.37. Checked compatible suppliers configured.",
+  "allowedStandardAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "addedAxiomsAllowed": false,
+  "nextStep": "Native translation and two independent endpoint reviews per new article result, then continuing coordinator and Step4 proof teams.",
+  "controllerService": "fused-kernel-workflow-20261202.service",
+  "supervisionTimer": "fused-kernel-supervision-20261202.timer"
 }
