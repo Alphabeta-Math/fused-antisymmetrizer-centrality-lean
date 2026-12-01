@@ -1,0 +1,2 @@
+import FusedCentrality.MinimalKernelGeneration
+#print axioms MinimalKernelGeneration

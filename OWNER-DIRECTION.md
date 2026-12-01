@@ -21,14 +21,18 @@ annihilation and the general height cutoff). Downstream authors should apply
 those declarations or reuse their exact checked bodies with attribution, rather
 than independently re-authoring the same proof. Ordinary unshared helpers may
 remain private.
+At the kernel pins, `open private NAME from MODULE` can reuse checked private
+project declarations. MinimalKernelGeneration already uses it for the existing
+block_poincare, cast_a and matrix_rho proofs; prefer this to duplicating a
+private proof body when the exact declaration applies.
 
 **Live kernel-extension progress and compiler routing:** read
 [docs/kernel-generation/NEXT.md](docs/kernel-generation/NEXT.md) and current
 native state/logs. The selected modern suppliers and exact24-source connection
 have now passed compilation and axiom checks; historical source-lead notes below
 do not describe their current evidence. Step3 for all ten additional kernel
-results has passed; native Step4 proof teams are active. Eight new endpoints have now compiled
-and passed their recursive axiom audits (41/43 endpoints proved).
+results has passed; native Step4 proof teams are active. Nine new endpoints have now compiled
+and passed their recursive axiom audits (42/43 endpoints proved).
 The original kernel-generation endpoint remains pending.
 
 1. The English proof must use Ian Xiao's string-diagram language wherever

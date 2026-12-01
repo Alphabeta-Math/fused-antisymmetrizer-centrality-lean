@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-01T16:54:39.496395+00:00",
+  "utc": "2026-12-01T17:08:15.564119+00:00",
   "ownerInstruction": "continuously supervise",
   "controller": "fused-kernel-workflow-20261202.service",
   "supervisionTimer": "fused-kernel-supervision-20261202.timer",
@@ -23,14 +23,15 @@
     "SignSchurNormalization",
     "FirstColumnSignRestriction",
     "MinimalKernelSpectrum",
+    "MinimalKernelGeneration",
     "SortedHorizontalStripPredecessor"
   ],
   "prHold": true,
   "scope": "Continuous local supervision of original Conjecture9.2, native Steps3\u20134 and final verification artifacts.",
-  "phase": "Native Step4 active; minimal kernel spectrum compiled and base kernel-generation authoring active",
+  "phase": "Native Step4 active; base kernel generation compiled and full kernel-generation authoring active",
   "proofMethod": "Replicate available correct English proofs where possible; otherwise emulate/adapt where necessary with reasons. Reuse existing verified Lean.",
   "workflowPolicyCommit": "e0b2e56765",
-  "provedEndpoints": 41,
+  "provedEndpoints": 42,
   "plannedEndpoints": 43,
   "graphVerified": false
 }

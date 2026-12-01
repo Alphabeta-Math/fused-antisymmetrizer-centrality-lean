@@ -47,7 +47,7 @@ its PR remains withheld until the full statement and required verification close
 
 ## Combined manuscript: original kernel-generation target
 
-The following status is a checkpoint after eight additional endpoints compiled.
+The following status is a checkpoint after nine additional endpoints compiled.
 Each listed compiled endpoint has a successful native build, a matching retained
 artifact hash and a recursive audit containing only propext, Classical.choice
 and Quot.sound. All ten translations passed two independent endpoint reviews.
@@ -62,9 +62,9 @@ The full theorem and the final combined proof graph remain pending.
 | §7.2, sign normalization before equation (12), p.9 | [SignSchurNormalization](../FusedCentrality/SignSchurNormalization.lean) | Compiled and axiom-checked |
 | Lemma7.3, p.9 | [FirstColumnSignRestriction](../FusedCentrality/FirstColumnSignRestriction.lean) | Compiled and axiom-checked |
 | Proposition7.4, p.9 | [MinimalKernelSpectrum](../FusedCentrality/MinimalKernelSpectrum.lean) | Compiled and axiom-checked |
-| Theorem7.5, pp.9–10 | MinimalKernelGeneration | Proof authoring active |
+| Theorem7.5, pp.9–10 | [MinimalKernelGeneration](../FusedCentrality/MinimalKernelGeneration.lean) | Compiled and axiom-checked |
 | Lemma7.6, pp.10–11 | [SortedHorizontalStripPredecessor](../FusedCentrality/SortedHorizontalStripPredecessor.lean) | Compiled and axiom-checked |
-| Theorem1.2, p.2; final proof, p.11 | FullKernelGeneration | Pending |
+| Theorem1.2, p.2; final proof, p.11 | FullKernelGeneration | Proof authoring active |
 
 Proof-method correspondence is explicit. The trace-weight and Higman endpoints
 follow the matrix-unit expansion and trace-dual evaluation. The latter reuses
@@ -96,3 +96,13 @@ available for the remaining kernel proofs. Its scalar computation uses the
 compiled first-column equivalence, sign normalization and exact parabolic
 compression. The main theorem and these reusable word/height helpers passed
 recursive audits with only the three permitted standard axioms.
+
+The base ideal-generation proof follows Theorem7.5 by assembling the inverse
+nonzero block scalars into an ambient central element and compressing it into
+the corner. It proves and exports MinimalGeneration.jimbo_eq_zero_iff for the
+actual word representation at arbitrary strand and colour counts. This supplies
+the concrete height cutoff rather than leaving a Schur–Weyl hypothesis. It
+directly reuses checked private declarations via open private: block_poincare
+from ParabolicSymmetrizer and cast_a/matrix_rho from MinimalKernelSpectrum.
+These earlier proof bodies are not rewritten. The full tower theorem and
+combined final graph/replay checks remain pending.

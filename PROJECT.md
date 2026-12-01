@@ -3598,7 +3598,7 @@ Files: [reviewed translation](translations/MinimalKernelSpectrum.json), [proof](
 
 ## MinimalKernelGeneration: Kernel generation on the first N+1 blocks
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3783,7 +3783,7 @@ Immediate internal dependencies: MinimalKernelSpectrum, ParabolicSymmetrizer.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TauCetiKernelSignBlockSeminormal, TauCetiKernelSignSeminormalGenerator, TauCetiKernel_Tw_wordProd, TauCetiKernelWordJimboT, TauCetiKernelWordJimboBasisCases, TauCetiKernelRowSuperstandardReading, MathlibKernelTensorWordBasis, MathlibKernelMatrixUnitExtraction (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/MinimalKernelGeneration.json), [proof](FusedCentrality/MinimalKernelGeneration.lean), [compilation evidence](evidence/MinimalKernelGeneration-compile.json).
 

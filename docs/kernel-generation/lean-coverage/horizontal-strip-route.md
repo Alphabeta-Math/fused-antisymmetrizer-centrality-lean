@@ -99,3 +99,43 @@ the full ideal. The normalized block-symmetrizer range/common-q-eigenspace
 identification and the generator/intertwining comparisons must be proved for
 the concrete operators; they cannot be left as assumptions. These are the same
 essential reductions as the manuscript, with only the necessary support exposed.
+
+## Further reduction using the now-compiled word-module row bound
+
+There is a route that does not need the nonhorizontal vanishing direction or
+skew swap connectivity at all. The existing MinimalSpectrum.corner_height
+provides the additional ingredient. This is an optional implementation of the
+same support-and-predecessor argument, not another target or Lean proof credit.
+
+For visibility implies dominance, fix a block prefix of a blocks and p strands.
+A nonzero vector fixed by all block symmetrizers is fixed by the prefix ones.
+Decompose its actual H_p action using the compiled one-box branching coordinates,
+or slice tableaux by their fixed tail. A nonzero component has prefix shape μ
+of size p, with μ contained in λ, and is fixed by the first a block projectors.
+The compiled word-module row bound gives height(μ)≤a. Consequently
+p=|μ|≤λ₁+⋯+λₐ. This works for every prefix and proves dominance. It uses no
+claim that a nonhorizontal tail has zero q-invariants. The normalization/range
+comparison for the actual prefix symmetrizer and the actual prefix restriction
+maps are still required; they cannot be assumed.
+
+For dominance implies visibility, use SortedStrip.greedy and only the positive
+horizontal-strip construction Ψ. For generation on bad visible λ, use the
+forbidden predecessor and the same positive intertwiners. Thus no negative
+branching theorem or multiplicity-one theorem is needed for these conclusions.
+
+The positive intertwiner can be implemented directly on full tableau functions:
+on the fibre whose first p labels have shape μ, multiply the function of the
+restricted prefix tableau by Ψ of its tail; put zero off that fibre. Prefix
+generators preserve Ψ and act on the prefix; tail generators preserve the prefix
+and satisfy the checked adjacent-ratio equations. A row-reading extension of
+any prefix tableau has Ψ=1, proving injectivity. This needs a prefix restriction
+and row-reading extension, not connectivity of all skew tableaux.
+
+Finally, vanishing of the included X on allowed λ also needs only prefix
+restriction: every first-m_r prefix shape μ inside λ has height≤height(λ)≤N,
+so the base spectrum kills it. Multiplication by the suffix symmetrizer cannot
+change this zero operator. The compiled Jimbo height-cutoff theorem then gives
+the actual tensor-action vanishing. Together with the positive bad-block support
+and corner-ideal argument, this suffices for the original full endpoint. Record
+this formal decomposition, if used, as a departure from packaging the entire
+q-Pieri rule; it preserves the manuscript's essential reductions and scope.

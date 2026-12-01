@@ -1,0 +1,5 @@
+import MinimalKernelGeneration
+
+#print axioms MinimalKernelGeneration
+#print axioms MinimalGeneration.jimbo_eq_zero_iff
+#print axioms MinimalGeneration.tensor_generator
