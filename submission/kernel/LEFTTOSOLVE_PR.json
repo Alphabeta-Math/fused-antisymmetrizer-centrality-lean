@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-01T18:36:37.474489+00:00",
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/172493",
+  "number": 172493,
+  "state": "OPEN",
+  "draft": false,
+  "merged": false,
+  "author": "Alphabeta-Math",
+  "kind": "Maintainer-facing documentation/integration handoff for original Conjecture9.2",
+  "headRepository": "Alphabeta-Math/open-math-agents",
+  "headBranch": "main",
+  "headSha": "a660a4fcddad03b7806cf51ce64fef6d68aa556c",
+  "baseRepository": "lefttosolve2/open-math-agents",
+  "baseBranch": "main",
+  "changedFiles": [
+    "docs/solution-handoffs/arxiv-2001.11372.md"
+  ],
+  "verifiedProofSourceCommit": "d1b894e56a3f1a0a2286426035d00664564f4cee",
+  "fullOriginalQuestionVerifiedBeforeSubmission": true,
+  "proofsRemaining": 0,
+  "handoffSha256": "cbb6e440abf05cc018963a66affd65eaf557eff27b3c40f9d59ff9d0c771350a",
+  "prBodySha256": "d8b79915275b399e3513a6408d3fd9ce89eda7d43937c26d0abad0d7242ca3d0",
+  "creationMethod": "Authenticated GitHub CLI; connector creation returned Resource not accessible by integration (403).",
+  "siteAcceptance": "Not claimed; site statement/dependency integration, official checker acceptance and independent confirmation pending.",
+  "mergeabilityLastObserved": "UNKNOWN (GitHub computation pending); one documentation file, no status checks listed."
+}

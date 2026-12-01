@@ -4,12 +4,13 @@ This handoff proposes integration of an externally kernel-checked solution to
 Crampé–Poulain d'Andecy, [arXiv:2001.11372v1](https://arxiv.org/abs/2001.11372v1),
 Conjecture 9.2 (PDF p.42). It does not change the catalogue, register a site
 statement, claim an official `check-proof` acceptance, or supply an author review
-of the result. The standalone project and evidence are public:
+of the result. The standalone project and evidence are public. The verified source snapshot is
+[d1b894e56a3f1a0a2286426035d00664564f4cee](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/tree/d1b894e56a3f1a0a2286426035d00664564f4cee):
 
 - [Lean project, English LaTeX/PDF, and verification records](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean).
 - [Published English PDF](https://getcurious.cc/downloads/fused-antisymmetrizer-kernel-and-centrality.pdf).
-- [Exact closed statement candidate](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/submission/kernel/StatementCandidate.lean).
-- [Exact closed proof candidate](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/submission/kernel/ProofCandidate.lean).
+- [Exact closed statement candidate](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/d1b894e56a3f1a0a2286426035d00664564f4cee/submission/kernel/StatementCandidate.lean).
+- [Exact closed proof candidate](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/d1b894e56a3f1a0a2286426035d00664564f4cee/submission/kernel/ProofCandidate.lean).
 
 ## Original question and exact scope
 
@@ -68,7 +69,7 @@ nonscalar; compressed matrix units use nonzero support to prove the ideal claim.
 Existing owner tensor, orbit-table and diagram proofs are reused with source,
 artifact and axiom evidence. The 33 original centrality/compression source
 bodies are unchanged; ten new native endpoints prove the kernel extension.
-The [English–Lean map](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/verification/ENGLISH_LEAN_MAP.md)
+The [English–Lean map](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/d1b894e56a3f1a0a2286426035d00664564f4cee/verification/ENGLISH_LEAN_MAP.md)
 records proof-method correspondence and necessary formal adaptations.
 
 ## Compilation and reproducibility
@@ -80,9 +81,9 @@ The standalone replay passed for all **43 registered endpoints**. It performed *
 | native | Lean (version 4.36.0-rc2, x86_64-unknown-linux-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release) | `048fffa1dbcd080d3058fab41d8c188168595c22` | `b2350004c40546f72a9ed4f47921b94b9517174e` |
 | kernel | Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release) | `31ce06eaadf4a200c0e1407c5f10953cf606b8f8` | `91605393c18907b1fc127e1cd437538ba3767ebd` |
 
-- [Successful full replay receipt](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/evidence/workspace-verification/receipt.json), SHA256 `836997e73aab854c83beacb4560fdf22f559cc9ffcbbf62ef292d7ab00d6f08a`.
-- [Closed-wrapper compiler/axiom receipt](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/evidence/kernel-submission/receipt.json), SHA256 `9999c21506ac8c91da8004dfb06cf481c01dfc0754d30c9f65f066b7885b275b`.
-- [Verified compiled local closure](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/evidence/kernel-verified-local-closure.tar.gz): 76278778 bytes, 161 local module/version pairs, 747 files; SHA256 `6d716f1b79f5bf5dc274568865e17a91f5e6f5f267265cca91a6316b2e6a165d`.
+- [Successful full replay receipt](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/d1b894e56a3f1a0a2286426035d00664564f4cee/evidence/workspace-verification/receipt.json), SHA256 `836997e73aab854c83beacb4560fdf22f559cc9ffcbbf62ef292d7ab00d6f08a`.
+- [Closed-wrapper compiler/axiom receipt](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/d1b894e56a3f1a0a2286426035d00664564f4cee/evidence/kernel-submission/receipt.json), SHA256 `9999c21506ac8c91da8004dfb06cf481c01dfc0754d30c9f65f066b7885b275b`.
+- [Verified compiled local closure](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/d1b894e56a3f1a0a2286426035d00664564f4cee/evidence/kernel-verified-local-closure.tar.gz): 76278778 bytes, 161 local module/version pairs, 747 files; SHA256 `6d716f1b79f5bf5dc274568865e17a91f5e6f5f267265cca91a6316b2e6a165d`.
 - Canonical `FullKernelGeneration.lean` source SHA256 `f5c25640f694b6c69ea661d16c53a3208b76c0e584828d3cb443c615b0ff1b84`.
 - Published twelve-page PDF SHA256 `2b70c804ffda37eab21b6221b88b0179ee286ae272f999415d1f221e717a6cfb`.
 
@@ -95,7 +96,7 @@ was deferred and is not claimed by the standalone replay.
 
 For source reproduction, use the saved manifests and install both pinned Lean
 toolchains and their dependencies/caches, then follow
-[WORKSPACE_REPLAY.md](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/verification/WORKSPACE_REPLAY.md).
+[WORKSPACE_REPLAY.md](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/d1b894e56a3f1a0a2286426035d00664564f4cee/verification/WORKSPACE_REPLAY.md).
 The fresh-clone command is `python3 scripts/verify-workspaces.py --fresh`.
 It resolves saved within-repository paths relative to the new checkout, rebuilds
 the selected local import closures and checks every endpoint's exact type and
@@ -132,7 +133,7 @@ worldwide-priority assessment. Bounded source checks found the original
 conjecture still listed in Guilhot–Poulain d'Andecy,
 [arXiv:2602.20861v1](https://arxiv.org/abs/2602.20861v1), Conjecture 6.11(a).
 The project retains source corrections and reading limits in
-[literature-errors.md](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+[literature-errors.md](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/d1b894e56a3f1a0a2286426035d00664564f4cee/docs/kernel-generation/literature-errors.md).
 
 Credit: Ian Xiao / Alphabeta-Math, with Codex-assisted English and Lean work.
 Exploration and English review used GPT-6.1 Sol/high; native formalization used
