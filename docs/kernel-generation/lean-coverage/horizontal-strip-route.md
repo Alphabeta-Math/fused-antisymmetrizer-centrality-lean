@@ -62,3 +62,40 @@ Dominance can then be connected to visibility using paths of horizontal strips. 
 Conversely, for decreasing positive k, the ordinary greedy predecessor construction in the proof of SortedHorizontalStripPredecessor yields a horizontal-strip predecessor dominating the shorter weight, even before its extra forbidden-row repair. Induct down to the one-block case, where dominance forces a single row. The resulting path and the established branching rule prove visibility. Reuse the generic greedy helper from that endpoint if the proof author exposes it; otherwise make the required shared bridge explicit through the native coordinator. No unproved Kostka/Young-rule input is needed.
 
 The accepted forbidden-predecessor endpoint then supplies a bad path back to level N+1. Combined with the already proved minimal kernel generator and actual corner inclusions, the final two-sided matrix-block argument completes propagation. These are genuine remaining Lean obligations, not hypotheses to add to FullKernelGeneration.
+
+## The support statements suffice for the final ideal argument
+
+The full theorem needs the support of branching and visibility, rather than a
+separately packaged multiplicity-one classification. If constructing the whole
+restriction isomorphism adds unnecessary Lean work, retain the same English
+horizontal-strip method and prove the following local connections instead.
+These remain real proof obligations, with no native proof credit from this note.
+
+For each prefix shape μ inside λ, fixed-prefix tableaux give the actual tensor
+coordinates Vμ ⊗ skew(λ/μ). Prefix generators act on Vμ and last-block generators
+on the skew coordinate. It suffices to prove: (i) a horizontal strip supplies the
+explicit nonzero common-q eigenvector Ψ described above, hence an injective
+prefix-module intertwiner Vμ → Vλ with last-block q-invariant image; (ii) a
+nonhorizontal skew shape has no common-q eigenvector, by the vertical-cover and
+swap-connectivity argument above. Uniqueness of Ψ is available from connectivity,
+but its full representation-theoretic packaging is not required for ideal support.
+
+A nonzero vector fixed by all block q-symmetrizers can be split by the actual
+prefix central matrix idempotents. A nonzero component remains fixed by earlier
+block generators and is a common-q vector for the last block. Statement (ii)
+forces a horizontal-strip predecessor; repeat to the empty prefix. A horizontal
+strip increases the number of rows by at most one. The shape at level a therefore
+has at most a rows and size k₁+⋯+kₐ, and its containment in λ proves the required
+prefix dominance. Conversely, SortedStrip.greedy builds a horizontal-strip path
+for each dominating λ; statement (i) builds nonzero block-invariant vectors
+along it. This proves actual visibility in both directions.
+
+For a visible forbidden λ, use the corrected forbidden predecessor repeatedly.
+Statement (i), restricted to the earlier block-invariant space, carries a vector
+on which the included X acts nontrivially into the next block-invariant space.
+The new symmetrizer fixes its image, so the actual tower element X ⊗ e_new acts
+nontrivially there. Repeat along the path. Matrix-block simplicity then gives
+the full ideal. The normalized block-symmetrizer range/common-q-eigenspace
+identification and the generator/intertwining comparisons must be proved for
+the concrete operators; they cannot be left as assumptions. These are the same
+essential reductions as the manuscript, with only the necessary support exposed.

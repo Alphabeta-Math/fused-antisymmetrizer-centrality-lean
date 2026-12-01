@@ -3431,7 +3431,7 @@ Files: [reviewed translation](translations/FirstColumnSignRestriction.json), [pr
 
 ## MinimalKernelSpectrum: Nonzero fused antisymmetrizer scalar on every minimal kernel block
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3592,7 +3592,7 @@ Immediate internal dependencies: FirstColumnSignRestriction, SignSchurNormalizat
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TauCetiKernelWordCosetBasis, TauCetiKernelWordCosetDecomposition, TauCetiKernelWordJimboT, TauCetiKernelWordJimboBasisCases, TauCetiKernelRightSignEigenrelation, TauCetiKernelColumnSuperstandardReading, TauCetiKernelShiftedTailGenerator, TauCetiKernelSignBlockSeminormal, TauCetiKernelPrefixEigenSum (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/MinimalKernelSpectrum.json), [proof](FusedCentrality/MinimalKernelSpectrum.lean), [compilation evidence](evidence/MinimalKernelSpectrum-compile.json).
 

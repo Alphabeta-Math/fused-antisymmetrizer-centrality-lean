@@ -47,7 +47,7 @@ its PR remains withheld until the full statement and required verification close
 
 ## Combined manuscript: original kernel-generation target
 
-The following status is a checkpoint after seven additional endpoints compiled.
+The following status is a checkpoint after eight additional endpoints compiled.
 Each listed compiled endpoint has a successful native build, a matching retained
 artifact hash and a recursive audit containing only propext, Classical.choice
 and Quot.sound. All ten translations passed two independent endpoint reviews.
@@ -61,8 +61,8 @@ The full theorem and the final combined proof graph remain pending.
 | Lemma7.2, p.8 | [RelativeNormCharacterFormula](../FusedCentrality/RelativeNormCharacterFormula.lean) | Compiled and axiom-checked |
 | §7.2, sign normalization before equation (12), p.9 | [SignSchurNormalization](../FusedCentrality/SignSchurNormalization.lean) | Compiled and axiom-checked |
 | Lemma7.3, p.9 | [FirstColumnSignRestriction](../FusedCentrality/FirstColumnSignRestriction.lean) | Compiled and axiom-checked |
-| Proposition7.4, p.9 | MinimalKernelSpectrum | Proof authoring active |
-| Theorem7.5, pp.9–10 | MinimalKernelGeneration | Pending |
+| Proposition7.4, p.9 | [MinimalKernelSpectrum](../FusedCentrality/MinimalKernelSpectrum.lean) | Compiled and axiom-checked |
+| Theorem7.5, pp.9–10 | MinimalKernelGeneration | Proof authoring active |
 | Lemma7.6, pp.10–11 | [SortedHorizontalStripPredecessor](../FusedCentrality/SortedHorizontalStripPredecessor.lean) | Compiled and axiom-checked |
 | Theorem1.2, p.2; final proof, p.11 | FullKernelGeneration | Pending |
 
@@ -87,3 +87,12 @@ and yields the actual intertwiner. The source comments at sign_murphy and
 tail_intertwines, and the external-source ledger, record the adaptation and
 suppliers. Final same-coordinator inspection of the actual compiled links is
 still required.
+
+The spectrum proof supplies the concrete row bound through an injective
+parabolic-permutation-module/word intertwiner, rather than assuming a block
+classification. Its public MinimalSpectrum.wordMap, wordMap_intertwines,
+range_wordMap, prefix_annihilates_words and corner_height declarations are
+available for the remaining kernel proofs. Its scalar computation uses the
+compiled first-column equivalence, sign normalization and exact parabolic
+compression. The main theorem and these reusable word/height helpers passed
+recursive audits with only the three permitted standard axioms.

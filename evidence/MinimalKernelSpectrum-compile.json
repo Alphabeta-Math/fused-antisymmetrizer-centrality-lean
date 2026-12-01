@@ -1,0 +1,34 @@
+{
+  "source_sha256": "1ec6222dc9976fadc8ee6d2ecb84f5b5eca056cea12b5061d73875d45f92a517",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/lean-workflow-workspaces/kernel/FusedCentrality/MinimalKernelSpectrum.olean",
+      "FusedCentrality/MinimalKernelSpectrum.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean",
+      "-j1",
+      "evidence/MinimalKernelSpectrum-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "FusedCentrality/MinimalKernelSpectrum.lean:87:4: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp at this\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nFusedCentrality/MinimalKernelSpectrum.lean:97:14: warning: This simp argument is unused:\n  Matrix.single_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Ne.symm hj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nFusedCentrality/MinimalKernelSpectrum.lean:99:39: warning: This simp argument is unused:\n  Matrix.single_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Matrix.mulVec, dotProduct, Ne.symm hi]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nFusedCentrality/MinimalKernelSpectrum.lean:241:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nFusedCentrality/MinimalKernelSpectrum.lean:244:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nFusedCentrality/MinimalKernelSpectrum.lean:250:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nFusedCentrality/MinimalKernelSpectrum.lean:257:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nFusedCentrality/MinimalKernelSpectrum.lean:323:55: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nFusedCentrality/MinimalKernelSpectrum.lean:352:53: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nFusedCentrality/MinimalKernelSpectrum.lean:462:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFusedCentrality/MinimalKernelSpectrum.lean:529:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nFusedCentrality/MinimalKernelSpectrum.lean:531:40: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nFusedCentrality/MinimalKernelSpectrum.lean:755:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFusedCentrality/MinimalKernelSpectrum.lean:969:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nFusedCentrality/MinimalKernelSpectrum.lean:971:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nFusedCentrality/MinimalKernelSpectrum.lean:987:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'MinimalKernelSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "1982057f2f10eda00f466be7feaa0d80ed9057511bed71810d57bc6c29819ac2",
+  "olean_sha256": "5d24d61f3bea17e1c66190d81d04f4e2cfbfbee01f337e7fa24a8743dc766912"
+}

@@ -1,0 +1,2 @@
+import FusedCentrality.MinimalKernelSpectrum
+#print axioms MinimalKernelSpectrum

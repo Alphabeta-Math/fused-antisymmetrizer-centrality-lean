@@ -1,0 +1,40 @@
+import TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.PermutationModule
+import TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Basic
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization
+import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import OwnerReuse.PreparedSuppliers
+import OwnerReuse.ParabolicOrbitTableClassification
+import FusedCentrality.FirstColumnSignRestriction
+import FusedCentrality.SignSchurNormalization
+import FusedCentrality.ExactParabolicCompression
+import FusedCentrality.SplitSymmetricTraceWeights
+import FusedCentrality.ParabolicSymmetrizer
+open private castAdd_sign_sum from FusedCentrality.SignSchurNormalization
+#check castAdd_sign_sum
+open private block_monotone block_parabolic from FusedCentrality.ParabolicSymmetrizer
+#check block_parabolic
+open TauCeti TauCeti.TypeAHeckeAlgebra
+#check T_mul_parabolicEigenSum
+#check parabolicEigenSum_mul_T
+#check sub_inv_eq
+#check cast_T
+#check natAdd_T
+#check Matrix.toLin'_toMatrix'
+#check LinearMap.toMatrixAlgEquiv'
+#check LinearEquiv.ofInjective
+#check YoungDiagram.toPartition
+#check YoungDiagram.ofPartition_toPartition
+#check YoungDiagram.colLen_le_card
+#check YoungDiagram.rowLen_ext
+#check AlgHom.ext_of_adjoin_eq_top
+#check Algebra.adjoin_induction
+#check Module.finrank_range_of_inj
+#check LinearMap.finrank_range_add_finrank_ker
+#print axioms FirstColumnSignRestriction
+#print axioms SignSchurNormalization
+#print axioms ExactParabolicCompression
+#print axioms SplitSymmetricTraceWeights
+#print axioms ParabolicSymmetrizer
