@@ -1,0 +1,295 @@
+ParabolicHeckeSubalgebra.{u_1, u_2, u_3,
+  u_4} : (∀ (S : Type u_1) (matrix : CoxeterMatrix.{u_1} S) (J : Set.{u_1} S),
+    have oddClasses :=
+      Relation.EqvGen.setoid.{u_1} fun i j => Ne.{u_1 + 1} i j ∧ Odd.{0} (CoxeterMatrix.M.{u_1} matrix i j);
+    let components := Quotient.{u_1 + 1} oddClasses;
+    let R := AddMonoidAlgebra.{0, u_1} ℤ (Finsupp.{u_1, 0} components ℤ);
+    have exponent := fun i => Finsupp.single.{u_1, 0} ⟦i⟧ 1;
+    have v := fun i => AddMonoidAlgebra.single.{0, u_1} (exponent i) 1;
+    have vInv := fun i => AddMonoidAlgebra.single.{0, u_1} (Neg.neg.{u_1} (exponent i)) 1;
+    have relations := fun U matrixU index x y =>
+      (∃ i,
+          Eq.{u_1 + 1} x
+              (HMul.hMul.{u_1, u_1, u_1}
+                (HSub.hSub.{u_1, u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R i)
+                  ((algebraMap.{u_1, u_1} R (FreeAlgebra.{u_1, u_1} R U)) (v (index i))))
+                (HAdd.hAdd.{u_1, u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R i)
+                  ((algebraMap.{u_1, u_1} R (FreeAlgebra.{u_1, u_1} R U)) (vInv (index i))))) ∧
+            Eq.{u_1 + 1} y 0) ∨
+        ∃ i j,
+          Ne.{u_1 + 1} i j ∧
+            Ne.{1} (CoxeterMatrix.M.{u_1} matrixU i j) 0 ∧
+              Eq.{u_1 + 1} x
+                  (List.prod.{u_1}
+                    (List.map.{u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R) (CoxeterSystem.braidWord.{u_1} matrixU i j))) ∧
+                Eq.{u_1 + 1} y
+                  (List.prod.{u_1}
+                    (List.map.{u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R) (CoxeterSystem.braidWord.{u_1} matrixU j i)));
+    have rel := relations S matrix id.{u_1 + 1};
+    let H := RingQuot.{u_1} rel;
+    have T := fun i => (RingQuot.mkAlgHom.{u_1, u_1} R rel) (FreeAlgebra.ι.{u_1, u_1} R i);
+    let W := CoxeterMatrix.Group.{u_1} matrix;
+    have cs := CoxeterMatrix.toCoxeterSystem.{u_1} matrix;
+    have WJ := CoxeterSystem.parabolic.{u_1, u_1} cs J;
+    have Tw := fun w => List.prod.{u_1} (List.map.{u_1, u_1} T (Classical.choose.{u_1 + 1} ⋯));
+    let JType := Subtype.{u_1 + 1} fun j => Membership.mem.{u_1, u_1} J j;
+    have matrixJ :=
+      CoxeterMatrix.mk.{u_1} (Matrix.of.{0, u_1, u_1} fun i j => CoxeterMatrix.M.{u_1} matrix ↑i ↑j) ⋯ ⋯ ⋯;
+    have relJ := relations JType matrixJ fun j => ↑j;
+    let Hrestricted := RingQuot.{u_1} relJ;
+    have Trestricted := fun j => (RingQuot.mkAlgHom.{u_1, u_1} R relJ) (FreeAlgebra.ι.{u_1, u_1} R j);
+    have generators := Set.range.{u_1, u_1 + 1} fun j => T ↑j;
+    have parabolicBasisVectors := Set.range.{u_1, u_1 + 1} fun u => Tw ↑u;
+    have DR :=
+      Subtype.{u_1 + 1} fun d =>
+        ∀ (j : JType),
+          LT.lt.{0} (CoxeterSystem.length.{u_1, u_1} cs d)
+            (CoxeterSystem.length.{u_1, u_1} cs (HMul.hMul.{u_1, u_1, u_1} (CoxeterSystem.simple.{u_1, u_1} cs ↑j) d));
+    have DL :=
+      Subtype.{u_1 + 1} fun d =>
+        ∀ (j : JType),
+          LT.lt.{0} (CoxeterSystem.length.{u_1, u_1} cs d)
+            (CoxeterSystem.length.{u_1, u_1} cs (HMul.hMul.{u_1, u_1, u_1} d (CoxeterSystem.simple.{u_1, u_1} cs ↑j)));
+    have onFree := (FreeAlgebra.lift.{u_1, u_1, u_1} R) fun j => T ↑j;
+    ∀ (x y : FreeAlgebra.{u_1, u_1} R JType), relJ x y → Eq.{u_1 + 1} (onFree x) (onFree y)) →
+  (∀ (S : Type u_1) [Finite.{u_1 + 1} S] (matrix : CoxeterMatrix.{u_1} S) (J : Set.{u_1} S),
+      have oddClasses :=
+        Relation.EqvGen.setoid.{u_1} fun i j => Ne.{u_1 + 1} i j ∧ Odd.{0} (CoxeterMatrix.M.{u_1} matrix i j);
+      let components := Quotient.{u_1 + 1} oddClasses;
+      let R := AddMonoidAlgebra.{0, u_1} ℤ (Finsupp.{u_1, 0} components ℤ);
+      have exponent := fun i => Finsupp.single.{u_1, 0} ⟦i⟧ 1;
+      have v := fun i => AddMonoidAlgebra.single.{0, u_1} (exponent i) 1;
+      have vInv := fun i => AddMonoidAlgebra.single.{0, u_1} (Neg.neg.{u_1} (exponent i)) 1;
+      have relations := fun U matrixU index x y =>
+        (∃ i,
+            Eq.{u_1 + 1} x
+                (HMul.hMul.{u_1, u_1, u_1}
+                  (HSub.hSub.{u_1, u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R i)
+                    ((algebraMap.{u_1, u_1} R (FreeAlgebra.{u_1, u_1} R U)) (v (index i))))
+                  (HAdd.hAdd.{u_1, u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R i)
+                    ((algebraMap.{u_1, u_1} R (FreeAlgebra.{u_1, u_1} R U)) (vInv (index i))))) ∧
+              Eq.{u_1 + 1} y 0) ∨
+          ∃ i j,
+            Ne.{u_1 + 1} i j ∧
+              Ne.{1} (CoxeterMatrix.M.{u_1} matrixU i j) 0 ∧
+                Eq.{u_1 + 1} x
+                    (List.prod.{u_1}
+                      (List.map.{u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R) (CoxeterSystem.braidWord.{u_1} matrixU i j))) ∧
+                  Eq.{u_1 + 1} y
+                    (List.prod.{u_1}
+                      (List.map.{u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R) (CoxeterSystem.braidWord.{u_1} matrixU j i)));
+      have rel := relations S matrix id.{u_1 + 1};
+      let H := RingQuot.{u_1} rel;
+      have T := fun i => (RingQuot.mkAlgHom.{u_1, u_1} R rel) (FreeAlgebra.ι.{u_1, u_1} R i);
+      let W := CoxeterMatrix.Group.{u_1} matrix;
+      have cs := CoxeterMatrix.toCoxeterSystem.{u_1} matrix;
+      have WJ := CoxeterSystem.parabolic.{u_1, u_1} cs J;
+      have Tw := fun w => List.prod.{u_1} (List.map.{u_1, u_1} T (Classical.choose.{u_1 + 1} ⋯));
+      let JType := Subtype.{u_1 + 1} fun j => Membership.mem.{u_1, u_1} J j;
+      have matrixJ :=
+        CoxeterMatrix.mk.{u_1} (Matrix.of.{0, u_1, u_1} fun i j => CoxeterMatrix.M.{u_1} matrix ↑i ↑j) ⋯ ⋯ ⋯;
+      have relJ := relations JType matrixJ fun j => ↑j;
+      let Hrestricted := RingQuot.{u_1} relJ;
+      have Trestricted := fun j => (RingQuot.mkAlgHom.{u_1, u_1} R relJ) (FreeAlgebra.ι.{u_1, u_1} R j);
+      have generators := Set.range.{u_1, u_1 + 1} fun j => T ↑j;
+      have parabolicBasisVectors := Set.range.{u_1, u_1 + 1} fun u => Tw ↑u;
+      let DR :=
+        Subtype.{u_1 + 1} fun d =>
+          ∀ (j : JType),
+            LT.lt.{0} (CoxeterSystem.length.{u_1, u_1} cs d)
+              (CoxeterSystem.length.{u_1, u_1} cs
+                (HMul.hMul.{u_1, u_1, u_1} (CoxeterSystem.simple.{u_1, u_1} cs ↑j) d));
+      let DL :=
+        Subtype.{u_1 + 1} fun d =>
+          ∀ (j : JType),
+            LT.lt.{0} (CoxeterSystem.length.{u_1, u_1} cs d)
+              (CoxeterSystem.length.{u_1, u_1} cs
+                (HMul.hMul.{u_1, u_1, u_1} d (CoxeterSystem.simple.{u_1, u_1} cs ↑j)));
+      ∀ (embedding : AlgHom.{u_1, u_1, u_1} R Hrestricted H),
+        (∀ (j : JType), Eq.{u_1 + 1} (embedding (Trestricted j)) (T ↑j)) →
+          let Hj := AlgHom.range.{u_1, u_1, u_1} embedding;
+          (∀ (j : JType), Eq.{u_1 + 1} (embedding (Trestricted j)) (T ↑j)) ∧
+            Function.Injective.{u_1 + 1, u_1 + 1} ⇑embedding ∧
+              Eq.{u_1 + 1} (AlgHom.range.{u_1, u_1, u_1} embedding) Hj ∧
+                Eq.{u_1 + 1} Hj (Algebra.adjoin.{u_1, u_1} R generators) ∧
+                  Eq.{u_1 + 1} (Subalgebra.toSubmodule.{u_1, u_1} Hj)
+                      (Submodule.span.{u_1, u_1} R parabolicBasisVectors) ∧
+                    (∃ basis, ∀ (w : W), Eq.{u_1 + 1} (basis w) (Tw w)) ∧
+                      (∀ (word : List.{u_1} S),
+                          CoxeterSystem.IsReduced.{u_1, u_1} cs word →
+                            Eq.{u_1 + 1} (Tw (CoxeterSystem.wordProd.{u_1, u_1} cs word))
+                              (List.prod.{u_1} (List.map.{u_1, u_1} T word))) ∧
+                        (∃ basis, ∀ (u : ↥WJ), Eq.{u_1 + 1} (↑(basis u)) (Tw ↑u)) ∧
+                          (∀ (x : H),
+                              ExistsUnique.{u_1 + 1} fun coefficients =>
+                                Eq.{u_1 + 1}
+                                  (Finsupp.sum.{u_1, u_1, u_1} coefficients fun d k =>
+                                    HMul.hMul.{u_1, u_1, u_1} (↑k) (Tw ↑d))
+                                  x) ∧
+                            ∀ (x : H),
+                              ExistsUnique.{u_1 + 1} fun coefficients =>
+                                Eq.{u_1 + 1}
+                                  (Finsupp.sum.{u_1, u_1, u_1} coefficients fun d k =>
+                                    HMul.hMul.{u_1, u_1, u_1} (Tw ↑d) ↑k)
+                                  x) →
+    (∀ {R H : Type u_1} [inst : CommRing.{u_1} R] [inst_1 : Ring.{u_1} H] [inst_2 : Algebra.{u_1, u_1} R H]
+        (Hj : Subalgebra.{u_1, u_1} R H) (M : Type u_2) [inst_3 : AddCommGroup.{u_2} M]
+        [inst_4 : Module.{u_1, u_2} (↥Hj) M],
+        let F := Finsupp.{u_2, u_1} M H;
+        have single := fun m h => Finsupp.single.{u_2, u_1} m h;
+        have relationsM :=
+          Set.ofPred.{max u_1 u_2} fun x =>
+            (∃ m m',
+                Eq.{max (u_1 + 1) (u_2 + 1)} x
+                  (HSub.hSub.{max u_1 u_2, max u_1 u_2, max u_1 u_2} (single (HAdd.hAdd.{u_2, u_2, u_2} m m') 1)
+                    (HAdd.hAdd.{max u_1 u_2, max u_1 u_2, max u_1 u_2} (single m 1) (single m' 1)))) ∨
+              ∃ k m,
+                Eq.{max (u_1 + 1) (u_2 + 1)} x
+                  (HSub.hSub.{max u_1 u_2, max u_1 u_2, max u_1 u_2} (single m ↑k)
+                    (single (HSMul.hSMul.{u_1, u_2, u_2} k m) 1));
+        have K := Submodule.span.{u_1, max u_1 u_2} H relationsM;
+        let I := HasQuotient.Quotient.{max u_1 u_2, max u_1 u_2} F K;
+        have pure := fun h m => (Submodule.mkQ.{u_1, max u_1 u_2} K) (single m h);
+        (∀ (h h' : H) (m : M),
+            Eq.{max (u_1 + 1) (u_2 + 1)} (pure (HAdd.hAdd.{u_1, u_1, u_1} h h') m)
+              (HAdd.hAdd.{max u_1 u_2, max u_1 u_2, max u_1 u_2} (pure h m) (pure h' m))) ∧
+          (∀ (h : H) (m m' : M),
+              Eq.{max (u_1 + 1) (u_2 + 1)} (pure h (HAdd.hAdd.{u_2, u_2, u_2} m m'))
+                (HAdd.hAdd.{max u_1 u_2, max u_1 u_2, max u_1 u_2} (pure h m) (pure h m'))) ∧
+            (∀ (h : H) (k : ↥Hj) (m : M),
+                Eq.{max (u_1 + 1) (u_2 + 1)} (pure (HMul.hMul.{u_1, u_1, u_1} h ↑k) m)
+                  (pure h (HSMul.hSMul.{u_1, u_2, u_2} k m))) ∧
+              (∀ (a h : H) (m : M),
+                  Eq.{max (u_1 + 1) (u_2 + 1)} (HSMul.hSMul.{u_1, max u_1 u_2, max u_1 u_2} a (pure h m))
+                    (pure (HMul.hMul.{u_1, u_1, u_1} a h) m)) ∧
+                ∀ (A : Type u_3) [inst_5 : AddCommGroup.{u_3} A] (b : H → M → A),
+                  (∀ (h h' : H) (m : M),
+                      Eq.{u_3 + 1} (b (HAdd.hAdd.{u_1, u_1, u_1} h h') m)
+                        (HAdd.hAdd.{u_3, u_3, u_3} (b h m) (b h' m))) →
+                    (∀ (h : H) (m m' : M),
+                        Eq.{u_3 + 1} (b h (HAdd.hAdd.{u_2, u_2, u_2} m m'))
+                          (HAdd.hAdd.{u_3, u_3, u_3} (b h m) (b h m'))) →
+                      (∀ (h : H) (k : ↥Hj) (m : M),
+                          Eq.{u_3 + 1} (b (HMul.hMul.{u_1, u_1, u_1} h ↑k) m) (b h (HSMul.hSMul.{u_1, u_2, u_2} k m))) →
+                        ExistsUnique.{max (max (u_1 + 1) (u_2 + 1)) (u_3 + 1)} fun lift =>
+                          ∀ (h : H) (m : M), Eq.{u_3 + 1} (lift (pure h m)) (b h m)) →
+      (S : Type u_1) →
+        [Finite.{u_1 + 1} S] →
+          (matrix : CoxeterMatrix.{u_1} S) →
+            (J : Set.{u_1} S) →
+              have oddClasses :=
+                Relation.EqvGen.setoid.{u_1} fun i j => Ne.{u_1 + 1} i j ∧ Odd.{0} (CoxeterMatrix.M.{u_1} matrix i j);
+              let components := Quotient.{u_1 + 1} oddClasses;
+              let R := AddMonoidAlgebra.{0, u_1} ℤ (Finsupp.{u_1, 0} components ℤ);
+              have exponent := fun i => Finsupp.single.{u_1, 0} ⟦i⟧ 1;
+              have v := fun i => AddMonoidAlgebra.single.{0, u_1} (exponent i) 1;
+              have vInv := fun i => AddMonoidAlgebra.single.{0, u_1} (Neg.neg.{u_1} (exponent i)) 1;
+              have relations := fun U matrixU index x y =>
+                (∃ i,
+                    Eq.{u_1 + 1} x
+                        (HMul.hMul.{u_1, u_1, u_1}
+                          (HSub.hSub.{u_1, u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R i)
+                            ((algebraMap.{u_1, u_1} R (FreeAlgebra.{u_1, u_1} R U)) (v (index i))))
+                          (HAdd.hAdd.{u_1, u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R i)
+                            ((algebraMap.{u_1, u_1} R (FreeAlgebra.{u_1, u_1} R U)) (vInv (index i))))) ∧
+                      Eq.{u_1 + 1} y 0) ∨
+                  ∃ i j,
+                    Ne.{u_1 + 1} i j ∧
+                      Ne.{1} (CoxeterMatrix.M.{u_1} matrixU i j) 0 ∧
+                        Eq.{u_1 + 1} x
+                            (List.prod.{u_1}
+                              (List.map.{u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R)
+                                (CoxeterSystem.braidWord.{u_1} matrixU i j))) ∧
+                          Eq.{u_1 + 1} y
+                            (List.prod.{u_1}
+                              (List.map.{u_1, u_1} (FreeAlgebra.ι.{u_1, u_1} R)
+                                (CoxeterSystem.braidWord.{u_1} matrixU j i)));
+              have rel := relations S matrix id.{u_1 + 1};
+              let H := RingQuot.{u_1} rel;
+              have T := fun i => (RingQuot.mkAlgHom.{u_1, u_1} R rel) (FreeAlgebra.ι.{u_1, u_1} R i);
+              let W := CoxeterMatrix.Group.{u_1} matrix;
+              have cs := CoxeterMatrix.toCoxeterSystem.{u_1} matrix;
+              have WJ := CoxeterSystem.parabolic.{u_1, u_1} cs J;
+              have Tw := fun w => List.prod.{u_1} (List.map.{u_1, u_1} T (Classical.choose.{u_1 + 1} ⋯));
+              let JType := Subtype.{u_1 + 1} fun j => Membership.mem.{u_1, u_1} J j;
+              have matrixJ :=
+                CoxeterMatrix.mk.{u_1} (Matrix.of.{0, u_1, u_1} fun i j => CoxeterMatrix.M.{u_1} matrix ↑i ↑j) ⋯ ⋯ ⋯;
+              have relJ := relations JType matrixJ fun j => ↑j;
+              let Hrestricted := RingQuot.{u_1} relJ;
+              have Trestricted := fun j => (RingQuot.mkAlgHom.{u_1, u_1} R relJ) (FreeAlgebra.ι.{u_1, u_1} R j);
+              have generators := Set.range.{u_1, u_1 + 1} fun j => T ↑j;
+              have parabolicBasisVectors := Set.range.{u_1, u_1 + 1} fun u => Tw ↑u;
+              let DR :=
+                Subtype.{u_1 + 1} fun d =>
+                  ∀ (j : JType),
+                    LT.lt.{0} (CoxeterSystem.length.{u_1, u_1} cs d)
+                      (CoxeterSystem.length.{u_1, u_1} cs
+                        (HMul.hMul.{u_1, u_1, u_1} (CoxeterSystem.simple.{u_1, u_1} cs ↑j) d));
+              let DL :=
+                Subtype.{u_1 + 1} fun d =>
+                  ∀ (j : JType),
+                    LT.lt.{0} (CoxeterSystem.length.{u_1, u_1} cs d)
+                      (CoxeterSystem.length.{u_1, u_1} cs
+                        (HMul.hMul.{u_1, u_1, u_1} d (CoxeterSystem.simple.{u_1, u_1} cs ↑j)));
+              (Hj : Subalgebra.{u_1, u_1} R H) ×
+                (embedding : AlgHom.{u_1, u_1, u_1} R Hrestricted H) ×
+                  PProd.{0, max ((max u_1 (u_4 + 1)) + 1) ((max (max u_1 (u_2 + 1)) ((max u_1 u_2) + 1)) + 1)}
+                    ((∀ (j : JType), Eq.{u_1 + 1} (embedding (Trestricted j)) (T ↑j)) ∧
+                      Function.Injective.{u_1 + 1, u_1 + 1} ⇑embedding ∧
+                        Eq.{u_1 + 1} (AlgHom.range.{u_1, u_1, u_1} embedding) Hj ∧
+                          Eq.{u_1 + 1} Hj (Algebra.adjoin.{u_1, u_1} R generators) ∧
+                            Eq.{u_1 + 1} (Subalgebra.toSubmodule.{u_1, u_1} Hj)
+                                (Submodule.span.{u_1, u_1} R parabolicBasisVectors) ∧
+                              (∃ basis, ∀ (w : W), Eq.{u_1 + 1} (basis w) (Tw w)) ∧
+                                (∀ (word : List.{u_1} S),
+                                    CoxeterSystem.IsReduced.{u_1, u_1} cs word →
+                                      Eq.{u_1 + 1} (Tw (CoxeterSystem.wordProd.{u_1, u_1} cs word))
+                                        (List.prod.{u_1} (List.map.{u_1, u_1} T word))) ∧
+                                  (∃ basis, ∀ (u : ↥WJ), Eq.{u_1 + 1} (↑(basis u)) (Tw ↑u)) ∧
+                                    (∀ (x : H),
+                                        ExistsUnique.{u_1 + 1} fun coefficients =>
+                                          Eq.{u_1 + 1}
+                                            (Finsupp.sum.{u_1, u_1, u_1} coefficients fun d k =>
+                                              HMul.hMul.{u_1, u_1, u_1} (↑k) (Tw ↑d))
+                                            x) ∧
+                                      ∀ (x : H),
+                                        ExistsUnique.{u_1 + 1} fun coefficients =>
+                                          Eq.{u_1 + 1}
+                                            (Finsupp.sum.{u_1, u_1, u_1} coefficients fun d k =>
+                                              HMul.hMul.{u_1, u_1, u_1} (Tw ↑d) ↑k)
+                                            x)
+                    (Prod.{max (max u_1 (u_2 + 1)) ((max u_1 u_2) + 1), max u_1 (u_4 + 1)}
+                      ((M : Type u_2) →
+                        [inst : AddCommGroup.{u_2} M] →
+                          [inst_1 : Module.{u_1, u_2} (↥Hj) M] →
+                            (I : Type (max u_1 u_2)) ×
+                              (addI : AddCommGroup.{max u_1 u_2} I) ×
+                                (actI : Module.{u_1, max u_1 u_2} H I) ×
+                                  Subtype.{max (max (u_1 + 1) (u_2 + 1)) ((max u_1 u_2) + 1)} fun pure =>
+                                    (∀ (h h' : H) (m : M),
+                                        Eq.{(max u_1 u_2) + 1} (pure (HAdd.hAdd.{u_1, u_1, u_1} h h') m)
+                                          (HAdd.hAdd.{max u_1 u_2, max u_1 u_2, max u_1 u_2} (pure h m) (pure h' m))) ∧
+                                      (∀ (h : H) (m m' : M),
+                                          Eq.{(max u_1 u_2) + 1} (pure h (HAdd.hAdd.{u_2, u_2, u_2} m m'))
+                                            (HAdd.hAdd.{max u_1 u_2, max u_1 u_2, max u_1 u_2} (pure h m)
+                                              (pure h m'))) ∧
+                                        (∀ (h : H) (k : ↥Hj) (m : M),
+                                            Eq.{(max u_1 u_2) + 1} (pure (HMul.hMul.{u_1, u_1, u_1} h ⋯) m)
+                                              (pure h (HSMul.hSMul.{u_1, u_2, u_2} k m))) ∧
+                                          (∀ (a h : H) (m : M),
+                                              Eq.{(max u_1 u_2) + 1}
+                                                (HSMul.hSMul.{u_1, max u_1 u_2, max u_1 u_2} a (pure h m))
+                                                (pure (HMul.hMul.{u_1, u_1, u_1} a h) m)) ∧
+                                            ∀ (A : Type u_3) [inst_2 : AddCommGroup.{u_3} A] (b : H → M → A),
+                                              (∀ (h h' : H), ⋯) → ⋯ → ⋯)
+                      ((N : Type u_4) →
+                        [inst : AddCommGroup.{u_4} N] →
+                          [inst_1 : Module.{u_1, u_4} H N] →
+                            (_ : Module.{u_1, u_4} (↥Hj) N) ×
+                              PLift.{0}
+                                ((∀ (k : ↥Hj) (n : N),
+                                    Eq.{u_4 + 1} (HSMul.hSMul.{u_1, u_4, u_4} k n)
+                                      (HSMul.hSMul.{u_1, u_4, u_4} (↑k) n)) ∧
+                                  ∀ (r : R) (n : N),
+                                    Eq.{u_4 + 1} (HSMul.hSMul.{u_1, u_4, u_4} ((algebraMap.{u_1, u_1} R ↥Hj) r) n)
+                                      (HSMul.hSMul.{u_1, u_4, u_4} r n))))

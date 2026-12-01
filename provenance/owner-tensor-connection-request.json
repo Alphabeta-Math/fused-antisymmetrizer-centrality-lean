@@ -1,0 +1,6 @@
+{
+  "id": "BalancedTensorUniversalProperty",
+  "proof": "by\n  exact ModuleTensorUniversalProperty",
+  "mathlibImports": [],
+  "reason": "Exact owner proof reused at explicit owner direction. OwnerReuse/ModuleTensorUniversalProperty.lean preserves the existing Mackey proof body unchanged with narrowed imports; it compiled at the native pins, and verification/OwnerTensorConnection.lean checks the exact reviewed endpoint. See evidence/owner-tensor-reuse-build.log and evidence/owner-tensor-connection.log. The configured OwnerReuse import exposes the declaration. This does not change the reviewed endpoint or add hypotheses."
+}

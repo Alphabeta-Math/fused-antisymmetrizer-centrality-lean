@@ -33,3 +33,5 @@ endpoint or replace its native translation reviews, proof compilation and
 coordinator connection checks.
 
 Eight additional shuffle/parabolic declarations are supplied by `Supplementary/PermParabolic.lean` and checked in `verification/SupplementaryParabolicAudit.lean`. Their precise adaptation, original revision, native pins, source and artifact hashes are in `provenance/supplementary-parabolic.json`. The prepared owner module imports this checked extension; its original proof body remains unchanged. The earlier imports-only receipt is retained separately. Both compiled supplier modules are retained in `evidence/owner-reuse-compiled.tar.gz`.
+
+The owner’s `ModuleTensorUniversalProperty` proof body is also reused unchanged. `verification/OwnerTensorConnection.lean` proves the exact reviewed tensor endpoint by direct application, with standard axioms. Its native connection is queued for Step4. See `provenance/owner-tensor-reuse.json`; the module and artifact are included in the supplier archive.

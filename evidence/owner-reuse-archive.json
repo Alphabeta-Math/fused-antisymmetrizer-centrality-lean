@@ -1,7 +1,7 @@
 {
   "archive": "evidence/owner-reuse-compiled.tar.gz",
-  "bytes": 695219,
-  "sha256": "5dc866a9d9e65ad44e00827fe2c2e71df00d0d084251aa586717d9b5fa70db0a",
+  "bytes": 822854,
+  "sha256": "49ce73c830f020ceaa7e0bec5ad93268fc6ab41c4c86f28419689541b92ef080",
   "pins": "provenance/supplementary-parabolic.json",
   "scope": "Checked suppliers only; no main centrality credit."
 }

@@ -1,0 +1,19 @@
+{
+  "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/Proofs/ModuleTensorUniversalProperty.lean",
+  "originalSourceSha256": "0d247f5a690de5611eeb14b48e68d00da06b97747d8da8a88c7253a61a5a2ad7",
+  "localSource": "OwnerReuse/ModuleTensorUniversalProperty.lean",
+  "localSourceSha256": "c482ddea54631cfd0fcd295e4adad4cc8aff0d3105c6d4a383d2f038d6fd88ca",
+  "adaptation": "Original declaration and proof body unchanged; imports narrowed.",
+  "lean": "4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "oleanSha256": "d8170ec50d1106c0d86215562dd856da8fe33df8f750aa41f1be957842e9abb9",
+  "compileLog": "evidence/owner-tensor-reuse-build.log",
+  "exactEndpointCheck": "verification/OwnerTensorConnection.lean",
+  "connectionLog": "evidence/owner-tensor-connection.log",
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "nativeStatus": "Queued for exact native endpoint check after Step3; not yet registered proved."
+}

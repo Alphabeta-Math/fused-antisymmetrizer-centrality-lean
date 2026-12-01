@@ -1,0 +1,334 @@
+starting
+introduced
+building induction
+building restriction
+constructing lift
+assembling structure proof
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 30418, num: 50):
+    [reduction] OfNat.ofNat ↦ 30418
+    [reduction] Zero.zero ↦ 24882
+    [reduction] algebraMap ↦ 22057
+    [reduction] DFunLike.coe ↦ 21743
+    [reduction] HMul.hMul ↦ 8298
+    [reduction] Mul.mul ↦ 8298
+    [reduction] AddMonoidAlgebra.coeffEquiv ↦ 8272
+    [reduction] Neg.neg ↦ 8268
+    [reduction] Matrix ↦ 7023
+    [reduction] Add.add ↦ 5672
+    [reduction] HAdd.hAdd ↦ 5672
+    [reduction] One.one ↦ 5542
+    [reduction] EmptyCollection.emptyCollection ↦ 5522
+    [reduction] SetLike.coe ↦ 3422
+    [reduction] HSub.hSub ↦ 2980
+    [reduction] Sub.sub ↦ 2980
+    [reduction] HSMul.hSMul ↦ 2855
+    [reduction] SMul.smul ↦ 2855
+    [reduction] EquivLike.coe ↦ 1994
+    [reduction] Equiv.refl ↦ 1587
+    [reduction] Matrix.of ↦ 1587
+    [reduction] AlgHom.range ↦ 314
+    [reduction] RingHom.rangeS ↦ 268
+    [reduction] Subsemiring.copy ↦ 268
+    [reduction] HasQuotient.Quotient ↦ 263
+    [reduction] Set.range ↦ 238
+    [reduction] RingQuot.mkAlgHom ↦ 148
+    [reduction] RingQuot.mkRingHom ↦ 148
+    [reduction] FreeAlgebra.lift ↦ 130
+    [reduction] Quotient ↦ 129
+    [reduction] FreeAlgebra ↦ 107
+    [reduction] RingQuot.liftAlgHom ↦ 100
+    [reduction] FreeAlgebra.liftAux✝ ↦ 80
+    [reduction] PresentedGroup ↦ 78
+    [reduction] RingQuot.rec ↦ 70
+    [reduction] CoeFun.coe ↦ 58
+    [reduction] CoeOTC.coe ↦ 56
+    [reduction] RingQuot.preLiftAlgHom ↦ 56
+    [reduction] CoeSort.coe ↦ 46
+    [reduction] Submodule.mkQ ↦ 44
+    [reduction] HPow.hPow ↦ 32
+    [reduction] Pow.pow ↦ 32
+    [reduction] CoeHTC.coe ↦ 28
+    [reduction] CoeHTCT.coe ↦ 28
+    [reduction] CoeOut.coe ↦ 28
+    [reduction] CoeT.coe ↦ 28
+    [reduction] MulOpposite ↦ 27
+    [reduction] sInf ↦ 24
+    [reduction] NSMul.nsmul ↦ 24
+    [reduction] NPow.npow ↦ 22
+  [reduction] unfolded reducible declarations (max: 20383, num: 35):
+    [reduction] RingHom.toMonoidHom ↦ 20383
+    [reduction] MonoidHom.toOneHom ↦ 20215
+    [reduction] OneHom.toFun ↦ 19674
+    [reduction] FunLike ↦ 11034
+    [reduction] RingHom.toAlgebra ↦ 8268
+    [reduction] RingHom.toAlgebra' ↦ 8268
+    [reduction] inferInstance ↦ 7714
+    [reduction] Equiv.toFun ↦ 4715
+    [reduction] Subalgebra.toSubsemiring ↦ 4160
+    [reduction] Subsemiring.toSubmonoid ↦ 3386
+    [reduction] Submonoid.toSubsemigroup ↦ 3284
+    [reduction] Subsemigroup.carrier ↦ 2914
+    [reduction] Algebra.semiringToRing ↦ 2764
+    [reduction] AddMonoidAlgebra.coeff ↦ 2756
+    [reduction] Module.addCommMonoidToAddCommGroup ↦ 2756
+    [reduction] outParam ↦ 1935
+    [reduction] CoxeterMatrix.M ↦ 1608
+    [reduction] AlgHom.toRingHom ↦ 1250
+    [reduction] CoxeterSystem.braidWord ↦ 1040
+    [reduction] Set.Mem ↦ 981
+    [reduction] CoxeterMatrix.Group ↦ 907
+    [reduction] semiOutParam ↦ 605
+    [reduction] Subtype.val ↦ 427
+    [reduction] RingQuot.toQuot ↦ 374
+    [reduction] autoParam ↦ 162
+    [reduction] LinearMap.toAddHom ↦ 110
+    [reduction] Ideal ↦ 108
+    [reduction] Quot.liftOn ↦ 80
+    [reduction] RingQuot.casesOn ↦ 70
+    [reduction] AddHom.toFun ↦ 58
+    [reduction] Ne ↦ 54
+    [reduction] AddMonoidHom.toZeroHom ↦ 48
+    [reduction] Module.Basis.repr ↦ 26
+    [reduction] OrderEmbedding ↦ 24
+    [reduction] Subgroup.toSubmonoid ↦ 24
+  [type_class] used instances (max: 213, num: 151):
+    [type_class] DenselyNormedField.toNontriviallyNormedField ↦ 213
+    [type_class] DenselyNormedField.toNormedField ↦ 213
+    [type_class] NontriviallyNormedField.toNormedField ↦ 213
+    [type_class] RCLike.toDenselyNormedField ↦ 213
+    [type_class] Algebra.id ↦ 199
+    [type_class] NormedCommRing.toSeminormedCommRing ↦ 187
+    [type_class] NormedField.toField ↦ 187
+    [type_class] NormedField.toNormedCommRing ↦ 187
+    [type_class] CommRing.toCommSemiring ↦ 181
+    [type_class] Field.toSemifield ↦ 181
+    [type_class] IdemCommSemiring.toCommSemiring ↦ 181
+    [type_class] Semifield.toCommSemiring ↦ 181
+    [type_class] EuclideanDomain.toCommRing ↦ 175
+    [type_class] Field.toCommRing ↦ 175
+    [type_class] Field.toEuclideanDomain ↦ 175
+    [type_class] NormedCommRing.toCommRing ↦ 175
+    [type_class] SeminormedCommRing.toCommRing ↦ 175
+    [type_class] IdemCommSemiring.toIdemSemiring ↦ 154
+    [type_class] KleeneAlgebra.toIdemSemiring ↦ 154
+    [type_class] CommSemiring.toSemiring ↦ 152
+    [type_class] IdemSemiring.toSemiring ↦ 152
+    [type_class] Ring.toSemiring ↦ 149
+    [type_class] NormedCommRing.toNormedRing ↦ 105
+    [type_class] NormedDivisionRing.toNormedRing ↦ 105
+    [type_class] NormedField.toNormedDivisionRing ↦ 105
+    [type_class] NormedRing.toSeminormedRing ↦ 105
+    [type_class] SeminormedCommRing.toSeminormedRing ↦ 105
+    [type_class] Pi.semiring ↦ 94
+    [type_class] CommRing.toRing ↦ 93
+    [type_class] DivisionRing.toRing ↦ 93
+    [type_class] Field.toDivisionRing ↦ 93
+    [type_class] NormedDivisionRing.toDivisionRing ↦ 93
+    [type_class] NormedRing.toRing ↦ 93
+    [type_class] SeminormedRing.toRing ↦ 93
+    [type_class] DivisionRing.toDivisionSemiring ↦ 91
+    [type_class] DivisionSemiring.toSemiring ↦ 91
+    [type_class] Semifield.toDivisionSemiring ↦ 91
+    [type_class] Semiring.toNonAssocSemiring ↦ 91
+    [type_class] RingQuot.instAlgebra ↦ 81
+    [type_class] CommRing.toNonAssocCommRing ↦ 71
+    [type_class] CommSemiring.toNonAssocCommSemiring ↦ 71
+    [type_class] NonAssocCommRing.toNonAssocCommSemiring ↦ 71
+    [type_class] NonAssocCommRing.toNonAssocRing ↦ 71
+    [type_class] NonAssocCommSemiring.toNonAssocSemiring ↦ 71
+    [type_class] NonAssocRing.toNonAssocSemiring ↦ 71
+    [type_class] Ring.toNonAssocRing ↦ 71
+    [type_class] NonUnitalNormedCommRing.toNonUnitalNormedRing ↦ 61
+    [type_class] NonUnitalNormedCommRing.toNonUnitalSeminormedCommRing ↦ 61
+    [type_class] NonUnitalNormedRing.toNonUnitalSeminormedRing ↦ 61
+    [type_class] NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing ↦ 61
+    [type_class] NormedCommRing.toNonUnitalNormedCommRing ↦ 61
+    [type_class] NormedRing.toNonUnitalNormedRing ↦ 61
+    [type_class] SeminormedCommRing.toNonUnitalSeminormedCommRing ↦ 61
+    [type_class] SeminormedRing.toNonUnitalSeminormedRing ↦ 61
+    [type_class] AddCommGroupWithOne.toAddCommMonoidWithOne ↦ 60
+    [type_class] CommRing.toAddCommGroupWithOne ↦ 60
+    [type_class] NonAssocRing.toAddCommGroupWithOne ↦ 60
+    [type_class] NonAssocSemiring.toAddCommMonoidWithOne ↦ 60
+    [type_class] instCoeOTC ↦ 56
+    [type_class] CommRing.toNonUnitalCommRing ↦ 53
+    [type_class] CommSemiring.toNonUnitalCommSemiring ↦ 53
+    [type_class] NonAssocCommRing.toNonUnitalNonAssocCommRing ↦ 53
+    [type_class] NonAssocCommSemiring.toNonUnitalNonAssocCommSemiring ↦ 53
+    [type_class] NonAssocRing.toNonUnitalNonAssocRing ↦ 53
+    [type_class] NonAssocSemiring.toNonUnitalNonAssocSemiring ↦ 53
+    [type_class] NonUnitalCommRing.toNonUnitalCommSemiring ↦ 53
+    [type_class] NonUnitalCommRing.toNonUnitalNonAssocCommRing ↦ 53
+    [type_class] NonUnitalCommRing.toNonUnitalRing ↦ 53
+    [type_class] NonUnitalCommSemiring.toNonUnitalNonAssocCommSemiring ↦ 53
+    [type_class] NonUnitalCommSemiring.toNonUnitalSemiring ↦ 53
+    [type_class] NonUnitalNonAssocCommRing.toNonUnitalNonAssocCommSemiring ↦ 53
+    [type_class] NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing ↦ 53
+    [type_class] NonUnitalNonAssocCommSemiring.toNonUnitalNonAssocSemiring ↦ 53
+    [type_class] NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring ↦ 53
+    [type_class] NonUnitalNormedCommRing.toNonUnitalCommRing ↦ 53
+    [type_class] NonUnitalNormedRing.toNonUnitalRing ↦ 53
+    [type_class] NonUnitalRing.toNonUnitalNonAssocRing ↦ 53
+    [type_class] NonUnitalRing.toNonUnitalSemiring ↦ 53
+    [type_class] NonUnitalSeminormedCommRing.toNonUnitalCommRing ↦ 53
+    [type_class] NonUnitalSeminormedRing.toNonUnitalRing ↦ 53
+    [type_class] NonUnitalSemiring.toNonUnitalNonAssocSemiring ↦ 53
+    [type_class] Ring.toNonUnitalRing ↦ 53
+    [type_class] Semiring.toNonUnitalSemiring ↦ 53
+    [type_class] DFunLike.toCoeFun ↦ 48
+    [type_class] NormedCommGroup.toNormedGroup ↦ 48
+    [type_class] NormedCommGroup.toSeminormedCommGroup ↦ 48
+    [type_class] LinearOrderedAddCommGroupWithTop.instLinearOrderedAddCommMonoidWithTop ↦ 46
+    [type_class] Semiring.toModule ↦ 45
+    [type_class] LinearOrderedAddCommGroupWithTop.toAddCommMonoid ↦ 44
+    [type_class] LinearOrderedAddCommMonoidWithTop.toAddCommMonoid ↦ 44
+    [type_class] Semiring.toAddCommMonoid ↦ 44
+    [type_class] AddCommGroup.toAddCommMonoid ↦ 42
+    [type_class] AddCommMonoidWithOne.toAddCommMonoid ↦ 42
+    [type_class] NonUnitalNonAssocSemiring.toAddCommMonoid ↦ 42
+    [type_class] SetLike.instCoeSortType ↦ 42
+    [type_class] RingQuot.instSemiring ↦ 41
+    [type_class] NormedGroup.toSeminormedGroup ↦ 40
+    [type_class] SeminormedCommGroup.toSeminormedGroup ↦ 40
+    [type_class] Subalgebra.toSemiring ↦ 40
+    [type_class] EquivLike.toFunLike ↦ 39
+    [type_class] instDistribOfSemiring ↦ 37
+    [type_class] Subalgebra.instSetLike ↦ 35
+    [type_class] MulOpposite.instSemiring ↦ 33
+    [type_class] Semiring.toMonoid ↦ 33
+    [type_class] CommGroup.toGroup ↦ 32
+    [type_class] Module.toDistribMulAction ↦ 32
+    [type_class] MulSemiringAction.toDistribMulAction ↦ 32
+    [type_class] NormedCommGroup.toCommGroup ↦ 32
+    [type_class] NormedGroup.toGroup ↦ 32
+    [type_class] SeminormedCommGroup.toCommGroup ↦ 32
+    [type_class] SeminormedGroup.toGroup ↦ 32
+    [type_class] instHAdd ↦ 29
+    [type_class] boolToProp ↦ 28
+    [type_class] instCoeHTC ↦ 28
+    [type_class] instCoeHTCOfCoeOTC ↦ 28
+    [type_class] instCoeHTCT ↦ 28
+    [type_class] instCoeHTCTOfCoeHTC ↦ 28
+    [type_class] instCoeOTCOfCoeOut ↦ 28
+    [type_class] instCoeOTCOfCoeTC ↦ 28
+    [type_class] instCoeOutOfCoeSort ↦ 28
+    [type_class] instCoeT ↦ 28
+    [type_class] instCoeTC ↦ 28
+    [type_class] instCoeTCOfCoe ↦ 28
+    [type_class] instCoeTCOfCoe_1 ↦ 28
+    [type_class] instCoeTOfCoeDep ↦ 28
+    [type_class] instCoeTOfCoeHTCT ↦ 28
+    [type_class] instSMulOfMul ↦ 28
+    [type_class] ContinuousAddMonoidHom.instCoeOutOfAddMonoidHomClassOfContinuousMapClass ↦ 28
+    [type_class] ContinuousMonoidHom.instCoeOutOfMonoidHomClassOfContinuousMapClass ↦ 28
+    [type_class] Homeomorph.instCoeOutOfHomeomorphClass ↦ 28
+    [type_class] IsometryClass.instCoeOutIsometryEquiv ↦ 28
+    [type_class] FreeAlgebra.instAlgebra ↦ 26
+    [type_class] NonUnitalNonAssocSemiring.toDistrib ↦ 25
+    [type_class] NormedSpace.toModule ↦ 25
+    [type_class] Ring.toAddGroupWithOne ↦ 25
+    [type_class] instDistribSMul ↦ 24
+    [type_class] instSMulZeroClass ↦ 24
+    [type_class] Algebra.toSMul ↦ 24
+    [type_class] DistribMulAction.toDistribSMul ↦ 24
+    [type_class] DistribSMul.toSMulZeroClass ↦ 24
+    [type_class] NonUnitalNonAssocSemiring.toDistribSMul ↦ 24
+    [type_class] NormedAlgebra.id ↦ 24
+    [type_class] NormedAlgebra.toAlgebra ↦ 24
+    [type_class] SMulZeroClass.toSMul ↦ 24
+    [type_class] Semiring.toMonoidWithZero ↦ 23
+    [type_class] AddGroupWithOne.toAddMonoidWithOne ↦ 22
+    [type_class] Algebra.toModule ↦ 22
+    [type_class] Distrib.toAdd ↦ 22
+    [type_class] AddGroup.toSubNegMonoid ↦ 21
+    [type_class] AddGroupWithOne.toAddGroup ↦ 21
+    [type_class] LinearOrderedAddCommGroupWithTop.toSubNegMonoid ↦ 21
+  [type_class] max synth pending failures (maxSynthPendingDepth: 1), use `set_option maxSynthPendingDepth <limit>`
+    [type_class] AddCommMonoid ℤ
+    [type_class] AddCommMonoid ℤ
+    [type_class] CommRing ℤ
+    [type_class] CommRing (FreeAlgebra R S)
+    [type_class] CommSemiring (FreeAlgebra R S)
+    [type_class] CommRing (FreeAlgebra R S)
+    [type_class] CommRing ℤ
+    [type_class] CommSemiring (FreeAlgebra R S)
+  [def_eq] heuristic for solving `f a =?= f b` (max: 174120, num: 59):
+    [def_eq] Quotient ↦ 174120
+    [def_eq] Finsupp.instAddCommMonoid ↦ 42787
+    [def_eq] AddMonoidAlgebra.commSemiring ↦ 30383
+    [def_eq] FreeAlgebra ↦ 16851
+    [def_eq] CommRing.toCommSemiring ↦ 12404
+    [def_eq] AddMonoidAlgebra.commRing ↦ 12402
+    [def_eq] Relation.EqvGen.setoid ↦ 6436
+    [def_eq] FreeAlgebra.ι ↦ 5585
+    [def_eq] AddMonoidAlgebra.single ↦ 4139
+    [def_eq] Finsupp.single ↦ 3061
+    [def_eq] FreeAlgebra.instMul ↦ 2767
+    [def_eq] FreeAlgebra.instOne ↦ 2767
+    [def_eq] List.map ↦ 2762
+    [def_eq] List.prod ↦ 2762
+    [def_eq] Finset.empty ↦ 2761
+    [def_eq] Quot.map₂ ↦ 2758
+    [def_eq] Finsupp.mapRange ↦ 2756
+    [def_eq] Quotient.mk ↦ 2756
+    [def_eq] Finsupp.instAddMonoid ↦ 1583
+    [def_eq] AddMonoidAlgebra.semiring ↦ 1521
+    [def_eq] instHAdd ↦ 1470
+    [def_eq] FreeAlgebra.instSemiring ↦ 1423
+    [def_eq] NSMul.ofSMul ↦ 1400
+    [def_eq] Semiring.toNatAlgebra ↦ 1384
+    [def_eq] FreeAlgebra.instAdd ↦ 1382
+    [def_eq] FreeAlgebra.instSMul ↦ 1382
+    [def_eq] FreeAlgebra.instZero ↦ 1382
+    [def_eq] Quot.map ↦ 1378
+    [def_eq] SubNegMonoid.sub' ↦ 1378
+    [def_eq] Ne ↦ 532
+    [def_eq] CoxeterSystem.alternatingWord ↦ 520
+    [def_eq] FreeAlgebra.instAlgebra ↦ 287
+    [def_eq] Algebra.id ↦ 284
+    [def_eq] RingQuot.instSemiring ↦ 235
+    [def_eq] RingQuot.instAlgebra ↦ 222
+    [def_eq] Finsupp.zipWith ↦ 168
+    [def_eq] SetLike.instMembership ↦ 134
+    [def_eq] Submodule.span ↦ 57
+    [def_eq] RingQuot.instMul ↦ 43
+    [def_eq] RingQuot.instOne ↦ 43
+    [def_eq] FreeAlgebra.liftFun ↦ 40
+    [def_eq] AddMonoid.toZero ↦ 38
+    [def_eq] RingQuot.instAddCommMonoid ↦ 35
+    [def_eq] MulMemClass.mul ↦ 29
+    [def_eq] FunLike ↦ 28
+    [def_eq] OneMemClass.one ↦ 28
+    [def_eq] NPow.ofPow ↦ 27
+    [def_eq] SubmonoidClass.instPow ↦ 27
+    [def_eq] FreeAlgebra.liftAux✝ ↦ 25
+    [def_eq] RingQuot.instNatCast ↦ 24
+    [def_eq] Subalgebra.toSubsemiring ↦ 24
+    [def_eq] Submonoid.toSubsemigroup ↦ 24
+    [def_eq] Subsemigroup.carrier ↦ 24
+    [def_eq] Subsemiring.toSubmonoid ↦ 24
+    [def_eq] AlgHom.range ↦ 22
+    [def_eq] RingQuot.preLiftAlgHom ↦ 22
+    [def_eq] Submodule.quotientRel ↦ 22
+    [def_eq] Submodule.Quotient.mk ↦ 22
+    [def_eq] Matrix ↦ 21
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+Diagnose.lean:230:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+tactic execution of Lean.Parser.Tactic.refine took 133ms
+tactic execution of Lean.Parser.Tactic.refine took 6.85s
+Diagnose.lean:324:14: error(lean.unknownIdentifier): Unknown constant `ParabolicHeckeSubalgebra`
+cumulative profiling times:
+	attribute application 0.00424ms
+	compilation (IR) 0.107ms
+	compilation (LCNF base) 0.837ms
+	compilation (LCNF impure) 0.434ms
+	compilation (LCNF mono) 1.1ms
+	declTypeLinter 2.09ms
+	instantiate metavars 0.225ms
+	interpretation 0.11ms
+	tactic execution 7.1s
+	type checking 0.152ms
+	typeclass inference 759ms

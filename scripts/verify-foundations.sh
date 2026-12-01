@@ -7,3 +7,4 @@ lake build OwnerReuse.ParabolicOrbitTableClassification
 lake env lean verification/HeckeFoundationAudit.lean
 lake env lean verification/OwnerTableAudit.lean
 lake env lean verification/SupplementaryParabolicAudit.lean
+lake env lean verification/OwnerTensorConnection.lean

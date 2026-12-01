@@ -149,8 +149,47 @@ Let $(S,m)$, $W$, $\ell$ be as in [[def-hh-coxeter-matrix-word-group-and-length]
 
 ### Lean statement
 
+Translation source: article. The owner designates the new English manuscript as the original article. Its local TeX and matching PDF agree in §1, p. 1, equations (1)–(2). The type uses the native type-A quotient, reduced-word basis, right-to-left permutation multiplication and inversion length. The supplied defect-report URL returned HTTP 404, leaving any correction for this endpoint unverified. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md authorizes reuse of existing owner proofs and accepts kernel versions with compilation and axiom evidence. The endpoint check used the compiled native TauCeti declarations on Lean 4.36.0-rc2, with axiom dependencies propext, Classical.choice and Quot.sound. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=1 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem HeckeStandardBasisMultiplication : ∀ (R : Type _) [CommRing R] (q : Units R) (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let qInteger := fun j : Nat =>
+      Finset.sum (Finset.range j) (fun a => ((q : R) ^ 2) ^ a)
+    let QP := Finset.prod Finset.univ (fun i : Fin r =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+    IsUnit QP →
+    let H := TauCeti.TypeAHeckeAlgebra R q m
+    let cs := TauCeti.permCoxeterSystem m
+    let s := CoxeterSystem.simple cs
+    let T := TauCeti.TypeAHeckeAlgebra.T (n := m) q
+    let Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs
+    let c : R := (q : R) - (↑(q⁻¹) : R)
+    let length := fun w : Equiv.Perm (Fin m) =>
+      Finset.card (Finset.filter
+        (fun p : Fin m × Fin m => p.1 < p.2 ∧ w p.2 < w p.1) Finset.univ)
+    (∀ i : Fin (m - 1),
+      (T i - algebraMap R H (q : R)) * (T i + algebraMap R H (↑(q⁻¹) : R)) = 0 ∧
+      T i ^ 2 = 1 + c • T i) ∧
+    (∀ i j : Fin (m - 1), (i : Nat) + 1 = j ∨ (j : Nat) + 1 = i →
+      T i * T j * T i = T j * T i * T j) ∧
+    (∀ i j : Fin (m - 1), (i : Nat) + 2 ≤ j ∨ (j : Nat) + 2 ≤ i →
+      T i * T j = T j * T i) ∧
+    (∀ (A : Type _) [Ring A] [Algebra R A] (f : Fin (m - 1) → A),
+      (∀ i, f i ^ 2 = 1 + c • f i) →
+      (∀ i j : Fin (m - 1), (i : Nat) + 1 = j → f i * f j * f i = f j * f i * f j) →
+      (∀ i j : Fin (m - 1), (i : Nat) + 2 ≤ j → f i * f j = f j * f i) →
+      ∃! F : H →ₐ[R] A, ∀ i, F (T i) = f i) ∧
+    (∃ b : Module.Basis (Equiv.Perm (Fin m)) R H, ∀ w, b w = Tw w) ∧
+    (∀ word : List (Fin (m - 1)), CoxeterSystem.IsReduced cs word →
+      Tw (CoxeterSystem.wordProd cs word) = List.prod (List.map T word)) ∧
+    (∀ (i : Fin (m - 1)) (w : Equiv.Perm (Fin m)),
+      (length (s i * w) = length w + 1 → T i * Tw w = Tw (s i * w)) ∧
+      (length (s i * w) + 1 = length w → T i * Tw w = Tw (s i * w) + c • Tw w) ∧
+      (length (w * s i) = length w + 1 → Tw w * T i = Tw (w * s i)) ∧
+      (length (w * s i) + 1 = length w → Tw w * T i = Tw (w * s i) + c • Tw w))
 ```
 
 Immediate internal dependencies: TypeACoxeterPresentationAndLength.
@@ -159,7 +198,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: CoxeterHeckePresentation, CoxeterHeckeLift, HeckeQuadratic, HeckeUnitQuadratic, HeckeBraidRelation, HeckeBasis, HeckeBasisValues, HeckeFaithfulRegularRepresentation, HeckeSimpleLift, HeckeLeftAscentMultiplication, HeckeLeftDescentMultiplication, HeckeRightAscentMultiplication, HeckeRightDescentMultiplication (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/HeckeStandardBasisMultiplication.lean), [compilation evidence](evidence/HeckeStandardBasisMultiplication-compile.json).
+Files: [reviewed translation](translations/HeckeStandardBasisMultiplication.json), [proof](FusedCentrality/HeckeStandardBasisMultiplication.lean), [compilation evidence](evidence/HeckeStandardBasisMultiplication-compile.json).
 
 ## ParabolicSymmetrizer: Parabolic symmetrizer and corner unit
 
@@ -483,8 +522,44 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The local TeX and matching PDF agree in §2, pp. 3–4, Eq. (8) and the definition of K_α, and in §4, pp. 4–5, on the increasing representative and its minimum length. The Lean type records the 2 × r matrix by its first row and reconstructs the second row by subtraction. The zero-based contiguous block coordinates preserve the manuscript’s block order and the Coxeter length is the inversion count. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s compiled Lean results. The local Lean 4.36.0-rc2 check used Mathlib.GroupTheory.DoubleCoset and confirmed that the owner’s ParabolicOrbitTableClassification pair-table clause specializes to margins k and (r, m − r). The supplied defect-report URL returned HTTP 404, so no correction for this endpoint could be verified there. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=3 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem ParabolicDoubleCosetMatrices : ∀ (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let W := Equiv.Perm (Fin m)
+    let blockCoordinates := Equiv.symm (finSigmaFinEquiv (n := k))
+    let block := fun x : Fin m => (blockCoordinates x).1
+    let part := fun x : Fin m => if x.val < r then (0 : Fin 2) else 1
+    let B := fun i : Fin r => Finset.filter (fun x => block x = i) Finset.univ
+    let A := fun j : Fin 2 => Finset.filter (fun x => part x = j) Finset.univ
+    let P := TauCeti.fiberSubgroup block
+    let J := TauCeti.fiberSubgroup part
+    let length := CoxeterSystem.length (TauCeti.permCoxeterSystem m)
+    let Counts := {α : Fin r → Nat //
+      (∀ i : Fin r, α i ≤ k i) ∧ Finset.sum Finset.univ α = r}
+    let entry := fun (α : Counts) (j : Fin 2) (i : Fin r) =>
+      if j = 0 then α.val i else k i - α.val i
+    let selected := fun (α : Counts) (i : Fin r) =>
+      Finset.filter (fun x => (blockCoordinates x).2.val < α.val i) (B i)
+    ∃ classify : Equiv (DoubleCoset.Quotient (P : Set W) (J : Set W)) Counts,
+      (∀ (w : W) (j : Fin 2) (i : Fin r),
+        entry (classify (DoubleCoset.mk P J w)) j i =
+          Finset.card (B i ∩ Finset.map (Equiv.toEmbedding w) (A j))) ∧
+      ∀ α : Counts, ∃ d : W,
+        DoubleCoset.mk P J d = Equiv.symm classify α ∧
+        (∀ j : Fin 2, StrictMonoOn d (A j : Set (Fin m))) ∧
+        (∀ i : Fin r,
+          B i ∩ Finset.map (Equiv.toEmbedding d) (A 0) = selected α i ∧
+          B i ∩ Finset.map (Equiv.toEmbedding d) (A 1) = B i \ selected α i) ∧
+        (∀ w : W, DoubleCoset.mk P J w = DoubleCoset.mk P J d →
+          length d ≤ length w ∧ (length w = length d → w = d)) ∧
+        let K := P ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj d)) J
+        K = TauCeti.fiberSubgroup (fun x : Fin m => (block x, part (Equiv.symm d x))) ∧
+        Nonempty (MulEquiv (↥K)
+          (∀ i : Fin r, Equiv.Perm (Fin (α.val i)) × Equiv.Perm (Fin (k i - α.val i))))
 ```
 
 Immediate internal dependencies: TypeACoxeterPresentationAndLength.
@@ -493,7 +568,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: DoubleCosetEquality (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/ParabolicDoubleCosetMatrices.lean), [compilation evidence](evidence/ParabolicDoubleCosetMatrices-compile.json).
+Files: [reviewed translation](translations/ParabolicDoubleCosetMatrices.json), [proof](FusedCentrality/ParabolicDoubleCosetMatrices.lean), [compilation evidence](evidence/ParabolicDoubleCosetMatrices-compile.json).
 
 ## ClassicalParabolicMackeyDecomposition: Classical parabolic Mackey bimodule decomposition
 
@@ -627,8 +702,33 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The local TeX and PDF agree on the selected result in §3, p. 4, at the start of the proof of Lemma 3.1. The type retains r = N + 1 and m = ∑ kᵢ from §1 and uses zero-based positions, right-to-left composition, and TauCeti minimal representatives of cosets dJ. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s Lean proofs and accepts compilation and axiom evidence from any Lean kernel version. The supplied defect-report URL returned HTTP 404, so the report and any correction for this endpoint could not be verified. The type elaborated on the pinned Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem RightCosetShuffleDichotomy : ∀ (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ b : Fin r, 0 < k b),
+    let m := Finset.sum Finset.univ k
+    let cs := TauCeti.permCoxeterSystem m
+    let samePart : Fin m → Fin m → Prop := fun x y => (Fin.val x < r ↔ Fin.val y < r)
+    let J : Set (Fin (m - 1)) := {j |
+      samePart (TauCeti.BraidGroup.strand j) (TauCeti.BraidGroup.strandSucc j)}
+    let D := CoxeterSystem.IsMinimalCosetRep cs J
+    ∀ (i : Fin (m - 1)) (d : Equiv.Perm (Fin m)), D d →
+      let s := CoxeterSystem.simple cs i
+      let a := TauCeti.BraidGroup.strand i
+      let b := TauCeti.BraidGroup.strandSucc i
+      (∀ (x y : Fin m), x < y → samePart x y → d x < d y) ∧
+      (¬ samePart (Equiv.symm d a) (Equiv.symm d b) →
+        D (s * d) ∧ s * d ≠ d ∧ s * (s * d) = d) ∧
+      (samePart (Equiv.symm d a) (Equiv.symm d b) →
+        ∃ j ∈ J,
+          let t := CoxeterSystem.simple cs j
+          d (TauCeti.BraidGroup.strand j) = a ∧
+          d (TauCeti.BraidGroup.strandSucc j) = b ∧
+          s * d = d * t ∧
+          CoxeterSystem.length cs (s * d) = CoxeterSystem.length cs (d * t) ∧
+          CoxeterSystem.length cs (d * t) = CoxeterSystem.length cs d + 1)
 ```
 
 Immediate internal dependencies: TypeACoxeterPresentationAndLength, ParabolicMinimalRepresentatives.
@@ -637,7 +737,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: MinimalCosetSimpleDichotomy, MinimalRepresentativeDescents (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/RightCosetShuffleDichotomy.lean), [compilation evidence](evidence/RightCosetShuffleDichotomy-compile.json).
+Files: [reviewed translation](translations/RightCosetShuffleDichotomy.json), [proof](FusedCentrality/RightCosetShuffleDichotomy.lean), [compilation evidence](evidence/RightCosetShuffleDichotomy-compile.json).
 
 ## ParabolicLengthAdditiveDecomposition: Length-additive parabolic decomposition and minimal representatives
 
@@ -744,8 +844,44 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The local TeX and matching PDF agree in §4, p. 5, at the start of the proof of Lemma 4.1. The type uses the count margins of Eq. (8) and the increasing representative specified in §4. The zero-based Coxeter generators swap adjacent positions, and permutation multiplication acts right to left. The subgroup S fixes the complement of the first r positions pointwise, so it is the embedded symmetric group on those positions. Both length equalities use the native type-A Coxeter length. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s compiled results and accepts compilation and axiom evidence from any Lean kernel version. The proposition elaborated with the configured project imports on Lean 4.36.0-rc2. The supplied defect-report URL returned HTTP 404, so its contents and any correction to this endpoint could not be verified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem CollisionSimpleIntertwining : ∀ (N : Nat),
+  let r := N + 1
+  ∀ (_ : 2 ≤ r) (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+    let m := Finset.sum Finset.univ k
+    let W := Equiv.Perm (Fin m)
+    let blockCoordinates := Equiv.symm (finSigmaFinEquiv (n := k))
+    let block := fun x : Fin m => (blockCoordinates x).1
+    let part := fun x : Fin m => if Fin.val x < r then (0 : Fin 2) else 1
+    let B := fun i : Fin r => Finset.filter (fun x => block x = i) Finset.univ
+    let A := fun j : Fin 2 => Finset.filter (fun x => part x = j) Finset.univ
+    let P := TauCeti.fiberSubgroup block
+    let S := TauCeti.fiberSubgroup (fun x : Fin m =>
+      if Fin.val x < r then (Option.none : Option (Fin m)) else Option.some x)
+    let cs := TauCeti.permCoxeterSystem m
+    let length := CoxeterSystem.length cs
+    ∀ (α : {α : Fin r → Nat // (∀ i : Fin r, α i ≤ k i) ∧ Finset.sum Finset.univ α = r}),
+      let selected := fun i : Fin r =>
+        Finset.filter (fun x => Fin.val (blockCoordinates x).2 < Subtype.val α i) (B i)
+      ∀ (d : W),
+        (∀ j : Fin 2, StrictMonoOn d (A j : Set (Fin m))) →
+        (∀ i : Fin r,
+          B i ∩ Finset.map (Equiv.toEmbedding d) (A 0) = selected i ∧
+          B i ∩ Finset.map (Equiv.toEmbedding d) (A 1) = B i \ selected i) →
+        ∀ (i : Fin r), 2 ≤ Subtype.val α i →
+          ∃ (u v : Fin (m - 1)),
+            let x := TauCeti.BraidGroup.strand u
+            let y := TauCeti.BraidGroup.strandSucc u
+            let s := CoxeterSystem.simple cs u
+            let t := CoxeterSystem.simple cs v
+            x ∈ selected i ∧ y ∈ selected i ∧
+            d (TauCeti.BraidGroup.strand v) = x ∧
+            d (TauCeti.BraidGroup.strandSucc v) = y ∧
+            s ∈ P ∧ t ∈ S ∧ s * d = d * t ∧
+            length (s * d) = length s + length d ∧
+            length (d * t) = length d + length t
 ```
 
 Immediate internal dependencies: ParabolicDoubleCosetMatrices, TypeACoxeterPresentationAndLength.
@@ -754,7 +890,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/CollisionSimpleIntertwining.lean), [compilation evidence](evidence/CollisionSimpleIntertwining-compile.json).
+Files: [reviewed translation](translations/CollisionSimpleIntertwining.json), [proof](FusedCentrality/CollisionSimpleIntertwining.lean), [compilation evidence](evidence/CollisionSimpleIntertwining-compile.json).
 
 ## HeckeInversionAntiAutomorphism: Hecke inversion anti-automorphism fixes e and a
 
@@ -1381,8 +1517,175 @@ For a left $H$-module $N$, define **parabolic restriction** $\operatorname{Res}_
 
 ### Lean statement
 
+Translation source: portal. The plan selects the Definition in Alphabeta Math item def-hh-parabolic-hecke-subalgebra-and-induced-module. The translation uses the ambient odd-edge classes for both presentations over the same Laurent coefficient ring, with the portal's right cosets W_J d and left cosets d W_J. Its fields identify the constructed image with the span of the parabolic standard basis and give both finitely supported coordinate expansions. Induction uses the actual balanced quotient with left H-action, and restriction pulls the action back along the inclusion on the original module. The structural proof obligation explicitly takes the endpoint's Finite S instance and requires no finiteness of W. Lean 4.36.0-rc2 elaborated the type and value with the named proof obligations as parameters. The proofs of those obligations remain for Step 4, including the generic unequal-parameter basis and freeness obligations. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md authorizes reuse of the owner's Lean proofs and accepts kernel versions with compilation and axiom evidence. The exact owner tensor connection is recorded under the BalancedTensorUniversalProperty request ID. The supplied defect-report URL returned HTTP 404, so its contents could not be assessed. https://alphabetamath.cc/item/def-hh-parabolic-hecke-subalgebra-and-induced-module https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+def ParabolicHeckeSubalgebra : ∀ (S : Type _) [Finite S] (matrix : CoxeterMatrix S) (J : Set S),
+  let oddClasses := Relation.EqvGen.setoid
+    (fun i j : S => i ≠ j ∧ Odd (CoxeterMatrix.M matrix i j))
+  let components := Quotient oddClasses
+  let R := AddMonoidAlgebra Int (Finsupp components Int)
+  let exponent := fun i : S => Finsupp.single (Quotient.mk oddClasses i) (1 : Int)
+  let v := fun i : S => (AddMonoidAlgebra.single (exponent i) (1 : Int) : R)
+  let vInv := fun i : S => (AddMonoidAlgebra.single (-exponent i) (1 : Int) : R)
+  let relations := fun (U : Type _) (matrixU : CoxeterMatrix U) (index : U → S)
+      (x y : FreeAlgebra R U) =>
+    (∃ i : U,
+      x = (FreeAlgebra.ι R i - algebraMap R (FreeAlgebra R U) (v (index i))) *
+        (FreeAlgebra.ι R i + algebraMap R (FreeAlgebra R U) (vInv (index i))) ∧ y = 0) ∨
+    (∃ i j : U, i ≠ j ∧ CoxeterMatrix.M matrixU i j ≠ 0 ∧
+      x = List.prod (List.map (FreeAlgebra.ι R) (CoxeterSystem.braidWord matrixU i j)) ∧
+      y = List.prod (List.map (FreeAlgebra.ι R) (CoxeterSystem.braidWord matrixU j i)))
+  let rel := relations S matrix (id : S → S)
+  let H := RingQuot rel
+  let T : S → H := fun i => RingQuot.mkAlgHom R rel (FreeAlgebra.ι R i)
+  let W := CoxeterMatrix.Group matrix
+  let cs := CoxeterMatrix.toCoxeterSystem matrix
+  let WJ := CoxeterSystem.parabolic cs J
+  let Tw : W → H := fun w =>
+    List.prod (List.map T (Classical.choose (CoxeterSystem.exists_isReduced cs w)))
+  let JType := {j : S // j ∈ J}
+  let matrixJ : CoxeterMatrix JType :=
+    { M := Matrix.of (fun i j : JType => CoxeterMatrix.M matrix i.val j.val)
+      isSymm := Matrix.IsSymm.submatrix (CoxeterMatrix.isSymm matrix) Subtype.val
+      diagonal := fun i => CoxeterMatrix.diagonal matrix i.val
+      off_diagonal := fun i j h =>
+        CoxeterMatrix.off_diagonal matrix i.val j.val (fun e => h (Subtype.ext e)) }
+  let relJ : FreeAlgebra R JType → FreeAlgebra R JType → Prop :=
+    relations JType matrixJ (fun j : JType => j.val)
+  let Hrestricted := RingQuot relJ
+  let Trestricted : JType → Hrestricted := fun j =>
+    RingQuot.mkAlgHom R relJ (FreeAlgebra.ι R j)
+  let generators : Set H := Set.range (fun j : JType => T j.val)
+  let parabolicBasisVectors : Set H := Set.range (fun u : WJ => Tw u.val)
+  let DR := {d : W // ∀ j : JType,
+    CoxeterSystem.length cs d < CoxeterSystem.length cs (CoxeterSystem.simple cs j.val * d)}
+  let DL := {d : W // ∀ j : JType,
+    CoxeterSystem.length cs d < CoxeterSystem.length cs (d * CoxeterSystem.simple cs j.val)}
+  Σ Hj : Subalgebra R H, Σ embedding : Hrestricted →ₐ[R] H,
+    PProd
+    (
+      (∀ j : JType, embedding (Trestricted j) = T j.val) ∧
+      Function.Injective embedding ∧
+      AlgHom.range embedding = Hj ∧
+      Hj = Algebra.adjoin R generators ∧
+      Subalgebra.toSubmodule Hj = Submodule.span R parabolicBasisVectors ∧
+      (∃ basis : Module.Basis W R H, ∀ w : W, basis w = Tw w) ∧
+      (∀ word : List S, CoxeterSystem.IsReduced cs word →
+        Tw (CoxeterSystem.wordProd cs word) = List.prod (List.map T word)) ∧
+      (∃ basis : Module.Basis WJ R Hj, ∀ u : WJ, (basis u).val = Tw u.val) ∧
+      (∀ x : H, ∃! coefficients : Finsupp DR Hj,
+        Finsupp.sum coefficients (fun d k => k.val * Tw d.val) = x) ∧
+      (∀ x : H, ∃! coefficients : Finsupp DL Hj,
+        Finsupp.sum coefficients (fun d k => Tw d.val * k.val) = x)
+    )
+    ((∀ (M : Type _) [AddCommGroup M] [Module Hj M],
+        Σ I : Type _, Σ addI : AddCommGroup I,
+          letI : AddCommGroup I := addI
+          Σ actI : Module H I,
+            letI : Module H I := actI
+            { pure : H → M → I //
+              (∀ (h h' : H) (m : M), pure (h + h') m = pure h m + pure h' m) ∧
+              (∀ (h : H) (m m' : M), pure h (m + m') = pure h m + pure h m') ∧
+              (∀ (h : H) (k : Hj) (m : M), pure (h * k.val) m = pure h (k • m)) ∧
+              (∀ (a h : H) (m : M), a • pure h m = pure (a * h) m) ∧
+              (∀ (A : Type _) [AddCommGroup A] (b : H → M → A),
+                (∀ (h h' : H) (m : M), b (h + h') m = b h m + b h' m) →
+                (∀ (h : H) (m m' : M), b h (m + m') = b h m + b h m') →
+                (∀ (h : H) (k : Hj) (m : M), b (h * k.val) m = b h (k • m)) →
+                ∃! lift : AddMonoidHom I A, ∀ (h : H) (m : M), lift (pure h m) = b h m) }) ×
+     (∀ (N : Type _) [AddCommGroup N] [Module H N],
+        letI : Module R N := Module.compHom N (algebraMap R H)
+        Σ actN : Module Hj N,
+          letI : Module Hj N := actN
+          PLift ((∀ (k : Hj) (n : N), k • n = k.val • n) ∧
+            (∀ (r : R) (n : N), (algebraMap R Hj r) • n = r • n)))) := by
+  intro S finiteS matrix J oddClasses components R exponent v vInv relations rel H T W cs WJ Tw
+    JType matrixJ relJ Hrestricted Trestricted generators parabolicBasisVectors DR DL
+  classical
+  let induction : ∀ {R H : Type _} [CommRing R] [Ring H] [Algebra R H]
+      (Hj : Subalgebra R H),
+      ∀ (M : Type _) [AddCommGroup M] [Module Hj M],
+        Σ I : Type _, Σ addI : AddCommGroup I,
+          letI : AddCommGroup I := addI
+          Σ actI : Module H I,
+            letI : Module H I := actI
+            { pure : H → M → I //
+              (∀ (h h' : H) (m : M), pure (h + h') m = pure h m + pure h' m) ∧
+              (∀ (h : H) (m m' : M), pure h (m + m') = pure h m + pure h m') ∧
+              (∀ (h : H) (k : Hj) (m : M), pure (h * k.val) m = pure h (k • m)) ∧
+              (∀ (a h : H) (m : M), a • pure h m = pure (a * h) m) ∧
+              (∀ (A : Type _) [AddCommGroup A] (b : H → M → A),
+                (∀ (h h' : H) (m : M), b (h + h') m = b h m + b h' m) →
+                (∀ (h : H) (m m' : M), b h (m + m') = b h m + b h m') →
+                (∀ (h : H) (k : Hj) (m : M), b (h * k.val) m = b h (k • m)) →
+                ∃! lift : AddMonoidHom I A, ∀ (h : H) (m : M), lift (pure h m) = b h m) } := by
+    intro R H ringR ringH alg Hj M addM modM
+    let F := Finsupp M H
+    let single : M → H → F := fun m h => Finsupp.single m h
+    let relationsM : Set F := {x |
+      (∃ m m' : M, x = single (m + m') 1 - (single m 1 + single m' 1)) ∨
+      (∃ (k : Hj) (m : M), x = single m k.val - single (k • m) 1)}
+    let K : Submodule H F := Submodule.span H relationsM
+    let I := HasQuotient.Quotient F K
+    let pure : H → M → I := fun h m => Submodule.mkQ K (single m h)
+    refine ⟨I, inferInstance, inferInstance, pure, ?_⟩
+    exact show (
+      (∀ (h h' : H) (m : M), pure (h + h') m = pure h m + pure h' m) ∧
+      (∀ (h : H) (m m' : M), pure h (m + m') = pure h m + pure h m') ∧
+      (∀ (h : H) (k : Hj) (m : M), pure (h * k.val) m = pure h (k • m)) ∧
+      (∀ (a h : H) (m : M), a • pure h m = pure (a * h) m) ∧
+      (∀ (A : Type _) [AddCommGroup A] (b : H → M → A),
+        (∀ (h h' : H) (m : M), b (h + h') m = b h m + b h' m) →
+        (∀ (h : H) (m m' : M), b h (m + m') = b h m + b h m') →
+        (∀ (h : H) (k : Hj) (m : M), b (h * k.val) m = b h (k • m)) →
+        ∃! lift : AddMonoidHom I A, ∀ (h : H) (m : M), lift (pure h m) = b h m)
+    ) from parabolicHecke_balancedInduction Hj M
+  let restriction : ∀ {R H : Type _} [CommRing R] [Ring H] [Algebra R H]
+      (Hj : Subalgebra R H),
+      ∀ (N : Type _) [AddCommGroup N] [Module H N],
+        letI : Module R N := Module.compHom N (algebraMap R H)
+        Σ actN : Module Hj N,
+          letI : Module Hj N := actN
+          PLift ((∀ (k : Hj) (n : N), k • n = k.val • n) ∧
+            (∀ (r : R) (n : N), (algebraMap R Hj r) • n = r • n)) := by
+    intro R H ringR ringH alg Hj N addN modN
+    letI : Module Hj N := Module.compHom N (AlgHom.toRingHom (Subalgebra.val Hj))
+    exact ⟨inferInstance, ⟨fun _ _ => rfl, fun _ _ => rfl⟩⟩
+  let onFree : FreeAlgebra R JType →ₐ[R] H :=
+    FreeAlgebra.lift R (fun j : JType => T j.val)
+  let respects : ∀ x y : FreeAlgebra R JType, relJ x y → onFree x = onFree y :=
+    show ∀ x y : FreeAlgebra R JType, relJ x y → onFree x = onFree y from
+      parabolicHecke_respectsRelations S matrix J
+  let embedding : Hrestricted →ₐ[R] H :=
+    RingQuot.liftAlgHom R ⟨onFree, fun {x y} h => respects x y h⟩
+  let mapGenerators : ∀ j : JType, embedding (Trestricted j) = T j.val := by
+    intro j
+    calc
+      embedding (Trestricted j) = onFree (FreeAlgebra.ι R j) :=
+        RingQuot.liftAlgHom_mkAlgHom_apply R onFree (fun {x y} h => respects x y h)
+          (FreeAlgebra.ι R j)
+      _ = T j.val := FreeAlgebra.lift_ι_apply (fun k : JType => T k.val) j
+  let Hj := AlgHom.range embedding
+  let structureProof := show (
+      (∀ j : JType, embedding (Trestricted j) = T j.val) ∧
+      Function.Injective embedding ∧
+      AlgHom.range embedding = Hj ∧
+      Hj = Algebra.adjoin R generators ∧
+      Subalgebra.toSubmodule Hj = Submodule.span R parabolicBasisVectors ∧
+      (∃ basis : Module.Basis W R H, ∀ w : W, basis w = Tw w) ∧
+      (∀ word : List S, CoxeterSystem.IsReduced cs word →
+        Tw (CoxeterSystem.wordProd cs word) = List.prod (List.map T word)) ∧
+      (∃ basis : Module.Basis WJ R Hj, ∀ u : WJ, (basis u).val = Tw u.val) ∧
+      (∀ x : H, ∃! coefficients : Finsupp DR Hj,
+        Finsupp.sum coefficients (fun d k => k.val * Tw d.val) = x) ∧
+      (∀ x : H, ∃! coefficients : Finsupp DL Hj,
+        Finsupp.sum coefficients (fun d k => Tw d.val * k.val) = x)
+    ) from @parabolicHecke_structure S finiteS matrix J embedding mapGenerators
+  refine ⟨Hj, embedding, PProd.mk ?_ (Prod.mk ?_ ?_)⟩
+  · exact structureProof
+  · exact induction (R := R) (H := H) Hj
+  · exact restriction (R := R) (H := H) Hj
 ```
 
 Immediate internal dependencies: HeckeStandardBasisMultiplication, BalancedTensorUniversalProperty.
@@ -1391,7 +1694,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: CoxeterHeckeLift, ParabolicGroupHomRange, ParabolicGroupHomInjective, ParabolicGroupHomLength, HeckeBasisValues, ParabolicReducedWords (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/ParabolicHeckeSubalgebra.lean), [compilation evidence](evidence/ParabolicHeckeSubalgebra-compile.json).
+Files: [reviewed translation](translations/ParabolicHeckeSubalgebra.json), [proof](FusedCentrality/ParabolicHeckeSubalgebra.lean), [compilation evidence](evidence/ParabolicHeckeSubalgebra-compile.json).
 
 ## BalancedTensorUniversalProperty: Universal property of the tensor product for balanced maps into abelian groups
 
@@ -1419,8 +1722,32 @@ $$\operatorname{Hom}_{\mathbf{Ab}}(M\otimes_RN,A)\cong\operatorname{Bal}_R(M,N;A
 
 ### Lean statement
 
+Translation source: portal. The plan selects the Statement of Alphabeta Math’s “Universal property of the tensor product for balanced maps into abelian groups” (thm-universal-property-of-module-tensor-products) as this prerequisite. The type uses the portal’s additive quotient by the two additivity relations and the scalar balance relation, with a right action encoded as a module over MulOpposite R. Under the post-Step2 owner clarification in input.request and OWNER-DIRECTION.md, the statement reuses Ian Xiao’s ModuleTensorUniversalProperty from mackey-bimodule-diagrams-lean. The owner’s unchanged proof body compiled for this type on the native Lean 4.36.0-rc2 pins and the axiom check reported propext, Classical.choice, and Quot.sound. The supplied defect-report URL returned HTTP 404, so its contents could not be reviewed. https://alphabetamath.cc/item/thm-universal-property-of-module-tensor-products https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects).
+
 ```lean
--- pending
+theorem BalancedTensorUniversalProperty : ∀ (R : Type*) (M : Type*) (N : Type*) [Ring R]
+  [AddCommGroup M] [AddCommGroup N] [Module (MulOpposite R) M] [Module R N],
+  let F := Finsupp (Prod M N) Int
+  let gen : Prod M N → F := fun p => Finsupp.single p 1
+  let H : AddSubgroup F := AddSubgroup.closure
+    { x | (∃ (m m' : M) (n : N),
+        x = gen (m + m', n) - gen (m, n) - gen (m', n)) ∨
+      (∃ (m : M) (n n' : N),
+        x = gen (m, n + n') - gen (m, n) - gen (m, n')) ∨
+      (∃ (r : R) (m : M) (n : N),
+        x = gen (MulOpposite.op r • m, n) - gen (m, r • n)) }
+  let T := HasQuotient.Quotient F H
+  let τ : Prod M N → T := fun p => QuotientAddGroup.mk' H (gen p)
+  ((∀ (m m' : M) (n : N), τ (m + m', n) = τ (m, n) + τ (m', n)) ∧
+    (∀ (m : M) (n n' : N), τ (m, n + n') = τ (m, n) + τ (m, n')) ∧
+    (∀ (r : R) (m : M) (n : N), τ (MulOpposite.op r • m, n) = τ (m, r • n))) ∧
+  (∀ (A : Type*) [AddCommGroup A],
+    let Bal := { b : Prod M N → A //
+      (∀ (m m' : M) (n : N), b (m + m', n) = b (m, n) + b (m', n)) ∧
+      (∀ (m : M) (n n' : N), b (m, n + n') = b (m, n) + b (m, n')) ∧
+      (∀ (r : R) (m : M) (n : N), b (MulOpposite.op r • m, n) = b (m, r • n)) }
+    (∀ b : Bal, ∃! lift : AddMonoidHom T A, ∀ m n, lift (τ (m, n)) = b.val (m, n)) ∧
+    (∃ e : Equiv (AddMonoidHom T A) Bal, ∀ f p, (e f).val p = f (τ p)))
 ```
 
 Immediate internal dependencies: none.
@@ -1429,4 +1756,4 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: AdditiveTensorLift, QuotientLinearLift, SpanLeOfGenerators (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/BalancedTensorUniversalProperty.lean), [compilation evidence](evidence/BalancedTensorUniversalProperty-compile.json).
+Files: [reviewed translation](translations/BalancedTensorUniversalProperty.json), [proof](FusedCentrality/BalancedTensorUniversalProperty.lean), [compilation evidence](evidence/BalancedTensorUniversalProperty-compile.json).
