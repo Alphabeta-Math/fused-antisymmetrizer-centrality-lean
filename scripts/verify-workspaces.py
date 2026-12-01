@@ -218,6 +218,9 @@ def main():
                             'axioms': audited['WorkspaceExact_' + name]})
         workspace_records.append({'workspace': label, 'lean': config['lean'], 'mathlib': config['mathlib'],
                                   'actualLean': actual_lean, 'sourcePins': source_pins,
+                                  'manifestSha256': sha(work / 'lake-manifest.json'),
+                                  'lakefileSha256': sha(work / 'lakefile.toml'),
+                                  'toolchainSha256': sha(work / 'lean-toolchain'),
                                   'aggregate': str(aggregate.relative_to(ROOT)),
                                   'aggregateSha256': sha(aggregate), 'audit': str(audit.relative_to(ROOT)),
                                   'auditSha256': sha(audit), 'auditOleanSha256': sha(artifact),

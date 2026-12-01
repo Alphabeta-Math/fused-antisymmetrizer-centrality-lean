@@ -771,7 +771,8 @@
     "HeckeCanonicalTraceDuality": "0182f3e31dc33b1d25459c40688ff2d123c3542a44c5441249a4c606f869aae3",
     "SortedHorizontalStripPredecessor": "c09e7757f70569c25173d9b07619b7f6a57d696da851e8d787f6fff228edb209",
     "MatrixUnitHigmanTrace": "a13c47969e34a2b3105fcbe3006c2ea5bc2df9e2382126a2e4a7000650b19966",
-    "FirstColumnSignRestriction": "b8e1593a096d93d490d7b4ebc689d003e5544ace4609014f50f7ff95b1288cc8"
+    "FirstColumnSignRestriction": "b8e1593a096d93d490d7b4ebc689d003e5544ace4609014f50f7ff95b1288cc8",
+    "RelativeNormCharacterFormula": "63e4f9559cad61f26b7117c2c88318c7f3073a4b09278eda335822cba4e5242f"
   },
   "complete": false,
   "proofProgress": {
@@ -3706,6 +3707,207 @@
         "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/proof-main-474b0ce7-2620-4dbe-82c8-3980c380fd01/FirstColumnSignRestriction.log",
         "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/proof-main-474b0ce7-2620-4dbe-82c8-3980c380fd01/FirstColumnSignRestriction.olean"
       ]
+    },
+    "RelativeNormCharacterFormula": {
+      "proof": "by\n  -- Lemma 7.2 keeps both reviewed coefficient fields. For the trace\n  -- restriction the complex supplier's premise follows in each arm of hq.\n  refine ⟨?_, ?_⟩\n  · intro q hq\n    refine RelativeNormCharacterFormulaProof.endpoint q _ ?_\n    exact (HeckeCanonicalTraceDuality.1 q (fun d hd he =>\n      hq.elim id (fun h => (h d hd he).elim))).2\n  · refine RelativeNormCharacterFormulaProof.endpoint _ _ ?_\n    exact HeckeCanonicalTraceDuality.2.2",
+      "support": "namespace RelativeNormCharacterFormulaProof\n\nopen TauCeti TauCeti.TypeAHeckeAlgebra Equiv.Perm\nopen scoped BigOperators TensorProduct\n\nnoncomputable section\n\nvariable {K : Type} [Field K]\n\nprivate def tensorSplit {I J : Type} [Fintype I] [Fintype J] [DecidableEq I] [DecidableEq J]\n    {a : I → Type} {b : J → Type}\n    [∀ i, Fintype (a i)] [∀ j, Fintype (b j)]\n    [∀ i, DecidableEq (a i)] [∀ j, DecidableEq (b j)]\n    {A B : Type} [Ring A] [Ring B] [Algebra K A] [Algebra K B]\n    (e : A ≃ₐ[K] (∀ i, Matrix (a i) (a i) K))\n    (f : B ≃ₐ[K] (∀ j, Matrix (b j) (b j) K)) :\n    A ⊗[K] B ≃ₐ[K] (∀ ij : I × J, Matrix (a ij.1 × b ij.2) (a ij.1 × b ij.2) K) :=\n  let MA (i : I) := Matrix (a i) (a i) K\n  let MB (j : J) := Matrix (b j) (b j) K\n  let uncurry :\n      (∀ j i, Matrix (a i × b j) (a i × b j) K) ≃ₐ[K]\n        (∀ ij : I × J, Matrix (a ij.1 × b ij.2) (a ij.1 × b ij.2) K) :=\n    { toFun := fun g ij => g ij.2 ij.1\n      invFun := fun g j i => g (i, j)\n      left_inv := fun _ => rfl\n      right_inv := fun _ => rfl\n      map_mul' := fun _ _ => rfl\n      map_add' := fun _ _ => rfl\n      commutes' := fun _ => rfl }\n  (Algebra.TensorProduct.congr e f).trans <|\n    (Algebra.TensorProduct.piRight K K (∀ i, MA i) MB).trans <|\n    (AlgEquiv.piCongrRight fun j =>\n      (Algebra.TensorProduct.comm K (∀ i, MA i) (MB j)).trans <|\n      (Algebra.TensorProduct.piRight K K (MB j) MA).trans <|\n      AlgEquiv.piCongrRight fun i =>\n        (Algebra.TensorProduct.comm K (MB j) (MA i)).trans\n          (Matrix.kroneckerAlgEquiv (a i) (b j) K)).trans uncurry\n\nprivate theorem tensorSplit_tmul {I J : Type} [Fintype I] [Fintype J] [DecidableEq I] [DecidableEq J]\n    {a : I → Type} {b : J → Type}\n    [∀ i, Fintype (a i)] [∀ j, Fintype (b j)]\n    [∀ i, DecidableEq (a i)] [∀ j, DecidableEq (b j)]\n    {A B : Type} [Ring A] [Ring B] [Algebra K A] [Algebra K B]\n    (e : A ≃ₐ[K] (∀ i, Matrix (a i) (a i) K))\n    (f : B ≃ₐ[K] (∀ j, Matrix (b j) (b j) K)) (x : A) (y : B) (ij : I × J) :\n    tensorSplit e f (x ⊗ₜ[K] y) ij = Matrix.kronecker (e x ij.1) (f y ij.2) := rfl\n\nprivate theorem tensorSplit_block {I J : Type} [Fintype I] [Fintype J] [DecidableEq I] [DecidableEq J]\n    {a : I → Type} {b : J → Type}\n    [∀ i, Fintype (a i)] [∀ j, Fintype (b j)]\n    [∀ i, DecidableEq (a i)] [∀ j, DecidableEq (b j)]\n    {A B : Type} [Ring A] [Ring B] [Algebra K A] [Algebra K B]\n    (e : A ≃ₐ[K] (∀ i, Matrix (a i) (a i) K))\n    (f : B ≃ₐ[K] (∀ j, Matrix (b j) (b j) K)) (ij : I × J) (x : A ⊗[K] B) :\n    tensorSplit e f x ij =\n      ((TensorProduct.lift (Matrix.kroneckerBilinear (R := K) (α := K))).comp\n        (TensorProduct.map ((LinearMap.proj ij.1).comp e.toLinearMap)\n          ((LinearMap.proj ij.2).comp f.toLinearMap))) x := by\n  have h : (LinearMap.proj ij).comp (tensorSplit e f).toLinearMap =\n      (TensorProduct.lift (Matrix.kroneckerBilinear (R := K) (α := K))).comp\n        (TensorProduct.map ((LinearMap.proj ij.1).comp e.toLinearMap)\n          ((LinearMap.proj ij.2).comp f.toLinearMap)) := by\n    apply TensorProduct.ext'\n    intro u v\n    simp only [LinearMap.comp_apply, LinearMap.proj_apply,\n      AlgEquiv.toLinearMap_apply, tensorSplit_tmul, TensorProduct.map_tmul, TensorProduct.lift.tmul]\n    rfl\n  exact congrArg (fun g : A ⊗[K] B →ₗ[K] _ => g x) h\n\nprivate theorem tensorSplit_primitive {I J : Type} [Fintype I] [Fintype J] [DecidableEq I] [DecidableEq J]\n    {a : I → Type} {b : J → Type}\n    [∀ i, Fintype (a i)] [∀ j, Fintype (b j)]\n    [∀ i, DecidableEq (a i)] [∀ j, DecidableEq (b j)]\n    {A B : Type} [Ring A] [Ring B] [Algebra K A] [Algebra K B]\n    (e : A ≃ₐ[K] (∀ i, Matrix (a i) (a i) K))\n    (f : B ≃ₐ[K] (∀ j, Matrix (b j) (b j) K)) (i : I) (j : J) (p : a i) (q : b j) :\n    e.symm (Pi.single i (Matrix.single p p 1)) ⊗ₜ[K]\n      f.symm (Pi.single j (Matrix.single q q 1)) =\n      (tensorSplit e f).symm (Pi.single (i, j) (Matrix.single (p, q) (p, q) 1)) := by\n  apply (tensorSplit e f).injective\n  rw [AlgEquiv.apply_symm_apply]\n  funext ij\n  rw [tensorSplit_tmul]\n  simp only [e.apply_symm_apply, f.apply_symm_apply, Matrix.kronecker]\n  rcases ij with ⟨i', j'⟩\n  by_cases hi : i' = i\n  · subst i'\n    by_cases hj : j' = j\n    · subst j'\n      rw [Pi.single_eq_same, Pi.single_eq_same, Pi.single_eq_same,\n        Matrix.single_kronecker_single, mul_one]\n    · rw [Pi.single_eq_of_ne hj, Matrix.kronecker_zero,\n        Pi.single_eq_of_ne (fun h => hj (congrArg Prod.snd h))]\n  · rw [Pi.single_eq_of_ne hi, Matrix.zero_kronecker,\n      Pi.single_eq_of_ne (fun h => hi (congrArg Prod.fst h))]\n\nprivate theorem primitiveTrace {I : Type} [Fintype I] [DecidableEq I] {a : I → Type}\n    [∀ i, Fintype (a i)] [∀ i, DecidableEq (a i)]\n    {A : Type} [Ring A] [Algebra K A]\n    (e : A ≃ₐ[K] (∀ i, Matrix (a i) (a i) K)) (τ : A →ₗ[K] K) (s : I → Kˣ)\n    (hτ : ∀ x, τ x = ∑ i, (↑(s i) : K)⁻¹ * (e x i).trace)\n    (i : I) (p : a i) :\n    τ (e.symm (Pi.single i (Matrix.single p p 1))) = (↑(s i) : K)⁻¹ := by\n  rw [hτ, e.apply_symm_apply, Finset.sum_eq_single i]\n  · rw [Pi.single_eq_same, Matrix.trace_single_eq_same, mul_one]\n  · intro j _ hji\n    rw [Pi.single_eq_of_ne hji, Matrix.trace_zero, mul_zero]\n  · simp\n\nprivate theorem primitive_idempotent {I : Type} [DecidableEq I] {a : I → Type}\n    [∀ i, Fintype (a i)] [∀ i, DecidableEq (a i)]\n    {A : Type} [Ring A] [Algebra K A]\n    (e : A ≃ₐ[K] (∀ i, Matrix (a i) (a i) K)) (i : I) (p : a i) :\n    IsIdempotentElem (e.symm (Pi.single i (Matrix.single p p 1))) := by\n  apply IsIdempotentElem.map (f := e.symm)\n  let E : ∀ j, Matrix (a j) (a j) K := Pi.single i (Matrix.single p p 1)\n  change E * E = E\n  funext j\n  by_cases h : j = i\n  · subst j\n    simp [E, Pi.mul_apply, Matrix.single_mul_single_same]\n  · simp [E, Pi.mul_apply, Pi.single_eq_of_ne h]\n\nprivate theorem centerExpansion {I : Type} [Fintype I] [DecidableEq I] {a : I → Type}\n    [∀ i, Fintype (a i)] [∀ i, DecidableEq (a i)]\n    {A : Type} [Ring A] [Algebra K A]\n    (e : A ≃ₐ[K] (∀ i, Matrix (a i) (a i) K)) (p : ∀ i, a i)\n    (c : Subalgebra.center K A) :\n    c.val = ∑ i, (e c.val i (p i) (p i)) • e.symm (Pi.single i 1) := by\n  have scalar (i : I) : e c.val i = (e c.val i (p i) (p i)) • (1 : Matrix (a i) (a i) K) := by\n    have hc := Subalgebra.mem_center_iff.mp c.property\n    have hcomm (u v : a i) : Commute (Matrix.single u v 1) (e c.val i) := by\n      have h := congrArg (fun x : A => e x i)\n        (hc (e.symm (Pi.single i (Matrix.single u v 1))))\n      change Matrix.single u v 1 * e c.val i = e c.val i * Matrix.single u v 1\n      simpa only [map_mul, Pi.mul_apply, e.apply_symm_apply, Pi.single_eq_same] using h\n    obtain ⟨k, hk⟩ := Matrix.mem_range_scalar_iff_commute_single'.mpr hcomm\n    rw [← hk, Matrix.scalar_apply, Matrix.diagonal_apply_eq, Matrix.smul_one_eq_diagonal]\n  apply e.injective\n  rw [map_sum]\n  simp only [map_smul, e.apply_symm_apply]\n  have hterm (i : I) : e c.val i (p i) (p i) •\n      (Pi.single i 1 : ∀ j, Matrix (a j) (a j) K) = Pi.single i (e c.val i) := by\n    rw [← Pi.single_smul, ← scalar i]\n  simp_rw [hterm]\n  exact (Finset.univ_sum_single (e c.val)).symm\n\nprivate theorem matrixTraceIdempotent {n : Type} [Fintype n] [DecidableEq n]\n    (M : Matrix n n K) (h : IsIdempotentElem M) :\n    M.trace = (Module.finrank K (LinearMap.range M.toLin') : K) := by\n  have hLin : IsIdempotentElem M.toLin' := h.map Matrix.toLinAlgEquiv'\n  rw [← Matrix.trace_toLin'_eq]\n  exact (LinearMap.IsIdempotentElem.isProj_range _ hLin).trace\n\nprivate def incl (q : Kˣ) (r s : Nat) :\n    TypeAHeckeAlgebra K q r ⊗[K] TypeAHeckeAlgebra K q s →ₐ[K] TypeAHeckeAlgebra K q (r + s) :=\n  Algebra.TensorProduct.lift (castAdd K q r s) (natAdd K q r s) commute_castAdd_natAdd\n\nprivate def traceB (q : Kˣ) (r s : Nat) :\n    TypeAHeckeAlgebra K q r ⊗[K] TypeAHeckeAlgebra K q s →ₗ[K] K :=\n  (TensorProduct.lid K K).toLinearMap.comp\n    (TensorProduct.map (canonicalTrace (q := q) (permCoxeterSystem r))\n      (canonicalTrace (q := q) (permCoxeterSystem s)))\n\nprivate theorem traceB_tmul (q : Kˣ) (r s : Nat)\n    (a : TypeAHeckeAlgebra K q r) (b : TypeAHeckeAlgebra K q s) :\n    traceB q r s (a ⊗ₜ[K] b) = canonicalTrace (permCoxeterSystem r) a *\n      canonicalTrace (permCoxeterSystem s) b := by\n  simp [traceB, smul_eq_mul]\n\nvariable {q : Kˣ}\n\n-- Adapt the checked PBW comparison in FusedCentrality.HeckeCanonicalTraceDuality.\n-- Its exported trace equality is used below. The individual lift comparison\n-- is private there, and the coset sum needs it before taking traces.\n-- Alphabeta Math, parabolic freeness step 2.1 sends each restricted\n-- basis element to its ambient lift. Here the two maps use the same unit q\n-- as the ambient algebra. Matching the generators sends each reduced\n-- expression to its reindexed word, and length preservation proves reducedness.\n-- https://alphabetamath.cc/item/thm-hh-parabolic-hecke-freeness-and-induced-bases\nprivate theorem mapTw {a b : Nat}\n    (f : TypeAHeckeAlgebra K q a →ₐ[K] TypeAHeckeAlgebra K q b)\n    (g : Equiv.Perm (Fin a) →* Equiv.Perm (Fin b))\n    (j : Fin (a - 1) → Fin (b - 1))\n    (hs : ∀ i, g ((permCoxeterSystem a).simple i) = (permCoxeterSystem b).simple (j i))\n    (hT : ∀ i, f (T q i) = T q (j i))\n    (hlen : ∀ w, (permCoxeterSystem b).length (g w) = (permCoxeterSystem a).length w)\n    (w : Equiv.Perm (Fin a)) :\n    f (Tw q (permCoxeterSystem a) w) = Tw q (permCoxeterSystem b) (g w) := by\n  have word (u : List (Fin (a - 1))) :\n      g ((permCoxeterSystem a).wordProd u) = (permCoxeterSystem b).wordProd (u.map j) := by\n    induction u with\n    | nil => simp only [CoxeterSystem.wordProd_nil, List.map_nil, map_one]\n    | cons i u ih =>\n      simp only [CoxeterSystem.wordProd_cons, List.map_cons, map_mul, hs, ih]\n  obtain ⟨u, hu, rfl⟩ := (permCoxeterSystem a).exists_isReduced w\n  have hju : (permCoxeterSystem b).IsReduced (u.map j) := by\n    rw [CoxeterSystem.IsReduced, ← word, hlen, hu.eq, List.length_map]\n  rw [word, Tw_wordProd _ hu, Tw_wordProd _ hju, map_list_prod]\n  simp only [List.map_map, Function.comp_def, hT]\n\nprivate theorem blockProduct (r s : Nat)\n    (v : Equiv.Perm (Fin r)) (w : Equiv.Perm (Fin s)) :\n    castAdd K q r s (Tw q (permCoxeterSystem r) v) *\n      natAdd K q r s (Tw q (permCoxeterSystem s) w) =\n        Tw q (permCoxeterSystem (r + s)) (finSumPerm v w) := by\n  let gL := (finSumPermHom r s).comp (MonoidHom.inl (Equiv.Perm (Fin r)) (Equiv.Perm (Fin s)))\n  let gR := (finSumPermHom r s).comp (MonoidHom.inr (Equiv.Perm (Fin r)) (Equiv.Perm (Fin s)))\n  have left : castAdd K q r s (Tw q (permCoxeterSystem r) v) =\n      Tw q (permCoxeterSystem (r + s)) (finSumPerm v 1) := by\n    change _ = Tw q (permCoxeterSystem (r + s)) (gL v)\n    apply mapTw _ gL (fun i => ⟨i, by omega⟩)\n    · intro i\n      change finSumPerm ((permCoxeterSystem r).simple i) (1 : Equiv.Perm (Fin s)) = _\n      simpa only [permCoxeterSystem_simple] using finSumPerm_transposition_one (l := s) i\n    · exact castAdd_T\n    · intro u\n      change (permCoxeterSystem (r + s)).length (finSumPerm u (1 : Equiv.Perm (Fin s))) = _\n      rw [permCoxeterSystem_length_finSumPerm, CoxeterSystem.length_one, add_zero]\n  have right : natAdd K q r s (Tw q (permCoxeterSystem s) w) =\n      Tw q (permCoxeterSystem (r + s)) (finSumPerm 1 w) := by\n    change _ = Tw q (permCoxeterSystem (r + s)) (gR w)\n    apply mapTw _ gR (fun i => ⟨r + i, by omega⟩)\n    · intro i\n      change finSumPerm (1 : Equiv.Perm (Fin r)) ((permCoxeterSystem s).simple i) = _\n      simpa only [permCoxeterSystem_simple] using finSumPerm_one_transposition (k := r) i\n    · exact natAdd_T\n    · intro u\n      change (permCoxeterSystem (r + s)).length (finSumPerm (1 : Equiv.Perm (Fin r)) u) = _\n      rw [permCoxeterSystem_length_finSumPerm, CoxeterSystem.length_one, zero_add]\n  have hmul : finSumPerm v (1 : Equiv.Perm (Fin s)) *\n      finSumPerm (1 : Equiv.Perm (Fin r)) w = finSumPerm v w := by\n    rw [finSumPerm_mul, mul_one, one_mul]\n  -- Apply the length-additive product argument of parabolic freeness\n  -- step 1.3 to the two adjacent blocks. The two-block length identity\n  -- supplies the premise, including when either block has zero strands.\n  let cs := permCoxeterSystem (r + s)\n  have hadd : cs.length (finSumPerm v 1 * finSumPerm 1 w) =\n      cs.length (finSumPerm v 1) + cs.length (finSumPerm 1 w) := by\n    rw [hmul]\n    simp only [cs, permCoxeterSystem_length_finSumPerm, CoxeterSystem.length_one,\n      add_zero, zero_add]\n  rw [left, right, Tw_mul_Tw cs hadd, hmul]\n\n\nprivate abbrev Hecke (q : Kˣ) (n : Nat) := TypeAHeckeAlgebra K q n\nprivate abbrev W (n : Nat) := Equiv.Perm (Fin n)\nprivate abbrev liftW (q : Kˣ) (n : Nat) := Tw q (permCoxeterSystem n)\nprivate abbrev traceH (q : Kˣ) (n : Nat) := canonicalTrace (q := q) (permCoxeterSystem n)\n\nprivate def pbw (q : Kˣ) (n : Nat) : Module.Basis (W n) K (Hecke q n) :=\n  basisTw q (permCoxeterSystem n)\n\nprivate def pbwDual (q : Kˣ) (n : Nat) : Module.Basis (W n) K (Hecke q n) :=\n  (pbw q n).reindex (Equiv.inv (W n))\n\nprivate theorem pbw_apply (n : Nat) (w : W n) : pbw q n w = liftW q n w := by\n  rw [pbw, coe_basisTw]\n\nprivate theorem pbwDual_apply (n : Nat) (w : W n) : pbwDual q n w = liftW q n w⁻¹ := by\n  rw [pbwDual, Module.Basis.reindex_apply, pbw_apply]\n  rfl\n\nprivate theorem traceH_pair (n : Nat) (v w : W n) :\n    traceH q n (pbw q n v * pbwDual q n w) = if v = w then 1 else 0 := by\n  rw [pbw_apply, pbwDual_apply, canonicalTrace_Tw_mul_Tw]\n  simp only [mul_inv_eq_one]\n\n-- Alphabeta Math, canonical Hecke trace steps 3.1 and 4.1.\n-- The pinned type-A trace calculation provides the duality in H by\n-- length induction. In B the pairing is the product of these indicators.\n-- https://alphabetamath.cc/item/thm-hh-canonical-hecke-trace-is-symmetric-and-perfect\nprivate theorem traceB_pair (r s : Nat) (v w : W r × W s) :\n    traceB q r s ((pbw q r |>.tensorProduct (pbw q s)) v *\n      (pbwDual q r |>.tensorProduct (pbwDual q s)) w) = if v = w then 1 else 0 := by\n  rw [Module.Basis.tensorProduct_apply', Module.Basis.tensorProduct_apply',\n    Algebra.TensorProduct.tmul_mul_tmul, traceB_tmul, traceH_pair, traceH_pair]\n  by_cases h₁ : v.1 = w.1 <;> by_cases h₂ : v.2 = w.2 <;> simp [Prod.ext_iff, h₁, h₂]\n\nprivate theorem traceB_perfect (r s : Nat) (a : Hecke q r ⊗[K] Hecke q s)\n    (ha : ∀ b, traceB q r s (a * b) = 0) : a = 0 := by\n  let x := (pbw q r).tensorProduct (pbw q s)\n  let y := (pbwDual q r).tensorProduct (pbwDual q s)\n  have hcoord (w : W r × W s) :\n      (traceB q r s).comp (LinearMap.mulRight K (y w)) = x.coord w := by\n    apply x.ext\n    intro v\n    change traceB q r s (x v * y w) = x.coord w (x v)\n    rw [traceB_pair, Module.Basis.coord_apply, Module.Basis.repr_self,\n      Finsupp.single_apply]\n  apply x.repr.injective\n  ext w\n  change x.coord w a = (x.repr 0) w\n  rw [← hcoord]\n  simpa using ha (y w)\n\nprivate def casimir {A : Type} [Ring A] [Algebra K A] {I : Type} [Fintype I]\n    (x y : Module.Basis I K A) : A →ₗ[K] A :=\n  ∑ i, LinearMap.mulLeftRight K (x i, y i)\n\nprivate theorem casimir_apply {A : Type} [Ring A] [Algebra K A] {I : Type} [Fintype I]\n    (x y : Module.Basis I K A) (b : A) :\n    casimir x y b = ∑ i, x i * b * y i := by\n  simp only [casimir, LinearMap.sum_apply, LinearMap.mulLeftRight_apply, mul_assoc]\n\nprivate def normMap (q : Kˣ) (r s : Nat)\n    (D : Finset (W (r + s))) : Hecke q r ⊗[K] Hecke q s →ₗ[K] Hecke q (r + s) :=\n  (∑ d ∈ D, LinearMap.mulLeftRight K (liftW q (r + s) d, liftW q (r + s) d⁻¹)).comp\n    (incl q r s).toLinearMap\n\nprivate theorem normMap_apply (r s : Nat) (D : Finset (W (r + s))) (b : Hecke q r ⊗[K] Hecke q s) :\n    normMap q r s D b = ∑ d ∈ D, liftW q (r + s) d * incl q r s b * liftW q (r + s) d⁻¹ := by\n  simp only [normMap, LinearMap.comp_apply, AlgHom.toLinearMap_apply,\n    LinearMap.sum_apply, LinearMap.mulLeftRight_apply, mul_assoc]\n\nprivate abbrev minRep (r s : Nat) :=\n  (permCoxeterSystem (r + s)).IsMinimalCosetRep (blockParabolicSet r s)\n\nprivate def cosetEquiv (r s : Nat) :\n    {d : W (r + s) // minRep r s d} × (W r × W s) ≃ W (r + s) := by\n  let g := finSumPermHom r s\n  have hmem (v : W r × W s) : g v ∈ (permCoxeterSystem (r + s)).parabolic\n      (blockParabolicSet r s) := by\n    rw [permCoxeterSystem_parabolic_blockParabolicSet]\n    exact ⟨v, rfl⟩\n  let eJ : W r × W s ≃ (permCoxeterSystem (r + s)).parabolic (blockParabolicSet r s) :=\n    Equiv.ofBijective (fun v => ⟨g v, hmem v⟩) ⟨\n      fun _ _ h => finSumPermHom_injective r s (congrArg Subtype.val h), by\n        rintro ⟨u, hu⟩\n        rw [permCoxeterSystem_parabolic_blockParabolicSet] at hu\n        obtain ⟨v, hv⟩ := hu\n        exact ⟨v, Subtype.ext hv⟩⟩\n  exact (Equiv.prodCongr (Equiv.refl _) eJ).trans\n    ((permCoxeterSystem (r + s)).minimalCosetRepProdParabolicEquiv (blockParabolicSet r s))\n\nprivate theorem cosetEquiv_apply (r s : Nat) (d : {d : W (r+s) // minRep r s d}) (v : W r × W s) :\n    cosetEquiv r s (d, v) = d.val * finSumPermHom r s v := rfl\n\nprivate theorem blockLift (r s : Nat) (v : W r × W s) :\n    incl q r s ((pbw q r).tensorProduct (pbw q s) v) =\n      liftW q (r + s) (finSumPermHom r s v) := by\n  rcases v with ⟨v, w⟩\n  simpa only [incl, Module.Basis.tensorProduct_apply', Algebra.TensorProduct.lift_tmul,\n    pbw_apply, finSumPermHom_apply] using blockProduct (q := q) r s v w\n\nprivate theorem blockLift_dual (r s : Nat) (v : W r × W s) :\n    incl q r s ((pbwDual q r).tensorProduct (pbwDual q s) v) =\n      liftW q (r + s) (finSumPermHom r s v)⁻¹ := by\n  rw [← map_inv (finSumPermHom r s)]\n  convert blockLift (q := q) r s v⁻¹ using 2\n  rw [Module.Basis.tensorProduct_apply', Module.Basis.tensorProduct_apply',\n    pbw_apply, pbw_apply, pbwDual_apply, pbwDual_apply]\n  rfl\n\n-- Alphabeta Math, parabolic freeness steps 1.3 and 2.1. Step 1.3\n-- gives w = d*u with d minimal in dJ, although the article calls\n-- dJ a right coset. The checked double-coset supplier concerns a\n-- different block geometry. The Coxeter factorization applies here\n-- to every r and s, including an empty right block.\n-- https://alphabetamath.cc/item/thm-hh-parabolic-hecke-freeness-and-induced-bases\nprivate theorem casimir_norm (r s : Nat) (D : Finset (W (r + s)))\n    (hD : ∀ d, d ∈ D ↔ minRep r s d) (b : Hecke q r ⊗[K] Hecke q s) :\n    casimir (pbw q (r + s)) (pbwDual q (r + s)) (incl q r s b) =\n      normMap q r s D (casimir ((pbw q r).tensorProduct (pbw q s))\n        ((pbwDual q r).tensorProduct (pbwDual q s)) b) := by\n  classical\n  let _ : Fintype {d : W (r + s) // minRep r s d} := Fintype.ofFinite _\n  let x := (pbw q r).tensorProduct (pbw q s)\n  let y := (pbwDual q r).tensorProduct (pbwDual q s)\n  let cs := permCoxeterSystem (r + s)\n  rw [casimir_apply, normMap_apply, casimir_apply]\n  simp only [map_sum, map_mul, Finset.mul_sum, Finset.sum_mul]\n  rw [Finset.sum_subtype D hD]\n  let term (p : {d : W (r + s) // minRep r s d} × (W r × W s)) :=\n    liftW q (r + s) p.1.val * (incl q r s (x p.2) * incl q r s b * incl q r s (y p.2)) *\n      liftW q (r + s) p.1.val⁻¹\n  change _ = ∑ d, ∑ v, term (d, v)\n  rw [← Fintype.sum_prod_type term]\n  refine Finset.sum_equiv (cosetEquiv r s).symm (fun _ => by simp) ?_\n  intro w _\n  rcases he : (cosetEquiv r s).symm w with ⟨d, v⟩\n  have hw : w = d.val * finSumPermHom r s v := by\n    rw [← cosetEquiv_apply, ← he, Equiv.apply_symm_apply]\n  have hv : finSumPermHom r s v ∈ cs.parabolic (blockParabolicSet r s) := by\n    rw [permCoxeterSystem_parabolic_blockParabolicSet]\n    exact ⟨v, rfl⟩\n  have hlen := cs.length_mul_of_isMinimalCosetRep d.property hv\n  have hinv : cs.length ((finSumPermHom r s v)⁻¹ * d.val⁻¹) =\n      cs.length ((finSumPermHom r s v)⁻¹) + cs.length (d.val⁻¹) := by\n    rw [← mul_inv_rev, cs.length_inv, cs.length_inv, cs.length_inv, hlen, Nat.add_comm]\n  change _ = liftW q (r + s) d.val * (incl q r s (x v) * incl q r s b *\n    incl q r s (y v)) * liftW q (r + s) d.val⁻¹\n  have hlift : liftW q (r + s) (d.val * finSumPermHom r s v) =\n      liftW q (r + s) d.val * liftW q (r + s) (finSumPermHom r s v) :=\n    (Tw_mul_Tw cs hlen).symm\n  have hliftInv : liftW q (r + s) ((finSumPermHom r s v)⁻¹ * d.val⁻¹) =\n      liftW q (r + s) (finSumPermHom r s v)⁻¹ * liftW q (r + s) d.val⁻¹ :=\n    (Tw_mul_Tw cs hinv).symm\n  rw [pbw_apply, pbwDual_apply, hw, mul_inv_rev, hlift, hliftInv,\n    show incl q r s (x v) = _ from blockLift r s v,\n    show incl q r s (y v) = _ from blockLift_dual r s v]\n  simp only [mul_assoc]\n\n\n-- The split trace weights (quantum audit, Step 4) are identified by\n-- evaluating the trace on the designated rank-one diagonal unit.\n-- MatrixUnitHigmanTrace then applies to the given dual bases.\nprivate theorem splitCasimir {I : Type} [Fintype I] [DecidableEq I] {a : I → Type}\n    [∀ i, Fintype (a i)] [∀ i, DecidableEq (a i)] [∀ i, Nonempty (a i)]\n    {A : Type} [Ring A] [Algebra K A] [FiniteDimensional K A]\n    (e : A ≃ₐ[K] (∀ i, Matrix (a i) (a i) K)) (τ : A →ₗ[K] K)\n    (hsym : ∀ x y, τ (x * y) = τ (y * x))\n    (hnd : ∀ x, (∀ y, τ (x * y) = 0) → x = 0)\n    {J : Type} [Fintype J] [DecidableEq J] (x y : Module.Basis J K A)\n    (hdual : ∀ i j, τ (x i * y j) = if i = j then 1 else 0)\n    (p : ∀ i, a i) :\n    ∀ (b : A) (i : I), e (casimir x y b) i =\n      ((τ (e.symm (Pi.single i (Matrix.single (p i) (p i) 1))))⁻¹ * (e b i).trace) •\n        (1 : Matrix (a i) (a i) K) := by\n  obtain ⟨s, hs⟩ := SplitSymmetricTraceWeights e τ hsym hnd\n  intro b i\n  have hdiag (j : J) : τ (x j * y j) = 1 := by simp [hdual]\n  have hoff (j k : J) (h : j ≠ k) : τ (x j * y k) = 0 := by simp [hdual, h]\n  rw [casimir_apply, primitiveTrace e τ s hs i (p i), inv_inv]\n  exact (MatrixUnitHigmanTrace.{0, 0, 0, 0, 0, 0} e τ s hsym hnd hs x y hdiag hoff b).2 i\n\n-- Lemma 7.2 applies the Higman calculation first in B and then in H.\n-- The primitive unit has trace one in its own matrix block. The image\n-- idempotent in H is a projection, so its trace is its range dimension.\n-- This is the direct rank calculation behind the normalization checked in\n-- the literature-errors report for Lemma 7.2. A central block identity in\n-- place of the primitive unit would instead introduce its block dimension.\n-- https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md\nprivate theorem characterSum {I J : Type} [Fintype J] [DecidableEq J]\n    {a : I → Type} {b : J → Type}\n    [∀ i, Fintype (a i)] [∀ i, DecidableEq (a i)]\n    [∀ j, Fintype (b j)] [∀ j, DecidableEq (b j)]\n    {A B : Type} [Ring A] [Ring B] [Algebra K A] [Algebra K B]\n    (eh : A ≃ₐ[K] (∀ i, Matrix (a i) (a i) K))\n    (eb : B ≃ₐ[K] (∀ j, Matrix (b j) (b j) K))\n    (ι : B →ₐ[K] A) (N : B →ₗ[K] A) (CH : A →ₗ[K] A) (CB : B →ₗ[K] B)\n    (p : ∀ j, b j) (sh : I → K) (sb : J → K)\n    (hH : ∀ x i, eh (CH x) i = (sh i * (eh x i).trace) • (1 : Matrix (a i) (a i) K))\n    (hB : ∀ x j, eb (CB x) j = (sb j * (eb x j).trace) • (1 : Matrix (b j) (b j) K))\n    (hN : ∀ x, CH (ι x) = N (CB x)) (hsb : ∀ j, sb j ≠ 0)\n    (c : Subalgebra.center K B) (i : I) :\n    eh (N c.val) i =\n      (sh i * ∑ j, (Module.finrank K (LinearMap.range\n          ((eh (ι (eb.symm (Pi.single j (Matrix.single (p j) (p j) 1)))) i).toLin')) : K) *\n          (eb c.val j (p j) (p j)) / sb j) • (1 : Matrix (a i) (a i) K) := by\n  let f (j : J) := eb.symm (Pi.single j (Matrix.single (p j) (p j) 1))\n  let z (j : J) := eb.symm (Pi.single j 1)\n  let c₀ (j : J) := eb c.val j (p j) (p j)\n  let F : A →ₐ[K] Matrix (a i) (a i) K := (Pi.evalAlgHom K _ i).comp eh.toAlgHom\n  let M (j : J) := F (ι (f j))\n  let rank (j : J) := (Module.finrank K (LinearMap.range (M j).toLin') : K)\n  have hz (j : J) : CB (f j) = sb j • z j := by\n    apply eb.injective\n    funext k\n    rw [hB, map_smul, Pi.smul_apply]\n    change (sb k * (eb (eb.symm (Pi.single j (Matrix.single (p j) (p j) 1))) k).trace) • _ =\n      sb j • eb (eb.symm (Pi.single j 1)) k\n    simp only [eb.apply_symm_apply]\n    by_cases hkj : k = j\n    · subst k\n      simp [Matrix.trace_single_eq_same]\n    · simp [Pi.single_eq_of_ne hkj]\n  have hzEval (j : J) : sb j • F (N (z j)) =\n      (sh i * rank j) • (1 : Matrix (a i) (a i) K) := by\n    have ht : (M j).trace = rank j :=\n      matrixTraceIdempotent _ (((primitive_idempotent eb j (p j)).map ι).map F)\n    calc\n      sb j • F (N (z j)) = F (N (CB (f j))) := by rw [hz, map_smul, map_smul]\n      _ = F (CH (ι (f j))) := by rw [hN]\n      _ = _ := by\n        change eh (CH (ι (f j))) i = _\n        rw [hH]\n        change (sh i * (M j).trace) • _ = _\n        rw [ht]\n  have hterm (j : J) : c₀ j • F (N (z j)) =\n      (sh i * (rank j * c₀ j / sb j)) • (1 : Matrix (a i) (a i) K) := by\n    calc\n      _ = (c₀ j / sb j) • (sb j • F (N (z j))) := by\n        rw [smul_smul, div_mul_cancel₀ _ (hsb j)]\n      _ = _ := by\n        rw [hzEval, smul_smul]\n        congr 1\n        ring\n  change F (N c.val) = (sh i * ∑ j, rank j * c₀ j / sb j) • _\n  calc\n    F (N c.val) = ∑ j, c₀ j • F (N (z j)) := by\n      rw [centerExpansion eb p c, map_sum, map_sum]\n      simp only [map_smul]\n      rfl\n    _ = ∑ j, (sh i * (rank j * c₀ j / sb j)) • (1 : Matrix (a i) (a i) K) :=\n      Finset.sum_congr rfl (fun j _ => hterm j)\n    _ = _ := by rw [Finset.mul_sum, Finset.sum_smul]\n\nprivate theorem endpoint (q : Kˣ)\n    (regular : ∀ d : Nat, 0 < d →\n      additiveContent ((q : K) ^ 2) (d : Int) ≠ 0)\n    (hRestrict : ∀ r s : Nat, (traceH q (r + s)).comp (incl q r s).toLinearMap =\n      traceB q r s) :\n  ∀ (N : Nat) (_ : 2 ≤ N) (s : Nat),\n    let r := N + 1\n    let m := r + s\n    let H := fun n : Nat => TauCeti.TypeAHeckeAlgebra K q n\n    let B := TensorProduct K (H r) (H s)\n    let inclusion : B →ₐ[K] H m :=\n      Algebra.TensorProduct.lift\n        (TauCeti.TypeAHeckeAlgebra.castAdd K q r s)\n        (TauCeti.TypeAHeckeAlgebra.natAdd K q r s)\n        (TauCeti.TypeAHeckeAlgebra.commute_castAdd_natAdd (R := K) (q := q))\n    let cs := TauCeti.permCoxeterSystem m\n    let minimum := CoxeterSystem.IsMinimalCosetRep cs (TauCeti.blockParabolicSet r s)\n    letI : DecidablePred minimum := Classical.decPred minimum\n    let D := Finset.filter minimum (Finset.univ : Finset (Equiv.Perm (Fin m)))\n    let Tw : Equiv.Perm (Fin m) → H m := TauCeti.TypeAHeckeAlgebra.Tw q cs\n    let Tableau := fun (n : Nat) (lam : Nat.Partition n) =>\n      TauCeti.StandardYoungTableau (YoungDiagram.ofPartition lam)\n    let row := fun (n : Nat) (lam : Nat.Partition n) =>\n      TauCeti.StandardYoungTableau.rowSuperstandard (YoungDiagram.ofPartition lam)\n    let split := fun n : Nat =>\n      TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv (n := n) (q := q)\n        (fun d hd _ => regular d hd)\n    let block := fun (n : Nat) (lam : Nat.Partition n) =>\n      LinearMap.comp (LinearMap.proj lam) (AlgEquiv.toLinearMap (split n))\n    let τ := fun n : Nat =>\n      TauCeti.TypeAHeckeAlgebra.canonicalTrace (q := q) (TauCeti.permCoxeterSystem n)\n    let τB : B →ₗ[K] K :=\n      LinearMap.comp (LinearEquiv.toLinearMap (TensorProduct.lid K K))\n        (TensorProduct.map (τ r) (τ s))\n    let primitive := fun (n : Nat) (lam : Nat.Partition n) =>\n      (AlgEquiv.symm (split n)) (Pi.single lam (Matrix.single (row n lam) (row n lam) (1 : K)))\n    let labels := Nat.Partition r × Nat.Partition s\n    let primitiveB := fun μ : labels =>\n      TensorProduct.tmul K (primitive r μ.1) (primitive s μ.2)\n    let blockB := fun μ : labels =>\n      LinearMap.comp\n        (TensorProduct.lift (Matrix.kroneckerBilinear (R := K) (α := K)))\n        (TensorProduct.map (block r μ.1) (block s μ.2))\n    let sH := fun lam : Nat.Partition m => (τ m (primitive m lam))⁻¹\n    let sB := fun μ : labels => (τB (primitiveB μ))⁻¹\n    let multiplicity := fun (lam : Nat.Partition m) (μ : labels) =>\n      Module.finrank K\n        (LinearMap.range (Matrix.toLin' (block m lam (inclusion (primitiveB μ)))))\n    ∀ (c : Subalgebra.center K B) (lam : Nat.Partition m),\n      let cScalar := fun μ : labels =>\n        let t := (row r μ.1, row s μ.2)\n        blockB μ c.val t t\n      let norm := Finset.sum D (fun d => Tw d * inclusion c.val * Tw (d⁻¹))\n      block m lam norm =\n        (sH lam * Finset.sum Finset.univ (fun μ : labels =>\n          (multiplicity lam μ : K) * cScalar μ / sB μ)) •\n          (1 : Matrix (Tableau m lam) (Tableau m lam) K) := by\n  classical\n  intro N _ s r m H B inclusion cs minimum D Tw Tableau row split block τ τB\n    primitive labels primitiveB blockB sH sB multiplicity c lam cScalar norm\n  -- Use the finite product tensor equivalences and the Kronecker algebra\n  -- equivalence to identify B with exactly the blocks in the statement.\n  let e : B ≃ₐ[K] (∀ μ : labels, Matrix\n      (Tableau r μ.1 × Tableau s μ.2) (Tableau r μ.1 × Tableau s μ.2) K) :=\n    tensorSplit (split r) (split s)\n  let rowB (μ : labels) := (row r μ.1, row s μ.2)\n  have hblock (μ : labels) (x : B) : e x μ = blockB μ x :=\n    tensorSplit_block (split r) (split s) μ x\n  have hprim (μ : labels) :\n      primitiveB μ = e.symm (Pi.single μ (Matrix.single (rowB μ) (rowB μ) 1)) := by\n    rcases μ with ⟨μ₁, μ₂⟩\n    exact tensorSplit_primitive (split r) (split s) μ₁ μ₂ (row r μ₁) (row s μ₂)\n  let xB := (pbw q r).tensorProduct (pbw q s)\n  let yB := (pbwDual q r).tensorProduct (pbwDual q s)\n  let _ : FiniteDimensional K (H m) := Module.Finite.of_basis (pbw q m)\n  let _ : FiniteDimensional K B := Module.Finite.of_basis xB\n  let _ : ∀ μ : labels, Nonempty (Tableau r μ.1 × Tableau s μ.2) := fun μ => ⟨rowB μ⟩\n  have hBsym (x y : B) : τB (x * y) = τB (y * x) := by\n    change traceB q r s (x * y) = traceB q r s (y * x)\n    rw [← hRestrict r s]\n    simp only [LinearMap.comp_apply, AlgHom.toLinearMap_apply, map_mul]\n    exact canonicalTrace_mul_comm cs _ _\n  have hHsym := canonicalTrace_mul_comm (q := q) cs\n  have hHnd (x : H m) (hx : ∀ y, τ m (x * y) = 0) : x = 0 :=\n    (forall_canonicalTrace_mul_eq_zero_iff (q := q) cs x).mp hx\n  have hH := splitCasimir (split m) (τ m) hHsym hHnd (pbw q m) (pbwDual q m)\n    (traceH_pair m) (row m)\n  have hB := splitCasimir e τB hBsym (traceB_perfect r s) xB yB (traceB_pair r s) rowB\n  have hB' (x : B) (μ : labels) :\n      e (casimir xB yB x) μ = (sB μ * (e x μ).trace) •\n        (1 : Matrix (Tableau r μ.1 × Tableau s μ.2) (Tableau r μ.1 × Tableau s μ.2) K) := by\n    simpa only [← hprim] using hB x μ\n  obtain ⟨weights, hw⟩ := SplitSymmetricTraceWeights e τB hBsym (traceB_perfect r s)\n  have hnonzero (μ : labels) : sB μ ≠ 0 := by\n    change (τB (primitiveB μ))⁻¹ ≠ 0\n    rw [hprim, primitiveTrace e τB weights hw μ (rowB μ), inv_inv]\n    exact Units.ne_zero _\n  have hD (d : W m) : d ∈ D ↔ minRep r s d := by\n    change d ∈ Finset.filter minimum Finset.univ ↔ minimum d\n    simp only [Finset.mem_filter, Finset.mem_univ, true_and]\n  have result := characterSum (split m) e (incl q r s) (normMap q r s D)\n    (casimir (pbw q m) (pbwDual q m)) (casimir xB yB) rowB sH sB\n    hH hB' (casimir_norm r s D hD) hnonzero c lam\n  change split m norm lam = _\n  have hn : normMap q r s D c.val = norm := normMap_apply r s D c.val\n  rw [← hn]\n  refine result.trans ?_\n  apply congrArg (fun k : K => k • (1 : Matrix (Tableau m lam) (Tableau m lam) K))\n  apply congrArg (fun k : K => sH lam * k)\n  apply Finset.sum_congr rfl\n  intro μ _\n  rw [← hprim μ, hblock μ]\n  rfl\n\nend\nend RelativeNormCharacterFormulaProof",
+      "mathlibImports": [
+        "Mathlib.RingTheory.TensorProduct.Pi"
+      ],
+      "helpers": [],
+      "substantial": false,
+      "prerequisites": [],
+      "external": [
+        {
+          "id": "TauCetiKernel_canonicalTrace_Tw_mul_Tw",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_Tw_mul_Tw",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L122",
+          "usage": "Gives both PBW dual pairs after reindexing by inversion and taking tensor products."
+        },
+        {
+          "id": "TauCetiKernel_canonicalTrace_mul_comm",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_mul_comm",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L102",
+          "usage": "Gives symmetry in H and, by the checked trace restriction, in B."
+        },
+        {
+          "id": "TauCetiKernel_forall_canonicalTrace_mul_eq_zero_iff",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.TypeAHeckeAlgebra.forall_canonicalTrace_mul_eq_zero_iff",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L187",
+          "usage": "Verifies the left-radical hypothesis of the split trace and Higman suppliers in H."
+        },
+        {
+          "id": "TauCetiKernel_castAdd_T",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.TypeAHeckeAlgebra.castAdd_T",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L471",
+          "usage": "Matches the generators of the left block when identifying the image of a reduced PBW word."
+        },
+        {
+          "id": "TauCetiKernel_natAdd_T",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.TypeAHeckeAlgebra.natAdd_T",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L489",
+          "usage": "Matches the shifted generators of the right block when identifying the image of a reduced PBW word."
+        },
+        {
+          "id": "TauCetiKernel_finSumPerm_transposition_one",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "Equiv.Perm.finSumPerm_transposition_one",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L75",
+          "usage": "Identifies the left-block adjacent transposition as the corresponding ambient simple reflection."
+        },
+        {
+          "id": "TauCetiKernel_finSumPerm_one_transposition",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "Equiv.Perm.finSumPerm_one_transposition",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L91",
+          "usage": "Identifies the right-block adjacent transposition as the shifted ambient simple reflection."
+        },
+        {
+          "id": "TauCetiKernel_permCoxeterSystem_length_finSumPerm",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "Equiv.Perm.permCoxeterSystem_length_finSumPerm",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L128",
+          "usage": "Proves reducedness of the embedded words and additivity across the two adjacent blocks, including an empty right block."
+        },
+        {
+          "id": "TauCetiKernel_Tw_wordProd",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_wordProd",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L96",
+          "usage": "Compares the two positive lifts by their reduced-word generator products."
+        },
+        {
+          "id": "TauCetiKernel_Tw_mul_Tw",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_mul_Tw",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L119",
+          "usage": "Multiplies the length-additive block lifts and both orders of the coset factorization, the inverse-index product in reversed order."
+        },
+        {
+          "id": "TauCetiKernel_finSumPermHom_injective",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "Equiv.Perm.finSumPermHom_injective",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/SumCongr.lean#L392",
+          "usage": "Constructs the bijection from the product of block permutation groups to the ambient parabolic subgroup."
+        },
+        {
+          "id": "TauCetiKernel_seminormalPiEquiv",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean#L201",
+          "usage": "Supplies the actual reviewed split equivalence for H and for each factor of B under the regularity contained in the exact endpoint."
+        },
+        {
+          "id": "TauCetiKernel_ParabolicBlockSubgroup",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.permCoxeterSystem_parabolic_blockParabolicSet",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L182",
+          "usage": "Identifies the range of the juxtaposition homomorphism with the exact parabolic subgroup of the reviewed two-block split."
+        },
+        {
+          "id": "TauCetiKernel_ParabolicRightFactorization",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "CoxeterSystem.minimalCosetRepProdParabolicEquiv",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L396",
+          "usage": "Reindexes all permutations by the unique product d*u where d is minimal in dJ, in the orientation used by the relative norm."
+        },
+        {
+          "id": "TauCetiKernel_ParabolicRightLength",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+          "license": "Apache-2.0",
+          "declaration": "CoxeterSystem.length_mul_of_isMinimalCosetRep",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L317",
+          "usage": "Checks the length hypothesis for the two Hecke products in the Casimir sum, using inversion invariance for the reversed one."
+        },
+        {
+          "id": "MathlibKernel_TensorProductPiRight",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+          "license": "Apache-2.0",
+          "declaration": "Algebra.TensorProduct.piRight",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/TensorProduct/Pi.lean#L52",
+          "usage": "Distributes the two finite products of matrix algebras in the explicit split equivalence of B."
+        },
+        {
+          "id": "MathlibKernel_MatrixKroneckerAlgEquiv",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+          "license": "Apache-2.0",
+          "declaration": "Matrix.kroneckerAlgEquiv",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/MatrixAlgebra.lean#L283",
+          "usage": "Combines each tensor matrix block and proves the coefficient map is the reviewed Kronecker coordinate."
+        },
+        {
+          "id": "MathlibKernel_ProjectionTrace",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+          "license": "Apache-2.0",
+          "declaration": "LinearMap.IsProj.trace",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Trace.lean#L328",
+          "usage": "Computes the trace of the image idempotent as the dimension of its range, with the finite free range and kernel instances over K."
+        }
+      ],
+      "used": [
+        "TauCetiKernel_canonicalTrace_Tw_mul_Tw",
+        "TauCetiKernel_canonicalTrace_mul_comm",
+        "TauCetiKernel_forall_canonicalTrace_mul_eq_zero_iff",
+        "TauCetiKernel_castAdd_T",
+        "TauCetiKernel_natAdd_T",
+        "TauCetiKernel_finSumPerm_transposition_one",
+        "TauCetiKernel_finSumPerm_one_transposition",
+        "TauCetiKernel_permCoxeterSystem_length_finSumPerm",
+        "TauCetiKernel_Tw_wordProd",
+        "TauCetiKernel_Tw_mul_Tw",
+        "TauCetiKernel_finSumPermHom_injective",
+        "TauCetiKernel_seminormalPiEquiv",
+        "TauCetiKernel_ParabolicBlockSubgroup",
+        "TauCetiKernel_ParabolicRightFactorization",
+        "TauCetiKernel_ParabolicRightLength",
+        "MathlibKernel_TensorProductPiRight",
+        "MathlibKernel_MatrixKroneckerAlgEquiv",
+        "MathlibKernel_ProjectionTrace"
+      ],
+      "artifacts": [
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/proof-main-afd4f09a-5898-4434-a404-c96ef7f7367d/BaseNames.lean",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/proof-main-afd4f09a-5898-4434-a404-c96ef7f7367d/Final.lean",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/proof-main-afd4f09a-5898-4434-a404-c96ef7f7367d/Names.lean",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/proof-main-afd4f09a-5898-4434-a404-c96ef7f7367d/Support.lean",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/agent-work/proof-main-afd4f09a-5898-4434-a404-c96ef7f7367d/imports.lean"
+      ]
     }
   },
   "helperAdvice": {},
@@ -5057,7 +5259,26 @@
           "ParabolicLengthAdditiveDecomposition",
           "SplitSymmetricTraceWeights"
         ],
-        "external": []
+        "external": [
+          "TauCetiKernel_canonicalTrace_Tw_mul_Tw",
+          "TauCetiKernel_canonicalTrace_mul_comm",
+          "TauCetiKernel_forall_canonicalTrace_mul_eq_zero_iff",
+          "TauCetiKernel_castAdd_T",
+          "TauCetiKernel_natAdd_T",
+          "TauCetiKernel_finSumPerm_transposition_one",
+          "TauCetiKernel_finSumPerm_one_transposition",
+          "TauCetiKernel_permCoxeterSystem_length_finSumPerm",
+          "TauCetiKernel_Tw_wordProd",
+          "TauCetiKernel_Tw_mul_Tw",
+          "TauCetiKernel_finSumPermHom_injective",
+          "TauCetiKernel_seminormalPiEquiv",
+          "TauCetiKernel_ParabolicBlockSubgroup",
+          "TauCetiKernel_ParabolicRightFactorization",
+          "TauCetiKernel_ParabolicRightLength",
+          "MathlibKernel_TensorProductPiRight",
+          "MathlibKernel_MatrixKroneckerAlgEquiv",
+          "MathlibKernel_ProjectionTrace"
+        ]
       },
       {
         "id": "SignSchurNormalization",
@@ -6672,7 +6893,7 @@
         "license": "Apache-2.0",
         "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_Tw_mul_Tw",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L122",
-        "usage": "Apply the checked PBW product formula with arguments v and w⁻¹. The condition v * w⁻¹ = 1 gives the exact indicator of v = w."
+        "usage": "Apply the checked PBW product formula with arguments v and w⁻¹. The condition v * w⁻¹ = 1 gives the exact indicator of v = w.\nGives both PBW dual pairs after reindexing by inversion and taking tensor products."
       },
       {
         "id": "TauCetiKernel_canonicalTrace_mul_comm",
@@ -6681,7 +6902,7 @@
         "license": "Apache-2.0",
         "declaration": "TauCeti.TypeAHeckeAlgebra.canonicalTrace_mul_comm",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L102",
-        "usage": "Supplies symmetry of the multiplication pairing for arbitrary elements of the native Hecke algebra."
+        "usage": "Supplies symmetry of the multiplication pairing for arbitrary elements of the native Hecke algebra.\nGives symmetry in H and, by the checked trace restriction, in B."
       },
       {
         "id": "TauCetiKernel_forall_canonicalTrace_mul_eq_zero_iff",
@@ -6690,7 +6911,7 @@
         "license": "Apache-2.0",
         "declaration": "TauCeti.TypeAHeckeAlgebra.forall_canonicalTrace_mul_eq_zero_iff",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean#L187",
-        "usage": "Supplies the exact reviewed vanishing test for the left radical."
+        "usage": "Supplies the exact reviewed vanishing test for the left radical.\nVerifies the left-radical hypothesis of the split trace and Higman suppliers in H."
       },
       {
         "id": "TauCetiKernel_castAdd_T",
@@ -6699,7 +6920,7 @@
         "license": "Apache-2.0",
         "declaration": "TauCeti.TypeAHeckeAlgebra.castAdd_T",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L471",
-        "usage": "Identifies the unshifted indices of the left-block images of the generators."
+        "usage": "Identifies the unshifted indices of the left-block images of the generators.\nMatches the generators of the left block when identifying the image of a reduced PBW word."
       },
       {
         "id": "TauCetiKernel_natAdd_T",
@@ -6708,7 +6929,7 @@
         "license": "Apache-2.0",
         "declaration": "TauCeti.TypeAHeckeAlgebra.natAdd_T",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean#L489",
-        "usage": "Identifies the shifted indices of the right-block images of the generators."
+        "usage": "Identifies the shifted indices of the right-block images of the generators.\nMatches the shifted generators of the right block when identifying the image of a reduced PBW word."
       },
       {
         "id": "TauCetiKernel_commute_castAdd_natAdd",
@@ -6726,7 +6947,7 @@
         "license": "Apache-2.0",
         "declaration": "Equiv.Perm.finSumPerm_transposition_one",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L75",
-        "usage": "Matches the left permutation embedding on adjacent transpositions to the left algebra inclusion."
+        "usage": "Matches the left permutation embedding on adjacent transpositions to the left algebra inclusion.\nIdentifies the left-block adjacent transposition as the corresponding ambient simple reflection."
       },
       {
         "id": "TauCetiKernel_finSumPerm_one_transposition",
@@ -6735,7 +6956,7 @@
         "license": "Apache-2.0",
         "declaration": "Equiv.Perm.finSumPerm_one_transposition",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L91",
-        "usage": "Matches the right permutation embedding on adjacent transpositions to the shifted algebra inclusion."
+        "usage": "Matches the right permutation embedding on adjacent transpositions to the shifted algebra inclusion.\nIdentifies the right-block adjacent transposition as the shifted ambient simple reflection."
       },
       {
         "id": "TauCetiKernel_permCoxeterSystem_simple",
@@ -6753,7 +6974,7 @@
         "license": "Apache-2.0",
         "declaration": "Equiv.Perm.permCoxeterSystem_length_finSumPerm",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L128",
-        "usage": "Establishes length preservation for each block and length additivity for the product of the two embedded permutations, also at zero block size."
+        "usage": "Establishes length preservation for each block and length additivity for the product of the two embedded permutations, also at zero block size.\nProves reducedness of the embedded words and additivity across the two adjacent blocks, including an empty right block."
       },
       {
         "id": "TauCetiKernel_Tw_wordProd",
@@ -6762,7 +6983,7 @@
         "license": "Apache-2.0",
         "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_wordProd",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L96",
-        "usage": "Unfolds the source and target PBW lifts into products once the original reducedness and reindexed reducedness proofs are supplied."
+        "usage": "Unfolds the source and target PBW lifts into products once the original reducedness and reindexed reducedness proofs are supplied.\nCompares the two positive lifts by their reduced-word generator products."
       },
       {
         "id": "TauCetiKernel_Tw_mul_Tw",
@@ -6771,7 +6992,7 @@
         "license": "Apache-2.0",
         "declaration": "TauCeti.TypeAHeckeAlgebra.Tw_mul_Tw",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean#L119",
-        "usage": "Multiplies the embedded block lifts after establishing length additivity for the two embedded permutations."
+        "usage": "Multiplies the embedded block lifts after establishing length additivity for the two embedded permutations.\nMultiplies the length-additive block lifts and both orders of the coset factorization, the inverse-index product in reversed order."
       },
       {
         "id": "TauCetiKernel_coe_basisTw",
@@ -6807,7 +7028,7 @@
         "license": "Apache-2.0",
         "declaration": "Equiv.Perm.finSumPermHom_injective",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/SumCongr.lean#L392",
-        "usage": "Deduces that both component permutations are the identity when the ambient block permutation is the identity."
+        "usage": "Deduces that both component permutations are the identity when the ambient block permutation is the identity.\nConstructs the bijection from the product of block permutation groups to the ambient parabolic subgroup."
       },
       {
         "id": "TauCetiKernel_finSumPerm_one",
@@ -6952,6 +7173,69 @@
         "declaration": "Function.ExtendByZero.linearMap_apply_of_injective; Function.ExtendByZero.linearMap_apply_of_notMem_range; Function.ExtendByZero.linearMap_single",
         "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/LinearAlgebra/ExtendByZero.lean#L31-L49",
         "usage": "Realizes the included column tableaux as the full image on functions and maps each tail basis vector to its attached tableau basis vector. Checked through the exact endpoint on Lean 4.37.0-rc1."
+      },
+      {
+        "id": "TauCetiKernel_seminormalPiEquiv",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean#L201",
+        "usage": "Supplies the actual reviewed split equivalence for H and for each factor of B under the regularity contained in the exact endpoint."
+      },
+      {
+        "id": "TauCetiKernel_ParabolicBlockSubgroup",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.permCoxeterSystem_parabolic_blockParabolicSet",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Perm/Parabolic.lean#L182",
+        "usage": "Identifies the range of the juxtaposition homomorphism with the exact parabolic subgroup of the reviewed two-block split."
+      },
+      {
+        "id": "TauCetiKernel_ParabolicRightFactorization",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+        "license": "Apache-2.0",
+        "declaration": "CoxeterSystem.minimalCosetRepProdParabolicEquiv",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L396",
+        "usage": "Reindexes all permutations by the unique product d*u where d is minimal in dJ, in the orientation used by the relative norm."
+      },
+      {
+        "id": "TauCetiKernel_ParabolicRightLength",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+        "license": "Apache-2.0",
+        "declaration": "CoxeterSystem.length_mul_of_isMinimalCosetRep",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/GroupTheory/Coxeter/Parabolic.lean#L317",
+        "usage": "Checks the length hypothesis for the two Hecke products in the Casimir sum, using inversion invariance for the reversed one."
+      },
+      {
+        "id": "MathlibKernel_TensorProductPiRight",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+        "license": "Apache-2.0",
+        "declaration": "Algebra.TensorProduct.piRight",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/TensorProduct/Pi.lean#L52",
+        "usage": "Distributes the two finite products of matrix algebras in the explicit split equivalence of B."
+      },
+      {
+        "id": "MathlibKernel_MatrixKroneckerAlgEquiv",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+        "license": "Apache-2.0",
+        "declaration": "Matrix.kroneckerAlgEquiv",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/MatrixAlgebra.lean#L283",
+        "usage": "Combines each tensor matrix block and proves the coefficient map is the reviewed Kronecker coordinate."
+      },
+      {
+        "id": "MathlibKernel_ProjectionTrace",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+        "license": "Apache-2.0",
+        "declaration": "LinearMap.IsProj.trace",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/LinearAlgebra/Trace.lean#L328",
+        "usage": "Computes the trace of the image idempotent as the dimension of its range, with the finite free range and kernel instances over K."
       }
     ],
     "investigation": "Scope and sources. I first inspected the requested fused project at 22397c030cb023e2f9f6b38c24c24470da3d2b0c. Its FusedCentrality.lean is an import placeholder and its native state registers no completed declarations. I read the local English TeX, extracted all eight pages of its matching PDF, and inspected the rendered curl, Mackey and stacked-map figures on pp. 3, 4 and 6. The TeX and PDF SHA-256 values are respectively 6b221beee7d24adcdb87cf51e2a80be3332d129b1c810fdeb0718877880f3c19 and b063d407f4126cad9a613dc575933e989c912a7076164e213a432ca1d71225de, matching sources/manifest.json. I consulted sources/README.md, the exploration notes and the English reviews, including the repaired diagram review. The reviews and computational examples supply English evidence only. The CP and GP source comparison uses CP §9 (39)–(40) and GP §6.3, with Equation (51)'s factor q^(r(r−1)/2). The inventory is the new English manuscript. The original conjecture link establishes provenance and normalization. The manuscript includes its extension to arbitrary positive unordered blocks at exactly r=N+1≥2 and all commutative unital coefficient rings with q and Q_P units, including the stated complex range, q²=1, the indeterminate parameter and allowed nonsemisimple specializations. Kernel generation is a separate question. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/22397c030cb023e2f9f6b38c24c24470da3d2b0c/english/fused-antisymmetrizer-centrality.tex https://arxiv.org/html/2001.11372#S9.E40 https://arxiv.org/html/2602.20861v1#S6.Thmtheo8\n\nCoverage. Preserved all 29 article IDs and exact article source objects as main theorems. The supplied request names no additional portal endpoint. I checked the local Alphabeta corpus and the public Research Portal index for matches. The Hecke basis/base-change and reversal clauses have published Alphabeta counterparts. I also checked the separately published reduced-word multiplication entry for the two length rules. Other main items retain null portal sources. The four shared intermediate contracts use the exact selected text of the Alphabeta entries. The Research Portal item contributes its coset-minimum clause, with the opposite orientation obtained by inversion. The two-sided interval sorting is a separate inventoried endpoint. The graph is acyclic, every registered external is referenced, and every non-main item is reachable. The maximum is 3 distinct non-main prerequisites per main item when traversal stops at other main items. Nonempty counts are HeckeStandardBasisMultiplication (1), ParabolicSymmetrizer (2), ParabolicAntisymmetrizer (2), TypedHeckeCurlEvaluation (2), ParabolicDoubleCosetMatrices (1), ClassicalParabolicMackeyDecomposition (2), CentralRelativeNorm (2), RightCosetShuffleDichotomy (2), ParabolicLengthAdditiveDecomposition (3), CollisionSimpleIntertwining (1), ParabolicCurlPoincareIndex (1). All other counts are zero. https://alphabetamath.cc/research-portal https://alphabetamath.cc/item/lem-hh-reduced-word-independence-and-length-multiplication\n\nLean search and compatibility. I searched the pinned mathlib4 tree, PhysLean source at b5eb989b553cee89c5e12131317c36ddd6ff3862, Ian Xiao's Mackey and related Alphabeta repositories, and the Coxeter, Hecke and induction trees in Tau Ceti. Mathlib is the community-maintained base library and supplies the direct declarations shown in the ledger. I compared their source files byte-for-byte with 0df444a360eaa60ab8c11dca51a86af692955474 and checked their full signatures with Lean 4.33.1. Its pinned Coxeter directory has Basic, Inversion, Length and Matrix, and I found no Iwahori–Hecke algebra basis or matching typed Mackey theorem there. PhysLean is HEPLean's maintained physics library, uses Apache-2.0 at the inspected revision and targets Lean 4.36.0. A whole-word search of its Lean sources for Hecke, Coxeter and Mackey yielded no substantive suppliers. Tau Ceti is an Apache-2.0 project incubated by the Lean FRO and Mathlib Initiative, with a human-directed roadmap and public CI. Its exact f6a70c1b68fb4b512b07b51ae3725c4785d8a768 upstream build status is successful. Its toolchain is Lean 4.37.0-rc1 and its mathlib is 31ce06eaadf4a200c0e1407c5f10953cf606b8f8. Its tag v4.33.0 does not contain the Hecke basis, and I found an older type-A basis on v4.36.0-rc2, which also uses a different toolchain. https://github.com/leanprover-community/mathlib4 https://github.com/HEPLean/PhysLean https://github.com/TauCetiProject/TauCeti https://github.com/TauCetiProject/TauCeti/actions/runs/46602672658\n\nChecked Tau Ceti backport. I compiled a focused 19-module Coxeter/Hecke slice in the temporary workspace using Lean 4.33.1 and the existing pinned mathlib oleans. The selected public signatures were preserved. Compatibility changes included the older endomorphism application lemmas, the existing Lean 4.33.1 Coxeter names, and older Tau Ceti trigonometric helper source available in the licensed artin-tits-normalisers vendor tree. Exact external URLs refer to the original declaration revision. A single import and axiom audit on the pinned toolchain covered all 46 ledger declarations. Their axiom dependencies are subsets of propext, Classical.choice and Quot.sound. The checked CoxeterMatrix.HeckeAlgebra is a quotient of a free algebra. Use the type-A matrix on Fin (m−1) with c = q − q⁻¹ and prove that the alternating length-two and length-three relations are the manuscript's distant and adjacent relations. The actual type-A permutation model is a required bridge. Tau Ceti's upstream TauCeti.permCoxeterSystem and permCoxeterSystem_length_eq_card_inversion in TauCeti.GroupTheory.Perm.Coxeter are exact source leads. The broader build on the pinned version hit unrelated import/API drift in the permutation and finite-index chain, so those declarations and the downstream type-A weighted-symmetrizer and parabolic-coset modules are outside the checked ledger. Port the required adjacent-transposition and inversion proofs through the checked CoxeterSystem.ofExchange interface. Keep the equality with the actual finite permutation model as a proved endpoint. https://github.com/TauCetiProject/TauCeti/blob/f6a70c1b68fb4b512b07b51ae3725c4785d8a768/TauCeti/GroupTheory/Perm/Coxeter.lean#L218 https://github.com/Alphabeta-Math/artin-tits-normalisers-lean/tree/fb8fe6c97a01f69acea896e02098e1db6647065f/vendor/TauCeti/Analysis/SpecialFunctions/Trigonometric\n\nExisting Mackey work. I inspected the supplied repository at e365e037251b6961dd46aad7dd37066d28745dcf. Using its existing oleans, I imported the named modules and checked the full types and axioms on Lean 4.36.0-rc2 with mathlib 65d730f7150f21fdfa32f3e73a3f549c1f96a0e9. Proofs.ParabolicDoubleCosetRepresentatives gives ParabolicDoubleCosetRepresentatives on Equiv.Perm ↥X for a Finset X of naturals. Both indexed families must cover X and have pairwise disjoint, nonempty blocks. It gives matrix classification and rank-matched representatives. Proofs.ParabolicMackeyIntersectionBlocks gives ParabolicMackeyIntersectionBlocks under the same hypotheses, identifying the intersection with the supremum of its cell permutation subgroups. Its type allows an arbitrary permutation of ↥X within that finite ambient setup. In the fused setup take X = range m with its increasing order equivalence, P-block rows and J-block columns, and transpose for the paper's display. For m=r, remove the empty J block before applying any such nonempty-block theorem and recover its zero column. Proofs.MackeyDecompositionWithParabolicRepresentatives gives a natural isomorphism of induction/restriction functors on complex group-algebra modules, with finitary ambient permutations of Nat, nonempty pairwise-disjoint covering partitions of one finite X, subgroup and conjugation data, and trivial embedding conditions for the ordinary inclusion specialization. Realizing the displayed bimodule isomorphism requires evaluating at the regular source module and proving right-linearity by naturality, or using the balanced group-basis realization on the same double-coset partition. The complex result alone does not supply the arbitrary-coefficient q=1 statement. Proofs.CurlWithCentralizingDot gives CurlWithCentralizingDot over ℂ for subgroups of an arbitrary ambient group, explicit conjugation embeddings, a finite-index range, a whole-algebra commuting label, and a finite transversal whose condition is ∀ h, ∃! t, h t⁻¹ ∈ S. Its evaluated sum runs over t⁻¹ a t. MackeyDiagrams.DotLabels gives MackeyDiagrams.DotLabel.upDrawing_basis over a commutative semiring for typed conjugation embeddings and termwise admissible finite labels. All five checks used only propext, Classical.choice and Quot.sound. The repo has no published license for its original declarations. Its AxiomMath Stacks license covers the indicated external material. The incompatible binaries and original Mackey code are outside the distributable ledger. These checked statements and the author's cited mathematics are references for the independently licensed route through the concrete finite double-coset relation and balanced-tensor group-basis isomorphism. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/ParabolicDoubleCosetRepresentatives.lean#L349 https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/ParabolicMackeyIntersectionBlocks.lean#L8 https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/MackeyDecompositionWithParabolicRepresentatives.lean#L303 https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/CurlWithCentralizingDot.lean#L287 https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/MackeyDiagrams/DotLabels.lean#L75\n\nNative connections still to prove. Identify P and J with the corresponding interval-generated parabolics. Use their restricted-system generator maps and injectivity on bases for the embedded algebras. For the symmetrizer prove the block product normalization by the length-generating insertion recurrence and disjoint-block product. For the antisymmetrizer the sign eigenrelation uses the first factor, and the spectator commutes by distant relations. Prove that the explicit descending factors in (5) induce the first-point shuffle and their concatenation is reduced. Form Γ⁻¹ with the actual unit witness. Use W/J in manuscript notation, namely dJ. Keep α-classification, its ordered representatives, and the length split (9) distinct. Prove the split by counting within-part, within-block and cross-block inversions. To realize the Hecke bimodule components, show the span of each double coset is stable under the parabolic generator actions, using both terms of (2). Establish the classical P–J isomorphism on balanced pure tensors by sending p⊗j to p d_α j using the right embedding k ↦ d_α⁻¹ k d_α. Use the double-coset equivalence for the inverse and prove bimodule linearity. The q=1 comparison with the group algebra follows from (2) and reduced expressions by eliminating the zero correction coefficient.\n\nTyped evaluation and final assembly. Build the actual tensor over the noncommutative intermediate algebra B by imposing the balancing relations on the ground-ring tensor. Descend the cap, insertion and two outer actions through those relations. Prove hΩ=Ωh in the balanced tensor by the simple pair/fixed calculation before composing the cup, insertion and cap. Apply the corresponding generator calculation in the algebra to prove centrality for arbitrary c central in H_J. On the regular-source-1 group strand all supported dots are eligible termwise, and in the Hecke case use the manuscript's explicit coupon maps. For the closed summands project by the double-coset partition and evaluate each closure as its stated partial sum on the same H–R boundary. The stacked maps compose bottom to top, with right multiplication reversing the product order. Use Q_P to cancel q+q⁻¹ only in a collision and to obtain the unit β, including the all-singleton case. Inverse triangularity expands a reduced word from the right and controls the basis length using both length branches. Apply collision cancellation to its strict lower-length terms. Parametrize the surviving P/K representatives by independent positions in each block, prove their lengths add, and use the finite product-of-sums identity to obtain β. These yield eZe=βX and centrality of X in the proved corner. Prove the §6 complex subset argument and the §7 semisimple one-dimensional ideal correction independently of the general centrality endpoint. For the latter, a left ideal idempotent generator is nonzero by dimension, two-sidedness makes its one-dimensional actions scalar, and associativity through the idempotent gives equality of the two scalars and centrality. This is a prerequisite proposal with checked suppliers. Formalization, compilation and the source statement audit of the fused endpoints are subsequent native steps."

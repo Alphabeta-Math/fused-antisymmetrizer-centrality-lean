@@ -15,14 +15,20 @@ report. The full kernel argument remains the manuscript's compression, trace
 character, first-column restriction, nonzero support and sorted propagation
 route. Ordinary formal decomposition and necessary concrete source bridges are
 permitted. No extra axioms or weakening of hypotheses/conclusions is permitted.
+For new work, expose reusable checked bridges under stable namespaces when
+downstream endpoints need them (in particular word-module comparisons, sign
+annihilation and the general height cutoff). Downstream authors should apply
+those declarations or reuse their exact checked bodies with attribution, rather
+than independently re-authoring the same proof. Ordinary unshared helpers may
+remain private.
 
 **Live kernel-extension progress and compiler routing:** read
 [docs/kernel-generation/NEXT.md](docs/kernel-generation/NEXT.md) and current
 native state/logs. The selected modern suppliers and exact24-source connection
 have now passed compilation and axiom checks; historical source-lead notes below
 do not describe their current evidence. Step3 for all ten additional kernel
-results has passed; native Step4 proof teams are active. Five new endpoints have now compiled
-and passed their recursive axiom audits (38/43 endpoints proved).
+results has passed; native Step4 proof teams are active. Six new endpoints have now compiled
+and passed their recursive axiom audits (39/43 endpoints proved).
 The original kernel-generation endpoint remains pending.
 
 1. The English proof must use Ian Xiao's string-diagram language wherever

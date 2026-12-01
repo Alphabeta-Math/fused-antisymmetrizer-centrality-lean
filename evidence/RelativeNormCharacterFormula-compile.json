@@ -1,0 +1,34 @@
+{
+  "source_sha256": "63e4f9559cad61f26b7117c2c88318c7f3073a4b09278eda335822cba4e5242f",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/lean-workflow-workspaces/kernel/FusedCentrality/RelativeNormCharacterFormula.olean",
+      "FusedCentrality/RelativeNormCharacterFormula.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean",
+      "-j1",
+      "evidence/RelativeNormCharacterFormula-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'RelativeNormCharacterFormula' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "1982057f2f10eda00f466be7feaa0d80ed9057511bed71810d57bc6c29819ac2",
+  "olean_sha256": "83a6bdd18dcd7c84715c06a312fc04c3b480a65b0cf0029cb1b3b50d9bcc5cbe"
+}

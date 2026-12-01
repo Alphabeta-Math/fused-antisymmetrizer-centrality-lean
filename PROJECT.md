@@ -2990,7 +2990,7 @@ Files: [reviewed translation](translations/MatrixUnitHigmanTrace.json), [proof](
 
 ## RelativeNormCharacterFormula: Relative-norm character formula with primitive matrix idempotents
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3134,7 +3134,7 @@ Immediate internal dependencies: MatrixUnitHigmanTrace, HeckeCanonicalTraceDuali
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TauCetiKernel_canonicalTrace_Tw_mul_Tw, TauCetiKernel_canonicalTrace_mul_comm, TauCetiKernel_forall_canonicalTrace_mul_eq_zero_iff, TauCetiKernel_castAdd_T, TauCetiKernel_natAdd_T, TauCetiKernel_finSumPerm_transposition_one, TauCetiKernel_finSumPerm_one_transposition, TauCetiKernel_permCoxeterSystem_length_finSumPerm, TauCetiKernel_Tw_wordProd, TauCetiKernel_Tw_mul_Tw, TauCetiKernel_finSumPermHom_injective, TauCetiKernel_seminormalPiEquiv, TauCetiKernel_ParabolicBlockSubgroup, TauCetiKernel_ParabolicRightFactorization, TauCetiKernel_ParabolicRightLength, MathlibKernel_TensorProductPiRight, MathlibKernel_MatrixKroneckerAlgEquiv, MathlibKernel_ProjectionTrace (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/RelativeNormCharacterFormula.json), [proof](FusedCentrality/RelativeNormCharacterFormula.lean), [compilation evidence](evidence/RelativeNormCharacterFormula-compile.json).
 

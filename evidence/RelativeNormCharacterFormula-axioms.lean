@@ -1,0 +1,2 @@
+import FusedCentrality.RelativeNormCharacterFormula
+#print axioms RelativeNormCharacterFormula

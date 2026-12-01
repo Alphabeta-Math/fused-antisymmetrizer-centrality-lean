@@ -47,7 +47,7 @@ its PR remains withheld until the full statement and required verification close
 
 ## Combined manuscript: original kernel-generation target
 
-The following status is a checkpoint after five additional endpoints compiled.
+The following status is a checkpoint after six additional endpoints compiled.
 Each listed compiled endpoint has a successful native build, a matching retained
 artifact hash and a recursive audit containing only propext, Classical.choice
 and Quot.sound. All ten translations passed two independent endpoint reviews.
@@ -58,8 +58,8 @@ The full theorem and the final combined proof graph remain pending.
 | §7.1, equation (11), p.7 | [HeckeCanonicalTraceDuality](../FusedCentrality/HeckeCanonicalTraceDuality.lean) | Compiled and axiom-checked |
 | §7.1, trace-weight argument, pp.7–8 | [SplitSymmetricTraceWeights](../FusedCentrality/SplitSymmetricTraceWeights.lean) | Compiled and axiom-checked |
 | Lemma7.1, p.8 | [MatrixUnitHigmanTrace](../FusedCentrality/MatrixUnitHigmanTrace.lean) | Compiled and axiom-checked |
-| Lemma7.2, p.8 | RelativeNormCharacterFormula | Proof authoring active |
-| §7.2, sign normalization before equation (12), p.9 | SignSchurNormalization | Pending |
+| Lemma7.2, p.8 | [RelativeNormCharacterFormula](../FusedCentrality/RelativeNormCharacterFormula.lean) | Compiled and axiom-checked |
+| §7.2, sign normalization before equation (12), p.9 | SignSchurNormalization | Proof authoring active |
 | Lemma7.3, p.9 | [FirstColumnSignRestriction](../FusedCentrality/FirstColumnSignRestriction.lean) | Compiled and axiom-checked |
 | Proposition7.4, p.9 | MinimalKernelSpectrum | Pending |
 | Theorem7.5, pp.9–10 | MinimalKernelGeneration | Pending |

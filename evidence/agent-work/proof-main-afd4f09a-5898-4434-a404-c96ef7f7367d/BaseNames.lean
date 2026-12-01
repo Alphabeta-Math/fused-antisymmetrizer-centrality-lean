@@ -1,0 +1,17 @@
+import TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.PermutationModule
+import TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Basic
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization
+import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import OwnerReuse.PreparedSuppliers
+import OwnerReuse.ParabolicOrbitTableClassification
+import FusedCentrality.MatrixUnitHigmanTrace
+import FusedCentrality.HeckeCanonicalTraceDuality
+import FusedCentrality.ParabolicLengthAdditiveDecomposition
+import FusedCentrality.SplitSymmetricTraceWeights
+#check Matrix.kroneckerAlgEquiv
+#check Algebra.TensorProduct.piRight
+#check LinearMap.IsProj.trace
+#check LinearMap.IsIdempotentElem.isProj_range
