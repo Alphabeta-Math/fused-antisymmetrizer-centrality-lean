@@ -1,0 +1,5 @@
+  have hrm : N + 1 ≤ m := calc
+    N + 1 = ∑ _i : Fin (N + 1), 1 := by simp
+    _ ≤ ∑ i : Fin (N + 1), k i := Finset.sum_le_sum fun i _ => hk i
+    _ = m := rfl
+  have hJ : J = cs.parabolic I := local_cut_fiber_eq_parabolic (N + 1) m hrm

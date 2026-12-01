@@ -1,3 +1,4 @@
+import Mathlib
 import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization
 import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
 import OwnerReuse.ParabolicOrbitTableClassification
@@ -45,7 +46,7 @@ theorem FullCentrality : (
       ∃ (he : IsIdempotentElem e) (x : IsIdempotentElem.Corner he),
         (Subtype.val x : H) = X ∧ x ∈ Set.center (IsIdempotentElem.Corner he)
 ) :=
-(by
+((by
   classical
   intro R _ q N r hr k hk m qInteger QP hQP H W cs length Tw coordinates P e
     I a b word Gamma X
@@ -113,4 +114,4 @@ theorem FullCentrality : (
     _ = (↑u⁻¹ : R) • (Y * (e * Z * e)) := mul_smul_comm _ _ _
     _ = (↑u⁻¹ : R) • ((e * Z * e) * Y) := congrArg ((↑u⁻¹ : R) • ·) hCorner.symm
     _ = ((↑u⁻¹ : R) • (e * Z * e)) * Y := (smul_mul_assoc _ _ _).symm
-    _ = X * Y := congrArg (· * Y) hX.symm)
+    _ = X * Y := congrArg (· * Y) hX.symm))

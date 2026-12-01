@@ -1,0 +1,10 @@
+/tmp/fused-centrality-counterexamples/local-label-repair/CountHelper.lean:32:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [first, Fin.card_filter_val_lt, Nat.min_eq_right hrm]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/tmp/fused-centrality-counterexamples/local-label-repair/CountHelper.lean:40:8: error: No applicable extensionality theorem found for type
+  ℕ
+
+Note: Extensionality theorems can be registered by marking them with the `[ext]` attribute

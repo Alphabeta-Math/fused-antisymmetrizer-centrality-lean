@@ -1,6 +1,6 @@
 # Full dependency graph
 
-Every active planned endpoint and its immediate dependencies. [Exact proof suppliers and verification](proof-graph.json).
+All 33 active endpoints and their planned immediate dependencies. The [verified proof graph](proof-graph.json) separately records actual uses, including planned edges that were unnecessary.
 
 ```mermaid
 graph TD
@@ -49,6 +49,7 @@ graph TD
   BalancedTensorUniversalProperty --> ClosedMackeyComponentEvaluation
   ExactParabolicCompression --> ClosedMackeyComponentEvaluation
   FusedAntisymmetrizerIdentification --> ClosedMackeyComponentEvaluation
+  ParabolicDoubleCosetMatrices --> ClosedMackeyComponentEvaluation
   CentralRelativeNorm["CentralRelativeNorm"]
   HeckeStandardBasisMultiplication --> CentralRelativeNorm
   RightCosetShuffleDichotomy --> CentralRelativeNorm
@@ -96,6 +97,7 @@ graph TD
   ParabolicDoubleCosetMatrices --> ExactParabolicCompression
   SurvivingParabolicIntersection --> ExactParabolicCompression
   FusedAntisymmetrizerIdentification --> ExactParabolicCompression
+  ParabolicLengthAdditiveDecomposition --> ExactParabolicCompression
   SurvivingParabolicIntersection["SurvivingParabolicIntersection"]
   ParabolicDoubleCosetMatrices --> SurvivingParabolicIntersection
   ParabolicLengthAdditiveDecomposition --> SurvivingParabolicIntersection
@@ -107,6 +109,7 @@ graph TD
   ParabolicCurlPoincareIndex["ParabolicCurlPoincareIndex"]
   SurvivingParabolicIntersection --> ParabolicCurlPoincareIndex
   TypeACoxeterPresentationAndLength --> ParabolicCurlPoincareIndex
+  ParabolicLengthAdditiveDecomposition --> ParabolicCurlPoincareIndex
   EvaluatedStackedMapCommutation["EvaluatedStackedMapCommutation"]
   FullCentrality --> EvaluatedStackedMapCommutation
   TypedHeckeCurlEvaluation --> EvaluatedStackedMapCommutation

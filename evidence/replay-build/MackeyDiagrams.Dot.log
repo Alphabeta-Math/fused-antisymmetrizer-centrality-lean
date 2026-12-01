@@ -1,0 +1,9 @@
+⚠ [1667/1941] Replayed MackeyDiagrams.Embedding
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.GroupTheory.Subgroup.Centralizer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [1668/1941] Ran MackeyDiagrams.Embedding:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.GroupTheory.Subgroup.Centralizer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2432/2432] Replayed MackeyDiagrams.Dot
+warning: vendor/mackey-core/MackeyDiagrams/Dot.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2432 jobs).

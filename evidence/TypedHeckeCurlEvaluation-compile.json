@@ -29,6 +29,6 @@
     "output": "'TypedHeckeCurlEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
   },
   "ok": true,
-  "workspace_sha256": "dd8871bbefc8850fc7d75a0c76636e8ff81c18dcabf41a42342877a020daf9b5",
+  "workspace_sha256": "0ab753d9161fa66da6bfb5e59245c66a2cc922470b86df4d1c86e384e03be01e",
   "olean_sha256": "d24b87170c483c4c7b29b8ffd4dcdbe860b9d54afa64d6ae842cf41f0057e9f5"
 }

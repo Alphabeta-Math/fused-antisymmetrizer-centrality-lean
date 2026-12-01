@@ -1,0 +1,73 @@
+TauCeti.permCoxeterSystem_parabolic_blockParabolicSet (k l : ℕ) :
+  (TauCeti.permCoxeterSystem (k + l)).parabolic (TauCeti.blockParabolicSet k l) = (Equiv.Perm.finSumPermHom k l).range
+TauCeti.mem_blockParabolicSet {k l : ℕ} {i : Fin (k + l - 1)} : i ∈ TauCeti.blockParabolicSet k l ↔ ↑i + 1 < k ∨ k ≤ ↑i
+Equiv.Perm.mem_range_finSumPermHom_iff {m n : ℕ} {π : Equiv.Perm (Fin (m + n))} :
+  π ∈ (Equiv.Perm.finSumPermHom m n).range ↔ ∀ (x : Fin (m + n)), ↑(π x) < m ↔ ↑x < m
+TauCeti.mem_fiberSubgroup.{u_1, u_2} {α : Type u_1} {ι : Type u_2} {f : α → ι} {σ : Equiv.Perm α} :
+  σ ∈ TauCeti.fiberSubgroup f ↔ ∀ (a : α), f (σ a) = f a
+Finset.card_eq_sum_card_fiberwise.{u_1, u_4} {ι : Type u_1} {M : Type u_4} [DecidableEq M] {f : ι → M} {s : Finset ι}
+  {t : Finset M} (H : Set.MapsTo f ↑s ↑t) : s.card = ∑ b ∈ t, {a ∈ s | f a = b}.card
+Finset.card_le_card.{u_1} {α : Type u_1} {s t : Finset α} : s ⊆ t → s.card ≤ t.card
+Finset.card_map.{u_1, u_2} {α : Type u_1} {β : Type u_2} {s : Finset α} (f : α ↪ β) : (Finset.map f s).card = s.card
+Finset.card_filter.{u_1} {ι : Type u_1} (p : ι → Prop) [DecidablePred p] (s : Finset ι) :
+  {i ∈ s | p i}.card = ∑ i ∈ s, if p i then 1 else 0
+Fin.card_filter_val_lt {n m : ℕ} : {i | ↑i < m}.card = min n m
+Finset.filter_congr.{u_1} {α : Type u_1} {p q : α → Prop} [DecidablePred p] [DecidablePred q] {s : Finset α}
+  (H : ∀ x ∈ s, p x ↔ q x) : Finset.filter p s = Finset.filter q s
+Finset.sum_fiberwise.{u_1, u_2, u_4} {ι : Type u_1} {κ : Type u_2} {M : Type u_4} [AddCommMonoid M] [DecidableEq κ]
+  [Fintype κ] (s : Finset ι) (g : ι → κ) (f : ι → M) : ∑ j, ∑ i ∈ s with g i = j, f i = ∑ i ∈ s, f i
+ParabolicLengthAdditiveDecomposition.{u_1} (N : ℕ) :
+  have r := N + 1;
+  2 ≤ r →
+    ∀ (k : Fin r → ℕ),
+      (∀ (i : Fin r), 0 < k i) →
+        let m := Finset.univ.sum k;
+        let W := Equiv.Perm (Fin m);
+        have cs := TauCeti.permCoxeterSystem m;
+        have length := cs.length;
+        have blockCoordinates := finSigmaFinEquiv.symm;
+        have block := fun x => (blockCoordinates x).fst;
+        have part := fun x => if ↑x < r then 0 else 1;
+        have B := fun i => {x | block x = i};
+        have A := fun j => {x | part x = j};
+        have P := TauCeti.fiberSubgroup block;
+        have J := TauCeti.fiberSubgroup part;
+        have PIndices := {i | block (TauCeti.BraidGroup.strand i) = block (TauCeti.BraidGroup.strandSucc i)};
+        have JIndices := {i | part (TauCeti.BraidGroup.strand i) = part (TauCeti.BraidGroup.strandSucc i)};
+        let Counts := { α // (∀ (i : Fin r), α i ≤ k i) ∧ Finset.univ.sum α = r };
+        have selected := fun α i => {x ∈ B i | ↑(blockCoordinates x).snd < ↑α i};
+        have cell := fun w j i => B i ∩ Finset.map (Equiv.toEmbedding w) (A j);
+        have doubleCoset := DoubleCoset.mk P J;
+        have K := fun d => P ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj d)) J;
+        have isMinimum := fun L u => ∀ v ∈ L, length u ≤ length (u * v);
+        have isFactorization := fun d w p j =>
+          p ∈ P ∧ isMinimum (K d) p ∧ j ∈ J ∧ w = p * d * j ∧ length w = length p + length d + length j;
+        P = cs.parabolic PIndices ∧
+          J = cs.parabolic JIndices ∧
+            ∃ d,
+              (∀ (α : Counts),
+                  (∀ (j : Fin 2), StrictMonoOn ⇑(d α) ↑(A j)) ∧
+                    (∀ (i : Fin r), cell (d α) 0 i = selected α i ∧ cell (d α) 1 i = B i \ selected α i) ∧
+                      (∀ (w : W), doubleCoset w = doubleCoset (d α) ↔ ∀ (i : Fin r), (cell w 0 i).card = ↑α i) ∧
+                        (∀ (w : W),
+                            doubleCoset w = doubleCoset (d α) →
+                              length (d α) ≤ length w ∧ (length w = length (d α) → w = d α)) ∧
+                          (∀ (w : W), doubleCoset w = doubleCoset (d α) → ∃ p j, isFactorization (d α) w p j) ∧
+                            ∀ (w : W),
+                              doubleCoset w = doubleCoset (d α) ∧ isMinimum J w ↔
+                                ∃ u ∈ P, isMinimum (K (d α)) u ∧ w = u * d α ∧ length w = length u + length (d α)) ∧
+                ∀ (R : Type u_1) [inst : CommRing R] (q : Rˣ),
+                  have qInteger := fun j => ∑ a ∈ Finset.range j, (↑q ^ 2) ^ a;
+                  have QP := ∏ i, ∏ j ∈ Finset.range (k i), qInteger (j + 1);
+                  IsUnit QP →
+                    let H := TauCeti.TypeAHeckeAlgebra R q m;
+                    have Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs;
+                    have HP := TauCeti.TypeAHeckeAlgebra.parabolic q PIndices;
+                    have HJ := TauCeti.TypeAHeckeAlgebra.parabolic q JIndices;
+                    have summand := fun α => Submodule.span R (Tw '' {w | doubleCoset w = doubleCoset (d α)});
+                    (∀ (α : Counts) (w p j : W), isFactorization (d α) w p j → Tw w = Tw p * Tw (d α) * Tw j) ∧
+                      (↑q ≠ 1 →
+                        iSupIndep summand ∧
+                          iSup summand = ⊤ ∧
+                            ∀ (α : Counts),
+                              ∀ x ∈ summand α, (∀ a ∈ HP, a * x ∈ summand α) ∧ ∀ b ∈ HJ, x * b ∈ summand α)

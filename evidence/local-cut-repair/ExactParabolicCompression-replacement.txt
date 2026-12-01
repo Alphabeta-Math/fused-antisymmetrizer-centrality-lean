@@ -1,0 +1,1 @@
+  have hJ : Jgroup = cs.parabolic JIndices := local_cut_fiber_eq_parabolic r m hrm

@@ -29,6 +29,6 @@
     "output": "'FusedAntisymmetrizerIdentification' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
   },
   "ok": true,
-  "workspace_sha256": "dd8871bbefc8850fc7d75a0c76636e8ff81c18dcabf41a42342877a020daf9b5",
+  "workspace_sha256": "0ab753d9161fa66da6bfb5e59245c66a2cc922470b86df4d1c86e384e03be01e",
   "olean_sha256": "e22c113d5b2a3a608d48e39c3c8eb6a1165909bbe028918a8f16ac2de2add2e5"
 }

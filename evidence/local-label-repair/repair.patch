@@ -1,0 +1,109 @@
+--- FusedCentrality/ClosedMackeyComponentEvaluation.lean
++++ FusedCentrality/ClosedMackeyComponentEvaluation.lean
+@@ -97,6 +97,49 @@
+           (Nat.add_lt_add_left hij r)⟩
+   exact TauCeti.eq_of_isMinimalCosetRep_blockParabolicSet
+     (sorted g hBeforeG hAfterG) (sorted d hBeforeD hAfterD) hImage
++
++private theorem closedMackey_block_card {r : ℕ} (k : Fin r → ℕ) (i : Fin r) :
++    (Finset.univ.filter (fun x : Fin (∑ j, k j) =>
++      ((finSigmaFinEquiv (n := k)).symm x).1 = i)).card = k i := by
++  classical
++  let e := (finSigmaFinEquiv (n := k)).symm
++  change (Finset.univ.filter (fun x => (e x).1 = i)).card = k i
++  rw [← Fintype.card_subtype]
++  exact (Fintype.card_congr
++    ((e.subtypeEquiv (fun _ => Iff.rfl)).trans (Equiv.sigmaSubtype i))).trans
++      (Fintype.card_fin (k i))
++
++private theorem closedMackey_count_properties {r : ℕ} (k : Fin r → ℕ)
++    (hrm : r ≤ ∑ j, k j) (w : Equiv.Perm (Fin (∑ j, k j))) :
++    let block := fun x : Fin (∑ j, k j) => ((finSigmaFinEquiv (n := k)).symm x).1
++    let blocks := fun i => Finset.univ.filter (fun x => block x = i)
++    let first := Finset.univ.filter (fun x : Fin (∑ j, k j) => x.val < r)
++    let count := fun i => (blocks i ∩ first.map w.toEmbedding).card
++    (∀ i, count i ≤ k i) ∧ ∑ i, count i = r := by
++  classical
++  intro block blocks first count
++  constructor
++  · intro i
++    calc
++      count i ≤ (blocks i).card := Finset.card_le_card Finset.inter_subset_left
++      _ = k i := closedMackey_block_card k i
++  · have hcard : (first.map w.toEmbedding).card = r := by
++      rw [Finset.card_map]
++      simp only [first, Fin.card_filter_val_lt, Nat.min_eq_right hrm]
++    rw [Finset.card_eq_sum_card_fiberwise (f := block) (t := Finset.univ)
++      (fun x _ => Finset.mem_univ (block x))] at hcard
++    calc
++      _ = ∑ i : Fin r, ((first.map w.toEmbedding).filter (fun x => block x = i)).card := by
++        apply Finset.sum_congr rfl
++        intro i _
++        change (blocks i ∩ first.map w.toEmbedding).card =
++          ((first.map w.toEmbedding).filter (fun x => block x = i)).card
++        apply congrArg Finset.card
++        ext x
++        simp only [blocks, Finset.mem_inter, Finset.mem_filter,
++          Finset.mem_univ, true_and]
++        exact and_comm
++      _ = r := hcard
+ 
+ theorem ClosedMackeyComponentEvaluation : (
+ ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
+@@ -230,25 +273,33 @@
+       (∀ i : Fin r, blocks i ∩ (parts 0).map (d α).toEmbedding = selected α i ∧
+         blocks i ∩ (parts 1).map (d α).toEmbedding = blocks i \ selected α i) :=
+     ⟨(hd α).1, (hd α).2.1⟩
+-  -- The canonical count section from the length decomposition has exactly
+-  -- the first row of its matrix as its label. Use the registered matrix
+-  -- equivalence (Xiao §7.2, steps 1–2) for the label of an arbitrary lift.
+-  obtain ⟨classify, hentry, _⟩ := ParabolicDoubleCosetMatrices N hr k hk
+-  let label (w : W) : Counts := classify (doubleCoset w)
+-  have hlabel_d (α : Counts) : label (d α) = α := by
+-    apply Subtype.ext
+-    funext i
+-    have hcount := ((hd α).2.2.1 (d α)).mp rfl i
+-    have hcell : (label (d α)).val i =
+-        (blocks i ∩ (parts 0).map (d α).toEmbedding).card := by
+-      simpa only [ite_true] using hentry (d α) 0 i
+-    exact hcell.trans hcount
++  -- Construct the first-row count label locally. The scheduled length
++  -- decomposition supplies its exact double-coset classification.
++  have hrm : r ≤ m := by
++    calc
++      r = ∑ _i : Fin r, 1 := by simp
++      _ ≤ m := Finset.sum_le_sum (fun i _ => hk i)
++  have hfirst : parts 0 = Finset.univ.filter (fun x : Fin m => x.val < r) := by
++    ext x
++    by_cases hx : x.val < r <;> simp [parts, part, hx]
++  have hcountprops (w : W) :
++      (∀ i : Fin r, (blocks i ∩ (parts 0).map w.toEmbedding).card ≤ k i) ∧
++      (∑ i : Fin r, (blocks i ∩ (parts 0).map w.toEmbedding).card) = r := by
++    simpa only [hfirst] using closedMackey_count_properties k hrm w
++  let label (w : W) : Counts :=
++    ⟨fun i => (blocks i ∩ (parts 0).map w.toEmbedding).card,
++      (hcountprops w).1, (hcountprops w).2⟩
+   have hlabel (w : W) (α : Counts) :
+       doubleCoset w = doubleCoset (d α) ↔ label w = α := by
+-    calc
+-      doubleCoset w = doubleCoset (d α) ↔ label w = label (d α) :=
+-        classify.injective.eq_iff.symm
+-      _ ↔ _ := by rw [hlabel_d α]
++    constructor
++    · intro h
++      apply Subtype.ext
++      funext i
++      exact ((hd α).2.2.1 w).mp h i
++    · intro h
++      apply ((hd α).2.2.1 w).mpr
++      intro i
++      exact congrArg (fun c : Counts => c.val i) h
+   refine ⟨d, hsection, ?_⟩
+   intro Γ X project partialNorm eCoupon
+   -- Equation (7) supplies the typed cup, insertion, cap and outer actions.
+@@ -426,3 +477,5 @@
+     apply LinearMap.ext
+     intro h
+     simp only [LinearMap.mulRight_apply, LinearMap.smul_apply, mul_smul_comm])
++
++#print axioms ClosedMackeyComponentEvaluation

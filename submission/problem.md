@@ -52,5 +52,6 @@ the algebra inverse after sandwiching. Thus centrality of Z proves the
 stated centrality of X. The complete argument and typed string diagrams
 are in the English manuscript.
 
-Formal verification is still in progress; see the native state and
-verification evidence. This draft is not a site-accepted proof submission.
+Native Steps 2–4, the standalone aggregate build, all 33 exact endpoint checks
+and both closed candidate compilations are complete. See the native state and
+verification receipts. This preparation does not claim site acceptance.

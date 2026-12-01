@@ -1,0 +1,5 @@
+/tmp/fused-centrality-classical/local-cut-repair/CutIdentification.lean:17:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'cut_fiber_eq_parabolic' depends on axioms: [propext, Classical.choice, Quot.sound]

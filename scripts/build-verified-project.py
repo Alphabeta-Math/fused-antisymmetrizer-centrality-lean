@@ -25,7 +25,7 @@ modules = []
 for path in ['evidence/hecke-foundations/closure.json',
              'evidence/owner-mackey-core/compiled-closure.json']:
     modules += [record['module'] for record in json.loads((root / path).read_text())['modules']]
-modules += ['OwnerReuse.ModuleTensorUniversalProperty', 'Supplementary.PermParabolic',
+modules += ['MackeyDiagrams', 'OwnerReuse.ModuleTensorUniversalProperty', 'Supplementary.PermParabolic',
             'OwnerReuse.RegularDotLanguageConnection', 'OwnerReuse.PreparedSuppliers',
             'OwnerReuse.ParabolicOrbitTableClassification']
 ordered = []
@@ -44,7 +44,7 @@ logs = root / 'evidence/replay-build'
 logs.mkdir(exist_ok=True)
 for module in dict.fromkeys(modules):
     print('Build', module, flush=True)
-    result = subprocess.run(['lake', 'build', f'+{module}:leanArts'], cwd=root,
+    result = subprocess.run(['lake', 'build', f'+{module}:elabArts'], cwd=root,
                             capture_output=True, text=True)
     (logs / f'{module}.log').write_text(result.stdout + result.stderr)
     if result.returncode:

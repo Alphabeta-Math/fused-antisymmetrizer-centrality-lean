@@ -1,0 +1,14 @@
+{
+  "ParabolicCurlPoincareIndexRepair.olean": "f05a2f6a0d3f84be23add8fdf0fcc46fbd556af7120b6c41dfa47faad85778eb",
+  "ExactParabolicCompressionRepair.olean": "2da24b6738fa5387c2710729fd325a0ec2b0d897dfbce56c438bd0b0da60c120",
+  "ParabolicCurlPoincareIndex-compile.log": "78d71ce547bf7f7d002f1e2581241d361582bbc1046190b97ca5fc7e5782794b",
+  "ExactParabolicCompression-compile.log": "7319d51370e80c31a7fec4bd88d72e896e21686845797d3549948b15d666fe64",
+  "source-snapshots.json": "fba27a249e91e62239b592ccaafd19462ccce0eff46084fe4b51887c5cbc778e",
+  "ExactParabolicCompression-replacement.txt": "ab3c1ec72e0c03cf0d98bc344185dbd90b5e759eb5cab577eef79b520e7db2f5",
+  "ExactParabolicCompressionRepair.lean": "3257e28f7ceed340d79821c44dd070a8baa5de4fe3ab344ebdd7dce0b7f702fd",
+  "ParabolicCurlPoincareIndex-replacement.txt": "503f08a91fa8b87b2acf873c1f313cfa6306462644152e08c33262f8f082e7ec",
+  "ParabolicCurlPoincareIndexRepair.lean": "bfd3236f8b648173057d310e1ed3e990aeb9c5baa75bb731819f1e68560d1686",
+  "CutIdentification.olean": "60ca96278c8b1d278d01801d312a37cbf4fd3dced53e2b3c2d9727ca487743f4",
+  "cut.log": "685099579787140b80ff6856fabed9b04faeddc3cb0a5cf96b987307ed175289",
+  "CutIdentification.lean": "1f1ab34e32b6780ac645a084b30d0c4de67789d03318150a06edae71b3556d21"
+}

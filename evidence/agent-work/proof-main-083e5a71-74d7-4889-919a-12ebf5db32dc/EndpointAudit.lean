@@ -1,0 +1,3 @@
+import ParabolicCurlPoincareIndex
+
+#print axioms ParabolicCurlPoincareIndex

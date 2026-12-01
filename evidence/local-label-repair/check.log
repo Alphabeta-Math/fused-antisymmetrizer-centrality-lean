@@ -1,0 +1,9 @@
+Fin.card_filter_val_lt {n m : ℕ} : {i | ↑i < m}.card = min n m
+Finset.card_eq_sum_card_fiberwise.{u_1, u_4} {ι : Type u_1} {M : Type u_4} [DecidableEq M] {f : ι → M} {s : Finset ι}
+  {t : Finset M} (H : Set.MapsTo f ↑s ↑t) : s.card = ∑ b ∈ t, {a ∈ s | f a = b}.card
+Finset.card_le_card.{u_1} {α : Type u_1} {s t : Finset α} : s ⊆ t → s.card ≤ t.card
+Finset.inter_subset_left.{u_1} {α : Type u_1} [DecidableEq α] {s₁ s₂ : Finset α} : s₁ ∩ s₂ ⊆ s₁
+Fintype.card_subtype.{u_1} {α : Type u_1} [Fintype α] (p : α → Prop) [Fintype { a // p a }] [DecidablePred p] :
+  Fintype.card { x // p x } = {x | p x}.card
+Equiv.sigmaSubtype.{u_8, u_9} {α : Type u_8} {β : α → Type u_9} (a : α) : { s // s.fst = a } ≃ β a
+Finset.card_map.{u_1, u_2} {α : Type u_1} {β : Type u_2} {s : Finset α} (f : α ↪ β) : (Finset.map f s).card = s.card

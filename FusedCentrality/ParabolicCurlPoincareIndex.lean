@@ -3,6 +3,7 @@ import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
 import OwnerReuse.ParabolicOrbitTableClassification
 import FusedCentrality.SurvivingParabolicIntersection
 import FusedCentrality.TypeACoxeterPresentationAndLength
+import FusedCentrality.ParabolicLengthAdditiveDecomposition
 
 set_option maxHeartbeats 2000000
 
@@ -151,8 +152,7 @@ private theorem inversion_block {r : ℕ} {k : Fin r → ℕ} (u : P k)
   exact le_antisymm h (block_mono k hxy.le)
 
 -- The reviewed endpoint already lives in the concrete permutation Coxeter
--- system. Use the native inversion formula directly here. The abstract
--- presentation transport in TypeACoxeterPresentationAndLength is redundant.
+-- system, where the native inversion formula applies directly.
 private theorem length_inversions {r : ℕ} {k : Fin r → ℕ} (u : P k) :
     len k u.val = (inversions u).card :=
   permCoxeterSystem_length_eq_card_inversion _
@@ -279,10 +279,36 @@ private theorem chosen_minimum {r : ℕ} {k : Fin r → ℕ} (hk : ∀ i, 0 < k 
     _ = ∑ i, (position k hk w i).val := by rw [← hpos, position_chosen]
     _ ≤ len k w.val := sum_positions_le_length hk w
 
+private abbrev cutPart {m : ℕ} (r : ℕ) (x : Fin m) : Fin 2 :=
+  if x.val < r then 0 else 1
+
+private theorem cutPart_eq_iff {m r : ℕ} {x y : Fin m} :
+    cutPart r x = cutPart r y ↔ (x.val < r ↔ y.val < r) := by
+  by_cases hx : x.val < r <;> by_cases hy : y.val < r <;> simp [cutPart, hx, hy]
+
+private theorem cut_parabolic {m r : ℕ} (hrm : r ≤ m) :
+    fiberSubgroup (cutPart (m := m) r) =
+      (permCoxeterSystem m).parabolic
+        {i | cutPart r (BraidGroup.strand i) = cutPart r (BraidGroup.strandSucc i)} := by
+  -- The configured OwnerReuse import supplies the checked Supplementary.PermParabolic
+  -- adapter. Split m into two symbolic sizes, allowing an empty final interval.
+  obtain ⟨l, rfl⟩ := Nat.exists_eq_add_of_le hrm
+  have hindices :
+      {i | cutPart (m := r + l) r (BraidGroup.strand i) =
+        cutPart r (BraidGroup.strandSucc i)} = blockParabolicSet r l := by
+    ext i
+    change cutPart r (BraidGroup.strand i) = cutPart r (BraidGroup.strandSucc i) ↔
+      i ∈ blockParabolicSet r l
+    rw [cutPart_eq_iff, BraidGroup.val_strand, BraidGroup.val_strandSucc, mem_blockParabolicSet]
+    omega
+  rw [hindices, permCoxeterSystem_parabolic_blockParabolicSet]
+  ext w
+  simp only [mem_fiberSubgroup, cutPart_eq_iff, Equiv.Perm.mem_range_finSumPermHom_iff]
+
 -- Steps 2 and 4 identify the stabilizer K and factor the surviving right-J
 -- minima as u * gamma. Transport uniqueness through that registered
--- factorization, so we can use the explicit inversion bound above in place
--- of proving a separate adjacent-swap sorting theorem for K.
+-- factorization. The explicit inversion bound supplies existence, and the
+-- local cut equality identifies the standard J needed for uniqueness.
 private theorem minimum_unique (N : ℕ) (hr : 2 ≤ N + 1) (k : Fin (N + 1) → ℕ)
     (hk : ∀ i, 0 < k i) (u v : P k) (hu : IsMinimum k hk u.val)
     (hv : IsMinimum k hk v.val) (he : position k hk u = position k hk v) :
@@ -290,13 +316,15 @@ private theorem minimum_unique (N : ℕ) (hr : 2 ≤ N + 1) (k : Fin (N + 1) →
   let m := ∑ i, k i
   let W := Equiv.Perm (Fin m)
   let cs := permCoxeterSystem m
-  let part : Fin m → Fin 2 := fun x => if x.val < N + 1 then 0 else 1
+  let part : Fin m → Fin 2 := cutPart (N + 1)
   let J := fiberSubgroup part
   let I : Set (Fin (m - 1)) :=
     {i | part (BraidGroup.strand i) = part (BraidGroup.strandSucc i)}
   obtain ⟨gamma, _, _, hK, hfac, _⟩ := SurvivingParabolicIntersection N hr k hk
-  obtain ⟨_, hJ, _⟩ := ParabolicLengthAdditiveDecomposition.{0} N hr k hk
-  change J = cs.parabolic I at hJ
+  have hrm : N + 1 ≤ m := calc
+    N + 1 = ∑ _ : Fin (N + 1), (1 : ℕ) := by simp
+    _ ≤ m := Finset.sum_le_sum (fun i _ => hk i)
+  have hJ : J = cs.parabolic I := cut_parabolic hrm
   let conj := (MulAut.conj gamma).toMonoidHom
   change P k ⊓ J.map conj = K k hk at hK
   have happly (w : P k) (hw : IsMinimum k hk w.val) :
@@ -344,7 +372,7 @@ private noncomputable def representativeEquiv (N : ℕ) (hr : 2 ≤ N + 1)
 -- is exactly equality in the left-coset quotient of P by the stabilizer.
 -- The quotient calculation implements the orbit–stabilizer argument directly
 -- in Fin m. The owner's ParabolicCurlsFromBlockRefinements uses finitary
--- permutations of Nat and would need an extension-by-identity adapter.
+-- permutations of Nat, so this quotient equivalence proves the finite index locally.
 private theorem index_eq_positions {r : ℕ} {k : Fin r → ℕ} (hk : ∀ i, 0 < k i) :
     (K k hk).relIndex (P k) = ∏ i, k i := by
   classical

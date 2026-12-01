@@ -24,7 +24,7 @@ In arXiv:2001.11372v1, proof of Proposition 9.5(1), a generator of a one-dimensi
 
 The Left to Solve entry `arxiv-2001.11372` summarizes the separate kernel-generation question. A source-scoped centrality submission must identify Conjecture 9.3 explicitly; neither a future Lean proof nor this manuscript would alone settle Conjecture 9.2. No site acceptance, credited solve or worldwide priority is asserted.
 
-## Lean coverage leads for native Step 2
+## Historical Lean coverage leads for native Step 2
 
 The supervisor inspected Tau Ceti source at exact revision
 `f6a70c1b68fb4b512b07b51ae3725c4785d8a768` (Apache-2.0). Its current
@@ -51,8 +51,9 @@ than an automatically importable dependency. The native project subsequently mov
 Canonical source prefix:
 `https://github.com/TauCetiProject/TauCeti/blob/f6a70c1b68fb4b512b07b51ae3725c4785d8a768/`.
 The native investigator must check exact statements, dependencies and
-backport compatibility before admitting uses to the ledger. No compilation
-or axiom audit of these new sources has yet been performed here.
+backport compatibility before admitting uses to the ledger. At that initial investigation stage, no compilation or axiom audit of
+these source leads had been performed. Current checked native suppliers
+and their receipts are listed in [verification/FOUNDATIONS.md](../verification/FOUNDATIONS.md).
 
 ## Native supplier selection after Step 2
 

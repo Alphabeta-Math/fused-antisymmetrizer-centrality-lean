@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-01T12:19:37.668636+00:00",
+  "scope": "Snapshot of actual coordinator import/declaration and axiom output; not final graph acceptance.",
+  "files": [
+    {
+      "file": "AuditCompiled.lean",
+      "sha256": "0669aa7e2d3ba4c41cb98d47642aa523b9f76bb60c6055cfa57cfd75355b7b20"
+    },
+    {
+      "file": "compiled-audit.tsv",
+      "sha256": "4c5a6c0d96cabaf0897a830ffd7cc7e363aeb594096446b347a315ded9d6af58"
+    },
+    {
+      "file": "RepairSuppliers.lean",
+      "sha256": "ce87ae231eac832302f90a68a44c0c176d95b91f3545bb18c06d7a433af22702"
+    },
+    {
+      "file": "repair-suppliers.log",
+      "sha256": "52c2d3d55703e7efd9dc2755e125a846f7dc0b866e16ca6953fa4898be11bd12"
+    }
+  ]
+}

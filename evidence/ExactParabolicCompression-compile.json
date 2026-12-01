@@ -1,5 +1,5 @@
 {
-  "source_sha256": "41c44bde06a3445dde741b4df6dafd876a596944f86f7fd37c1b3f4177ed777b",
+  "source_sha256": "9ce38f154d8926367e485812007fceeaeef0913f72213f0f233044f082133266",
   "commands": [
     [
       "bash",
@@ -22,13 +22,13 @@
   ],
   "build": {
     "code": 0,
-    "output": ""
+    "output": "FusedCentrality/ExactParabolicCompression.lean:30:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲\n"
   },
   "axioms": {
     "code": 0,
     "output": "'ExactParabolicCompression' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
   },
   "ok": true,
-  "workspace_sha256": "dd8871bbefc8850fc7d75a0c76636e8ff81c18dcabf41a42342877a020daf9b5",
-  "olean_sha256": "7167cbf03df512c6b9e7efc2d58293fa07862c86914dab83980886fdeaed0879"
+  "workspace_sha256": "0ab753d9161fa66da6bfb5e59245c66a2cc922470b86df4d1c86e384e03be01e",
+  "olean_sha256": "1d086e5c51d9245012bab10ec674b2555c56ee4b84a1df7c3d3779a21ed6794f"
 }

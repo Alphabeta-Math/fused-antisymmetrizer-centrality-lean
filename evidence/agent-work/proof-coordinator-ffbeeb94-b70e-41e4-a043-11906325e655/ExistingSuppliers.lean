@@ -1,0 +1,7 @@
+import FusedCentrality.ParabolicDoubleCosetMatrices
+import FusedCentrality.ParabolicLengthAdditiveDecomposition
+
+#check ParabolicDoubleCosetMatrices
+#print axioms ParabolicDoubleCosetMatrices
+#check ParabolicLengthAdditiveDecomposition
+#print axioms ParabolicLengthAdditiveDecomposition

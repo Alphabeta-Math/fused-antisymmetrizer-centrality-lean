@@ -1,0 +1,6 @@
+{
+  "reason": "IR .c.hash metadata refresh encountered a read-only owner cache; copied only its 876KB directory to a private writable overlay.",
+  "privateOverlay": ".lake/replay-overlays/mathlib-ir-ideal",
+  "mountTarget": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib/.lake/build/ir/Mathlib/RingTheory/Ideal",
+  "sourceProofChanges": false
+}

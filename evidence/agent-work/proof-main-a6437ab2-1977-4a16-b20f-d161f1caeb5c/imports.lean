@@ -1,0 +1,11 @@
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization
+import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
+import OwnerReuse.ParabolicOrbitTableClassification
+import FusedCentrality.TypedHeckeCurlEvaluation
+import FusedCentrality.ParabolicLengthAdditiveDecomposition
+import FusedCentrality.ParabolicSymmetrizer
+import FusedCentrality.BalancedTensorUniversalProperty
+import FusedCentrality.ExactParabolicCompression
+import FusedCentrality.FusedAntisymmetrizerIdentification
+
+set_option maxHeartbeats 2000000

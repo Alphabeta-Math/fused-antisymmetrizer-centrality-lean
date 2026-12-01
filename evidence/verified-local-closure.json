@@ -1,0 +1,8 @@
+{
+  "archive": "verified-local-closure.tar.gz",
+  "sha256": "40dc959de490588ea682e51a07417687369e85c857aaeb19483aed138df13f7c",
+  "bytes": 19137641,
+  "files": 457,
+  "manifestSha256": "0e157b1df54f79e89e1534b6ce14f419fd1983f18e3a46c1bc05e4350c3849dd",
+  "auditReceiptSha256": "32e22ae8aa3cf38a43743299e7fd10e75e89fd04a4bab0701c8354ff14a74b80"
+}

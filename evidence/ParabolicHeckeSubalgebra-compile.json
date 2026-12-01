@@ -29,6 +29,6 @@
     "output": "'ParabolicHeckeSubalgebra' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
   },
   "ok": true,
-  "workspace_sha256": "dd8871bbefc8850fc7d75a0c76636e8ff81c18dcabf41a42342877a020daf9b5",
+  "workspace_sha256": "0ab753d9161fa66da6bfb5e59245c66a2cc922470b86df4d1c86e384e03be01e",
   "olean_sha256": "9f560f607ff4079370f4f2c82b2e6dd3e5efdd692334fc1fad84680072288719"
 }

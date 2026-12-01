@@ -1,3 +1,4 @@
+import Mathlib
 import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization
 import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
 import OwnerReuse.ParabolicOrbitTableClassification
@@ -119,7 +120,7 @@ theorem ClassicalParabolicCompression : (
       Subgroup.relIndex K P = beta ∧
       Finset.card (Finset.filter transversal subsets) = beta
 ) :=
-(by
+((by
   classical
   intro N r hr k hk QP hQP m W A basis block firstPoint P e subsets supported sign A_S C_r
     initial b word gamma X part J K transversal beta
@@ -186,4 +187,4 @@ theorem ClassicalParabolicCompression : (
       nsmul_eq_mul, mul_one, ← Nat.cast_prod, Finset.prod_range_add_one_eq_factorial]
   have hindex : Subgroup.relIndex (P ⊓ _root_.fixingSubgroup W (Set.range firstPoint)) P = beta :=
     (ParabolicCurlPoincareIndex Complex 1 N hr k hk hQPone).2.1
-  exact ⟨hsum, hK, hK.symm ▸ hindex, hcount⟩)
+  exact ⟨hsum, hK, hK.symm ▸ hindex, hcount⟩))

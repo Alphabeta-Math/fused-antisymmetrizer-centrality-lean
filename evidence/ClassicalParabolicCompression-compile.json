@@ -1,5 +1,5 @@
 {
-  "source_sha256": "e026afcac33daf6859475d9cf572b2de75ef187efcc153117bd2f608acc2ddfa",
+  "source_sha256": "235fe4f3e2a0cb95a06700beec4e0d6b93bca2a302f05a4e0d529b27c12bb2fb",
   "commands": [
     [
       "bash",
@@ -29,6 +29,6 @@
     "output": "'ClassicalParabolicCompression' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
   },
   "ok": true,
-  "workspace_sha256": "dd8871bbefc8850fc7d75a0c76636e8ff81c18dcabf41a42342877a020daf9b5",
-  "olean_sha256": "b627079d47cb38696af14014164751fb0339dd8a936030fc6fb3df536cb5f3b9"
+  "workspace_sha256": "0ab753d9161fa66da6bfb5e59245c66a2cc922470b86df4d1c86e384e03be01e",
+  "olean_sha256": "27422456f29e69d933723d794754f0fbd9cecdfa952b3c70933c2ed945d12898"
 }

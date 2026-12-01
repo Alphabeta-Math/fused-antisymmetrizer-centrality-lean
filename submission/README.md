@@ -1,17 +1,13 @@
-# Left to Solve submission preparation
+# LeftToSolve submission preparation
 
-Target source: Crampé–Poulain d’Andecy, arXiv:2001.11372v1,
-**Conjecture 9.3** (PDF page 42), centrality of the fused antisymmetrizer.
+The complete centrality result is **Crampé–Poulain d’Andecy, arXiv:2001.11372v1, Conjecture 9.3**, PDF page 42. The existing `arxiv-2001.11372` catalogue text concerns the distinct kernel-generation Conjecture 9.2. This submission needs a separate source-scoped centrality statement; it must not mark that broader entry solved.
 
-The existing catalogue entry `arxiv-2001.11372` summarizes the separate
-kernel-generation Conjecture 9.2. A maintainer must split or explicitly
-scope the proposed centrality statement before any full-entry solve is
-claimed. The new English manuscript preserves that distinction.
+- [Exact problem and normalization](problem.md).
+- [Closed statement candidate](StatementCandidate.lean), theorem `CP2001_11372.centrality`.
+- [Closed proof candidate](ProofCandidate.lean), theorem `OMA.solution`.
+- [Source/type manifest](manifest.json) and [successful compilation/axiom receipt](../evidence/final-audit/receipt.json).
+- [Draft PR body](PR_BODY.md).
 
-After native Lean Steps 2–4 and exact target verification finish, this
-directory will contain `StatementCandidate.lean` and `ProofCandidate.lean`.
-They must be checked with the actual site statement/proof checker before submission. The owner accepts any Lean kernel with compiled evidence; a site toolchain migration or narrowly scoped formal connection may be needed. No backwards port solely to Lean 4.33.1 is required by this project. A statement skeleton requiring the site’s initial
-placeholder will remain separate from complete verified proof files.
+Both candidates have compiled on Lean 4.36.0-rc2 at the repository's pinned mathlib and Tau Ceti revisions. They use the exact reviewed main type and directly apply the fully proved `FullCentrality`; they contain no placeholders. The proof audit reports only `propext`, `Classical.choice` and `Quot.sound`.
 
-No statement or proof PR has been opened. No checker acceptance, merge,
-credit or worldwide priority is claimed by this preparation record.
+Native Steps 2–4, the standalone aggregate build, all 33 exact endpoint checks and both candidate checks are complete. The site must support the dependency package/toolchain and check the source-scoped statement/proof pair in its own environment. No site-checker acceptance, credited solve, merge or worldwide priority is claimed here. No PR or external message has been sent.

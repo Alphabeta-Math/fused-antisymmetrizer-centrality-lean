@@ -1,0 +1,24 @@
+{
+  "original_source": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/FusedCentrality/ClosedMackeyComponentEvaluation.lean",
+  "original_sha256": "79c5d6fe9c806edbb8173528f685da8a416c5f6699906d6ccbf16c95a78c8a74",
+  "repaired_source": "/tmp/fused-centrality-counterexamples/local-label-repair/ClosedMackeyComponentEvaluation.lean",
+  "repaired_sha256": "b2d165b17ad555acbcbfb53314cb15288176e564670a4d5fef0cf680b63f6b2d",
+  "reviewed_statement_unchanged": true,
+  "statement_sha256": "59e6f38bcf5d0d35078b6fcf0e081c0d31c71527ee82a851d69f22e4b217afdd",
+  "new_plan_ids": [],
+  "removed_direct_call": "ParabolicDoubleCosetMatrices",
+  "supplier_used": "ParabolicLengthAdditiveDecomposition",
+  "compile_command": "flock /run/user/1000/leanworkflow-db657b240849bf78.compile.lock lake env lean -j1 --root=/tmp/fused-centrality-counterexamples/local-label-repair -o /tmp/fused-centrality-counterexamples/local-label-repair/ClosedMackeyComponentEvaluation.olean /tmp/fused-centrality-counterexamples/local-label-repair/ClosedMackeyComponentEvaluation.lean",
+  "cwd": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
+  "compiler_log": "/tmp/fused-centrality-counterexamples/local-label-repair/full-compile.log",
+  "compiled_olean_sha256": "4c7ef38d61e75f3c4f20eda335a1a68913d29b405c3799c6a88c1d8c92e2ade3",
+  "compiler_log_sha256": "3d9688272e936d3920ed815342dd28034610e9b4d413ef19276097d9af8ac2d1",
+  "compiler_exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "support_only": true,
+  "native_adoption_credit": "Native workflow driver owns adoption, compilation audit and proof credit."
+}

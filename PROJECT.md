@@ -965,7 +965,7 @@ Files: [reviewed translation](translations/ClassicalParabolicMackeyDecomposition
 
 ## ClosedMackeyComponentEvaluation: Evaluations of the closed Mackey components
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1100,11 +1100,11 @@ theorem ClosedMackeyComponentEvaluation : ∀ (R : Type*) [CommRing R] (q : Unit
           Finset.sum Finset.univ component = β • LinearMap.mulRight H X
 ```
 
-Immediate internal dependencies: TypedHeckeCurlEvaluation, ParabolicLengthAdditiveDecomposition, ParabolicSymmetrizer, BalancedTensorUniversalProperty, ExactParabolicCompression, FusedAntisymmetrizerIdentification.
+Immediate internal dependencies: TypedHeckeCurlEvaluation, ParabolicLengthAdditiveDecomposition, ParabolicSymmetrizer, BalancedTensorUniversalProperty, ExactParabolicCompression, FusedAntisymmetrizerIdentification, ParabolicDoubleCosetMatrices.
 
-Existing repository dependencies: none.
+Existing repository dependencies: ParabolicHeckeRegisteredBalancedTensor.
 
-Immediate external dependencies: RightMultiplicationLinearMap (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: RightMultiplicationLinearMap, TauCetiNativeHecke_basisTw, TauCetiNativeHecke_coe_basisTw, TauCetiNativeHecke_Tw_mul_T_of_not_isRightDescent, TauCetiNativeHecke_Tw_mul_T_of_isRightDescent, FinSigmaFinLexicographicOrder, TauCetiNativeTwoBlockShuffleCriterion, TauCetiNativeTwoBlockShuffleUniqueness, RightMultiplicationLinearMapNative (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ClosedMackeyComponentEvaluation.json), [proof](FusedCentrality/ClosedMackeyComponentEvaluation.lean), [compilation evidence](evidence/ClosedMackeyComponentEvaluation-compile.json).
 
@@ -1805,7 +1805,7 @@ theorem ExactParabolicCompression : ∀ (R : Type*) [CommRing R] (q : Units R) (
       e * Z * e = beta • X
 ```
 
-Immediate internal dependencies: CentralRelativeNorm, MackeyCollisionCancellation, UniqueCollisionFreeDoubleCoset, SurvivingNormSummand, ParabolicCurlPoincareIndex, ParabolicDoubleCosetMatrices, SurvivingParabolicIntersection, FusedAntisymmetrizerIdentification.
+Immediate internal dependencies: CentralRelativeNorm, MackeyCollisionCancellation, UniqueCollisionFreeDoubleCoset, SurvivingNormSummand, ParabolicCurlPoincareIndex, ParabolicDoubleCosetMatrices, SurvivingParabolicIntersection, FusedAntisymmetrizerIdentification, ParabolicLengthAdditiveDecomposition.
 
 Existing repository dependencies: none.
 
@@ -2015,17 +2015,17 @@ theorem ParabolicCurlPoincareIndex : ∀ (R : Type*) [CommRing R] (q : Units R) 
         ((q : R) = 1 → weightedIndex = (Subgroup.relIndex K P : R))
 ```
 
-Immediate internal dependencies: SurvivingParabolicIntersection, TypeACoxeterPresentationAndLength.
+Immediate internal dependencies: SurvivingParabolicIntersection, TypeACoxeterPresentationAndLength, ParabolicLengthAdditiveDecomposition.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: FiniteProductOfSums, TauCetiPermutationCoxeterInversionLength, FinSigmaFinLexicographicOrder, TauCetiNativeMinimalCosetUniqueness, MathlibNativeFiniteProductOfSums (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: FiniteProductOfSums, TauCetiPermutationCoxeterInversionLength, FinSigmaFinLexicographicOrder, TauCetiNativeMinimalCosetUniqueness, MathlibNativeFiniteProductOfSums, TauCetiNativeTwoBlockParabolicSubgroup, TauCetiNativeTwoBlockParabolicRange, TauCetiNativeTwoBlockParabolicSetMembership (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ParabolicCurlPoincareIndex.json), [proof](FusedCentrality/ParabolicCurlPoincareIndex.lean), [compilation evidence](evidence/ParabolicCurlPoincareIndex-compile.json).
 
 ## EvaluatedStackedMapCommutation: Stacked-map commutation on the regular induction strand
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2124,7 +2124,7 @@ Immediate internal dependencies: FullCentrality, TypedHeckeCurlEvaluation, Exact
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: RightMultiplicationLinearMap (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: RightMultiplicationLinearMap, MathlibNativeRightMultiplicationLinearMap (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/EvaluatedStackedMapCommutation.json), [proof](FusedCentrality/EvaluatedStackedMapCommutation.lean), [compilation evidence](evidence/EvaluatedStackedMapCommutation-compile.json).
 

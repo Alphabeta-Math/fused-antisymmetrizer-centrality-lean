@@ -1,0 +1,10 @@
+{
+  "ParabolicCurlPoincareIndex": {
+    "original_source_sha256": "a318c13566243a3eef272f2275042fa8c44bc132431daecce5d3d5d0fdb6fdc3",
+    "replacement": "  have hrm : N + 1 \u2264 m := calc\n    N + 1 = \u2211 _i : Fin (N + 1), 1 := by simp\n    _ \u2264 \u2211 i : Fin (N + 1), k i := Finset.sum_le_sum fun i _ => hk i\n    _ = m := rfl\n  have hJ : J = cs.parabolic I := local_cut_fiber_eq_parabolic (N + 1) m hrm"
+  },
+  "ExactParabolicCompression": {
+    "original_source_sha256": "41c44bde06a3445dde741b4df6dafd876a596944f86f7fd37c1b3f4177ed777b",
+    "replacement": "  have hJ : Jgroup = cs.parabolic JIndices := local_cut_fiber_eq_parabolic r m hrm"
+  }
+}

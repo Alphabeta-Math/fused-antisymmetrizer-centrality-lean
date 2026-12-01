@@ -1,0 +1,147 @@
+⚠ [5050/5216] Replayed OwnerReuse.ModuleTensorUniversalProperty
+warning: OwnerReuse/ModuleTensorUniversalProperty.lean: imports `Mathlib.LinearAlgebra.Finsupp.VectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OwnerReuse/ModuleTensorUniversalProperty.lean: imports `Mathlib.GroupTheory.QuotientGroup.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5051/5216] Ran OwnerReuse.ModuleTensorUniversalProperty:irArts
+warning: OwnerReuse/ModuleTensorUniversalProperty.lean: imports `Mathlib.LinearAlgebra.Finsupp.VectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OwnerReuse/ModuleTensorUniversalProperty.lean: imports `Mathlib.GroupTheory.QuotientGroup.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5052/5216] Replayed MackeyDiagrams.Embedding
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.GroupTheory.Subgroup.Centralizer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5053/5216] Ran MackeyDiagrams.Embedding:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.GroupTheory.Subgroup.Centralizer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Embedding.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5054/5216] Replayed MackeyDiagrams.Dot
+warning: vendor/mackey-core/MackeyDiagrams/Dot.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5055/5216] Ran MackeyDiagrams.Dot:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Dot.lean: imports `Mathlib.Algebra.MonoidAlgebra.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5058/5216] Replayed MackeyDiagrams.Linear
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.BilinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Finsupp.LSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Span.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5059/5216] Ran MackeyDiagrams.Linear:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.BilinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Finsupp.LSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Linear.lean: imports `Mathlib.LinearAlgebra.Span.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5062/5216] Replayed MackeyDiagrams.Trace
+warning: vendor/mackey-core/MackeyDiagrams/Trace.lean:27:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: vendor/mackey-core/MackeyDiagrams/Trace.lean:33:6: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [5064/5216] Replayed MackeyDiagrams.Transfer
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean:136:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean:137:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean:139:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [5065/5216] Ran MackeyDiagrams.Transfer:irArts
+warning: vendor/mackey-core/MackeyDiagrams/Transfer.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5100/5216] Replayed MackeyDiagrams.ProjectionFiber
+warning: vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:45:2: Unused tactic linter: `change
+  (Diagram.mixedProjectionTail (R := R) a b l r d).eval.toLinearMap (Finsupp.single _ 1) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:61:2: Unused tactic linter: `change
+  (Diagram.mixedProjectionTail (R := R) a b l r d).eval.toLinearMap (Finsupp.single _ 1) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:149:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hv
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [5112/5216] Replayed MackeyDiagrams.RightCurlLabels
+warning: vendor/mackey-core/MackeyDiagrams/RightCurlLabels.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5113/5216] Ran MackeyDiagrams.RightCurlLabels:irArts
+warning: vendor/mackey-core/MackeyDiagrams/RightCurlLabels.lean: imports `Mathlib.Algebra.MonoidAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5122/5216] Replayed MackeyDiagrams.MackeyOrthogonality
+warning: vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean:104:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean:111:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: vendor/mackey-core/MackeyDiagrams/MackeyOrthogonality.lean:118:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ℹ [5145/5508] Replayed OwnerReuse.RegularDotLanguageConnection
+info: OwnerReuse/RegularDotLanguageConnection.lean:27:0: 'OwnerReuse.owner_regular_dot_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [5147/5508] Replayed MackeyDiagrams.MackeyDirectSum
+warning: vendor/mackey-core/MackeyDiagrams/MackeyDirectSum.lean: imports `Mathlib.LinearAlgebra.DFinsupp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5148/5508] Ran MackeyDiagrams.MackeyDirectSum:irArts
+warning: vendor/mackey-core/MackeyDiagrams/MackeyDirectSum.lean: imports `Mathlib.LinearAlgebra.DFinsupp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5153/5508] Replayed OwnerReuse.ParabolicOrbitTableClassification
+warning: OwnerReuse/ParabolicOrbitTableClassification.lean: imports `Mathlib.LinearAlgebra.Finsupp.VectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OwnerReuse/ParabolicOrbitTableClassification.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5154/5508] Ran OwnerReuse.ParabolicOrbitTableClassification:irArts
+warning: OwnerReuse/ParabolicOrbitTableClassification.lean: imports `Mathlib.LinearAlgebra.Finsupp.VectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OwnerReuse/ParabolicOrbitTableClassification.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5160/5508] Replayed FusedCentrality.OneDimensionalIdealNormalization
+warning: FusedCentrality/OneDimensionalIdealNormalization.lean: imports `Mathlib.RingTheory.SimpleModule.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5161/5508] Ran FusedCentrality.OneDimensionalIdealNormalization:irArts
+warning: FusedCentrality/OneDimensionalIdealNormalization.lean: imports `Mathlib.RingTheory.SimpleModule.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5170/5508] Replayed FusedCentrality.ParabolicDoubleCosetMatrices
+warning: FusedCentrality/ParabolicDoubleCosetMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5171/5508] Ran FusedCentrality.ParabolicDoubleCosetMatrices:irArts
+warning: FusedCentrality/ParabolicDoubleCosetMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5178/5508] Replayed FusedCentrality.ParabolicSymmetrizer
+warning: FusedCentrality/ParabolicSymmetrizer.lean: imports `Mathlib.RingTheory.Idempotents` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5179/5508] Ran FusedCentrality.ParabolicSymmetrizer:irArts
+warning: FusedCentrality/ParabolicSymmetrizer.lean: imports `Mathlib.RingTheory.Idempotents` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5204/5508] Replayed FusedCentrality.SurvivingParabolicIntersection
+warning: FusedCentrality/SurvivingParabolicIntersection.lean: imports `Mathlib.GroupTheory.GroupAction.FixingSubgroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5205/5508] Ran FusedCentrality.SurvivingParabolicIntersection:irArts
+warning: FusedCentrality/SurvivingParabolicIntersection.lean: imports `Mathlib.GroupTheory.GroupAction.FixingSubgroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18479/18493] Replayed FusedCentrality.ClassicalParabolicCompression
+warning: FusedCentrality/ClassicalParabolicCompression.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18480/18493] Ran FusedCentrality.ClassicalParabolicCompression:irArts
+warning: FusedCentrality/ClassicalParabolicCompression.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18483/18493] Replayed FusedCentrality.ExactParabolicCompression
+warning: FusedCentrality/ExactParabolicCompression.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FusedCentrality/ExactParabolicCompression.lean:30:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [18484/18493] Ran FusedCentrality.ExactParabolicCompression:irArts
+warning: FusedCentrality/ExactParabolicCompression.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18485/18493] Replayed FusedCentrality.FullCentrality
+warning: FusedCentrality/FullCentrality.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18486/18493] Ran FusedCentrality.FullCentrality:irArts
+warning: FusedCentrality/FullCentrality.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18487/18493] Replayed FusedCentrality.ClosedMackeyComponentEvaluation
+warning: FusedCentrality/ClosedMackeyComponentEvaluation.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18488/18493] Ran FusedCentrality.ClosedMackeyComponentEvaluation:irArts
+warning: FusedCentrality/ClosedMackeyComponentEvaluation.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18489/18493] Replayed FusedCentrality.EvaluatedStackedMapCommutation
+warning: FusedCentrality/EvaluatedStackedMapCommutation.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18490/18493] Ran FusedCentrality.EvaluatedStackedMapCommutation:irArts
+warning: FusedCentrality/EvaluatedStackedMapCommutation.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18491/18493] Built FusedCentrality (2.3s)
+Build completed successfully (18493 jobs).

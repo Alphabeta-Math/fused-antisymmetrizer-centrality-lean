@@ -1,0 +1,12 @@
+#check Finset.sum_fiberwise
+#check Finset.sum_fiberwise_of_maps_to
+#check Finset.sum_filter
+#check LinearMap.sum_apply
+#check LinearMap.smul_apply
+#check finSigmaFinEquiv_lt_finSigmaFinEquiv_iff
+#check TauCeti.TypeAHeckeAlgebra.coe_basisTw
+#check BalancedTensorUniversalProperty
+#check Equiv.symm_apply_eq
+#check Finset.mem_map_equiv
+#check Finset.mem_map
+#check Finset.sum_comm

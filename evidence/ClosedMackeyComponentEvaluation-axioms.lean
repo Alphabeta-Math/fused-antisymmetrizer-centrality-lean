@@ -1,0 +1,2 @@
+import FusedCentrality.ClosedMackeyComponentEvaluation
+#print axioms ClosedMackeyComponentEvaluation

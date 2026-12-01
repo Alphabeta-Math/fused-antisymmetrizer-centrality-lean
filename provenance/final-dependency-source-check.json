@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "utc": "2026-12-01T12:15:52.392837+00:00",
+  "scope": "Tracked source cleanliness and exact Git HEAD; build caches are separate.",
+  "dependencies": {
+    "mathlib": {
+      "head": "048fffa1dbcd080d3058fab41d8c188168595c22",
+      "trackedChanges": [],
+      "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib"
+    },
+    "TauCeti": {
+      "head": "b2350004c40546f72a9ed4f47921b94b9517174e",
+      "trackedChanges": [],
+      "source": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti"
+    }
+  }
+}

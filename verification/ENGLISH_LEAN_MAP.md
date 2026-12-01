@@ -1,8 +1,9 @@
 # English–Lean correspondence
 
-This map covers all29 main endpoints inventoried from the English manuscript.
-It records correspondence, not proof credit. Current compiled status is in
-`state.json`, the native compiler receipts and, when available, `proof-graph.json`.
+This map covers all 29 main endpoints inventoried from the English manuscript,
+plus four shared prerequisites. All 33 have accepted endpoint reviews, native
+compilation and standard-axiom checks, and final same-coordinator graph coverage.
+The exact records are `state.json`, the compiler receipts and `proof-graph.json`.
 The main statement uses the actual presentation-defined type-A Hecke algebra,
 positive block sizes, a unit q and the unit block denominator. Its conclusion
 is centrality of the specified element in the idempotent corner.
@@ -21,16 +22,16 @@ is centrality of the specified element in the idempotent corner.
 The four shared prerequisite endpoints are `TypeACoxeterPresentationAndLength`,
 `ParabolicMinimalRepresentatives`, `ParabolicHeckeSubalgebra` and
 `BalancedTensorUniversalProperty`. Their exact source choices are in `PROJECT.md`.
-The generic unequal-parameter source of `ParabolicHeckeSubalgebra` needs its own
-precise connection; an equal-parameter type-A supplier alone does not prove it.
+The generic unequal-parameter `ParabolicHeckeSubalgebra` endpoint has its own
+compiled proof of the presentation, basis and parabolic embedding. It is not
+substituted by an equal-parameter type-A statement.
 See `../docs/lean/routing-notes.md`.
 
 Owner proof reuse is concrete: the tensor endpoint is registered by direct
 application of the owner’s unchanged tensor proof. The owner’s complete
 parabolic orbit-table proof body and selected41-module diagram core are also
-retained and compiled at the native pins. Their exact use in later endpoints
-must be recorded by the native proof graph; importing a module alone is not
-claimed as a logical dependency. Source, artifact and axiom evidence is linked
+retained and compiled at the native pins. Their exact uses are recorded by the final native proof graph and
+`OWNER_PROOF_REUSE.md`; imports alone are not claimed as logical dependencies. Source, artifact and axiom evidence is linked
 from `FOUNDATIONS.md`.
 
 The abstract’s mechanism corresponds to the central norm, collision and exact

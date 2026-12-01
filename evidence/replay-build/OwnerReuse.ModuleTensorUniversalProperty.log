@@ -1,0 +1,4 @@
+⚠ [2630/2630] Replayed OwnerReuse.ModuleTensorUniversalProperty
+warning: OwnerReuse/ModuleTensorUniversalProperty.lean: imports `Mathlib.LinearAlgebra.Finsupp.VectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OwnerReuse/ModuleTensorUniversalProperty.lean: imports `Mathlib.GroupTheory.QuotientGroup.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2630 jobs).

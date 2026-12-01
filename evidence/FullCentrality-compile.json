@@ -1,5 +1,5 @@
 {
-  "source_sha256": "28788fa7c6f0b77cf8d0d5d420d6cfb7a6e704beb96546f5ca144020bb39b814",
+  "source_sha256": "4c43d858d193412b4bae4a5572f44704f6435155323e0cc7795cd0a5ba45052a",
   "commands": [
     [
       "bash",
@@ -29,6 +29,6 @@
     "output": "'FullCentrality' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
   },
   "ok": true,
-  "workspace_sha256": "dd8871bbefc8850fc7d75a0c76636e8ff81c18dcabf41a42342877a020daf9b5",
-  "olean_sha256": "e0ff38523cf4d9f6a8aab1de222d1b193cdb097fa5ffe7f5f0e06ed1e3d96ec7"
+  "workspace_sha256": "0ab753d9161fa66da6bfb5e59245c66a2cc922470b86df4d1c86e384e03be01e",
+  "olean_sha256": "316ce4ac5229937bbd4cb595cc1af9f30119c66e9a8d872e1522aee50cb57cf2"
 }

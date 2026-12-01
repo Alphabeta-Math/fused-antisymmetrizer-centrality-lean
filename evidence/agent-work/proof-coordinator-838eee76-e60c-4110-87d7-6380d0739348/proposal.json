@@ -1,0 +1,86 @@
+{
+  "routes": [
+    {
+      "id": "ExactParabolicCompression",
+      "deps": [
+        "CentralRelativeNorm",
+        "MackeyCollisionCancellation",
+        "UniqueCollisionFreeDoubleCoset",
+        "SurvivingNormSummand",
+        "ParabolicCurlPoincareIndex",
+        "ParabolicDoubleCosetMatrices",
+        "SurvivingParabolicIntersection",
+        "FusedAntisymmetrizerIdentification",
+        "ParabolicLengthAdditiveDecomposition"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.GroupTheory.DoubleCoset",
+          "declaration": "DoubleCoset.eq",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/DoubleCoset.lean#L124",
+          "use": "Turns the class of each discarded term into the group factorization needed by cancellation."
+        },
+        {
+          "module": "Supplementary.PermParabolic",
+          "declaration": "TauCeti.isMinimalCosetRep_blockParabolicSet_iff",
+          "revision": "sha256:f5c8e80c3d5078db02d039e4d7337102d276a92531b4c41ddddabdfd6f876c60",
+          "url": "file:///home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/Supplementary/PermParabolic.lean#L248",
+          "use": "Converts both sorted restrictions in the gamma comparison."
+        },
+        {
+          "module": "Supplementary.PermParabolic",
+          "declaration": "TauCeti.eq_of_isMinimalCosetRep_blockParabolicSet",
+          "revision": "sha256:f5c8e80c3d5078db02d039e4d7337102d276a92531b4c41ddddabdfd6f876c60",
+          "url": "file:///home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/Supplementary/PermParabolic.lean#L287",
+          "use": "Identifies the word and surviving gamma witnesses from their first images."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+          "declaration": "Finset.sum_subset",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean#L202",
+          "use": "Drops the terms outside the surviving quotient class after proving each zero."
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "declaration": "Units.ext",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Group/Units/Defs.lean#L118",
+          "use": "Identifies the word unit with the lift's chosen unit by their equal values."
+        },
+        {
+          "module": "Supplementary.PermParabolic",
+          "declaration": "TauCeti.mem_blockParabolicSet",
+          "revision": "sha256:f5c8e80c3d5078db02d039e4d7337102d276a92531b4c41ddddabdfd6f876c60",
+          "url": "file:///home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/Supplementary/PermParabolic.lean#L205",
+          "use": "Identifies the same-part adjacent indices after writing m=r+l."
+        },
+        {
+          "module": "Supplementary.PermParabolic",
+          "declaration": "TauCeti.permCoxeterSystem_parabolic_blockParabolicSet",
+          "revision": "sha256:f5c8e80c3d5078db02d039e4d7337102d276a92531b4c41ddddabdfd6f876c60",
+          "url": "file:///home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/Supplementary/PermParabolic.lean#L211",
+          "use": "Computes the standard parabolic as the two-block permutation range, including l=0."
+        },
+        {
+          "module": "Supplementary.PermParabolic",
+          "declaration": "Equiv.Perm.mem_range_finSumPermHom_iff",
+          "revision": "sha256:f5c8e80c3d5078db02d039e4d7337102d276a92531b4c41ddddabdfd6f876c60",
+          "url": "file:///home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/Supplementary/PermParabolic.lean#L19",
+          "use": "Rewrites membership in that range as preservation of the cut."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+          "declaration": "TauCeti.mem_fiberSubgroup",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L73",
+          "use": "Converts fiber-subgroup membership to pointwise preservation of part, completing the checked local cut equality."
+        }
+      ],
+      "approach": "The current owner hold follows a queue serialization error at source lines 268–270. The accepted request connection-request-9ba50f0d16d7eca8e31438410438178ed07e6d046d3e21a626eec0ac9c94b22f.json included a trailing top-level #print axioms ExactParabolicCompression in its proof field, which leanSource wraps as a term. For the corrected queued submission, reuse the accepted support verbatim and take the proof field up to and including the closing parenthesis after the final rw [← Finset.sum_smul, hindex]. Place the #print axioms command only in the engine’s separate audit. Use mathlibImports: [] with the existing project imports and current dependencies, as in the successful check. The retained ExactParabolicCompressionRepair.lean and the cleaned current-plan replay both check the same reviewed statement with only propext, Classical.choice and Quot.sound. Keep local_cut_fiber_eq_parabolic, exactCompression_shuffleEq, and the same symbolic DJ, D and U filters. The local cut equality supplies hDJ; the now-registered ParabolicCurlPoincareIndex supplies hindex through its first conjunct. Keep all scheduled prerequisites, including the length-decomposition module, while the retained term uses the local cut equality. The engine’s native compile and separate audit can resolve the existing hold once the corrected proof term is queued."
+    }
+  ],
+  "repairs": [],
+  "holds": []
+}

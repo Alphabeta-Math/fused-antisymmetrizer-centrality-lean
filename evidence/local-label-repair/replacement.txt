@@ -1,0 +1,27 @@
+  -- Construct the first-row count label locally. The scheduled length
+  -- decomposition supplies its exact double-coset classification.
+  have hrm : r ≤ m := by
+    calc
+      r = ∑ _i : Fin r, 1 := by simp
+      _ ≤ m := Finset.sum_le_sum (fun i _ => hk i)
+  have hfirst : parts 0 = Finset.univ.filter (fun x : Fin m => x.val < r) := by
+    ext x
+    by_cases hx : x.val < r <;> simp [parts, part, hx]
+  have hcountprops (w : W) :
+      (∀ i : Fin r, (blocks i ∩ (parts 0).map w.toEmbedding).card ≤ k i) ∧
+      (∑ i : Fin r, (blocks i ∩ (parts 0).map w.toEmbedding).card) = r := by
+    simpa only [hfirst] using closedMackey_count_properties k hrm w
+  let label (w : W) : Counts :=
+    ⟨fun i => (blocks i ∩ (parts 0).map w.toEmbedding).card,
+      (hcountprops w).1, (hcountprops w).2⟩
+  have hlabel (w : W) (α : Counts) :
+      doubleCoset w = doubleCoset (d α) ↔ label w = α := by
+    constructor
+    · intro h
+      apply Subtype.ext
+      funext i
+      exact ((hd α).2.2.1 w).mp h i
+    · intro h
+      apply ((hd α).2.2.1 w).mpr
+      intro i
+      exact congrArg (fun c : Counts => c.val i) h

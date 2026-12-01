@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "utc": "2026-12-01T12:48:15.028857+00:00",
+  "endpointCount": 33,
+  "checks": [
+    "All native source hashes and current Lake artifact hashes match their receipts.",
+    "All33 exact reviewed type aliases compiled with only standard axioms.",
+    "Both closed submission candidates compiled and match their recorded hashes.",
+    "English TeX/PDF hashes match the reviewed files.",
+    "Every archived file matches the archive manifest hash.",
+    "Final documentation local links resolve; git diff --check passes."
+  ],
+  "bindings": {
+    "state.json": "c13620b0e5c7f408350c5f8bd08e544a95341abb312ec73e23004da1b549f9d4",
+    "proof-graph.json": "df8c527fa1d9a178a73ca505fc437057970811ed83a6fc171c806ab44f14e6d1",
+    "evidence/replay-build/receipt.json": "ef4f290f466059dba6e7fd4bf0908c7beabc4825107d8104a0f4c5a2d70ff2bd",
+    "evidence/final-audit/receipt.json": "32e22ae8aa3cf38a43743299e7fd10e75e89fd04a4bab0701c8354ff14a74b80",
+    "evidence/verified-local-closure.json": "5863b497f16f9f0a91d968005e2b0434af37b156b4e43604ca73cb40575b7faa"
+  },
+  "scope": "Native Steps2\u20134 complete; standalone replay/audit complete; native Step5 deferred; no LeftToSolve PR or checker acceptance claimed."
+}
