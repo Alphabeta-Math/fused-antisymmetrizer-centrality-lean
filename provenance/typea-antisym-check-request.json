@@ -1,0 +1,11 @@
+{
+  "id": "ParabolicAntisymmetrizer",
+  "workspace": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "imports": [
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic",
+    "TauCeti.GroupTheory.Perm.Coxeter"
+  ],
+  "proof": "by\n  intro R instR q N r hr k hk m qInteger QP hQP H cs samePart I J HJ T signWeight a\n  classical\n  have hIJ : I \u2286 J := by\n    intro i hi\n    change i.val + 1 < r at hi\n    change (i.val < r \u2194 i.val + 1 < r)\n    omega\n  have hquad : signWeight * signWeight = ((q : R) - \u2191q\u207b\u00b9) * signWeight + 1 := by\n    simp [signWeight, sub_mul, mul_neg]\n  have heig : \u2200 i \u2208 I, T i * a = signWeight \u2022 a \u2227 a * T i = signWeight \u2022 a := by\n    intro i hi\n    exact \u27e8TauCeti.TypeAHeckeAlgebra.T_mul_parabolicEigenSum cs I hquad hi,\n      TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_T cs I hquad hi\u27e9\n  have haI : a \u2208 TauCeti.TypeAHeckeAlgebra.parabolic q I :=\n    TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mem_parabolic cs I signWeight\n  have haJ : a \u2208 HJ := TauCeti.TypeAHeckeAlgebra.parabolic_mono hIJ haI\n  refine \u27e8heig, haJ, ?_\u27e9\n  intro b\n  apply Algebra.commute_of_mem_adjoin_of_forall_mem_commute (R := R) (s := T '' J)\n  \u00b7 exact b.property\n  \u00b7 rintro _ \u27e8j, hj, rfl\u27e9\n    by_cases hji : j \u2208 I\n    \u00b7 rw [commute_iff_eq, (heig j hji).2, (heig j hji).1]\n    \u00b7 have hsep : \u2200 i \u2208 I, i.val + 2 \u2264 j.val := by\n        intro i hi\n        change i.val + 1 < r at hi\n        change (j.val < r \u2194 j.val + 1 < r) at hj\n        change \u00ac (j.val + 1 < r) at hji\n        omega\n      have hja : Commute (T j) a := by\n        apply Algebra.commute_of_mem_adjoin_of_forall_mem_commute (R := R) (s := T '' I)\n        \u00b7 exact haI\n        \u00b7 rintro _ \u27e8i, hi, rfl\u27e9\n          exact TauCeti.TypeAHeckeAlgebra.commute_T (Or.inr (hsep i hi))\n      exact hja.symm\n"
+}

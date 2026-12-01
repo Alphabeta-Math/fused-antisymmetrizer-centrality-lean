@@ -1,0 +1,58 @@
+{
+  "id": "ParabolicAntisymmetrizer",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "leanRevision": "b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "workspace": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
+  "manifestSha256": "4d583b0c3fa31d0453dabaea32c4393e5dd207759c30a3a94b0caf6fce15fe14",
+  "imports": [
+    {
+      "module": "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic",
+      "files": [
+        {
+          "file": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/owned-packages/TauCeti/.lake/build/lib/lean/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.olean",
+          "sha256": "ffb2010eeb873abf317861c08ec263787a6bc5d58bb0cef25a3041b094ca3429"
+        },
+        {
+          "file": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/owned-packages/TauCeti/.lake/build/lib/lean/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.olean.private",
+          "sha256": "67a9cc3e3bef79e0815cb5d57a09204586099901571ad817697767645456d3df"
+        },
+        {
+          "file": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/owned-packages/TauCeti/.lake/build/lib/lean/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.olean.server",
+          "sha256": "93759695fa8de1bd16bf66a2fa13b83f31aad94372609f053e044a73f7416d5a"
+        }
+      ]
+    },
+    {
+      "module": "TauCeti.GroupTheory.Perm.Coxeter",
+      "files": [
+        {
+          "file": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/owned-packages/TauCeti/.lake/build/lib/lean/TauCeti/GroupTheory/Perm/Coxeter.olean",
+          "sha256": "d3b07e034342d6979cab2c9511f64de1e10a5d19dafba0047721ba2b6c23ce65"
+        },
+        {
+          "file": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/owned-packages/TauCeti/.lake/build/lib/lean/TauCeti/GroupTheory/Perm/Coxeter.olean.private",
+          "sha256": "88b1201f9d22251949e467a42e52965a262f761aa55fc34dc6468445fa9ccc1a"
+        },
+        {
+          "file": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/owned-packages/TauCeti/.lake/build/lib/lean/TauCeti/GroupTheory/Perm/Coxeter.olean.server",
+          "sha256": "46eef4688592249ea78123ecc95bf2236974a034286fd805d5cea69a2fcd5e1b"
+        }
+      ]
+    }
+  ],
+  "searchPaths": [],
+  "universes": [],
+  "statementSha256": "e51a2759e685a957175c08bd8446cc33cb2892f059dad0f65c60df7f3c41c628",
+  "sourceSha256": "fe058b78dbe1e60f553fa0dad7aca4b6c52fc13c6ed0fca499d29051a50aa96f",
+  "oleanSha256": "6751cd9bf8047c938b93c62f45c6110935c5b86f3b02bd690c3bb4012ee89f8d",
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "audit": {
+    "code": 0,
+    "output": "'LeanWorkflowCheckedConnection' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "scope": "The exact supplied statement was checked in this workspace. Importability and interpretation in another workspace are separate obligations."
+}

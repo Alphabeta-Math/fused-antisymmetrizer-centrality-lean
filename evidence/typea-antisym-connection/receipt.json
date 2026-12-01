@@ -1,0 +1,57 @@
+{
+  "role": "additional minimal-connection exploration; no native endpoint credit",
+  "endpoint": "ParabolicAntisymmetrizer",
+  "theorem": "AntisymExactConnection",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "--root=/tmp/fused-centrality-quantum/typea-antisym-connection",
+    "-o",
+    "/tmp/fused-centrality-quantum/typea-antisym-connection/ExactConnection.olean",
+    "/tmp/fused-centrality-quantum/typea-antisym-connection/ExactConnection.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
+  "compile_lock": "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+  "returncode": 0,
+  "compiler_output": "'AntisymExactConnection' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "reviewed_type_sha256": "b551bc70651819b3e3937eaf661e192e2a5ab297511399fd6aecfdc6dad163dc",
+  "source_sha256": "e51d39f242aafa46c7c285a18d15e0d5d40b5f859f1aee0d4db1f6e133589068",
+  "proof_expression_sha256": "a6528d1124fd75b71f005a46ed4e19eedd9992ab82426fc8b60a4901d17140ea",
+  "olean_sha256": "30caaa1af1d88784bd72c2132b702081fd495b57832387f4658079edeb10e1c6",
+  "source_files": [
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/packages/TauCeti/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.lean",
+      "sha256": "284589131fb6d0fee89c8d7030e657d35ec593749a62e38b1c257edd17b10e5d"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/packages/TauCeti/TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic/Basic.lean",
+      "sha256": "8eb0688e9c4e5a5e443ded03bb463a9237d231f9f31a4a06d639bc5b6d656d43"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/packages/TauCeti/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean",
+      "sha256": "5941f73ac76540473548d1ca2c9a063b8e81c507a3fc9d42ac99244872abeb41"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/packages/TauCeti/TauCeti/GroupTheory/SpecificGroups/Braid/Basic.lean",
+      "sha256": "1dfd6a5b41916e5748c97b792372e7f211528f0b6b1dd47e2bb3cfe67b2fa9ce"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/packages/TauCeti/TauCeti/GroupTheory/Perm/Coxeter.lean",
+      "sha256": "1d43b0c4e93c1921d165a8413a0aeb653ede9383525777093ac03bf13d40566d"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/packages/mathlib/Mathlib/RingTheory/Adjoin/Basic.lean",
+      "sha256": "da39958ebfa485b80db703a79ce13ee0532d901d3a6794d906c1132692a66c5f"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/packages/mathlib/Mathlib/Algebra/Algebra/Subalgebra/Lattice.lean",
+      "sha256": "6bbd470b2d97e84e8fc258cbb250633b6ea5ec3a9fcdb6f8125fd4cda075fee0"
+    }
+  ],
+  "completed_utc": "2026-12-01T11:15:42.565839+00:00",
+  "reviewed_translation_file": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/translations/ParabolicAntisymmetrizer.json",
+  "type_copied_verbatim_from_reviewed_json": true
+}

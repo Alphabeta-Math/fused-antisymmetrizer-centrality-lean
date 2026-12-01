@@ -1,0 +1,2 @@
+import FusedCentrality.CollisionSimpleIntertwining
+#print axioms CollisionSimpleIntertwining

@@ -1,0 +1,10 @@
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization
+import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
+import OwnerReuse.ParabolicOrbitTableClassification
+import FusedCentrality.HeckeStandardBasisMultiplication
+import FusedCentrality.BalancedTensorUniversalProperty
+import Mathlib.Algebra.FreeAlgebra
+#check CoxeterSystem.parabolicHom
+#check CoxeterSystem.heckeLeftMul
+#check ZMod
+#check FreeAlgebra

@@ -1,0 +1,36 @@
+CoxeterSystem.exists_rightDescent_of_ne_one.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {w : W} (hw : w ≠ 1) : ∃ i, cs.IsRightDescent w i
+CoxeterSystem.isRightDescent_iff.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {w : W} {i : B} : cs.IsRightDescent w i ↔ cs.length (w * cs.simple i) + 1 = cs.length w
+CoxeterSystem.existsUnique_mem_parabolic_mul.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) (J : Set B) (w : W) :
+  ∃! p, p.1 ∈ cs.parabolic J ∧ (∀ i ∈ J, ¬cs.IsLeftDescent p.2 i) ∧ w = p.1 * p.2
+TauCeti.isRightDescent_permCoxeterSystem_iff {n : ℕ} {σ : Equiv.Perm (Fin n)} {i : Fin (n - 1)} :
+  (TauCeti.permCoxeterSystem n).IsRightDescent σ i ↔
+    σ (TauCeti.BraidGroup.strandSucc i) < σ (TauCeti.BraidGroup.strand i)
+TauCeti.TypeAHeckeAlgebra.T_mul_parabolicEigenSum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) [Finite ↥(cs.parabolic J)] {a : R}
+  (ha : a * a = (↑q - ↑q⁻¹) * a + 1) {i : Fin (n - 1)} (hi : i ∈ J) :
+  TauCeti.TypeAHeckeAlgebra.T q i * TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a =
+    a • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+TauCeti.TypeAHeckeAlgebra.isIdempotentElem_smul_parabolicEigenSum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ}
+  {n : ℕ} {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Fintype ↥(cs.parabolic J)] {a : R} (ha : a * a = (↑q - ↑q⁻¹) * a + 1) (h : IsUnit (∑ w, a ^ (2 * cs.length ↑w))) :
+  IsIdempotentElem (↑h.unit⁻¹ • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a)
+TauCeti.fiberSubgroupMulEquivPiPerm.{u_1, u_2} {α : Type u_1} {ι : Type u_2} (f : α → ι) :
+  ↥(TauCeti.fiberSubgroup f) ≃* ((i : ι) → Equiv.Perm { a // f a = i })
+Equiv.Perm.permCoxeterSystem_length_finSumPerm {k l : ℕ} (σ : Equiv.Perm (Fin k)) (τ : Equiv.Perm (Fin l)) :
+  (TauCeti.permCoxeterSystem (k + l)).length (σ.finSumPerm τ) =
+    (TauCeti.permCoxeterSystem k).length σ + (TauCeti.permCoxeterSystem l).length τ
+TauCeti.sum_pow_permCoxeterSystem_length.{u_1} {R : Type u_1} [CommSemiring R] (x : R) (n : ℕ) :
+  ∑ σ, x ^ (TauCeti.permCoxeterSystem n).length σ = ∏ d ∈ Finset.Icc 1 n, ∑ j ∈ Finset.range d, x ^ j
+'TauCeti.sum_pow_permCoxeterSystem_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equiv.Perm.permCoxeterSystem_length_finSumPerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.TypeAHeckeAlgebra.isIdempotentElem_smul_parabolicEigenSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Fintype.prod_sum.{u_5, u_7, u_8} {ι : Type u_5} {R : Type u_7} [Fintype ι] [CommSemiring R] [DecidableEq ι]
+  {κ : ι → Type u_8} [(i : ι) → Fintype (κ i)] (f : (i : ι) → κ i → R) : ∏ i, ∑ j, f i j = ∑ x, ∏ i, f i (x i)
+Finset.prod_range_succ.{u_4} {M : Type u_4} [CommMonoid M] (f : ℕ → M) (n : ℕ) :
+  ∏ x ∈ Finset.range (n + 1), f x = (∏ x ∈ Finset.range n, f x) * f n
+'icc_to_range' depends on axioms: [propext, Classical.choice, Quot.sound]

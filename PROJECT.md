@@ -142,7 +142,7 @@ Files: [reviewed translation](translations/FullCentrality.json), [proof](FusedCe
 
 ## HeckeStandardBasisMultiplication: Hecke standard basis and multiplication
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -230,13 +230,13 @@ Immediate internal dependencies: TypeACoxeterPresentationAndLength.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: CoxeterHeckePresentation, CoxeterHeckeLift, HeckeQuadratic, HeckeUnitQuadratic, HeckeBraidRelation, HeckeBasis, HeckeBasisValues, HeckeFaithfulRegularRepresentation, HeckeSimpleLift, HeckeLeftAscentMultiplication, HeckeLeftDescentMultiplication, HeckeRightAscentMultiplication, HeckeRightDescentMultiplication (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: CoxeterHeckePresentation, CoxeterHeckeLift, HeckeQuadratic, HeckeUnitQuadratic, HeckeBraidRelation, HeckeBasis, HeckeBasisValues, HeckeFaithfulRegularRepresentation, HeckeSimpleLift, HeckeLeftAscentMultiplication, HeckeLeftDescentMultiplication, HeckeRightAscentMultiplication, HeckeRightDescentMultiplication, TauCetiNativeHecke_T_sub_algebraMap_mul_T_add_algebraMap_eq_zero, TauCetiNativeHecke_T_mul_self, TauCetiNativeHecke_T_braid, TauCetiNativeHecke_commute_T, TauCetiNativeHecke_lift, TauCetiNativeHecke_lift_T, TauCetiNativeHecke_hom_ext, TauCetiNativeHecke_basisTw, TauCetiNativeHecke_coe_basisTw, TauCetiNativeHecke_Tw_wordProd, TauCetiPermutationCoxeterInversionLength, TauCetiNativeHecke_T_mul_Tw_of_not_isLeftDescent, TauCetiNativeHecke_T_mul_Tw_of_isLeftDescent, TauCetiNativeHecke_Tw_mul_T_of_not_isRightDescent, TauCetiNativeHecke_Tw_mul_T_of_isRightDescent (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/HeckeStandardBasisMultiplication.json), [proof](FusedCentrality/HeckeStandardBasisMultiplication.lean), [compilation evidence](evidence/HeckeStandardBasisMultiplication-compile.json).
 
 ## ParabolicSymmetrizer: Parabolic symmetrizer and corner unit
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -294,13 +294,13 @@ Immediate internal dependencies: HeckeStandardBasisMultiplication, BlockParamete
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: ParabolicReducedWords, IdempotentCorner (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: ParabolicReducedWords, IdempotentCorner, FinSigmaFinLexicographicOrder, TauCetiNativePermutationRightDescent, TauCetiPermutationCoxeterInversionLength, FiberSubgroupCellPermutations, TauCetiFiberBlockPermutationAction, TauCetiSymmetricGroupPoincareSum, TauCetiParabolicEigenSumEnumeration, TauCetiParabolicEigenSumLeftGenerator, TauCetiParabolicEigenSumRightGenerator, TauCetiParabolicEigenSumLeftBasis, TauCetiParabolicEigenSumRightBasis, TauCetiParabolicEigenSumUnitIdempotence, MathlibNativeIdempotentCorner (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ParabolicSymmetrizer.json), [proof](FusedCentrality/ParabolicSymmetrizer.lean), [compilation evidence](evidence/ParabolicSymmetrizer-compile.json).
 
 ## ParabolicAntisymmetrizer: Antisymmetrizer sign action and parabolic centrality
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -353,7 +353,7 @@ Immediate internal dependencies: HeckeStandardBasisMultiplication, ParabolicHeck
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: ParabolicReducedWords, AlgebraAdjoinInduction (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: ParabolicReducedWords, AlgebraAdjoinInduction, TauCetiNativeHecke_T_mul_parabolicEigenSum, TauCetiNativeHecke_parabolicEigenSum_mul_T, TauCetiNativeHecke_parabolicEigenSum_mem_parabolic, TauCetiNativeHecke_parabolic_mono, TauCetiNativeParabolicReducedWords, TauCetiNativeHecke_commute_T, TauCetiNativeHecke_Tw_wordProd, TauCetiNativeHecke_parabolicEigenSum_eq_sum, MathlibNativeAlgebraAdjoinInduction (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ParabolicAntisymmetrizer.json), [proof](FusedCentrality/ParabolicAntisymmetrizer.lean), [compilation evidence](evidence/ParabolicAntisymmetrizer-compile.json).
 
@@ -458,7 +458,7 @@ Files: [reviewed translation](translations/FusedAntisymmetrizerIdentification.js
 
 ## BlockParameterUnits: Units from the block denominators
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -504,7 +504,7 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: ProductOfUnits (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: ProductOfUnits, FinsetProductOfUnits (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/BlockParameterUnits.json), [proof](FusedCentrality/BlockParameterUnits.lean), [compilation evidence](evidence/BlockParameterUnits-compile.json).
 
@@ -761,7 +761,7 @@ Files: [reviewed translation](translations/TypedHeckeCurlEvaluation.json), [proo
 
 ## ParabolicDoubleCosetMatrices: Parabolic double-coset matrices and block intersections
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -842,7 +842,7 @@ Immediate internal dependencies: TypeACoxeterPresentationAndLength.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: DoubleCosetEquality (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: DoubleCosetEquality, OwnerParabolicOrbitTableClassification, DoubleCosetEqualityNative, IncreasingFinsetEnumerationUnique, FinSigmaFinLexicographicOrder, TypeAPermutationRightDescent, TypeAPermutationLeftDescent, FiberCosetColorPullback, FiberSubgroupConjugation, FiberSubgroupPairIntersection, FiberSubgroupCellPermutations (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ParabolicDoubleCosetMatrices.json), [proof](FusedCentrality/ParabolicDoubleCosetMatrices.lean), [compilation evidence](evidence/ParabolicDoubleCosetMatrices-compile.json).
 
@@ -1100,7 +1100,7 @@ theorem ClosedMackeyComponentEvaluation : ∀ (R : Type*) [CommRing R] (q : Unit
           Finset.sum Finset.univ component = β • LinearMap.mulRight H X
 ```
 
-Immediate internal dependencies: TypedHeckeCurlEvaluation, ParabolicLengthAdditiveDecomposition, ParabolicSymmetrizer.
+Immediate internal dependencies: TypedHeckeCurlEvaluation, ParabolicLengthAdditiveDecomposition, ParabolicSymmetrizer, BalancedTensorUniversalProperty, ExactParabolicCompression, FusedAntisymmetrizerIdentification.
 
 Existing repository dependencies: none.
 
@@ -1110,7 +1110,7 @@ Files: [reviewed translation](translations/ClosedMackeyComponentEvaluation.json)
 
 ## CentralRelativeNorm: Central relative norm
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1161,13 +1161,13 @@ Immediate internal dependencies: HeckeStandardBasisMultiplication, RightCosetShu
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: HeckeQuadratic, HeckeGeneratorsAdjoin, AlgebraAdjoinInduction (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: HeckeQuadratic, HeckeGeneratorsAdjoin, AlgebraAdjoinInduction, TauCetiNativeHecke_T_mul_self, TauCetiNativeHeckeLengthAdditiveProduct, TauCetiNativeHeckeSimpleLift, TauCetiNativeHeckeParabolicGenerator, TauCetiNativeHeckeGeneratorsAdjoin, MathlibCoxeterLeftSimpleLengthStep, MathlibCoxeterInversionLength (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/CentralRelativeNorm.json), [proof](FusedCentrality/CentralRelativeNorm.lean), [compilation evidence](evidence/CentralRelativeNorm-compile.json).
 
 ## RightCosetShuffleDichotomy: Minimal right-coset shuffles and the pair/fixed-coset dichotomy
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1222,7 +1222,7 @@ Immediate internal dependencies: TypeACoxeterPresentationAndLength, ParabolicMin
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MinimalCosetSimpleDichotomy, MinimalRepresentativeDescents (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MinimalCosetSimpleDichotomy, MinimalRepresentativeDescents, TauCetiNativeTwoBlockShuffleCriterion, TauCetiPermutationCoxeterSimple, TauCetiNativeAdjacentTranspositionValues, TauCetiNativePermutationRightDescent, MathlibCoxeterRightAscentLength (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/RightCosetShuffleDichotomy.json), [proof](FusedCentrality/RightCosetShuffleDichotomy.lean), [compilation evidence](evidence/RightCosetShuffleDichotomy-compile.json).
 
@@ -1427,7 +1427,7 @@ Files: [reviewed translation](translations/MackeyCollisionCancellation.json), [p
 
 ## CollisionSimpleIntertwining: Length-additive simple intertwining at a collision
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1487,7 +1487,7 @@ Immediate internal dependencies: ParabolicDoubleCosetMatrices, TypeACoxeterPrese
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TauCetiPermutationCoxeterSimple, TauCetiNativePermutationRightDescent, MathlibCoxeterRightAscentLength, TauCetiFiberSubgroupSwap, MathlibFinSigmaFinEquivApply (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/CollisionSimpleIntertwining.json), [proof](FusedCentrality/CollisionSimpleIntertwining.lean), [compilation evidence](evidence/CollisionSimpleIntertwining-compile.json).
 
@@ -1669,7 +1669,7 @@ theorem InverseReplacementAfterSandwich : ∀ (R : Type*) [CommRing R] (q : Unit
         X = e * Tw gamma * a * Tw (gamma⁻¹) * e
 ```
 
-Immediate internal dependencies: FusedAntisymmetrizerIdentification, InverseLiftLengthTriangularity, UniqueCollisionFreeDoubleCoset, MackeyCollisionCancellation.
+Immediate internal dependencies: FusedAntisymmetrizerIdentification, InverseLiftLengthTriangularity, UniqueCollisionFreeDoubleCoset, MackeyCollisionCancellation, ParabolicDoubleCosetMatrices.
 
 Existing repository dependencies: none.
 
@@ -1805,7 +1805,7 @@ theorem ExactParabolicCompression : ∀ (R : Type*) [CommRing R] (q : Units R) (
       e * Z * e = beta • X
 ```
 
-Immediate internal dependencies: CentralRelativeNorm, MackeyCollisionCancellation, UniqueCollisionFreeDoubleCoset, SurvivingNormSummand, ParabolicCurlPoincareIndex.
+Immediate internal dependencies: CentralRelativeNorm, MackeyCollisionCancellation, UniqueCollisionFreeDoubleCoset, SurvivingNormSummand, ParabolicCurlPoincareIndex, ParabolicDoubleCosetMatrices, SurvivingParabolicIntersection, FusedAntisymmetrizerIdentification.
 
 Existing repository dependencies: none.
 
@@ -2361,7 +2361,7 @@ theorem ClassicalParabolicCompression : ∀ (N : Nat),
       Finset.card (Finset.filter transversal subsets) = beta
 ```
 
-Immediate internal dependencies: ClassicalSubsetSandwich, ParabolicCurlPoincareIndex.
+Immediate internal dependencies: ClassicalSubsetSandwich, ParabolicCurlPoincareIndex, FusedAntisymmetrizerIdentification, SurvivingParabolicIntersection.
 
 Existing repository dependencies: none.
 
@@ -2371,7 +2371,7 @@ Files: [reviewed translation](translations/ClassicalParabolicCompression.json), 
 
 ## OneDimensionalIdealNormalization: One-dimensional ideal generator normalization correction
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2411,13 +2411,13 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: SemisimpleIdealIdempotent, GroupAlgebraBasisProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: SemisimpleIdealIdempotent, GroupAlgebraBasisProduct, SemisimpleIdealIdempotentNative, FinrankOneSpanningVectorNative, FinrankSingletonSpanNative, GroupAlgebraBasisProductNative (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/OneDimensionalIdealNormalization.json), [proof](FusedCentrality/OneDimensionalIdealNormalization.lean), [compilation evidence](evidence/OneDimensionalIdealNormalization-compile.json).
 
 ## TypeACoxeterPresentationAndLength: Type-A Coxeter presentation and inversion length
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -2455,13 +2455,13 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: CoxeterSystemOfExchange, CoxeterSystemOfExchangeSimple (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: CoxeterSystemOfExchange, CoxeterSystemOfExchangeSimple, TauCetiPermutationCoxeterSystem, TauCetiPermutationCoxeterSimple, TauCetiCoxeterLengthMap, TauCetiCoxeterLengthSameSimples, TauCetiPermutationCoxeterInversionLength (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/TypeACoxeterPresentationAndLength.json), [proof](FusedCentrality/TypeACoxeterPresentationAndLength.lean), [compilation evidence](evidence/TypeACoxeterPresentationAndLength-compile.json).
 
 ## ParabolicMinimalRepresentatives: Unique one-sided parabolic coset minima and length additivity
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -2508,13 +2508,13 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: MinimalRightFactor, MinimalLeftFactor, MinimalRightFactorLength, MinimalLeftFactorLength (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: MinimalRightFactor, MinimalLeftFactor, MinimalRightFactorLength, MinimalLeftFactorLength, TauCetiNativeMinimalRightFactor, TauCetiNativeMinimalRightFactorLength, TauCetiNativeMinimalCosetUniqueness (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ParabolicMinimalRepresentatives.json), [proof](FusedCentrality/ParabolicMinimalRepresentatives.lean), [compilation evidence](evidence/ParabolicMinimalRepresentatives-compile.json).
 
 ## ParabolicHeckeSubalgebra: Parabolic Hecke subalgebras, induction, and restriction
 
-Prerequisite; pending.
+Prerequisite; compiled and axiom-checked.
 
 ### Article
 
@@ -2715,9 +2715,9 @@ def ParabolicHeckeSubalgebra : ∀ (S : Type _) [Finite S] (matrix : CoxeterMatr
 
 Immediate internal dependencies: HeckeStandardBasisMultiplication, BalancedTensorUniversalProperty.
 
-Existing repository dependencies: none.
+Existing repository dependencies: ParabolicHeckeRegisteredBalancedTensor.
 
-Immediate external dependencies: CoxeterHeckeLift, ParabolicGroupHomRange, ParabolicGroupHomInjective, ParabolicGroupHomLength, HeckeBasisValues, ParabolicReducedWords (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: CoxeterHeckeLift, ParabolicGroupHomRange, ParabolicGroupHomInjective, ParabolicGroupHomLength, HeckeBasisValues, ParabolicReducedWords, ParabolicHeckeComponentCharacterLift, ParabolicHeckeNativeRegularOperators, ParabolicHeckeNativeStrongExchange, ParabolicHeckeNativeMatsumoto, ParabolicHeckeSpanningTemplate, ParabolicHeckeEvaluationTemplate, ParabolicHeckeNativeRestrictedSystem, ParabolicHeckeNativeRightCosets, ParabolicHeckeNativeLeftCosets, TauCetiNativeMinimalRightFactorLength, ParabolicHeckeCurryCoordinates (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ParabolicHeckeSubalgebra.json), [proof](FusedCentrality/ParabolicHeckeSubalgebra.lean), [compilation evidence](evidence/ParabolicHeckeSubalgebra-compile.json).
 

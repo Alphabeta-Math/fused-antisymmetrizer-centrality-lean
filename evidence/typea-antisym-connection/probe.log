@@ -1,0 +1,23 @@
+Algebra.commute_of_mem_adjoin_of_forall_mem_commute.{uR, uA} {R : Type uR} {A : Type uA} [CommSemiring R] [Semiring A]
+  [Algebra R A] {a b : A} {s : Set A} (hb : b ∈ Algebra.adjoin R s) (h : ∀ b ∈ s, Commute a b) : Commute a b
+TauCeti.TypeAHeckeAlgebra.T_mul_parabolicEigenSum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) [Finite ↥(cs.parabolic J)] {a : R}
+  (ha : a * a = (↑q - ↑q⁻¹) * a + 1) {i : Fin (n - 1)} (hi : i ∈ J) :
+  TauCeti.TypeAHeckeAlgebra.T q i * TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a =
+    a • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_T.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) [Finite ↥(cs.parabolic J)] {a : R}
+  (ha : a * a = (↑q - ↑q⁻¹) * a + 1) {i : Fin (n - 1)} (hi : i ∈ J) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a * TauCeti.TypeAHeckeAlgebra.T q i =
+    a • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mem_parabolic.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Finite ↥(cs.parabolic J)] (a : R) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a ∈ TauCeti.TypeAHeckeAlgebra.parabolic q J
+TauCeti.TypeAHeckeAlgebra.parabolic_mono.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {J J' : Set (Fin (n - 1))}
+  (h : J ⊆ J') : TauCeti.TypeAHeckeAlgebra.parabolic q J ≤ TauCeti.TypeAHeckeAlgebra.parabolic q J'
+TauCeti.TypeAHeckeAlgebra.commute_T.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {i j : Fin (n - 1)}
+  (h : ↑i + 2 ≤ ↑j ∨ ↑j + 2 ≤ ↑i) : Commute (TauCeti.TypeAHeckeAlgebra.T q i) (TauCeti.TypeAHeckeAlgebra.T q j)
+Commute.symm.{u_3} {S : Type u_3} [Mul S] {a b : S} (h : Commute a b) : Commute b a
+TauCeti.BraidGroup.strand {n : ℕ} (i : Fin (n - 1)) : Fin n
+TauCeti.BraidGroup.strandSucc {n : ℕ} (i : Fin (n - 1)) : Fin n

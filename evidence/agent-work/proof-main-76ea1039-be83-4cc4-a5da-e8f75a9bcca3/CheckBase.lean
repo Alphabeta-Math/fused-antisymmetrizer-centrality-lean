@@ -1,0 +1,19 @@
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization
+import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
+import OwnerReuse.ParabolicOrbitTableClassification
+import FusedCentrality.HeckeStandardBasisMultiplication
+import FusedCentrality.BlockParameterUnits
+import FusedCentrality.ParabolicHeckeSubalgebra
+
+#check IsIdempotentElem.Corner
+#check TauCeti.TypeAHeckeAlgebra.T_mul_parabolicEigenSum
+#check TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_T
+#check TauCeti.TypeAHeckeAlgebra.Tw_mul_parabolicEigenSum
+#check TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_Tw
+#check TauCeti.TypeAHeckeAlgebra.isIdempotentElem_smul_parabolicEigenSum
+#check TauCeti.sum_pow_permCoxeterSystem_length
+#check TauCeti.fiberSubgroupMulEquivPiPerm
+#check TauCeti.fiberSubgroupMulEquivPiPerm_trans_piCongrRight_apply
+#print axioms HeckeStandardBasisMultiplication
+#print axioms BlockParameterUnits
+#print axioms ParabolicHeckeSubalgebra

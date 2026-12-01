@@ -46,6 +46,9 @@ graph TD
   TypedHeckeCurlEvaluation --> ClosedMackeyComponentEvaluation
   ParabolicLengthAdditiveDecomposition --> ClosedMackeyComponentEvaluation
   ParabolicSymmetrizer --> ClosedMackeyComponentEvaluation
+  BalancedTensorUniversalProperty --> ClosedMackeyComponentEvaluation
+  ExactParabolicCompression --> ClosedMackeyComponentEvaluation
+  FusedAntisymmetrizerIdentification --> ClosedMackeyComponentEvaluation
   CentralRelativeNorm["CentralRelativeNorm"]
   HeckeStandardBasisMultiplication --> CentralRelativeNorm
   RightCosetShuffleDichotomy --> CentralRelativeNorm
@@ -80,6 +83,7 @@ graph TD
   InverseLiftLengthTriangularity --> InverseReplacementAfterSandwich
   UniqueCollisionFreeDoubleCoset --> InverseReplacementAfterSandwich
   MackeyCollisionCancellation --> InverseReplacementAfterSandwich
+  ParabolicDoubleCosetMatrices --> InverseReplacementAfterSandwich
   InverseLiftLengthTriangularity["InverseLiftLengthTriangularity"]
   FusedAntisymmetrizerIdentification --> InverseLiftLengthTriangularity
   HeckeStandardBasisMultiplication --> InverseLiftLengthTriangularity
@@ -89,6 +93,9 @@ graph TD
   UniqueCollisionFreeDoubleCoset --> ExactParabolicCompression
   SurvivingNormSummand --> ExactParabolicCompression
   ParabolicCurlPoincareIndex --> ExactParabolicCompression
+  ParabolicDoubleCosetMatrices --> ExactParabolicCompression
+  SurvivingParabolicIntersection --> ExactParabolicCompression
+  FusedAntisymmetrizerIdentification --> ExactParabolicCompression
   SurvivingParabolicIntersection["SurvivingParabolicIntersection"]
   ParabolicDoubleCosetMatrices --> SurvivingParabolicIntersection
   ParabolicLengthAdditiveDecomposition --> SurvivingParabolicIntersection
@@ -114,6 +121,8 @@ graph TD
   ClassicalParabolicCompression["ClassicalParabolicCompression"]
   ClassicalSubsetSandwich --> ClassicalParabolicCompression
   ParabolicCurlPoincareIndex --> ClassicalParabolicCompression
+  FusedAntisymmetrizerIdentification --> ClassicalParabolicCompression
+  SurvivingParabolicIntersection --> ClassicalParabolicCompression
   OneDimensionalIdealNormalization["OneDimensionalIdealNormalization"]
   TypeACoxeterPresentationAndLength["TypeACoxeterPresentationAndLength"]
   ParabolicMinimalRepresentatives["ParabolicMinimalRepresentatives"]

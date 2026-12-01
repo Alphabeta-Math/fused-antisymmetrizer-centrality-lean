@@ -1,0 +1,34 @@
+{
+  "source_sha256": "3b80efb6b0907f733500818ffff7e5681ea76a5dfbc80e3eaece7a985cbe99af",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/FusedCentrality/HeckeStandardBasisMultiplication.olean",
+      "FusedCentrality/HeckeStandardBasisMultiplication.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/HeckeStandardBasisMultiplication-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'HeckeStandardBasisMultiplication' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "dd8871bbefc8850fc7d75a0c76636e8ff81c18dcabf41a42342877a020daf9b5",
+  "olean_sha256": "cc87460c529d4fe6f76e73eef7c60bc2604423728511e05edaa899044e65fda3"
+}

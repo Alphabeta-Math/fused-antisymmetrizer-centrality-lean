@@ -1,0 +1,34 @@
+{
+  "source_sha256": "59b3838fcda1d228b669b71f083036d2238c42bb459c79392093729edb0fdb54",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/FusedCentrality/ParabolicAntisymmetrizer.olean",
+      "FusedCentrality/ParabolicAntisymmetrizer.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/ParabolicAntisymmetrizer-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'ParabolicAntisymmetrizer' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "dd8871bbefc8850fc7d75a0c76636e8ff81c18dcabf41a42342877a020daf9b5",
+  "olean_sha256": "bc03baad6a2fae2756defb7d177df61d4a12f49ee5760a0653eb4927f2cb222a"
+}

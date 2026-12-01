@@ -1,0 +1,18 @@
+{
+  "translations/ParabolicSymmetrizer.json": "c4814a7bfd23ea255104f3290a5f00c4b5e693b668c15fa496848fd321acc04a",
+  "FusedCentrality/ParabolicDoubleCosetMatrices.lean": "d041d495b60ed63f5d5228d53da0b0a494590d79c6b8e66dc25b035a3dde0b20",
+  "OwnerReuse/ParabolicOrbitTableClassification.lean": "93f2175e2db6cbfe75d0bc79322fff64f2b6187889d0f82abdb969e9055df54e",
+  "Supplementary/PermParabolic.lean": "f5c8e80c3d5078db02d039e4d7337102d276a92531b4c41ddddabdfd6f876c60",
+  ".lake/packages/TauCeti/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.lean": "284589131fb6d0fee89c8d7030e657d35ec593749a62e38b1c257edd17b10e5d",
+  ".lake/packages/TauCeti/TauCeti/GroupTheory/Perm/Poincare.lean": "e1ae747ec7ea1b056f743f85a15e1fb7e0b666920bd74568f915196f0f126659",
+  ".lake/packages/TauCeti/TauCeti/GroupTheory/Perm/FiberSubgroup.lean": "7399a4c6d7e5d2f884062d89343d7596e875188ce7160ffcb9b2e45f2331689f",
+  "/tmp/fused-centrality-classical/typea-symmetrizer-route/FiberParabolic.lean": "ab56d9928bb2f12b4bf38d57a0271e4563ef7dac37826ac0c15e262c402c2fe4",
+  "/tmp/fused-centrality-classical/typea-symmetrizer-route/FiberParabolic.olean": "17aea45713e8c6929d13d85cc2adf404628c8fc95a9c5bdcc490af73e1193076",
+  "/tmp/fused-centrality-classical/typea-symmetrizer-route/TwoBlockPoincare.lean": "fc6474ec3c545d6c67a622882fe1da12124281d9a4da7e4708cdd7214d2d253d",
+  "/tmp/fused-centrality-classical/typea-symmetrizer-route/TwoBlockPoincare.olean": "c057e3979c1c0b70dae15cea1eac8df2663f3e2dc6bae8246666dc1b33893752",
+  "/tmp/fused-centrality-classical/typea-symmetrizer-route/Check.lean": "a3c3000989d7e868cab223e3f371715c203b4bd119f54a8556866fce8fa0be26",
+  "/tmp/fused-centrality-classical/typea-symmetrizer-route/Check.olean": "b1cc603dc2ded4daa76511cfc7cd397f78086c5bdb7732b4ac14caf6afc0e516",
+  "/tmp/fused-centrality-classical/typea-symmetrizer-route/fiber.log": "166cec95c5a0fd97097b4cf79b494512b59f4aa0d6fb243ce92546ae8af8fe41",
+  "/tmp/fused-centrality-classical/typea-symmetrizer-route/twoblock.log": "6b8e389f917fb307cdf75e309fcc9d8dcae11b93538797530659e9134e359de5",
+  "/tmp/fused-centrality-classical/typea-symmetrizer-route/check.log": "98cf20c57d827c5a5c8fc8daf9ad2d30fa667ad9e25a7f79ea638a7b39f4d2bd"
+}

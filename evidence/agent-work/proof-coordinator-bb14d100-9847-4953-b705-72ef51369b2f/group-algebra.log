@@ -1,0 +1,7 @@
+TauCeti.TypeAHeckeAlgebra.groupAlgebraEquiv.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (hq : q = q⁻¹) :
+  TauCeti.TypeAHeckeAlgebra R q n ≃ₐ[R] MonoidAlgebra R W
+TauCeti.TypeAHeckeAlgebra.groupAlgebraEquiv_Tw.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (hq : q = q⁻¹) (w : W) :
+  (TauCeti.TypeAHeckeAlgebra.groupAlgebraEquiv cs hq) (TauCeti.TypeAHeckeAlgebra.Tw q cs w) = MonoidAlgebra.single w 1
+'TauCeti.TypeAHeckeAlgebra.groupAlgebraEquiv_Tw' depends on axioms: [propext, Classical.choice, Quot.sound]

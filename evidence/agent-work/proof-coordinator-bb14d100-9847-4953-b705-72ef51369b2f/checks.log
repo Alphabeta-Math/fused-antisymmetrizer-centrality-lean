@@ -1,0 +1,396 @@
+List.prod_isUnit_iff.{u_6} {M : Type u_6} [CommMonoid M] {L : List M} : IsUnit L.prod ↔ ∀ m ∈ L, IsUnit m
+finSigmaFinEquiv_apply {m : ℕ} {n : Fin m → ℕ} (k : (i : Fin m) × Fin (n i)) :
+  ↑(finSigmaFinEquiv k) = ∑ i, n (Fin.castLE ⋯ i) + ↑k.snd
+Fintype.prod_sum.{u_5, u_7, u_8} {ι : Type u_5} {R : Type u_7} [Fintype ι] [CommSemiring R] [DecidableEq ι]
+  {κ : ι → Type u_8} [(i : ι) → Fintype (κ i)] (f : (i : ι) → κ i → R) : ∏ i, ∑ j, f i j = ∑ x, ∏ i, f i (x i)
+Algebra.adjoin_induction.{uR, uA} {R : Type uR} {A : Type uA} [CommSemiring R] [Semiring A] [Algebra R A] {s : Set A}
+  {p : (x : A) → x ∈ Algebra.adjoin R s → Prop} (mem : ∀ (x : A) (hx : x ∈ s), p x ⋯)
+  (algebraMap : ∀ (r : R), p ((algebraMap R A) r) ⋯)
+  (add : ∀ (x y : A) (hx : x ∈ Algebra.adjoin R s) (hy : y ∈ Algebra.adjoin R s), p x hx → p y hy → p (x + y) ⋯)
+  (mul : ∀ (x y : A) (hx : x ∈ Algebra.adjoin R s) (hy : y ∈ Algebra.adjoin R s), p x hx → p y hy → p (x * y) ⋯) {x : A}
+  (hx : x ∈ Algebra.adjoin R s) : p x hx
+MonoidAlgebra.single_mul_single.{u_1, u_4} {R : Type u_1} {M : Type u_4} [Semiring R] [Mul M] (m₁ m₂ : M) (r₁ r₂ : R) :
+  MonoidAlgebra.single m₁ r₁ * MonoidAlgebra.single m₂ r₂ = MonoidAlgebra.single (m₁ * m₂) (r₁ * r₂)
+LinearMap.mulRight.{u_14, u_15} (R : Type u_14) {A : Type u_15} [Semiring R] [NonUnitalNonAssocSemiring A] [Module R A]
+  [IsScalarTower R A A] (b : A) : A →ₗ[R] A
+CoxeterSystem.mulEquiv_symm_simple.{u_1, u_3} {B : Type u_1} {W : Type u_3} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) (i : B) : cs.mulEquiv.symm (M.simple i) = cs.simple i
+CoxeterSystem.lift.{u_1, u_3, u_5} {B : Type u_1} {W : Type u_3} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {G : Type u_5} [Monoid G] : { f // M.IsLiftable f } ≃ (W →* G)
+CoxeterSystem.lift_apply_simple.{u_1, u_3, u_5} {B : Type u_1} {W : Type u_3} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {G : Type u_5} [Monoid G] {f : B → G} (hf : M.IsLiftable f) (i : B) :
+  (cs.lift ⟨f, hf⟩) (cs.simple i) = f i
+CoxeterSystem.length_inv.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) (w : W) : cs.length w⁻¹ = cs.length w
+CoxeterSystem.length_mul_simple.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) (w : W) (i : B) :
+  cs.length (w * cs.simple i) = cs.length w + 1 ∨ cs.length (w * cs.simple i) + 1 = cs.length w
+CoxeterSystem.length_simple_mul.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) (w : W) (i : B) :
+  cs.length (cs.simple i * w) = cs.length w + 1 ∨ cs.length (cs.simple i * w) + 1 = cs.length w
+CoxeterSystem.IsReduced.reverse.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  {cs : CoxeterSystem M W} {ω : List B} (hω : cs.IsReduced ω) : cs.IsReduced ω.reverse
+DoubleCoset.eq.{u_1} {G : Type u_1} [Group G] {H K : Subgroup G} {a b : G} :
+  DoubleCoset.mk H K a = DoubleCoset.mk H K b ↔ ∃ h ∈ H, ∃ k ∈ K, b = h * a * k
+Subgroup.relIndex.{u_1} {G : Type u_1} [Group G] (H K : Subgroup G) : ℕ
+MulAction.orbitEquivQuotientStabilizer.{u, v} (G : Type u) {X : Type v} [Group G] [MulAction G X] (b : X) :
+  ↑(MulAction.orbit G b) ≃ G ⧸ MulAction.stabilizer G b
+Equiv.Perm.sign_mul.{u} {α : Type u} [DecidableEq α] [Fintype α] (f g : Equiv.Perm α) :
+  Equiv.Perm.sign (f * g) = Equiv.Perm.sign f * Equiv.Perm.sign g
+Equiv.Perm.sign_swap.{u} {α : Type u} [DecidableEq α] [Fintype α] {x y : α} (h : x ≠ y) :
+  Equiv.Perm.sign (Equiv.swap x y) = -1
+Equiv.Perm.support_conj.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {σ τ : Equiv.Perm α} :
+  (σ * τ * σ⁻¹).support = Finset.map (Equiv.toEmbedding σ) τ.support
+Submodule.span_le.{u_1, u_2} {R : Type u_1} {M : Type u_2} [Semiring R] [AddCommMonoid M] [Module R M] {s : Set M}
+  {p : Submodule R M} : Submodule.span R s ≤ p ↔ s ⊆ ↑p
+IsIdempotentElem.Corner.{u_1} {R : Type u_1} {e : R} [Semigroup R] : IsIdempotentElem e → Type u_1
+Subsemigroup.mem_corner_iff.{u_1} {R : Type u_1} {e : R} [Semigroup R] (idem : IsIdempotentElem e) {r : R} :
+  r ∈ Subsemigroup.corner e ↔ e * r = r ∧ r * e = r
+IsSemisimpleRing.ideal_eq_span_idempotent.{u_2} {R : Type u_2} [Ring R] [IsSemisimpleRing R] (I : Ideal R) :
+  ∃ e, IsIdempotentElem e ∧ I = Ideal.span {e}
+TauCeti.permCoxeterSystem (n : ℕ) : CoxeterSystem (CoxeterMatrix.A (n - 1)) (Equiv.Perm (Fin n))
+TauCeti.permCoxeterSystem_simple {n : ℕ} (i : Fin (n - 1)) :
+  (TauCeti.permCoxeterSystem n).simple i = TauCeti.BraidGroup.transposition i
+TauCeti.permCoxeterSystem_wordProd {n : ℕ} (ω : List (Fin (n - 1))) :
+  (TauCeti.permCoxeterSystem n).wordProd ω = (List.map TauCeti.BraidGroup.transposition ω).prod
+TauCeti.permCoxeterSystem_length_eq_card_inversion {n : ℕ} (σ : Equiv.Perm (Fin n)) :
+  (TauCeti.permCoxeterSystem n).length σ = {p | p.1 < p.2 ∧ σ p.2 < σ p.1}.card
+TauCeti.isRightDescent_permCoxeterSystem_iff {n : ℕ} {σ : Equiv.Perm (Fin n)} {i : Fin (n - 1)} :
+  (TauCeti.permCoxeterSystem n).IsRightDescent σ i ↔
+    σ (TauCeti.BraidGroup.strandSucc i) < σ (TauCeti.BraidGroup.strand i)
+TauCeti.isLeftDescent_permCoxeterSystem_iff {n : ℕ} {σ : Equiv.Perm (Fin n)} {i : Fin (n - 1)} :
+  (TauCeti.permCoxeterSystem n).IsLeftDescent σ i ↔
+    σ⁻¹ (TauCeti.BraidGroup.strandSucc i) < σ⁻¹ (TauCeti.BraidGroup.strand i)
+TauCeti.sum_pow_permCoxeterSystem_length.{u_1} {R : Type u_1} [CommSemiring R] (x : R) (n : ℕ) :
+  ∑ σ, x ^ (TauCeti.permCoxeterSystem n).length σ = ∏ d ∈ Finset.Icc 1 n, ∑ j ∈ Finset.range d, x ^ j
+TauCeti.mem_fiberSubgroup.{u_1, u_2} {α : Type u_1} {ι : Type u_2} {f : α → ι} {σ : Equiv.Perm α} :
+  σ ∈ TauCeti.fiberSubgroup f ↔ ∀ (a : α), f (σ a) = f a
+TauCeti.swap_mem_fiberSubgroup.{u_1, u_2} {α : Type u_1} {ι : Type u_2} [DecidableEq α] {f : α → ι} {x y : α}
+  (h : f x = f y) : Equiv.swap x y ∈ TauCeti.fiberSubgroup f
+TauCeti.fiberSubgroup_map_conj.{u_1, u_2, u_3} {α : Type u_1} {ι : Type u_2} {κ : Type u_3} {f : α → ι} {g : α → κ}
+  (e : Equiv.Perm α) (h : ∀ (a b : α), f a = f b ↔ g (e a) = g (e b)) :
+  Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj e)) (TauCeti.fiberSubgroup f) = TauCeti.fiberSubgroup g
+TauCeti.fiberSubgroup_inf.{u_1, u_2, u_3} {α : Type u_1} {ι : Type u_2} {κ : Type u_3} (f : α → ι) (g : α → κ) :
+  TauCeti.fiberSubgroup f ⊓ TauCeti.fiberSubgroup g = TauCeti.fiberSubgroup fun a => (f a, g a)
+TauCeti.fiberSubgroupMulEquivPiPerm.{u_1, u_2} {α : Type u_1} {ι : Type u_2} (f : α → ι) :
+  ↥(TauCeti.fiberSubgroup f) ≃* ((i : ι) → Equiv.Perm { a // f a = i })
+TauCeti.natCard_fiberSubgroup.{u_1, u_2} {α : Type u_1} {ι : Type u_2} [Fintype α] [Fintype ι] [DecidableEq ι]
+  (f : α → ι) : Nat.card ↥(TauCeti.fiberSubgroup f) = ∏ i, {a | f a = i}.card.factorial
+CoxeterSystem.length_map.{u_1, u_2, u_4} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {H : Type u_4} [Group H] (e : W ≃* H) (w : W) : (cs.map e).length (e w) = cs.length w
+CoxeterSystem.isMinimalCosetRep_iff.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {J : Set B} {u : W} : cs.IsMinimalCosetRep J u ↔ ∀ i ∈ J, ¬cs.IsRightDescent u i
+CoxeterSystem.IsMinimalCosetRep.eq_of_inv_mul_mem.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W]
+  {M : CoxeterMatrix B} (cs : CoxeterSystem M W) {J : Set B} {u v : W} (hu : cs.IsMinimalCosetRep J u)
+  (hv : cs.IsMinimalCosetRep J v) (h : u⁻¹ * v ∈ cs.parabolic J) : u = v
+CoxeterSystem.IsMinimalCosetRep.simple_mul_or_exists_eq_mul_simple.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W]
+  {M : CoxeterMatrix B} (cs : CoxeterSystem M W) {J : Set B} {u : W} (hu : cs.IsMinimalCosetRep J u) (i : B) :
+  cs.IsMinimalCosetRep J (cs.simple i * u) ∨ ∃ j ∈ J, cs.simple i * u = u * cs.simple j
+CoxeterSystem.existsUnique_isMinimalCosetRep_mul.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W]
+  {M : CoxeterMatrix B} (cs : CoxeterSystem M W) (J : Set B) (w : W) :
+  ∃! p, cs.IsMinimalCosetRep J p.1 ∧ p.2 ∈ cs.parabolic J ∧ w = p.1 * p.2
+CoxeterSystem.existsUnique_mem_parabolic_mul.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) (J : Set B) (w : W) :
+  ∃! p, p.1 ∈ cs.parabolic J ∧ (∀ i ∈ J, ¬cs.IsLeftDescent p.2 i) ∧ w = p.1 * p.2
+CoxeterSystem.length_mul_of_isMinimalCosetRep.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {J : Set B} {u : W} (hu : cs.IsMinimalCosetRep J u) {v : W} (hv : v ∈ cs.parabolic J) :
+  cs.length (u * v) = cs.length u + cs.length v
+CoxeterSystem.length_mul_of_forall_not_isLeftDescent.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W]
+  {M : CoxeterMatrix B} (cs : CoxeterSystem M W) {J : Set B} {x : W} (hx : x ∈ cs.parabolic J) {v : W}
+  (hv : ∀ i ∈ J, ¬cs.IsLeftDescent v i) : cs.length (x * v) = cs.length x + cs.length v
+CoxeterSystem.minimalCosetRepProdParabolicEquiv.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) (J : Set B) : { u // cs.IsMinimalCosetRep J u } × ↥(cs.parabolic J) ≃ W
+CoxeterSystem.parabolicProdEquiv.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) (J : Set B) : ↥(cs.parabolic J) × { v // ∀ i ∈ J, ¬cs.IsLeftDescent v i } ≃ W
+CoxeterSystem.exists_isReduced_wordProd_eq_of_mem_parabolic.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W]
+  {M : CoxeterMatrix B} (cs : CoxeterSystem M W) {J : Set B} {w : W} (hw : w ∈ cs.parabolic J) :
+  ∃ ω, cs.IsReduced ω ∧ (∀ i ∈ ω, i ∈ J) ∧ cs.wordProd ω = w
+CoxeterSystem.range_parabolicHom.{u_1, u_2, u_3, u_4} {B : Type u_1} {B' : Type u_2} {W : Type u_3} {W' : Type u_4}
+  [Group W] [Group W'] {M : CoxeterMatrix B} {M' : CoxeterMatrix B'} (cs : CoxeterSystem M W)
+  {cs' : CoxeterSystem M' W'} {f : B → B'} (hf : ∀ (i j : B), M.M i j = M'.M (f i) (f j)) :
+  (cs.parabolicHom cs' hf).range = cs'.parabolic (Set.range f)
+CoxeterSystem.length_parabolicHom.{u_1, u_2, u_3, u_4} {B : Type u_1} {B' : Type u_2} {W : Type u_3} {W' : Type u_4}
+  [Group W] [Group W'] {M : CoxeterMatrix B} {M' : CoxeterMatrix B'} (cs : CoxeterSystem M W)
+  {cs' : CoxeterSystem M' W'} {f : B → B'} (hf : ∀ (i j : B), M.M i j = M'.M (f i) (f j)) (w : W) :
+  cs'.length ((cs.parabolicHom cs' hf) w) = cs.length w
+CoxeterSystem.parabolicHom_injective.{u_1, u_2, u_3, u_4} {B : Type u_1} {B' : Type u_2} {W : Type u_3} {W' : Type u_4}
+  [Group W] [Group W'] {M : CoxeterMatrix B} {M' : CoxeterMatrix B'} (cs : CoxeterSystem M W)
+  {cs' : CoxeterSystem M' W'} {f : B → B'} (hf : ∀ (i j : B), M.M i j = M'.M (f i) (f j)) :
+  Function.Injective ⇑(cs.parabolicHom cs' hf)
+TauCeti.existsUnique_reducedWordLift.{u_1, u_2, u_3} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {G : Type u_3} [Monoid G] (f : B → G)
+  (hbraid :
+    ∀ (i j : B),
+      (List.map f (CoxeterSystem.braidWord M i j)).prod = (List.map f (CoxeterSystem.braidWord M j i)).prod) :
+  ∃! F, ∀ (ω : List B), cs.IsReduced ω → F (cs.wordProd ω) = (List.map f ω).prod
+CoxeterSystem.simple_mul_eq_mul_simple_of_length_eq.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W]
+  {M : CoxeterMatrix B} (cs : CoxeterSystem M W) {i j : B} {w : W}
+  (h₁ : cs.length (cs.simple i * w * cs.simple j) = cs.length w)
+  (h₂ : cs.length (cs.simple i * w) = cs.length (w * cs.simple j)) : cs.simple i * w = w * cs.simple j
+TauCeti.TypeAHeckeAlgebra.T_mul_self.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} (i : Fin (n - 1)) :
+  TauCeti.TypeAHeckeAlgebra.T q i * TauCeti.TypeAHeckeAlgebra.T q i = (↑q - ↑q⁻¹) • TauCeti.TypeAHeckeAlgebra.T q i + 1
+TauCeti.TypeAHeckeAlgebra.T_sub_algebraMap_mul_T_add_algebraMap_eq_zero.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ}
+  {n : ℕ} (i : Fin (n - 1)) :
+  (TauCeti.TypeAHeckeAlgebra.T q i - (algebraMap R (TauCeti.TypeAHeckeAlgebra R q n)) ↑q) *
+      (TauCeti.TypeAHeckeAlgebra.T q i + (algebraMap R (TauCeti.TypeAHeckeAlgebra R q n)) ↑q⁻¹) =
+    0
+TauCeti.TypeAHeckeAlgebra.T_braid.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {i j : Fin (n - 1)}
+  (h : ↑i + 1 = ↑j ∨ ↑j + 1 = ↑i) :
+  TauCeti.TypeAHeckeAlgebra.T q i * TauCeti.TypeAHeckeAlgebra.T q j * TauCeti.TypeAHeckeAlgebra.T q i =
+    TauCeti.TypeAHeckeAlgebra.T q j * TauCeti.TypeAHeckeAlgebra.T q i * TauCeti.TypeAHeckeAlgebra.T q j
+TauCeti.TypeAHeckeAlgebra.commute_T.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {i j : Fin (n - 1)}
+  (h : ↑i + 2 ≤ ↑j ∨ ↑j + 2 ≤ ↑i) : Commute (TauCeti.TypeAHeckeAlgebra.T q i) (TauCeti.TypeAHeckeAlgebra.T q j)
+TauCeti.TypeAHeckeAlgebra.lift.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {A : Type u_2} [Semiring A]
+  [Algebra R A] (f : Fin (n - 1) → A) (hself : ∀ (i : Fin (n - 1)), f i * f i = (↑q - ↑q⁻¹) • f i + 1)
+  (hbraid : ∀ {i j : Fin (n - 1)}, ↑i + 1 = ↑j → f i * f j * f i = f j * f i * f j)
+  (hdist : ∀ {i j : Fin (n - 1)}, ↑i + 2 ≤ ↑j → f i * f j = f j * f i) : TauCeti.TypeAHeckeAlgebra R q n →ₐ[R] A
+TauCeti.TypeAHeckeAlgebra.lift_T.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {A : Type u_2} [Semiring A]
+  [Algebra R A] (f : Fin (n - 1) → A) (hself : ∀ (i : Fin (n - 1)), f i * f i = (↑q - ↑q⁻¹) • f i + 1)
+  (hbraid : ∀ {i j : Fin (n - 1)}, ↑i + 1 = ↑j → f i * f j * f i = f j * f i * f j)
+  (hdist : ∀ {i j : Fin (n - 1)}, ↑i + 2 ≤ ↑j → f i * f j = f j * f i) (i : Fin (n - 1)) :
+  (TauCeti.TypeAHeckeAlgebra.lift f hself hbraid hdist) (TauCeti.TypeAHeckeAlgebra.T q i) = f i
+TauCeti.TypeAHeckeAlgebra.hom_ext.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {A : Type u_2} [Semiring A]
+  [Algebra R A] {F G : TauCeti.TypeAHeckeAlgebra R q n →ₐ[R] A}
+  (h : ∀ (i : Fin (n - 1)), F (TauCeti.TypeAHeckeAlgebra.T q i) = G (TauCeti.TypeAHeckeAlgebra.T q i)) : F = G
+TauCeti.TypeAHeckeAlgebra.adjoin_range_T.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} :
+  Algebra.adjoin R (Set.range (TauCeti.TypeAHeckeAlgebra.T q)) = ⊤
+TauCeti.TypeAHeckeAlgebra.val_unitT.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} (i : Fin (n - 1)) :
+  ↑(TauCeti.TypeAHeckeAlgebra.unitT q i) = TauCeti.TypeAHeckeAlgebra.T q i
+TauCeti.TypeAHeckeAlgebra.val_inv_unitT.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} (i : Fin (n - 1)) :
+  ↑(TauCeti.TypeAHeckeAlgebra.unitT q i)⁻¹ =
+    TauCeti.TypeAHeckeAlgebra.T q i - (algebraMap R (TauCeti.TypeAHeckeAlgebra R q n)) (↑q - ↑q⁻¹)
+TauCeti.TypeAHeckeAlgebra.Tw_wordProd.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2} [Group W]
+  (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) {ω : List (Fin (n - 1))} (hω : cs.IsReduced ω) :
+  TauCeti.TypeAHeckeAlgebra.Tw q cs (cs.wordProd ω) = (List.map (TauCeti.TypeAHeckeAlgebra.T q) ω).prod
+TauCeti.TypeAHeckeAlgebra.Tw_mul_Tw.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2} [Group W]
+  (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) {v w : W} (h : cs.length (v * w) = cs.length v + cs.length w) :
+  TauCeti.TypeAHeckeAlgebra.Tw q cs v * TauCeti.TypeAHeckeAlgebra.Tw q cs w = TauCeti.TypeAHeckeAlgebra.Tw q cs (v * w)
+TauCeti.TypeAHeckeAlgebra.isUnit_Tw.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2} [Group W]
+  (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (w : W) : IsUnit (TauCeti.TypeAHeckeAlgebra.Tw q cs w)
+TauCeti.TypeAHeckeAlgebra.T_mul_Tw_of_not_isLeftDescent.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) {w : W} {i : Fin (n - 1)}
+  (h : ¬cs.IsLeftDescent w i) :
+  TauCeti.TypeAHeckeAlgebra.T q i * TauCeti.TypeAHeckeAlgebra.Tw q cs w =
+    TauCeti.TypeAHeckeAlgebra.Tw q cs (cs.simple i * w)
+TauCeti.TypeAHeckeAlgebra.T_mul_Tw_of_isLeftDescent.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) {w : W} {i : Fin (n - 1)}
+  (h : cs.IsLeftDescent w i) :
+  TauCeti.TypeAHeckeAlgebra.T q i * TauCeti.TypeAHeckeAlgebra.Tw q cs w =
+    (↑q - ↑q⁻¹) • TauCeti.TypeAHeckeAlgebra.Tw q cs w + TauCeti.TypeAHeckeAlgebra.Tw q cs (cs.simple i * w)
+TauCeti.TypeAHeckeAlgebra.Tw_mul_T_of_not_isRightDescent.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) {w : W} {i : Fin (n - 1)}
+  (h : ¬cs.IsRightDescent w i) :
+  TauCeti.TypeAHeckeAlgebra.Tw q cs w * TauCeti.TypeAHeckeAlgebra.T q i =
+    TauCeti.TypeAHeckeAlgebra.Tw q cs (w * cs.simple i)
+TauCeti.TypeAHeckeAlgebra.Tw_mul_T_of_isRightDescent.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) {w : W} {i : Fin (n - 1)}
+  (h : cs.IsRightDescent w i) :
+  TauCeti.TypeAHeckeAlgebra.Tw q cs w * TauCeti.TypeAHeckeAlgebra.T q i =
+    (↑q - ↑q⁻¹) • TauCeti.TypeAHeckeAlgebra.Tw q cs w + TauCeti.TypeAHeckeAlgebra.Tw q cs (w * cs.simple i)
+TauCeti.TypeAHeckeAlgebra.basisTw.{u_1, u_2} {R : Type u_1} [CommRing R] (q : Rˣ) {n : ℕ} {W : Type u_2} [Group W]
+  (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) : Module.Basis W R (TauCeti.TypeAHeckeAlgebra R q n)
+TauCeti.TypeAHeckeAlgebra.coe_basisTw.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2} [Group W]
+  (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) :
+  ⇑(TauCeti.TypeAHeckeAlgebra.basisTw q cs) = TauCeti.TypeAHeckeAlgebra.Tw q cs
+TauCeti.TypeAHeckeAlgebra.T_mem_parabolic.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {J : Set (Fin (n - 1))}
+  {i : Fin (n - 1)} (hi : i ∈ J) : TauCeti.TypeAHeckeAlgebra.T q i ∈ TauCeti.TypeAHeckeAlgebra.parabolic q J
+TauCeti.TypeAHeckeAlgebra.Tw_mem_parabolic.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) {J : Set (Fin (n - 1))} {w : W} (hw : w ∈ cs.parabolic J) :
+  TauCeti.TypeAHeckeAlgebra.Tw q cs w ∈ TauCeti.TypeAHeckeAlgebra.parabolic q J
+TauCeti.TypeAHeckeAlgebra.parabolic_mono.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {J J' : Set (Fin (n - 1))}
+  (h : J ⊆ J') : TauCeti.TypeAHeckeAlgebra.parabolic q J ≤ TauCeti.TypeAHeckeAlgebra.parabolic q J'
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_eq_sum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Finite ↥(cs.parabolic J)] [Fintype ↥(cs.parabolic J)] (a : R) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a = ∑ w, a ^ cs.length ↑w • TauCeti.TypeAHeckeAlgebra.Tw q cs ↑w
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mem_parabolic.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Finite ↥(cs.parabolic J)] (a : R) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a ∈ TauCeti.TypeAHeckeAlgebra.parabolic q J
+TauCeti.TypeAHeckeAlgebra.T_mul_parabolicEigenSum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) [Finite ↥(cs.parabolic J)] {a : R}
+  (ha : a * a = (↑q - ↑q⁻¹) * a + 1) {i : Fin (n - 1)} (hi : i ∈ J) :
+  TauCeti.TypeAHeckeAlgebra.T q i * TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a =
+    a • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_T.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) [Finite ↥(cs.parabolic J)] {a : R}
+  (ha : a * a = (↑q - ↑q⁻¹) * a + 1) {i : Fin (n - 1)} (hi : i ∈ J) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a * TauCeti.TypeAHeckeAlgebra.T q i =
+    a • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+TauCeti.TypeAHeckeAlgebra.Tw_mul_parabolicEigenSum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Finite ↥(cs.parabolic J)] {a : R} (ha : a * a = (↑q - ↑q⁻¹) * a + 1) {w : W} (hw : w ∈ cs.parabolic J) :
+  TauCeti.TypeAHeckeAlgebra.Tw q cs w * TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a =
+    a ^ cs.length w • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_mul_Tw.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Finite ↥(cs.parabolic J)] {a : R} (ha : a * a = (↑q - ↑q⁻¹) * a + 1) {w : W} (hw : w ∈ cs.parabolic J) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a * TauCeti.TypeAHeckeAlgebra.Tw q cs w =
+    a ^ cs.length w • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a
+TauCeti.TypeAHeckeAlgebra.isIdempotentElem_smul_parabolicEigenSum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ}
+  {n : ℕ} {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Fintype ↥(cs.parabolic J)] {a : R} (ha : a * a = (↑q - ↑q⁻¹) * a + 1) (h : IsUnit (∑ w, a ^ (2 * cs.length ↑w))) :
+  IsIdempotentElem (↑h.unit⁻¹ • TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a)
+TauCeti.permCoxeterSystem_parabolic_blockParabolicSet (k l : ℕ) :
+  (TauCeti.permCoxeterSystem (k + l)).parabolic (TauCeti.blockParabolicSet k l) = (Equiv.Perm.finSumPermHom k l).range
+TauCeti.isMinimalCosetRep_blockParabolicSet_iff {k l : ℕ} {d : Equiv.Perm (Fin (k + l))} :
+  (TauCeti.permCoxeterSystem (k + l)).IsMinimalCosetRep (TauCeti.blockParabolicSet k l) d ↔
+    (StrictMono fun i => d (Fin.castAdd l i)) ∧ StrictMono fun j => d (Fin.natAdd k j)
+TauCeti.eq_of_isMinimalCosetRep_blockParabolicSet {k l : ℕ} {d₁ d₂ : Equiv.Perm (Fin (k + l))}
+  (hd₁ : (TauCeti.permCoxeterSystem (k + l)).IsMinimalCosetRep (TauCeti.blockParabolicSet k l) d₁)
+  (hd₂ : (TauCeti.permCoxeterSystem (k + l)).IsMinimalCosetRep (TauCeti.blockParabolicSet k l) d₂)
+  (h : ∀ (x : Fin (k + l)), ↑((Equiv.symm d₁) x) < k ↔ ↑((Equiv.symm d₂) x) < k) : d₁ = d₂
+ParabolicOrbitTableClassification (n : ℕ) :
+  let G := Equiv.Perm (Fin n);
+  have fiberSize := fun {ι} [DecidableEq ι] f i => {p | f p = i}.card;
+  have block := fun {m} α hα p => ((finSigmaFinEquiv.trans (finCongr hα)).symm p).fst;
+  let young := fun {m} α hα => TauCeti.fiberSubgroup (block α hα);
+  let cosets := fun H => G ⧸ H;
+  let doubleCosets := fun H K => MulAction.orbitRel.Quotient (↥H) (cosets K);
+  have doubleCoset := fun H K σ => ⟦↑σ⟧;
+  have label := fun {m} α hα q => ↑((TauCeti.quotientFiberSubgroupEquiv (block α hα)) q);
+  (∀ (m : ℕ) (α : Fin m → ℕ) (hα : Finset.univ.sum α = n),
+      let OrderedPartitions := { f // ∀ (i : Fin m), fiberSize f i = α i };
+      ∃ e b, ∀ (q : cosets (young α hα)), ↑(e q) = label α hα q ∧ b (e q) = MonoidAlgebra.single q 1) ∧
+    ∀ (r s t : ℕ) (α : Fin r → ℕ) (β : Fin s → ℕ) (γ : Fin t → ℕ) (hα : Finset.univ.sum α = n)
+      (hβ : Finset.univ.sum β = n) (hγ : Finset.univ.sum γ = n),
+      let X := cosets (young α hα);
+      let Y := cosets (young β hβ);
+      let Z := cosets (young γ hγ);
+      have pairLabels := fun x y p => (label α hα x p, label β hβ y p);
+      have cellLabels := fun u p => (label α hα u.1 p, label β hβ u.2.1 p, label γ hγ u.2.2 p);
+      have pairTable := fun x y i j => fiberSize (pairLabels x y) (i, j);
+      have table := fun u i j k => fiberSize (cellLabels u) (i, j, k);
+      let PairTables := { B // (∀ (i : Fin r), Finset.univ.sum (B i) = α i) ∧ ∀ (j : Fin s), ∑ i, B i j = β j };
+      let Tables :=
+        { A //
+          (∀ (i : Fin r), ∑ j, Finset.univ.sum (A i j) = α i) ∧
+            (∀ (j : Fin s), ∑ i, Finset.univ.sum (A i j) = β j) ∧ ∀ (k : Fin t), ∑ i, ∑ j, A i j k = γ k };
+      let Orbits := MulAction.orbitRel.Quotient G (X × Y × Z);
+      (∃ e, ∀ (u : X × Y × Z), ↑(e ⟦u⟧) = table u) ∧
+        (∀ (u : X × Y × Z),
+            have H := TauCeti.fiberSubgroup (cellLabels u);
+            MulAction.stabilizer G u = H ∧
+              Nonempty (↥H ≃* ((c : Fin r × Fin s × Fin t) → Equiv.Perm { p // cellLabels u p = c }))) ∧
+          (∃ e, ∀ (σ : G), ↑(e (doubleCoset (young α hα) (young β hβ) σ)) = pairTable ↑1 ↑σ) ∧
+            ∀ (x : X) (y : Y),
+              have H := TauCeti.fiberSubgroup (pairLabels x y);
+              let Refinements :=
+                { A //
+                  (∀ (i : Fin r) (j : Fin s), Finset.univ.sum (A i j) = pairTable x y i j) ∧
+                    ∀ (k : Fin t), ∑ i, ∑ j, A i j k = γ k };
+              MulAction.stabilizer G (x, y) = H ∧ ∃ e, ∀ (σ : G), ↑(e (doubleCoset H (young γ hγ) σ)) = table (x, y, ↑σ)
+ModuleTensorUniversalProperty.{u, v, w, z} (R : Type u) (M : Type v) (N : Type w) [Ring R] [AddCommGroup M]
+  [AddCommGroup N] [Module Rᵐᵒᵖ M] [Module R N] :
+  let F := M × N →₀ ℤ;
+  have gen := fun p => Finsupp.single p 1;
+  have H :=
+    AddSubgroup.closure
+      {x |
+        (∃ m m' n, x = gen (m + m', n) - gen (m, n) - gen (m', n)) ∨
+          (∃ m n n', x = gen (m, n + n') - gen (m, n) - gen (m, n')) ∨
+            ∃ r m n, x = gen (MulOpposite.op r • m, n) - gen (m, r • n)};
+  let T := F ⧸ H;
+  have τ := fun p => (QuotientAddGroup.mk' H) (gen p);
+  ((∀ (m m' : M) (n : N), τ (m + m', n) = τ (m, n) + τ (m', n)) ∧
+      (∀ (m : M) (n n' : N), τ (m, n + n') = τ (m, n) + τ (m, n')) ∧
+        ∀ (r : R) (m : M) (n : N), τ (MulOpposite.op r • m, n) = τ (m, r • n)) ∧
+    ∀ (A : Type z) [inst : AddCommGroup A],
+      let Bal :=
+        { b //
+          (∀ (m m' : M) (n : N), b (m + m', n) = b (m, n) + b (m', n)) ∧
+            (∀ (m : M) (n n' : N), b (m, n + n') = b (m, n) + b (m, n')) ∧
+              ∀ (r : R) (m : M) (n : N), b (MulOpposite.op r • m, n) = b (m, r • n) };
+      (∀ (b : Bal), ∃! lift, ∀ (m : M) (n : N), lift (τ (m, n)) = ↑b (m, n)) ∧
+        ∃ e, ∀ (f : T →+ A) (p : M × N), ↑(e f) p = f (τ p)
+OwnerReuse.regularSourceDot.{u} {U : Type u} [Group U] {G : Subgroup U} (a : MackeyDiagrams.ConjEmbedding ⊥ G)
+  (g : ↥G) : MackeyDiagrams.Dot a a
+OwnerReuse.owner_regular_dot_connection.{u, v} {U : Type u} [Group U] {G : Subgroup U} {R : Type v} [CommSemiring R]
+  (a : MackeyDiagrams.ConjEmbedding ⊥ G) (g x : ↥G) (c : R) :
+  (MackeyDiagrams.DotLabel.upDrawing (Finsupp.single (OwnerReuse.regularSourceDot a g) c)).interpret.eval.toLinearMap
+      (Finsupp.single x 1) =
+    c • Finsupp.single (x * g) 1
+MackeyDiagrams.Dot.evalUp_apply.{u_1, u_2} {U : Type u_1} [Group U] {H G : Subgroup U}
+  {a b : MackeyDiagrams.ConjEmbedding H G} (R : Type u_2) [CommSemiring R] (d : MackeyDiagrams.Dot a b)
+  (x : MonoidAlgebra R ↥G) : (MackeyDiagrams.Dot.evalUp R d) x = x * MonoidAlgebra.single d.element 1
+MackeyDiagrams.DotLabel.upDrawing_basis.{u, v} {U : Type u} [Group U] {H G : Subgroup U} {R : Type v} [CommSemiring R]
+  {a b : MackeyDiagrams.ConjEmbedding H G} (label : MackeyDiagrams.DotLabel R a b) (x : ↥G) :
+  label.upDrawing.interpret.eval.toLinearMap (Finsupp.single x 1) =
+    (List.map (fun d => label d • Finsupp.single (x * d.element) 1) label.support.toList).sum
+MackeyDiagrams.DotLabel.upDrawing_compose.{u, v} {U : Type u} [Group U] {H G : Subgroup U} {R : Type v} [CommSemiring R]
+  {a b c : MackeyDiagrams.ConjEmbedding H G} (first : MackeyDiagrams.DotLabel R a b)
+  (second : MackeyDiagrams.DotLabel R b c) :
+  (first.upDrawing.vertical second.upDrawing).interpret.eval = (first.compose second).upDrawing.interpret.eval
+MackeyDiagrams.orthogonalDirectSum.{u, v, w} {R : Type v} [CommSemiring R] {J : Type w} {V : Type u} [AddCommMonoid V]
+  [Module R V] {W : J → Type u} [(j : J) → AddCommMonoid (W j)] [(j : J) → Module R (W j)] (inc : (j : J) → W j →ₗ[R] V)
+  (proj : (j : J) → V →ₗ[R] W j) (finite : ∀ (x : V), (Function.support fun j => (inc j) ((proj j) x)).Finite)
+  (sum : ∀ (x : V), x = ∑ j ∈ ⋯.toFinset, (inc j) ((proj j) x))
+  (diagonal : ∀ (j : J) (y : W j), (proj j) ((inc j) y) = y)
+  (offDiagonal : ∀ (i j : J), i ≠ j → ∀ (y : W i), (proj j) ((inc i) y) = 0) : V ≃ₗ[R] Π₀ (j : J), W j
+MackeyDiagrams.Biset.Hom.sum_partition_projections.{u, v, w} {K H : Type u} [Group K] [Group H] {R : Type v}
+  [CommSemiring R] {Y : MackeyDiagrams.Biset K H} {J : Type w} (X : J → MackeyDiagrams.Biset K H)
+  (f : (i : J) → (X i).carrier → Y.carrier)
+  (equivariant : ∀ (i : J) (g : K × H) (z : (X i).carrier), f i ((X i).act g z) = Y.act g (f i z))
+  (finite : ∀ (i : J) (y : Y.carrier), {z | f i z = y}.Finite) (injective : ∀ (i : J), Function.Injective (f i))
+  (partition : ∀ (y : Y.carrier), ∃! i, y ∈ Set.range (f i)) (x : Y.carrier →₀ R) :
+  have term := fun i =>
+    ((MackeyDiagrams.Biset.Hom.transfer R (f i) ⋯ ⋯).vertical (MackeyDiagrams.Biset.Hom.ofFunction (f i) ⋯)).toLinearMap
+      x;
+  ∃ (h : (Function.support term).Finite), x = ∑ i ∈ h.toFinset, term i
+Finset.orderIsoOfFin.{u_1} {α : Type u_1} [LinearOrder α] (s : Finset α) {k : ℕ} (h : s.card = k) : Fin k ≃o ↥s
+CoxeterSystem.map_simple.{u_1, u_3, u_4} {B : Type u_1} {W : Type u_3} {H : Type u_4} [Group W] [Group H]
+  {M : CoxeterMatrix B} (cs : CoxeterSystem M W) (e : W ≃* H) (i : B) : (cs.map e).simple i = e (cs.simple i)
+CoxeterSystem.length_simple.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) (i : B) : cs.length (cs.simple i) = 1
+finrank_eq_one_iff_of_ne_zero'.{u, v} {K : Type u} {V : Type v} [DivisionRing K] [AddCommGroup V] [Module K V] (v : V)
+  (nz : v ≠ 0) : Module.finrank K V = 1 ↔ ∀ (w : V), ∃ c, c • v = w
+finrank_span_singleton.{u, v} {K : Type u} {V : Type v} [DivisionRing K] [AddCommGroup V] [Module K V] {v : V}
+  (hv : v ≠ 0) : Module.finrank K ↥(K ∙ v) = 1
+Submodule.span_induction.{u_1, u_2} {R : Type u_1} {M : Type u_2} [Semiring R] [AddCommMonoid M] [Module R M]
+  {s : Set M} {p : (x : M) → x ∈ Submodule.span R s → Prop} (mem : ∀ (x : M) (h : x ∈ s), p x ⋯) (zero : p 0 ⋯)
+  (add : ∀ (x y : M) (hx : x ∈ Submodule.span R s) (hy : y ∈ Submodule.span R s), p x hx → p y hy → p (x + y) ⋯)
+  (smul : ∀ (a : R) (x : M) (hx : x ∈ Submodule.span R s), p x hx → p (a • x) ⋯) {x : M} (hx : x ∈ Submodule.span R s) :
+  p x hx
+Module.Basis.constr.{u_5, u_7, u_8, u_9, u_10} {M' : Type u_5} [AddCommMonoid M'] {ι : Type u_7} {R : Type u_8}
+  {M : Type u_9} [Semiring R] [AddCommMonoid M] [Module R M] (b : Module.Basis ι R M) [Module R M'] (S : Type u_10)
+  [Semiring S] [Module S M'] [SMulCommClass R S M'] : (ι → M') ≃ₗ[S] M →ₗ[R] M'
+RingQuot.liftAlgHom.{uS, uA, u₄} (S : Type uS) [CommSemiring S] {A : Type uA} [Semiring A] [Algebra S A] {B : Type u₄}
+  [Semiring B] [Algebra S B] {s : A → A → Prop} : { f // ∀ ⦃x y : A⦄, s x y → f x = f y } ≃ (RingQuot s →ₐ[S] B)
+CoxeterSystem.length_eq_of_simple_eq.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {M' : CoxeterMatrix B} (cs' : CoxeterSystem M' W) (h : ∀ (i : B), cs.simple i = cs'.simple i)
+  (w : W) : cs.length w = cs'.length w
+CoxeterSystem.parabolic_le_iff.{u_1, u_2} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {J : Set B} {H : Subgroup W} : cs.parabolic J ≤ H ↔ ∀ i ∈ J, cs.simple i ∈ H
+CoxeterSystem.heckeLeftMul.{u_1, u_2, u_3} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {R : Type u_3} [CommSemiring R] (c : R) (i : B) : Module.End R (W →₀ R)
+CoxeterSystem.heckeRightMul.{u_1, u_2, u_3} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {R : Type u_3} [CommSemiring R] (c : R) (i : B) : Module.End R (W →₀ R)
+CoxeterSystem.commute_heckeLeftMul_heckeRightMul.{u_1, u_2, u_3} {B : Type u_1} {W : Type u_2} [Group W]
+  {M : CoxeterMatrix B} (cs : CoxeterSystem M W) {R : Type u_3} [CommSemiring R] (c : R) (i j : B) :
+  Commute (cs.heckeLeftMul c i) (cs.heckeRightMul c j)
+CoxeterSystem.ext_of_commute_heckeRightMul.{u_1, u_2, u_3} {B : Type u_1} {W : Type u_2} [Group W] {M : CoxeterMatrix B}
+  (cs : CoxeterSystem M W) {R : Type u_3} [CommSemiring R] {c : R} {f g : Module.End R (W →₀ R)}
+  (hf : ∀ (j : B), Commute f (cs.heckeRightMul c j)) (hg : ∀ (j : B), Commute g (cs.heckeRightMul c j))
+  (h : f (Finsupp.single 1 1) = g (Finsupp.single 1 1)) : f = g
+TauCeti.TypeAHeckeAlgebra.parabolicCosetEquivRight.{u_1, u_2} {R : Type u_1} [CommRing R] (q : Rˣ) {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) :
+  ({ d // cs.IsMinimalCosetRep J d } →₀ ↥(TauCeti.TypeAHeckeAlgebra.parabolic q J)) ≃ₗ[R]
+    TauCeti.TypeAHeckeAlgebra R q n
+TauCeti.TypeAHeckeAlgebra.parabolicCosetEquiv.{u_1, u_2} {R : Type u_1} [CommRing R] (q : Rˣ) {n : ℕ} {W : Type u_2}
+  [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1))) :
+  ({ d // ∀ i ∈ J, ¬cs.IsLeftDescent d i } →₀ ↥(TauCeti.TypeAHeckeAlgebra.parabolic q J)) ≃ₗ[R]
+    TauCeti.TypeAHeckeAlgebra R q n
+MackeyDiagrams.IndexedDrawing.eval_apply.{u, v, w} {U : Type u} [Group U] {K H : Subgroup U} {R : Type v}
+  [CommSemiring R] {p q : MackeyDiagrams.Word K H} {ι : Type w} (d : MackeyDiagrams.IndexedDrawing R p q ι)
+  (x : p.basis.carrier →₀ R) : d.eval x = ∑ i ∈ d.indices, (d.summand i).interpret.eval.toLinearMap x
+MackeyDiagrams.DotLabel.eval_upDrawing.{u, v} {U : Type u} [Group U] {H G : Subgroup U} {R : Type v} [CommSemiring R]
+  {a b : MackeyDiagrams.ConjEmbedding H G} (label : MackeyDiagrams.DotLabel R a b) :
+  label.upDrawing.interpret.eval = (MackeyDiagrams.Diagram.linearUpDot label).eval
+Finsupp.curryLinearEquiv.{u_8, u_9, u_10, u_11} {α : Type u_8} {β : Type u_9} (R : Type u_10) {M : Type u_11}
+  [Semiring R] [AddCommMonoid M] [Module R M] : (α × β →₀ M) ≃ₗ[R] α →₀ β →₀ M
+AddMonoidAlgebra.single_mul_single.{u_1, u_4} {R : Type u_1} {M : Type u_4} [Semiring R] [Add M] (m₁ m₂ : M)
+  (r₁ r₂ : R) :
+  AddMonoidAlgebra.single m₁ r₁ * AddMonoidAlgebra.single m₂ r₂ = AddMonoidAlgebra.single (m₁ + m₂) (r₁ * r₂)
+Module.Basis.constr_basis.{u_5, u_7, u_8, u_9, u_10} {M' : Type u_5} [AddCommMonoid M'] {ι : Type u_7} {R : Type u_8}
+  {M : Type u_9} [Semiring R] [AddCommMonoid M] [Module R M] (b : Module.Basis ι R M) [Module R M'] (S : Type u_10)
+  [Semiring S] [Module S M'] [SMulCommClass R S M'] (f : ι → M') (i : ι) : ((b.constr S) f) (b i) = f i

@@ -1,0 +1,2 @@
+import FusedCentrality.HeckeStandardBasisMultiplication
+#print axioms HeckeStandardBasisMultiplication

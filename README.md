@@ -24,7 +24,6 @@ graph TD
   FusedAntisymmetrizerIdentification["Positive braid lift and the<br/>source fused antisymmetrizer"]
   BlockParameterUnits["Units from the block denominators"]
   ParabolicDoubleCosetMatrices["Parabolic double-coset matrices<br/>and block intersections"]
-  RightCosetShuffleDichotomy["Minimal right-coset shuffles and<br/>the pair/fixed-coset dichotomy"]
   ParabolicLengthAdditiveDecomposition["Length-additive parabolic<br/>decomposition and minimal<br/>representatives"]
   MackeyCollisionCancellation["Mackey collision cancellation"]
   CollisionSimpleIntertwining["Length-additive simple<br/>intertwining at a collision"]
@@ -34,6 +33,7 @@ graph TD
   InverseLiftLengthTriangularity["Strict length bound for the<br/>difference of the inverse lifts"]
   SurvivingParabolicIntersection["Surviving parabolic intersection<br/>and its right-coset<br/>representatives"]
   SurvivingNormSummand["Evaluation of an individual<br/>surviving norm summand"]
+  ParabolicCurlPoincareIndex["Weighted transversal count and<br/>closed parabolic curl index"]
   TypeACoxeterPresentationAndLength["Type-A Coxeter presentation and<br/>inversion length"]
   ParabolicMinimalRepresentatives["Unique one-sided parabolic coset<br/>minima and length additivity"]
   ParabolicHeckeSubalgebra["Parabolic Hecke subalgebras,<br/>induction, and restriction"]
@@ -46,8 +46,6 @@ graph TD
   ParabolicAntisymmetrizer --> FusedAntisymmetrizerIdentification
   UniqueCollisionFreeDoubleCoset --> FusedAntisymmetrizerIdentification
   TypeACoxeterPresentationAndLength --> ParabolicDoubleCosetMatrices
-  TypeACoxeterPresentationAndLength --> RightCosetShuffleDichotomy
-  ParabolicMinimalRepresentatives --> RightCosetShuffleDichotomy
   ParabolicDoubleCosetMatrices --> ParabolicLengthAdditiveDecomposition
   ParabolicMinimalRepresentatives --> ParabolicLengthAdditiveDecomposition
   ParabolicHeckeSubalgebra --> ParabolicLengthAdditiveDecomposition
@@ -64,9 +62,12 @@ graph TD
   UniqueCollisionFreeDoubleCoset --> SurvivingParabolicIntersection
   InverseReplacementAfterSandwich --> SurvivingNormSummand
   SurvivingParabolicIntersection --> SurvivingNormSummand
+  SurvivingParabolicIntersection --> ParabolicCurlPoincareIndex
   HeckeStandardBasisMultiplication --> ParabolicHeckeSubalgebra
   BalancedTensorUniversalProperty --> ParabolicHeckeSubalgebra
 ```
+
+[Proof dependency graph](proof-graph.json) includes exact Lean suppliers and coverage.
 
 ## External proofs
 

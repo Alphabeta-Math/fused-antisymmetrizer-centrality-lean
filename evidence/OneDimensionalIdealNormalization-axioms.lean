@@ -1,0 +1,2 @@
+import FusedCentrality.OneDimensionalIdealNormalization
+#print axioms OneDimensionalIdealNormalization
