@@ -1,9 +1,12 @@
 # English–Lean correspondence
 
-This map covers all 29 main endpoints inventoried from the English manuscript,
-plus four shared prerequisites. All 33 have accepted endpoint reviews, native
-compilation and standard-axiom checks, and final same-coordinator graph coverage.
-The exact records are `state.json`, the compiler receipts and `proof-graph.json`.
+The first table covers all 29 main endpoints inventoried from the historical
+centrality-only manuscript, plus four shared prerequisites. All33 retain their
+accepted endpoint reviews, native compilation and standard-axiom checks. Their
+completed graph evidence is preserved in [the immutable baseline](../provenance/centrality-baseline/proof-graph.json).
+The combined manuscript adds the ten endpoints mapped below; its final graph
+verification remains pending. Current proof credit is in state.json and the
+individual compiler receipts.
 The main statement uses the actual presentation-defined type-A Hecke algebra,
 positive block sizes, a unit q and the unit block denominator. Its conclusion
 is centrality of the specified element in the idempotent corner.
@@ -37,5 +40,50 @@ from `FOUNDATIONS.md`.
 The abstract’s mechanism corresponds to the central norm, collision and exact
 compression endpoints. The factor is precisely `∏i [ki]q²`. The lift and inverse
 endpoints distinguish the algebra inverse from the positive reversed lift.
-The source-scoped submission concerns CP Conjecture9.3; it does not certify the
-separate ideal-generation question summarized by the catalogue entry.
+That historical centrality-only submission preparation concerns CP Conjecture9.3.
+The current target is the original CP Conjecture9.2 ideal-generation question;
+its PR remains withheld until the full statement and required verification close.
+
+
+## Combined manuscript: original kernel-generation target
+
+The following status is a checkpoint after five additional endpoints compiled.
+Each listed compiled endpoint has a successful native build, a matching retained
+artifact hash and a recursive audit containing only propext, Classical.choice
+and Quot.sound. All ten translations passed two independent endpoint reviews.
+The full theorem and the final combined proof graph remain pending.
+
+| Combined English location | Lean endpoint | Native proof status |
+|---|---|---|
+| §7.1, equation (11), p.7 | [HeckeCanonicalTraceDuality](../FusedCentrality/HeckeCanonicalTraceDuality.lean) | Compiled and axiom-checked |
+| §7.1, trace-weight argument, pp.7–8 | [SplitSymmetricTraceWeights](../FusedCentrality/SplitSymmetricTraceWeights.lean) | Compiled and axiom-checked |
+| Lemma7.1, p.8 | [MatrixUnitHigmanTrace](../FusedCentrality/MatrixUnitHigmanTrace.lean) | Compiled and axiom-checked |
+| Lemma7.2, p.8 | RelativeNormCharacterFormula | Proof authoring active |
+| §7.2, sign normalization before equation (12), p.9 | SignSchurNormalization | Pending |
+| Lemma7.3, p.9 | [FirstColumnSignRestriction](../FusedCentrality/FirstColumnSignRestriction.lean) | Compiled and axiom-checked |
+| Proposition7.4, p.9 | MinimalKernelSpectrum | Pending |
+| Theorem7.5, pp.9–10 | MinimalKernelGeneration | Pending |
+| Lemma7.6, pp.10–11 | [SortedHorizontalStripPredecessor](../FusedCentrality/SortedHorizontalStripPredecessor.lean) | Compiled and axiom-checked |
+| Theorem1.2, p.2; final proof, p.11 | FullKernelGeneration | Pending |
+
+Proof-method correspondence is explicit. The trace-weight and Higman endpoints
+follow the matrix-unit expansion and trace-dual evaluation. The latter reuses
+the two previously checked MatrixCasimir proof bodies unchanged, preserving
+revision, source hash and attribution in comments and the external-source ledger.
+Canonical trace duality uses the exact compiled canonical-trace declarations;
+its new disjoint-block calculation checks the PBW lifts and tensor trace directly.
+The predecessor proof follows the manuscript's greedy construction and corrected
+plateau transfer. It also exports SortedStrip.greedy for the later visibility
+argument; this helper is not another main target.
+
+First-column restriction emulates the manuscript's seminormal-coordinate and
+column-deletion proof. Its local implementation identifies the common sign
+coordinates using the compiled additive Murphy recursion and diagonal action,
+instead of iterating one-box restriction and irreducibility. This avoids building
+intermediate slice isomorphisms and remains valid at q²=1. The essential reduction
+is unchanged: sign vectors are supported exactly on tableaux whose first r labels
+fill the first column; deleting that column preserves the tail axial distances
+and yields the actual intertwiner. The source comments at sign_murphy and
+tail_intertwines, and the external-source ledger, record the adaptation and
+suppliers. Final same-coordinator inspection of the actual compiled links is
+still required.

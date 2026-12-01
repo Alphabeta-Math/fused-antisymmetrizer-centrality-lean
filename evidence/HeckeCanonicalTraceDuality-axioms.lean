@@ -1,0 +1,2 @@
+import FusedCentrality.HeckeCanonicalTraceDuality
+#print axioms HeckeCanonicalTraceDuality

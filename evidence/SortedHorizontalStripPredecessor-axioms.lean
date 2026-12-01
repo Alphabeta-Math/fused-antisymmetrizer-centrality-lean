@@ -1,0 +1,2 @@
+import FusedCentrality.SortedHorizontalStripPredecessor
+#print axioms SortedHorizontalStripPredecessor

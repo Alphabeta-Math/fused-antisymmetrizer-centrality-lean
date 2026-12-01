@@ -1,0 +1,9 @@
+import MatrixCasimir
+import Mathlib.LinearAlgebra.Matrix.StdBasis
+import FusedCentrality.SplitSymmetricTraceWeights
+#check FusedKernelExploration.matrixUnitCasimir
+#check FusedKernelExploration.traceMatrixUnits
+#check Matrix.stdBasis_eq_single
+#check SplitSymmetricTraceWeights
+#print axioms FusedKernelExploration.matrixUnitCasimir
+#print axioms FusedKernelExploration.traceMatrixUnits

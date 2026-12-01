@@ -1,0 +1,2 @@
+import FusedCentrality.FirstColumnSignRestriction
+#print axioms FirstColumnSignRestriction

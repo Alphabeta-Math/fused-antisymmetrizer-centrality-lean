@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-01T16:05:18.859835+00:00",
+  "utc": "2026-12-01T16:13:20.342459+00:00",
   "ownerInstruction": "continuously supervise",
   "controller": "fused-kernel-workflow-20261202.service",
   "supervisionTimer": "fused-kernel-supervision-20261202.timer",
@@ -16,14 +16,18 @@
     "FullKernelGeneration"
   ],
   "newKernelProofCredit": [
-    "SplitSymmetricTraceWeights"
+    "HeckeCanonicalTraceDuality",
+    "SplitSymmetricTraceWeights",
+    "MatrixUnitHigmanTrace",
+    "FirstColumnSignRestriction",
+    "SortedHorizontalStripPredecessor"
   ],
   "prHold": true,
   "scope": "Continuous local supervision of original Conjecture9.2, native Steps3\u20134 and final verification artifacts.",
-  "phase": "Native Step4 authoring active; first new endpoint compiled and axiom-checked",
+  "phase": "Native Step4 active; five new endpoints compiled and axiom-checked",
   "proofMethod": "Replicate available correct English proofs where possible; otherwise emulate/adapt where necessary with reasons. Reuse existing verified Lean.",
   "workflowPolicyCommit": "e0b2e56765",
-  "provedEndpoints": 34,
+  "provedEndpoints": 38,
   "plannedEndpoints": 43,
   "graphVerified": false
 }

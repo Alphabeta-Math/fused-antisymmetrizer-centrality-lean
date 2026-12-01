@@ -1,0 +1,34 @@
+{
+  "source_sha256": "c09e7757f70569c25173d9b07619b7f6a57d696da851e8d787f6fff228edb209",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/lean-workflow-workspaces/kernel/FusedCentrality/SortedHorizontalStripPredecessor.olean",
+      "FusedCentrality/SortedHorizontalStripPredecessor.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean",
+      "-j1",
+      "evidence/SortedHorizontalStripPredecessor-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'SortedHorizontalStripPredecessor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "1982057f2f10eda00f466be7feaa0d80ed9057511bed71810d57bc6c29819ac2",
+  "olean_sha256": "44c7d9a0822a2d636834b63b7e83979bc9dfc7834112b1bfa19185075e7407ff"
+}

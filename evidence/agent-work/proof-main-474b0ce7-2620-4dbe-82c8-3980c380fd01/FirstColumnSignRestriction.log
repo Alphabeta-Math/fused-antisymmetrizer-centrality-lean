@@ -1,0 +1,23 @@
+'FirstColumnSignRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+{
+  "lean": "leanprover/lean4:v4.37.0-rc1",
+  "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "TauCeti": "91605393c18907b1fc127e1cd437538ba3767ebd",
+  "imports": [
+    "TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Young.PermutationModule",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Basic",
+    "TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization",
+    "TauCeti.Combinatorics.Young.StandardTableau.Reading",
+    "OwnerReuse.PreparedSuppliers",
+    "OwnerReuse.ParabolicOrbitTableClassification",
+    "FusedCentrality.ParabolicAntisymmetrizer"
+  ],
+  "supplierOleanSha256": "019d10fc7f6228eefbf08b2a1d59f7c3188f49fcc13e5be197514cb67533bf8e",
+  "sourceSha256": "b8e1593a096d93d490d7b4ebc689d003e5544ace4609014f50f7ff95b1288cc8",
+  "oleanSha256": "d341565f24c005118e8c53ce6f3a42a1a2d490e75f49bc0437778db238119b92",
+  "buildExit": 0,
+  "compiledImportAxiomAuditExit": 0
+}

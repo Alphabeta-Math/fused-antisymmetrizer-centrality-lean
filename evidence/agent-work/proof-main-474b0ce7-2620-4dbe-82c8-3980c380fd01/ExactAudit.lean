@@ -1,0 +1,3 @@
+import FirstColumnSignRestriction
+
+#print axioms FirstColumnSignRestriction

@@ -1,0 +1,3 @@
+import HeckeCanonicalTraceDuality
+
+#print axioms HeckeCanonicalTraceDuality

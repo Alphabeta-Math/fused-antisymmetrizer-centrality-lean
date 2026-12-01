@@ -2785,7 +2785,7 @@ Files: [reviewed translation](translations/BalancedTensorUniversalProperty.json)
 
 ## HeckeCanonicalTraceDuality: Canonical Hecke trace, exact dual bases and nondegeneracy
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2854,7 +2854,7 @@ Immediate internal dependencies: HeckeStandardBasisMultiplication.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TauCetiKernel_canonicalTrace_Tw, TauCetiKernel_canonicalTrace_Tw_mul_Tw, TauCetiKernel_canonicalTrace_mul_comm, TauCetiKernel_forall_canonicalTrace_mul_eq_zero_iff, TauCetiKernel_castAdd_T, TauCetiKernel_natAdd_T, TauCetiKernel_commute_castAdd_natAdd, TauCetiKernel_finSumPerm_transposition_one, TauCetiKernel_finSumPerm_one_transposition, TauCetiKernel_permCoxeterSystem_simple, TauCetiKernel_permCoxeterSystem_length_finSumPerm, TauCetiKernel_Tw_wordProd, TauCetiKernel_Tw_mul_Tw, TauCetiKernel_coe_basisTw, TauCetiKernel_finSumPerm_mul, TauCetiKernel_finSumPermHom_apply, TauCetiKernel_finSumPermHom_injective, TauCetiKernel_finSumPerm_one (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/HeckeCanonicalTraceDuality.json), [proof](FusedCentrality/HeckeCanonicalTraceDuality.lean), [compilation evidence](evidence/HeckeCanonicalTraceDuality-compile.json).
 
@@ -2910,7 +2910,7 @@ Files: [reviewed translation](translations/SplitSymmetricTraceWeights.json), [pr
 
 ## MatrixUnitHigmanTrace: Matrix-unit evaluation of the closed trace coupon
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2984,7 +2984,7 @@ Immediate internal dependencies: SplitSymmetricTraceWeights.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: AlphabetaMatrixUnitTracePairing, AlphabetaMatrixUnitCasimir, MathlibSplitTraceStdBasisSingle (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/MatrixUnitHigmanTrace.json), [proof](FusedCentrality/MatrixUnitHigmanTrace.lean), [compilation evidence](evidence/MatrixUnitHigmanTrace-compile.json).
 
@@ -3286,7 +3286,7 @@ Files: [reviewed translation](translations/SignSchurNormalization.json), [proof]
 
 ## FirstColumnSignRestriction: First-column sign restriction and multiplicity one
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3425,7 +3425,7 @@ Immediate internal dependencies: ParabolicAntisymmetrizer.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TauCetiKernelPrefixParabolicRange, TauCetiKernelPrefixReducedWords, TauCetiKernelPrefixHeckeWord, TauCetiKernelPrefixEigenSum, TauCetiKernelSignPoincare, TauCetiKernelAdditiveMurphyRecursion, TauCetiKernelAdditiveContent, TauCetiKernelSeminormalMurphy, TauCetiKernelSeminormalGenerators, TauCetiKernelTableauContentSwap, TauCetiKernelColumnExtendByZero (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/FirstColumnSignRestriction.json), [proof](FusedCentrality/FirstColumnSignRestriction.lean), [compilation evidence](evidence/FirstColumnSignRestriction-compile.json).
 
@@ -3789,7 +3789,7 @@ Files: [reviewed translation](translations/MinimalKernelGeneration.json), [proof
 
 ## SortedHorizontalStripPredecessor: A forbidden predecessor survives in the decreasing block tower
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3894,7 +3894,7 @@ Immediate internal dependencies: none.
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: KernelMathlibYoungDiagramFromRows, KernelMathlibYoungDiagramRowCardinality (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/SortedHorizontalStripPredecessor.json), [proof](FusedCentrality/SortedHorizontalStripPredecessor.lean), [compilation evidence](evidence/SortedHorizontalStripPredecessor-compile.json).
 
