@@ -1,0 +1,580 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype,tikz}
+\usetikzlibrary{arrows.meta,decorations.markings,calc}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Centrality of fused antisymmetrizers by parabolic Mackey compression},pdfauthor={Ian Xiao}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\raggedbottom
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Sym}{\mathfrak S}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\ellw}{\ell}
+\newcommand{\Id}{\operatorname{id}}
+\newcommand{\Norm}{\mathcal N}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\I}{\mathsf I}
+\newcommand{\D}{\mathsf D}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\br}[1]{[#1]_{q^2}}
+\tikzset{wire/.style={line width=.9pt,line cap=round},
+ up/.style={wire,decoration={markings,mark=at position .55 with {\arrow{Stealth[length=4pt]}}},postaction={decorate}},
+ down/.style={wire,decoration={markings,mark=at position .55 with {\arrowreversed{Stealth[length=4pt]}}},postaction={decorate}},
+ coupon/.style={draw,fill=white,minimum height=6mm,inner sep=3pt},
+ reg/.style={font=\small,inner sep=1pt},lab/.style={font=\small,inner sep=1pt}}
+% A genuine regular-induction strand. Source subgroup 1 makes every
+% group-element dot eligible; its labels are expanded termwise.
+\newcommand{\regularstrand}[1]{%
+\begin{tikzpicture}[baseline=(current bounding box.center),x=1cm,y=.85cm]
+ \draw[up] (0,-1)--(0,1);
+ \fill (0,0) circle (1.8pt);
+ \node[lab,anchor=west] at (.15,0) {$#1$};
+ \node[reg] at (-.48,0) {$W$}; \node[reg] at (1.05,.62) {$1$};
+ \node[lab] at (0,-1.25) {$\overline1$};
+ \node[lab] at (0,1.25) {$\overline1$};
+\end{tikzpicture}}
+% Coupons below are explicitly defined composite morphisms, not extra dots.
+\newcommand{\stacked}[2]{%
+\begin{tikzpicture}[baseline=(current bounding box.center),x=1cm,y=.8cm]
+ \draw[up] (0,-1.55)--(0,1.55);
+ \node[coupon] at (0,-.65) {$#1$};
+ \node[coupon] at (0,.65) {$#2$};
+ \node[reg] at (-1.0,0) {$\HH_m$}; \node[reg] at (1.0,0) {$R$};
+\end{tikzpicture}}
+\title{\textbf{Centrality of fused antisymmetrizers\\by parabolic Mackey compression}}
+\author{Ian Xiao (Alphabeta-Math)\\\small Prepared with Codex and GPT-6.1 Sol proof assistants}
+\date{1 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove Conjecture 9.3 of Cramp\'e--Poulain d'Andecy: the fused
+antisymmetrizer on $N+1$ blocks is central in the corresponding fused
+Hecke algebra, for arbitrary positive block sizes and every parameter
+permitted in the original conjecture. In fact the proof works whenever
+the block symmetrizers are defined, without ambient semisimplicity.
+Ian Xiao's bimodule string-diagram language supplies the induction--restriction
+curl and parabolic Mackey decomposition that organize the proof.
+We evaluate the Hecke deformation of that curl as a central relative norm.
+After compression by the parabolic symmetrizer, every Mackey component
+with two selected points in one block vanishes by sign--trivial
+incompatibility. The unique surviving component is the fused
+antisymmetrizer multiplied by $\prod_i[k_i]_{q^2}$, an invertible scalar.
+A length-filtration argument establishes the necessary equality between
+the algebra-inverse and positive reversed braid lifts after compression.
+All additional Hecke identities are proved explicitly; no unproved
+diagram slide or generic-specialization argument is used. This resolves
+centrality, not the distinct kernel-generation conjecture 9.2.
+\end{abstract}
+
+\section{The exact problem and its parameters}
+Let $r=N+1\ge2$ and let $\mathbf k=(k_1,\ldots,k_r)$ be positive integers.
+Put $m=\sum_i k_i$, $b_i=\sum_{j<i}k_j$, and
+$B_i=\{b_i+1,\ldots,b_i+k_i\}$. The Young parabolic subgroup is
+$P=\prod_i\Sym(B_i)\le W=\Sym_m$. Products of permutations act from
+right to left. Their Coxeter length $\ell(w)$ is the number of inversions.
+
+Let $R$ be a commutative unital ring and let $q\in R^\times$.
+Write
+\[
+ \br{j}=1+q^2+\cdots+q^{2(j-1)},\qquad
+ Q_P=\prod_{i=1}^r\prod_{j=1}^{k_i}\br{j}.
+\]
+We assume $Q_P$ is a unit. The Hecke algebra $\HH_m=\HH_m(R,q)$
+has generators $T_1,\ldots,T_{m-1}$, the braid and distant-commutation
+relations, and
+\begin{equation}\label{eq:quadratic}
+ (T_i-q)(T_i+q^{-1})=0,\qquad T_i^2=1+(q-q^{-1})T_i.
+\end{equation}
+The standard basis $\{T_w:w\in W\}$ and its multiplication rule are
+used throughout:
+\begin{equation}\label{eq:standard}
+ T_sT_w=\begin{cases}T_{sw}&\ell(sw)=\ell(w)+1,\\
+ T_{sw}+(q-q^{-1})T_w&\ell(sw)=\ell(w)-1.
+ \end{cases}
+\end{equation}
+There is the analogous rule on the right. These are the conventional
+Hecke presentation and standard basis in \cite[\S3.1]{CP}; the
+argument below does not assume any centrality or kernel theorem.
+
+Set
+\begin{equation}\label{eq:sym}
+ e=Q_P^{-1}\sum_{p\in P}q^{\ell(p)}T_p.
+\end{equation}
+The usual two-term pairing in \eqref{eq:standard} gives $e^2=e$ and
+$T_se=eT_s=qe$ for every simple generator of $P$.
+Consequently $T_pe=eT_p=q^{\ell(p)}e$ for $p\in P$.
+The fused algebra is the corner $e\HH_m e$, with unit $e$.
+
+Let $J=\Sym_r\times\Sym_{m-r}$ be the standard parabolic preserving
+$\{1,\ldots,r\}$ and its complement. Define
+\begin{equation}\label{eq:antisym}
+ a=a_r=\sum_{w\in\Sym_r}(-q^{-1})^{\ell(w)}T_w.
+\end{equation}
+Pairing again gives $T_sa=aT_s=-q^{-1}a$ for simple $s\in\Sym_r$.
+It follows that $a$ is central in $\HH_J$: its other factor has
+generators distant from $T_1,\ldots,T_{r-1}$.
+
+Let $\gamma$ send $1,\ldots,r$, in order, to $b_1+1,\ldots,b_r+1$,
+and send the remaining points increasingly to the complement. Its
+positive lift is
+\begin{equation}\label{eq:Gamma}
+ \Gamma=T_\gamma=
+ (T_{k_1}\cdots T_2)
+ (T_{k_1+k_2}\cdots T_3)\cdots
+ (T_{k_1+\cdots+k_{r-1}}\cdots T_r).
+\end{equation}
+Empty products are $1$. The element in the conjecture is exactly
+\begin{equation}\label{eq:X}
+ X=e\Gamma a\Gamma^{-1}e.
+\end{equation}
+Here $\Gamma^{-1}$ is the \emph{algebra inverse}. In general it differs
+from the positive lift $T_{\gamma^{-1}}$.
+The source identification is \cite[\S9, algebraic interpretation,
+(39)--(40), Proposition 9.4]{CP}. The later formulation
+\cite[Definition 6.8]{GP} uses a nonzero power of $q$ times the
+normalization \eqref{eq:antisym}, which does not affect centrality.
+
+\begin{theorem}[Full centrality]\label{thm:centrality}
+Under the assumptions above, $X$ is central in $e\HH_m e$.
+In particular this proves \cite[Conjecture 9.3]{CP} for every parameter
+in its stated range, including $q^2=1$.
+\end{theorem}
+The original range is $q\in\C^\times$ with $q^2$ not a nontrivial root
+of unity, together with the indeterminate case. Our assumption also
+allows specializations for which $\HH_m$ is not semisimple, provided
+$Q_P$ remains invertible. In a commutative ring, if a product is a
+unit, each factor is a unit. Thus every $\br{k_i}$ is invertible.
+If some $k_i\ge2$, then $1+q^2=\br2$ and
+$q+q^{-1}=q^{-1}\br2$ are invertible as well.
+
+\section{String-diagram language and the proof mechanism}\label{sec:diagrams}
+We use the conventions of Xiao \cite[\S\S1.2,2,3.1,7]{Xiao}:
+regions carry the acting groups, an upward strand
+$\I^{G,H}_{\bar\alpha}$ denotes an induction bimodule, a downward
+strand denotes restriction, horizontal juxtaposition balances over
+the middle algebra, and vertical stacking is read bottom to top.
+All displayed diagram identities mean equality of evaluated maps,
+not equality of raw planar shapes.
+
+Every actual group-element dot in this proof is admissible term by
+term. For example a dot on $\I^{W,1}_{\overline1}$ may carry any
+element $g\in W$, since the source group is trivial. Its evaluation is
+$x\mapsto xg$. Hence at $q=1$ the following finite scoped sum is an
+admissible expression for right multiplication by $a_r$:
+\[
+ \sum_{w\in\Sym_r}\operatorname{sgn}(w)\,
+ \regularstrand{w}.
+\]
+Averaging over $P$ is the analogous sum
+$|P|^{-1}\sum_{p\in P}$ of $p$-dotted strands. Each product in this
+paper can therefore be expanded into ordered, stacked admissible dots.
+We never place the antisymmetrizer as an ordinary dot on a $J$-labelled
+strand: its individual terms need not centralize $J$.
+
+For readability we use rectangular \emph{coupons} for explicitly
+defined composites or sums. A coupon is an abbreviation with a given
+evaluation, not a new dot or an additional diagrammatic axiom.
+In particular the $e$-coupon is an averaging idempotent; using its
+image is the standard splitting of that idempotent in the bimodule
+category. For $q\ne1$, the same bimodule diagrams are interpreted
+over the parabolic Hecke subalgebras. A braid lift $T_w$ is a
+Hecke-operator coupon, not a group-element dot. We impose only the
+explicit Hecke relations \eqref{eq:quadratic}--\eqref{eq:standard}.
+
+The right curl of \cite[\S3.1]{Xiao} evaluates, for a centralizing
+algebra label $c$, to a conjugate-sum transfer. This is the
+whole-algebra centralizing-label formula in that section, with the
+label expanded as a finite sum when necessary. Its Hecke counterpart
+has the evaluation
+\begin{equation}\label{eq:norm}
+ Z=\Norm_J^W(a)=\sum_{d\in D_J}T_d aT_{d^{-1}},
+\end{equation}
+where $D_J$ consists of minimal representatives of the right cosets
+$W/J$. The positive reversed lift in \eqref{eq:norm} is the dual-basis
+leg of the cup, not the algebra inverse. We prove the centrality of
+this evaluated curl directly in Section~\ref{sec:norm}; no
+Hecke deformation of a graphical slide is assumed.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+ \draw[up] (0,-1.6)--(0,1.6);
+ \draw[up] (0,.85)..controls(1.1,1.7)and(2.0,1.3)..(2.0,0)
+ ..controls(2.0,-1.3)and(1.1,-1.7)..(0,-.85);
+ \node[coupon] at (2.0,0) {$a$};
+ \node[reg] at (-.65,0) {$W$};
+ \node[reg] at (.85,0) {$J$};
+ \node[reg] at (2.9,.75) {$W$};
+ \node[lab] at (0,-1.85) {$\overline1$};
+ \node[lab] at (0,1.85) {$\overline1$};
+ \node[lab] at (1.1,1.55) {multiplication cap};
+ \node[lab] at (1.15,-1.55) {finite reverse cup};
+ \node at (4.1,0) {$\xrightarrow{\ \ev_q\ }$};
+ \draw[up] (5.6,-1.6)--(5.6,1.6);
+ \node[coupon] at (5.6,0) {$Z$};
+ \node[reg] at (4.9,.7) {$\HH_m$};
+ \node[reg] at (6.4,.7) {$\HH_m$};
+\end{tikzpicture}
+\end{center}
+Here is its precise typing. Put $H=\HH_m$, $B=\HH_J$ and
+$\Omega=\sum_{d\in D_J}T_d\otimes T_{d^{-1}}\in H\otimes_BH$.
+The reverse cup is $\widetilde\eta:H\to H\otimes_BH$,
+$h\mapsto h\Omega$. The insertion coupon is
+$C_a(u\otimes v)=ua\otimes v$; it is balanced because $a\in Z(B)$.
+The multiplication cap is $\mu:H\otimes_BH\to H$, $u\otimes v\mapsto uv$.
+All three are $H$--$H$ bimodule maps. For the cup, the calculation
+in Lemma~\ref{lem:norm}, performed in $H\otimes_BH$ instead of
+after multiplication, proves $h\Omega=\Omega h$: a paired contribution
+is $U+(T_s\otimes1)U(1\otimes T_s)$ and the quadratic relation
+cancels its commutator; in a fixed coset, the intervening $T_t$
+moves across the balanced tensor. The other two map properties
+follow from the displayed formulas. Thus
+$\mu C_a\widetilde\eta(h)=hZ$ is the evaluated curl, with no
+centrality assumption hidden in its typing.
+
+The substantive use of the parabolic theory is its Mackey resolution:
+the $P$--$J$ region of the curl decomposes by the intersection-count
+matrix
+\begin{equation}\label{eq:matrix}
+ \begin{pmatrix}
+ \alpha_1&\cdots&\alpha_r\\
+ k_1-\alpha_1&\cdots&k_r-\alpha_r
+ \end{pmatrix},\quad
+ 0\le\alpha_i\le k_i,\quad\sum_i\alpha_i=r.
+\end{equation}
+This is the transpose of Xiao's block-count matrix for $P\backslash W/J$;
+it has exactly Xiao's ordered-tableau representatives and
+block-intersection groups \cite[\S7.2, Proposition ``Double coset
+representatives''; \S7.4, finite-parabolic Mackey theorem]{Xiao}.
+The intersection group in a summand is
+$\prod_i(\Sym_{\alpha_i}\times\Sym_{k_i-\alpha_i})$.
+The $a$-coupon has sign action on its first row, while the $e$-coupon
+has trivial action on every block. Their incompatibility kills every
+summand with $\alpha_i\ge2$. Exactly one matrix remains: every
+$\alpha_i=1$. This is the reason the proof reduces to one curl
+coefficient, instead of a classification of all irreducible modules.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+ \draw[down] (0,-1.1)--(0,1.1);
+ \draw[up] (1.7,-1.1)--(1.7,1.1);
+ \node[reg] at (-.45,0) {$P$}; \node[reg] at (.85,0) {$W$};
+ \node[reg] at (2.1,0) {$J$};
+ \node[lab] at (0,-1.4) {$\overline1$};
+ \node[lab] at (1.7,-1.4) {$\overline1$};
+ \node at (3.45,0) {$\cong\displaystyle\bigoplus_{\alpha}$};
+ \draw[up] (5.3,-1.1)--(5.3,1.1);
+ \draw[down] (7.7,-1.1)--(7.7,1.1);
+ \node[reg] at (4.85,0) {$P$}; \node[reg] at (8.15,0) {$J$};
+ \node[reg,align=center] at (6.5,0) {$K_\alpha$};
+ \node[lab] at (5.3,-1.4) {$\overline1$};
+ \node[lab] at (7.7,-1.4) {$\overline{d_\alpha^{-1}}$};
+\end{tikzpicture}
+\end{center}
+Here $K_\alpha=P\cap d_\alpha Jd_\alpha^{-1}$. Both sides have the
+same $P$--$J$ boundary. Explicitly the identity is
+\[
+ \D^{P,W}_{\overline1}\otimes_{\HH_m}\I^{W,J}_{\overline1}
+ \cong\bigoplus_\alpha
+ \I^{P,K_\alpha}_{\overline1}\otimes_{\HH_{K_\alpha}}
+ \D^{K_\alpha,J}_{\overline{d_\alpha^{-1}}}
+ \quad(q=1).
+\]
+The right conjugation embedding is $k\mapsto d_\alpha^{-1}kd_\alpha$.
+At $q\ne1$ we use the length-additive parabolic Hecke bimodule
+decomposition proved in Section~\ref{sec:mackey}; the same drawing
+records its boundary regions. Closing these summands with the typed
+cup, $a$ insertion, cap and the $e$ projectors gives endomorphism
+coupons $\mathcal M_\alpha$ on the single regular induction strand.
+Their exact evaluations are right multiplication by
+\[
+ \sum_{d\in D_J\cap Pd_\alpha J}eT_daT_{d^{-1}}e.
+\]
+Consequently $R_{eZe}=\sum_\alpha\mathcal M_\alpha$ has one fixed
+boundary throughout. We will prove that its evaluation is
+$\beta R_X$, where $\beta=\prod_i\br{k_i}$.
+
+\section{The central right curl}\label{sec:norm}
+\begin{lemma}[Central relative norm]\label{lem:norm}
+If $c\in\HH_J$ commutes with $\HH_J$, then
+$\Norm_J^W(c)=\sum_{d\in D_J}T_dcT_{d^{-1}}$ commutes with every
+element of $\HH_m$.
+\end{lemma}
+\begin{proof}
+Fix a simple transposition $s$ of $W$. A minimal representative
+$d\in D_J$ is a shuffle: its values are increasing separately on
+$1,\ldots,r$ and on $r+1,\ldots,m$.
+If $s$ exchanges values $i,i+1$ belonging to different parts of this
+shuffle, then $sd\in D_J$, and $d,sd$ form a pair. If they belong to
+the same part, those two consecutive values occur in consecutive
+positions of that part, so $sd=dt$ for a simple $t\in J$;
+$\ell(sd)=\ell(dt)=\ell(d)+1$. This proves the required
+pair/fixed-coset dichotomy directly.
+
+For a pair take $d$ to be the shorter representative and put
+$Y=T_dcT_{d^{-1}}$. Its two contributions are $Y+T_sYT_s$.
+Writing $\delta=q-q^{-1}$, \eqref{eq:quadratic} gives
+\[
+ T_s(Y+T_sYT_s)-(Y+T_sYT_s)T_s
+ =T_sY-YT_s+(1+\delta T_s)YT_s
+       -T_sY(1+\delta T_s)=0.
+\]
+For a fixed coset, the additive-length equalities give
+$T_sT_d=T_dT_t$ and $T_{d^{-1}}T_s=T_tT_{d^{-1}}$.
+As $cT_t=T_tc$, its single summand commutes with $T_s$.
+Summing these pairs and fixed terms proves commutation with every
+generator, hence with the entire algebra.
+\end{proof}
+Applying the lemma to $c=a$ proves that $Z$ in \eqref{eq:norm} is
+central. Diagrammatically, the paired expression $Y+T_sYT_s$ is
+the two-term resolution needed to pass a Hecke crossing through
+the finite right curl. Its equality is the displayed algebra
+calculation; it is not a Reidemeister move imported from $q=1$.
+
+\section{Parabolic Mackey summands and inverse lifts}\label{sec:mackey}
+We spell out the representative facts needed for the diagrammatic
+decomposition. The simple generators of $P$ exchange consecutive
+points within a block. For a count vector $\alpha$ as in
+\eqref{eq:matrix}, let $d_\alpha$ send $1,\ldots,r$ increasingly
+to the first $\alpha_i$ points in each $B_i$, and send the remaining
+points increasingly to the complement. It is the minimal element
+of its $P$--$J$ double coset.
+
+Indeed, right multiplication by $J$ sorts the images of the two
+parts separately, and left multiplication by $P$ brings the
+selected points to the first $\alpha_i$ places in each block.
+Inversions removed by these sorts are precisely the inversions
+within the corresponding parts. The remaining inversions are
+the cross-part, cross-block inversions of $d_\alpha$. Counting
+these separately shows the standard additive decomposition
+\begin{equation}\label{eq:doublelength}
+ w=p\,d_\alpha\,j,\quad p\in P,\quad j\in J,\qquad
+ \ell(w)=\ell(p)+\ell(d_\alpha)+\ell(j),
+\end{equation}
+with $p$ chosen minimal modulo
+$K_\alpha=P\cap d_\alpha Jd_\alpha^{-1}$.
+Equivalently the minimal right-$J$ representatives in this double
+coset are precisely $u d_\alpha$, for the minimal representatives
+$u$ of $P/K_\alpha$, with additive lengths. This is also the
+ordered-matching construction for the block matrix
+\eqref{eq:matrix}. There is no assumed monotonicity of the $k_i$.
+
+\begin{lemma}[Mackey collision cancellation]\label{lem:collision}
+If some $\alpha_i\ge2$, then
+$eT_wa=0$ for every $w\in Pd_\alpha J$, and
+$aT_ve=0$ for every $v\in Jd_\alpha^{-1}P$.
+\end{lemma}
+\begin{proof}
+Two consecutive selected entries in $B_i$ yield simple
+transpositions $s\in P$ and $t\in\Sym_r$ with
+$s d_\alpha=d_\alpha t$, both length-additively.
+Using the two actions on the common Mackey region gives
+\[
+ q\,eT_{d_\alpha}a
+ =eT_sT_{d_\alpha}a
+ =eT_{d_\alpha}T_ta
+ =-q^{-1}eT_{d_\alpha}a.
+\]
+The factor $q+q^{-1}$ is a unit, since a collision requires
+$k_i\ge2$. Hence $eT_{d_\alpha}a=0$.
+For \eqref{eq:doublelength}, write $j=j_1j_2$ in
+$\Sym_r\times\Sym_{m-r}$. As $a$ commutes with the second factor,
+\[
+ eT_wa=q^{\ell(p)}eT_{d_\alpha}aT_j=0.
+\]
+The anti-automorphism $T_w\mapsto T_{w^{-1}}$ fixes $a$ and $e$,
+and proves the other assertion.
+\end{proof}
+
+This is a typed obstruction at the common region, not an attempt
+to slide an ineligible dot. In the diagram of
+Section~\ref{sec:diagrams}, the same crossing can be absorbed by
+the $e$-coupon with coefficient $q$, or by the $a$-coupon with
+coefficient $-q^{-1}$. Their difference is invertible, so that
+Mackey composite evaluates to zero.
+
+Since $\sum_i\alpha_i=r$ and there are $r$ blocks, the only
+collision-free vector is $\alpha=(1,\ldots,1)$. Its minimal
+representative is $\gamma$ of \eqref{eq:Gamma}.
+Thus no permutation of length less than $\ell(\gamma)$ belongs
+to the surviving double coset.
+
+\begin{lemma}[Inverse replacement after the sandwich]\label{lem:inverse}
+One has
+\[
+ a\Gamma^{-1}e=aT_{\gamma^{-1}}e,
+ \qquad X=eT_\gamma aT_{\gamma^{-1}}e.
+\]
+\end{lemma}
+\begin{proof}
+For a reduced expression of $\gamma$, expand
+$T_s^{-1}=T_s-(q-q^{-1})$. The term taking $T_s$ from every
+factor is $T_{\gamma^{-1}}$. Every other term initially has
+fewer than $\ell(\gamma)$ factors. Multiplication rule
+\eqref{eq:standard} expresses such a term as a linear combination
+of $T_v$ with $\ell(v)<\ell(\gamma)$. Therefore
+\[
+ \Gamma^{-1}-T_{\gamma^{-1}}
+ \in\operatorname{span}_R\{T_v:\ell(v)<\ell(\gamma)\}.
+\]
+Every such $v$ lies outside $J\gamma^{-1}P$, by its minimality.
+Lemma~\ref{lem:collision} consequently kills it between $a$ and $e$.
+If all $k_i=1$ then $\gamma=1$ and the identity is immediate.
+\end{proof}
+This lemma justifies a replacement only inside the specified
+composite. It does not equate positive and negative crossings
+in the raw string-diagram language. It also gives an independent
+length proof of the sandwich identity implicit in
+\cite[Proposition 6.13 and Remark 6.14]{GP}.
+
+\section{Evaluating the unique surviving curl component}\label{sec:compression}
+\begin{proposition}[Exact parabolic compression]\label{prop:compression}
+With $Z$ as in \eqref{eq:norm},
+\begin{equation}\label{eq:compression}
+ eZe=\beta X,\qquad \beta=\prod_{i=1}^r\br{k_i}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Lemma~\ref{lem:collision} annihilates every norm summand whose
+right-$J$ representative is outside $P\gamma J$.
+The intersection for the sole remaining matrix is
+\[
+ K=P\cap\gamma J\gamma^{-1}
+   =\prod_i\Sym(B_i\setminus\{b_i+1\}).
+\]
+Its minimal right-$J$ representatives are $d=u\gamma$, where
+$u$ runs over the minimal representatives of $P/K$.
+Using additive lengths, the two parabolic $e$-actions, and
+Lemma~\ref{lem:inverse}, each summand becomes
+\[
+ eT_daT_{d^{-1}}e
+ =eT_uT_\gamma aT_{\gamma^{-1}}T_{u^{-1}}e
+ =q^{2\ell(u)}X.
+\]
+Within a block of size $k_i$, a representative of
+$\Sym_{k_i}/\Sym_{k_i-1}$ is determined by the image of its first
+point. Moving it $j$ places to the right creates exactly $j$
+inversions, for $0\le j<k_i$. The disjoint blocks contribute
+independently. Thus
+\[
+ \sum_{u\in P/K}q^{2\ell(u)}
+ =\prod_i\sum_{j=0}^{k_i-1}q^{2j}=\beta,
+\]
+which proves \eqref{eq:compression}.
+\end{proof}
+
+In Xiao's language, the common region of the surviving component
+has been refined from $P$ to $K$, and the closed parabolic curl
+has value $[P:K]=\prod_i k_i$ at $q=1$.
+Its Hecke value is precisely the Poincar\'e index $\beta$ computed
+above. This evaluation, rather than an assumed isotopy, is the
+new $q$-deformed curl rule used here.
+
+\begin{proof}[Proof of Theorem~\ref{thm:centrality}]
+Lemma~\ref{lem:norm} says that $Z$ is central in $\HH_m$.
+For any $y\in e\HH_m e$, one has $ey=ye=y$, and therefore
+\[
+ (eZe)y=eZy=e yZ=y(eZe).
+\]
+Since $\beta$ is a unit, Proposition~\ref{prop:compression} gives
+$X=\beta^{-1}eZe$, which is central in the corner.
+\end{proof}
+
+The final equality of stacked maps can be displayed on the
+regular induction strand, with $R_x$ denoting right multiplication
+by the explicitly constructed element $x$:
+\[
+ \stacked{R_X}{R_y}
+ \ =\ \beta^{-1}\stacked{R_{eZe}}{R_y}
+ \ =\ \beta^{-1}\stacked{R_y}{R_{eZe}}
+ \ =\ \stacked{R_y}{R_X}.
+\]
+The middle equality is exactly the preceding algebra calculation.
+Every coupon is expanded by its earlier definition. The displayed
+commutation is thus a proved equality of evaluated diagrams.
+
+\section{The classical picture without Hecke operators}\label{sec:classical}
+For clarity we give the shorter group-algebra argument in the
+original, undeformed diagram language.
+For every $r$-element subset $S\subseteq\{1,\ldots,m\}$ define
+$A_S=\sum_{w\in\Sym(S)}\operatorname{sgn}(w)w$ and
+$C_r=\sum_{|S|=r}A_S$. These are finite scoped sums of
+admissible regular-strand dots. Conjugation sends $A_S$ to
+$A_{gS}$; hence $C_r$ is central in $\C[W]$.
+If $S$ contains two points of a $P$-block, their transposition
+is simultaneously trivial under $e$ and negative under $A_S$,
+so $eA_Se=0$. All remaining subsets are block transversals.
+The $P$-action is transitive on them; since $ep=pe=e$, their
+compressed diagrams all equal $X$ at $q=1$.
+There are $\prod_i k_i$ transversals, giving
+\[
+ eC_re=\left(\prod_i k_i\right)X.
+\]
+This is the group version of \eqref{eq:compression}, with the
+same Mackey intersection and the ordinary finite curl index.
+It displays concretely why the parabolic string-diagram method
+applies, while the preceding sections prove its full Hecke extension.
+
+\section{Scope, checks and provenance}
+The argument proves centrality for arbitrary positive, unordered
+block sizes at the level of exactly $r=N+1$ blocks. Centrality in
+larger fused algebras is not asserted: that is not Conjecture 9.3.
+Kernel generation in \cite[Conjecture 9.2]{CP}, or
+\cite[Conjecture 6.11(a)--(c)]{GP}, is a separate assertion and is
+not used or claimed here. The later paper still lists centrality
+as conjectural in Remark 6.12.
+
+Independent exact computations checked all 35 double-coset
+commutators for $\mathbf k=(3,3,2)$ over
+$\Z[q,q^{-1}]$, as well as the norm-compression identity with
+its stated scalar. At $q=2$ further checks included
+$(4,2,2)$, $(3,3,3)$ and $(2,2,2,2)$.
+These computations are diagnostics, not premises of the proof.
+The reproducible programs and receipts accompany the manuscript.
+
+There is a harmless normalization wording error in
+\cite[proof of Proposition 9.5(1)]{CP}: a nonzero generator of a
+one-dimensional ideal is a nonzero scalar multiple of a minimal
+central idempotent; it need not itself be idempotent.
+For example $1-s\in\C[\Sym_2]$ satisfies $(1-s)^2=2(1-s)$.
+The source's centrality conclusion is unaffected.
+
+Codex was used for proof exploration, manuscript preparation and
+formalization planning. Three GPT-6.1 Sol/high assistants independently
+explored the classical and Hecke arguments and exact counterexample
+tests. Xiao's cited theory supplies the string-diagram conventions,
+the transfer-curl interpretation, and the finite-parabolic Mackey
+organization. The Hecke norm, collision, inverse-replacement and
+compression arguments are supplied in this manuscript. This PDF
+states an English proof; Lean certification status is recorded
+separately in the accompanying workflow evidence.
+
+\begin{thebibliography}{9}
+\bibitem{CP} N. Cramp\'e and L. Poulain d'Andecy,
+\emph{Fused braids and centralisers of tensor representations of
+$U_q(gl_N)$}, Algebras and Representation Theory 26 (2023), 901--955.
+\href{https://arxiv.org/abs/2001.11372v1}{arXiv:2001.11372v1},
+especially \S3.1, Remark 3.3, \S9 and Conjecture 9.3.
+\bibitem{GP} J. Guilhot and L. Poulain d'Andecy,
+\emph{Kazhdan--Lusztig bases of parabolic Hecke algebras and
+applications to Schur--Weyl duality},
+\href{https://arxiv.org/abs/2602.20861v1}{arXiv:2602.20861v1}
+(24 February 2026), \S6.3, particularly Definition 6.8,
+Remark 6.12, Proposition 6.13 and Remark 6.14.
+\bibitem{Xiao} I. Xiao,
+\emph{Bimodule String Diagrams and the Generalized Mackey Decomposition},
+\href{https://getcurious.cc/downloads/mackey-bimodules.pdf}{author's PDF};
+\href{https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean}{Lean repository}.
+The exact locally read source and its digest are recorded with this manuscript.
+\end{thebibliography}
+\end{document}

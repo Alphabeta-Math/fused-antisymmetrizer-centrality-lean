@@ -1,0 +1,17 @@
+# Source provenance and exact problem scope
+
+The endpoint is Crampé–Poulain d’Andecy **Conjecture 9.3**, centrality of the fused antisymmetrizer at `r=N+1` blocks. Its normalization is the signed Hecke sum in §9, equations (39)–(40) and Proposition 9.4, using the algebra inverse of the positive braid lift. The conjecture occurs on PDF page 42 of [arXiv:2001.11372v1](https://arxiv.org/abs/2001.11372v1). The entire paper was downloaded; source inspection concentrated on §3.1, Remark 3.3 and §9.
+
+[Guilhot–Poulain d’Andecy, arXiv:2602.20861v1](https://arxiv.org/abs/2602.20861v1), Remark 6.12 (PDF page 34), still describes centrality as conjectural. Definition 6.8 and Proposition 6.13 were checked for exact lift conventions. Their antisymmetrizer normalization differs by `q^(r(r−1)/2)`, an invertible scalar.
+
+Ian Xiao’s [string-diagram paper](https://getcurious.cc/downloads/mackey-bimodules.pdf) supplies the regular induction/restriction semantics, whole-centralizing-algebra curl formula, finite-parabolic double-coset matrices, block intersections and Mackey decomposition. The locally read TeX source is `/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/source/mackey-bimodules.tex`; `DIAGRAMS.md` and the current project README were also read. Cached and currently published versions must not be assumed identical. Exact hashes are in `manifest.json`.
+
+The Hecke relative norm, collision cancellation, inverse replacement and compression scalar are proved in the new manuscript. No q-deformed slide is claimed as a pre-existing theorem of Xiao’s group-algebra diagram calculus.
+
+## Confirmed source wording correction
+
+In arXiv:2001.11372v1, proof of Proposition 9.5(1), a generator of a one-dimensional semisimple ideal is called a minimal central idempotent. It is in general a **nonzero scalar multiple** of such an idempotent. For example, at `q=1`, `1−s ∈ ℂ[S₂]` generates a one-dimensional ideal and has square `2(1−s)`. The source’s centrality conclusion remains correct. This is a normalization wording correction, not a counterexample to Conjecture 9.3.
+
+## Submission boundary
+
+The Left to Solve entry `arxiv-2001.11372` summarizes the separate kernel-generation question. A source-scoped centrality submission must identify Conjecture 9.3 explicitly; neither a future Lean proof nor this manuscript would alone settle Conjecture 9.2. No site acceptance, credited solve or worldwide priority is asserted.

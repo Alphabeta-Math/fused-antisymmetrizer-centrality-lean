@@ -1,0 +1,12 @@
+.lake/
+.lean-workflow.lock
+__pycache__/
+*.pyc
+english/*.aux
+english/*.log
+english/*.out
+english/build-pass*.txt
+sources/*.pdf
+sources/*.html
+sources/*.txt
+workflow-controller.log

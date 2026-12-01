@@ -1,0 +1,19 @@
+Centrality of fused antisymmetrizers
+Copyright 2026 Ian Xiao (Alphabeta-Math)
+
+Original project content: Apache License, Version 2.0.
+
+Problem attribution: Nicolas Crampé and Loïc Poulain d’Andecy,
+Fused braids and centralisers of tensor representations of U_q(gl_N),
+arXiv:2001.11372v1, Conjecture 9.3.
+
+String-diagram theory: Ian Xiao, Bimodule String Diagrams and the
+Generalized Mackey Decomposition. Source references and reading limits
+are recorded under sources/.
+
+Mathlib and any adapted external Lean results retain their original
+licences and exact provenance in the external proof ledger. Cached
+third-party PDFs are not relicensed or included in the Git repository.
+
+Codex and GPT-6.1 Sol assistants were used for proof exploration,
+counterexample testing, manuscript preparation and formalization.

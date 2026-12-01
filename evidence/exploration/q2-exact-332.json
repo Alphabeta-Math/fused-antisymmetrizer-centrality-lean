@@ -1,0 +1,13 @@
+{
+  "k": [
+    3,
+    3,
+    2
+  ],
+  "q": "2",
+  "mod": null,
+  "tested": 35,
+  "dimension": 560,
+  "double_cosets": 35,
+  "result": "all_zero"
+}
