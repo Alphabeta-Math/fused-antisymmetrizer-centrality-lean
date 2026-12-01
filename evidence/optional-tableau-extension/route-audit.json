@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-01T17:35:06.874275+00:00",
+  "role": "Independent read-only proof-route assessment by existing quantum-route assistant",
+  "model": "GPT-6.1 Sol/high",
+  "verdict": "sound route; not Lean proof credit",
+  "scope": "Original FullKernelGeneration endpoint, unchanged reviewed parameter and decreasing-positive-block range",
+  "assessment": "Visibility implies dominance by one-box prefix restriction and the compiled corner_height bound. Different block prefixes can use different subdiagrams. Positive horizontal-strip injections then suffice for converse visibility and forbidden support; negative branching, multiplicity-one and skew connectivity are unnecessary.",
+  "remainingConnectionAtReview": "Actual normalized prefix absorption: placed(e_prefix) * e_total = e_total. The actual inclusion/projector match must be proved.",
+  "higherLevelCaution": "Included X need not be scalar in a higher corner block. The live author general corner_mem_span_of_support uses compressed matrix units and handles nonscalar X.",
+  "registeredDeclarationsInspected": [
+    "MinimalSpectrum.corner_height",
+    "MinimalGeneration.jimbo_eq_zero_iff"
+  ],
+  "pinnedTauCeti": "91605393c18907b1fc127e1cd437538ba3767ebd",
+  "nativeStateChanged": false
+}

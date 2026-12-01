@@ -1,0 +1,13 @@
+'MinimalKernelGeneration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SortedHorizontalStripPredecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SortedStrip.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FusedAntisymmetrizerIdentification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParabolicSymmetrizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MinimalGeneration.jimbo_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MinimalSpectrum.corner_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.TypeAHeckeAlgebra.seminormalRep_cast_strandIncl_cornerFunEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Audit.0.FullKernelProof.stage_block_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Audit.0.FullKernelProof.quotient_to_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReviewedFullKernelGeneration' depends on axioms: [propext, Classical.choice, Quot.sound]

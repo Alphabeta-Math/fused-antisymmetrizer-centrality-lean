@@ -17,3 +17,13 @@ Ten new results have been extracted from the reviewed combined English manuscrip
 Additional mathematical route notes, with no native proof credit, are [matrix-trace-route.md](matrix-trace-route.md) and [horizontal-strip-route.md](horizontal-strip-route.md). They give elementary dual-basis expansions and an explicit q-trivial skew-tail vector, using the exact pinned generator convention. The latter also explains the actual branching/dominance bridges still requiring Lean proofs.
 
 The complementary [actual-jimbo-kernel-route.md](actual-jimbo-kernel-route.md) details the minimal-coset word basis, antisymmetrizer annihilation, matrix-block faithfulness and unordered corner row bound. These are proof routes for the remaining concrete connections, not already registered Lean suppliers.
+
+The optional [PrefixReadingExtension.lean](PrefixReadingExtension.lean) now supplies
+a checked standard-tableau extension preserving an arbitrary prefix and ordering
+the complementary cells by reading index. Its four declarations compiled at the
+exact kernel pins with only the permitted standard axioms; source, binary, log
+and receipt are retained in evidence/optional-tableau-extension. This is reusable
+local support for the final helper round, not another native proof credit. See
+[OPTIONAL_TABLEAU_SUPPORT.md](OPTIONAL_TABLEAU_SUPPORT.md). The independent route
+audit in that evidence directory confirms the shorter visibility proof and
+records the actual prefix-absorption connection still needed at review time.

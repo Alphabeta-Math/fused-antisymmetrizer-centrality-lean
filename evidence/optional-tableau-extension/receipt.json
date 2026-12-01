@@ -1,0 +1,112 @@
+{
+  "checked_at_utc": "2026-12-01T17:27:15.118575+00:00",
+  "exit_code": 0,
+  "cwd": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel",
+  "command": [
+    "lake",
+    "env",
+    "bash",
+    "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+    "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean",
+    "-j1",
+    "--root=/tmp/fused-kernel-quantum/tableau-extension-check",
+    "-o",
+    "/tmp/fused-kernel-quantum/tableau-extension-check/PrefixReadingExtension.olean",
+    "/tmp/fused-kernel-quantum/tableau-extension-check/PrefixReadingExtension.lean"
+  ],
+  "lean": "leanprover/lean4:v4.37.0-rc1",
+  "TauCeti_revision": "91605393c18907b1fc127e1cd437538ba3767ebd",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "files": [
+    {
+      "path": "/tmp/fused-kernel-quantum/tableau-extension-check/PrefixReadingExtension.lean",
+      "exists": true,
+      "bytes": 7307,
+      "sha256": "4566addc53b1b109a8dc78e765ea862e2e49daf2cd2ddb96c4fc053d88db2f28"
+    },
+    {
+      "path": "/tmp/fused-kernel-quantum/tableau-extension-check/PrefixReadingExtension.olean",
+      "exists": true,
+      "bytes": 311624,
+      "sha256": "9b0ef533ec81a6f92ddba055f09f77b189ea01731a6504a01aaf5c45e990c454"
+    },
+    {
+      "path": "/tmp/fused-kernel-quantum/tableau-extension-check/attempt-final.log",
+      "exists": true,
+      "bytes": 451,
+      "sha256": "e03d8450cf89ea3f50dcde8b71dff7f9d80ddc6a1816dbaa2d0bede30ec7474f"
+    },
+    {
+      "path": "/tmp/fused-kernel-quantum/tableau-extension-check/check.py",
+      "exists": true,
+      "bytes": 773,
+      "sha256": "1e52595a5b2f2cd7b6875a6d2250a0c0d9c3424ab05d321ed210390bb6a1e23e"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/packages/TauCeti/TauCeti/Combinatorics/Young/StandardTableau/Reading.lean",
+      "exists": true,
+      "bytes": 13953,
+      "sha256": "272bf6d73b434b95eb03c8124f22cd9ce047b3ce3bb4ba65f1e198d6eef319ad"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/packages/TauCeti/.lake/build/lib/lean/TauCeti/Combinatorics/Young/StandardTableau/Reading.olean",
+      "exists": true,
+      "bytes": 39480,
+      "sha256": "d8f00fd61feb2acdb6dcadc05bd90d18a227528be486b320a05b753eeab1dadb"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/packages/TauCeti/TauCeti/Combinatorics/Young/StandardTableau/Order.lean",
+      "exists": true,
+      "bytes": 13919,
+      "sha256": "1b7c9990cc33262e5bc3aaefc1970d323a44ead39e18a20d7361bdddf16da389"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/packages/TauCeti/.lake/build/lib/lean/TauCeti/Combinatorics/Young/StandardTableau/Order.olean",
+      "exists": true,
+      "bytes": 36776,
+      "sha256": "1e445da703f093a918eb372cbe870300b34419f07cbafd2795942a5d70542df8"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/packages/mathlib/Mathlib/Data/Finset/Sort.lean",
+      "exists": true,
+      "bytes": 14453,
+      "sha256": "c3c468aa11807874c7be39e589be05790753e40c2d6494c34232b1871a1ece94"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Sort.olean",
+      "exists": true,
+      "bytes": 227976,
+      "sha256": "0f8b51a0b569b9ea6b3425c274145fbeb954f3cab615f89051df1df1a5de7fd2"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/packages/mathlib/Mathlib/Logic/Equiv/Sum.lean",
+      "exists": true,
+      "bytes": 13442,
+      "sha256": "68eb00acc1a7df7567fe1ad6910534b89c2122a81e9c626c006d4f54877c7e20"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Sum.olean",
+      "exists": true,
+      "bytes": 346280,
+      "sha256": "f52bf49d1c2ac351b7e095f77f1a9d082c011ad57020f0214bf8b70d103025e0"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/packages/mathlib/Mathlib/Logic/Equiv/Fin/Basic.lean",
+      "exists": true,
+      "bytes": 16622,
+      "sha256": "9963b79e3471029031a2f20859c40c93a3edc5914c2fb5deea1dce96590b79d5"
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/formalization-kernel/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean",
+      "exists": true,
+      "bytes": 238368,
+      "sha256": "b1bc194d48705ff248dc044e36674679857e5d8100ddf042e4fb344bce1ca5f8"
+    }
+  ]
+}

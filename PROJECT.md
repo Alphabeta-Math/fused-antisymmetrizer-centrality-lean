@@ -4142,6 +4142,6 @@ Immediate internal dependencies: MinimalKernelGeneration, SortedHorizontalStripP
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TauCetiKernelFiniteStageEmbedding, TauCetiKernelStageBlockPureTensor, TauCetiKernelFiniteBlockTransport, TauCetiKernelOrdinarySeminormalRestriction, TauCetiKernelHorizontalSwapCoefficients, TauCetiKernelParabolicSymmetrizerSquare, TauCetiKernelParabolicReducedWordForProjectors, TauCetiKernel_Tw_wordProd, TauCetiKernel_commute_castAdd_natAdd, TauCetiKernel_seminormalPiEquiv, MathlibKernelMatrixUnitExtraction, MathlibKernelAlgebraQuotientRange (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/FullKernelGeneration.json), [proof](FusedCentrality/FullKernelGeneration.lean), [compilation evidence](evidence/FullKernelGeneration-compile.json).

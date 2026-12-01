@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-01T17:28:34.403038+00:00",
+  "purpose": "Optional independently checked local support for the final positive horizontal-strip injection; not native proof credit.",
+  "source": "docs/kernel-generation/lean-coverage/PrefixReadingExtension.lean",
+  "sourceSha256": "4566addc53b1b109a8dc78e765ea862e2e49daf2cd2ddb96c4fc053d88db2f28",
+  "olean": "PrefixReadingExtension.olean",
+  "oleanSha256": "9b0ef533ec81a6f92ddba055f09f77b189ea01731a6504a01aaf5c45e990c454",
+  "declarations": [
+    "OptionalTableauExtension.extendPrefixReading",
+    "OptionalTableauExtension.extendPrefixReading_prefix",
+    "OptionalTableauExtension.extendPrefixReading_tail_ge",
+    "OptionalTableauExtension.extendPrefixReading_tail_strict"
+  ],
+  "originalReceipt": "receipt.json",
+  "axiomLog": "attempt-final.log",
+  "nativeProofCreditGranted": false
+}

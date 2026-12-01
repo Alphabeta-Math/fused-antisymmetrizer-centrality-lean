@@ -26,6 +26,12 @@ project declarations. MinimalKernelGeneration already uses it for the existing
 block_poincare, cast_a and matrix_rho proofs; prefer this to duplicating a
 private proof body when the exact declaration applies.
 
+**Checked optional tableau support for the active final helper round:** see
+[OPTIONAL_TABLEAU_SUPPORT.md](docs/kernel-generation/lean-coverage/OPTIONAL_TABLEAU_SUPPORT.md).
+It supplies an independently compiled row-reading extension, with four standard-only
+axiom audits, for reuse by the positive horizontal-strip coordinate/weight tasks.
+It is not native proof credit.
+
 **Live kernel-extension progress and compiler routing:** read
 [docs/kernel-generation/NEXT.md](docs/kernel-generation/NEXT.md) and current
 native state/logs. The selected modern suppliers and exact24-source connection

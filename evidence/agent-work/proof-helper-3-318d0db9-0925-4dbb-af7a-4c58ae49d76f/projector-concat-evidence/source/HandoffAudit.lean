@@ -1,0 +1,9 @@
+import ProjectorConcat
+
+#print axioms FullKernelProjector.reviewed_projector_split
+#print axioms FullKernelProjector.projector_one_more_strands
+#print axioms FullKernelProjector.place_empty_split
+#print axioms FullKernelProjector.place_projector_split_cast
+#print axioms HeckeCanonicalTraceDuality
+#print axioms HeckeStandardBasisMultiplication
+#print axioms TypeACoxeterPresentationAndLength

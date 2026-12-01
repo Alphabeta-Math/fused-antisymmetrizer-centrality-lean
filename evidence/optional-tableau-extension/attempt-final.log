@@ -1,0 +1,4 @@
+'OptionalTableauExtension.extendPrefixReading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OptionalTableauExtension.extendPrefixReading_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OptionalTableauExtension.extendPrefixReading_tail_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OptionalTableauExtension.extendPrefixReading_tail_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

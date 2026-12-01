@@ -1,0 +1,45 @@
+'_private.FullKernelSupportAudit.0.FullKernelProof.stage_block_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.quotient_to_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.corner_mem_span_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.prefix_nonzero_on_subdiagram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.row_prefix_of_projector_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.placed_jimbo_kernel_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.finish_with_block_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.support_of_base_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.horizontal_swap_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.normalizedBlocks_fix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.normalizedBlocks_idempotent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.placed_jimbo_kernel_product_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.placed_corner_membership' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.propagate_nonzero_on_horizontal_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FullKernelSupportAudit.0.FullKernelProof.horizontalStripIntertwinerTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
