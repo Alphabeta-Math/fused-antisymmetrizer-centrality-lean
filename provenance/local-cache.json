@@ -1,0 +1,27 @@
+{
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "local_cache": "Reused prebuilt dependencies from the reference wreath-mixed-hom-lean package; .lake is not committed. The dependency Git metadata retain an old working-tree path, so git status deletion warnings do not by themselves indicate changed Lean source. Checked source examples below match the pinned commit exactly. This does not claim every external declaration has been checked or used.",
+  "source_examples": [
+    {
+      "file": "Mathlib/Algebra/Algebra/Defs.lean",
+      "matches_pinned_source": true,
+      "sha256": "57b1e15afacf8e7463f3fec312ef09dccf792b11a587ad6c2ac1459bd079ae00"
+    },
+    {
+      "file": "Mathlib/Algebra/FreeAlgebra.lean",
+      "matches_pinned_source": true,
+      "sha256": "7b2eb85ca032b2cb0e97f1aa5e3cd92547313a8a094371a54100423a6f694fac"
+    },
+    {
+      "file": "Mathlib/GroupTheory/Coxeter/Length.lean",
+      "matches_pinned_source": true,
+      "sha256": "1bff19163c48da43ac1c8f6f3fc465359c6c10457e4e6d38cd4531edf66c3dc5"
+    },
+    {
+      "file": "Mathlib/GroupTheory/Perm/Basic.lean",
+      "matches_pinned_source": true,
+      "sha256": "a39928ff7890cdcd21c8866bd1117c6c0758a4d9558d42687caaffe7e7599081"
+    }
+  ]
+}

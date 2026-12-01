@@ -15,3 +15,33 @@ In arXiv:2001.11372v1, proof of Proposition 9.5(1), a generator of a one-dimensi
 ## Submission boundary
 
 The Left to Solve entry `arxiv-2001.11372` summarizes the separate kernel-generation question. A source-scoped centrality submission must identify Conjecture 9.3 explicitly; neither a future Lean proof nor this manuscript would alone settle Conjecture 9.2. No site acceptance, credited solve or worldwide priority is asserted.
+
+## Lean coverage leads for native Step 2
+
+The supervisor inspected Tau Ceti source at exact revision
+`f6a70c1b68fb4b512b07b51ae3725c4785d8a768` (Apache-2.0). Its current
+toolchain is Lean **4.37.0-rc1**, so it is a source-adaptation lead rather
+than an importable dependency of this Lean 4.33.1 project.
+
+- `TauCeti/GroupTheory/Coxeter/Hecke/Basic.lean`: the actual quotient
+  presentation `CoxeterMatrix.HeckeAlgebra`, `Tw`, `Tw_mul_Tw`, standard
+  generator multiplication and `span_range_Tw`.
+- `TauCeti/GroupTheory/Coxeter/Hecke/Basis.lean`: `basisTw` and a faithful
+  regular representation over every commutative semiring.
+- `TauCeti/Algebra/TypeAHeckeAlgebra/Basis.lean`: actual
+  `TauCeti.TypeAHeckeAlgebra.basisTw` on the quotient type-A algebra.
+- `TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic/Basic.lean`: parabolic
+  subalgebras, coset bases, `parabolicCosetEquivRight` and its left analogue.
+- `TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Basic.lean`:
+  `parabolicEigenSum`, its two-sided generator eigenrelations and
+  quasi-idempotence, without a genericity assumption.
+- `TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer/Normalization.lean`,
+  `TauCeti/GroupTheory/Perm/Coxeter.lean`, `Perm/Parabolic.lean`,
+  `Perm/Poincare.lean`, and `Coxeter/Parabolic.lean` are promising
+  further suppliers. These last files have not all been read in full.
+
+Canonical source prefix:
+`https://github.com/TauCetiProject/TauCeti/blob/f6a70c1b68fb4b512b07b51ae3725c4785d8a768/`.
+The native investigator must check exact statements, dependencies and
+backport compatibility before admitting uses to the ledger. No compilation
+or axiom audit of these new sources has yet been performed here.

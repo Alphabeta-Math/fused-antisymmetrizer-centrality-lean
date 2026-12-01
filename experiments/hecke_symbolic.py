@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Reuse induced-module computation over Z[q,q^-1], with exact sparse Laurent polynomials."""
 from hecke_search import Corner,reduced,permutations
+from pathlib import Path
 import json,sys
 class LP:
  __slots__=('v',)
@@ -42,4 +43,5 @@ if __name__=='__main__':
  k=tuple(map(int,sys.argv[1].split(',')));c=SymbolicCorner(k)
  c.check_relations();print('SYMBOLIC RELATIONS VERIFIED',flush=True)
  out=c.search();out['ring']='Z[q,q^-1]';out['verified_relations']='quadratic, braid, distant commutation on every basis vector'
- open('/tmp/fused-centrality-tests/symbolic-'+''.join(map(str,k))+'.json','w').write(json.dumps(out,indent=2)+'\n')
+ output=Path(sys.argv[2]) if len(sys.argv)>2 else Path('symbolic-'+''.join(map(str,k))+'.json')
+ output.write_text(json.dumps(out,indent=2)+'\n')
