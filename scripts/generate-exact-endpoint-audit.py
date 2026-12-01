@@ -25,7 +25,8 @@ lines += ['', 'set_option maxHeartbeats 2000000', 'set_option maxRecDepth 4096',
 for item in items:
     name = item['id']
     statement = state['translations'].get(name) or state.get('proofStatements', {})[name]
-    lines += [f'noncomputable def ExactType_{name} :', statement['type'],
+    declaration = 'theorem' if item['kind'] == 'theorem' else 'noncomputable def'
+    lines += [f'{declaration} ExactType_{name} :', statement['type'],
               f'  := @{name}', f'#print axioms ExactType_{name}', '']
 path = root / 'verification/ExactEndpoints.lean'
 path.write_text('\n'.join(lines))

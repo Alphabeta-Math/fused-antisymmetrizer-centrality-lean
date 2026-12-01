@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "exitCode": 0,
+  "sourceSha256": "90973e8ddf18c87875c4763ef3749a8af4041353dc6ce66f17b9d79126fa7172",
+  "reviewedTypeSha256": "68994f27644824fa96f0c75d74579da3a53cfaf98146b96bd5453640e3442b7f",
+  "nativeMainSourceSha256": "28788fa7c6f0b77cf8d0d5d420d6cfb7a6e704beb96546f5ca144020bb39b814",
+  "scope": "Exact reviewed main statement, including actual Hecke/corner model and all ring parameters."
+}

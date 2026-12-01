@@ -2,7 +2,7 @@
 
 ## FullCentrality: Full centrality
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -136,7 +136,7 @@ Immediate internal dependencies: CentralRelativeNorm, ParabolicAntisymmetrizer, 
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: CornerMembership (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: CornerMembership, MathlibNativeCornerMembership, MathlibNativeIdempotentCorner (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/FullCentrality.json), [proof](FusedCentrality/FullCentrality.lean), [compilation evidence](evidence/FullCentrality-compile.json).
 
@@ -1613,7 +1613,7 @@ Files: [reviewed translation](translations/UniqueCollisionFreeDoubleCoset.json),
 
 ## InverseReplacementAfterSandwich: Inverse replacement after the sandwich
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1673,13 +1673,13 @@ Immediate internal dependencies: FusedAntisymmetrizerIdentification, InverseLift
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: SpanLeOfGenerators (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: SpanLeOfGenerators, TauCetiNativeTwoBlockShuffleCriterion, TauCetiNativeTwoBlockShuffleUniqueness, DoubleCosetEqualityNative, MathlibCoxeterInversionLength, SpanLeOfGeneratorsNative (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/InverseReplacementAfterSandwich.json), [proof](FusedCentrality/InverseReplacementAfterSandwich.lean), [compilation evidence](evidence/InverseReplacementAfterSandwich-compile.json).
 
 ## InverseLiftLengthTriangularity: Strict length bound for the difference of the inverse lifts
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1736,13 +1736,13 @@ Immediate internal dependencies: FusedAntisymmetrizerIdentification, HeckeStanda
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: HeckeGeneratorInverse, HeckeReducedWordLift, HeckeRightAscentMultiplication, HeckeRightDescentMultiplication (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: HeckeGeneratorInverse, HeckeReducedWordLift, HeckeRightAscentMultiplication, HeckeRightDescentMultiplication, TauCetiNativeHecke_Tw_wordProd, TauCetiNativeHecke_Tw_mul_T_of_not_isRightDescent, TauCetiNativeHecke_Tw_mul_T_of_isRightDescent, TauCetiNativeHecke_val_unitT, TauCetiNativeHecke_isUnit_Tw, MathlibCoxeterReducedWordReverse, MathlibCoxeterWordProductReverse, TauCetiNativeHecke_val_inv_unitT, TauCetiNativeHecke_Tw_one, MathlibCoxeterLengthMulSimple (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/InverseLiftLengthTriangularity.json), [proof](FusedCentrality/InverseLiftLengthTriangularity.lean), [compilation evidence](evidence/InverseLiftLengthTriangularity-compile.json).
 
 ## ExactParabolicCompression: Exact parabolic compression
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1809,7 +1809,7 @@ Immediate internal dependencies: CentralRelativeNorm, MackeyCollisionCancellatio
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: DoubleCosetEqualityNative, TauCetiNativeTwoBlockShuffleCriterion, TauCetiNativeTwoBlockShuffleUniqueness, TauCetiNativeTwoBlockParabolicSubgroup, TauCetiNativeHecke_isUnit_Tw, OwnerParabolicOrbitTableClassification (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ExactParabolicCompression.json), [proof](FusedCentrality/ExactParabolicCompression.lean), [compilation evidence](evidence/ExactParabolicCompression-compile.json).
 
@@ -1878,7 +1878,7 @@ Files: [reviewed translation](translations/SurvivingParabolicIntersection.json),
 
 ## SurvivingNormSummand: Evaluation of an individual surviving norm summand
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -1948,13 +1948,13 @@ Immediate internal dependencies: SurvivingParabolicIntersection, InverseReplacem
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: HeckeLengthAdditiveProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: HeckeLengthAdditiveProduct, TauCetiNativeHeckeLengthAdditiveProduct, TauCetiNativeTwoBlockShuffleCriterion, TauCetiNativeTwoBlockShuffleUniqueness (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/SurvivingNormSummand.json), [proof](FusedCentrality/SurvivingNormSummand.lean), [compilation evidence](evidence/SurvivingNormSummand-compile.json).
 
 ## ParabolicCurlPoincareIndex: Weighted transversal count and closed parabolic curl index
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2019,7 +2019,7 @@ Immediate internal dependencies: SurvivingParabolicIntersection, TypeACoxeterPre
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: FiniteProductOfSums (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: FiniteProductOfSums, TauCetiPermutationCoxeterInversionLength, FinSigmaFinLexicographicOrder, TauCetiNativeMinimalCosetUniqueness, MathlibNativeFiniteProductOfSums (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ParabolicCurlPoincareIndex.json), [proof](FusedCentrality/ParabolicCurlPoincareIndex.lean), [compilation evidence](evidence/ParabolicCurlPoincareIndex-compile.json).
 
@@ -2179,7 +2179,7 @@ Files: [reviewed translation](translations/ClassicalCentralSubsetSum.json), [pro
 
 ## ClassicalSubsetSandwich: Classical collision cancellation and transversal sandwich
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -2281,13 +2281,13 @@ Immediate internal dependencies: ClassicalCentralSubsetSum, FusedAntisymmetrizer
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: PermutationSignSwap, GroupAlgebraBasisProduct (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: PermutationSignSwap, GroupAlgebraBasisProduct, ClassicalSandwichOwnerDotBasis, FiberSubgroupCellPermutations, TauCetiFiberSubgroupSwap, PermutationSupportConjugationNative, RegularDotPermutationSign (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/ClassicalSubsetSandwich.json), [proof](FusedCentrality/ClassicalSubsetSandwich.lean), [compilation evidence](evidence/ClassicalSubsetSandwich-compile.json).
 
 ## ClassicalParabolicCompression: Classical parabolic compression
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 

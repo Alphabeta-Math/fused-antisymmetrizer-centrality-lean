@@ -1,0 +1,2 @@
+import FusedCentrality.InverseLiftLengthTriangularity
+#print axioms InverseLiftLengthTriangularity

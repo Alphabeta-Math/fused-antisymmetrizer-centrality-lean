@@ -1,0 +1,7 @@
+Lean leanprover/lean4:v4.36.0-rc2 (b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a)
+Mathlib 048fffa1dbcd080d3058fab41d8c188168595c22
+TauCeti b2350004c40546f72a9ed4f47921b94b9517174e
+Check.lean SHA-256 45d0bb815be289a2dcf90e681e6804ea4f96544b5aa1ea7655f1d34c09eb1e78
+Shared-slot Lean compilation with -j1, exit 0
+Shared-slot Lean audit of the compiled declaration, exit 0
+'ClassicalSubsetSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]

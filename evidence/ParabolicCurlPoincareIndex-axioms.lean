@@ -1,0 +1,2 @@
+import FusedCentrality.ParabolicCurlPoincareIndex
+#print axioms ParabolicCurlPoincareIndex
