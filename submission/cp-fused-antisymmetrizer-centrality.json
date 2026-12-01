@@ -1,0 +1,23 @@
+{
+  "id": "cp-fused-antisymmetrizer-centrality",
+  "title": "Centrality of fused antisymmetrizers (CP Conjecture 9.3)",
+  "statement": "Let $N\\geq1$, $r=N+1$, and let $k_1,\\ldots,k_r$ be arbitrary positive integers, with $m=\\sum_i k_i$. Work either over $K=\\mathbb C$ with $q\\in\\mathbb C^\\times$ such that $q^2$ is not a root of unity of order greater than one (so $q=\\pm1$ is included), or over $K=\\mathbb C(q)$ with $q$ indeterminate. Let $H_m(K,q)$ be the unital type-A Hecke algebra with the braid and distant-commutation relations and $(T_i-q)(T_i+q^{-1})=0$. For $w\\in\\mathfrak S_m$, let $T_w$ be its positive reduced lift and let $\\ell(w)$ be its inversion length.\n\nPut $b_i=\\sum_{1\\leq j\\leq i-1}k_j$, $B_i=\\{b_i+1,\\ldots,b_i+k_i\\}$, and $P=\\prod_i\\mathfrak S(B_i)$. Define $[j]_{q^2}=\\sum_{h=0}^{j-1}q^{2h}$ and\n$$Q_P=\\prod_{i=1}^r\\prod_{j=1}^{k_i}[j]_{q^2},\\qquad e=Q_P^{-1}\\sum_{p\\in P}q^{\\ell(p)}T_p.$$\nThe stated parameters make $Q_P$ invertible; $e^2=e$, and the fused algebra is the corner $eH_m(K,q)e$ with identity $e$.\n\nEmbed $\\mathfrak S_r$ in $\\mathfrak S_m$ by letting it act on the first $r$ positions, and put $a=\\sum_{w\\in\\mathfrak S_r}(-q^{-1})^{\\ell(w)}T_w$. Let $\\gamma$ send $1,\\ldots,r$, in order, to $b_1+1,\\ldots,b_r+1$, and send the remaining positions increasingly to their complement. Write $\\Gamma=T_\\gamma$. Prove that\n$$X=e\\Gamma a\\Gamma^{-1}e$$\nis central in $eH_m(K,q)e$: $Xy=yX$ for every $y\\in eH_m(K,q)e$. Here $\\Gamma^{-1}$ is the algebra inverse of the positive braid lift, not the positive lift $T_{\\gamma^{-1}}$.\n\nThis is Crampé–Poulain d'Andecy, arXiv:2001.11372v1, Conjecture 9.3, on exactly $N+1$ blocks with arbitrary positive block sizes. It is separate from the kernel-generation Conjecture 9.2 summarized by catalogue entry arxiv-2001.11372.",
+  "why_open": "Crampé–Poulain d'Andecy stated centrality as Conjecture 9.3 in arXiv:2001.11372v1 (2020), PDF page 42. Guilhot–Poulain d'Andecy, arXiv:2602.20861v1 (24 February 2026), Remark 6.12, still explicitly calls this centrality conjectural. The existing catalogue ID summarizes the distinct kernel-generation question. This proposal requests a separate source-scoped record. As of 1 December 2026, the proposer supplies a new English proof and a compiled Lean project for review, with all 33 endpoints and their exact-type/axiom checks. That proof establishes the stronger statement over any commutative coefficient ring where q and Q_P are units. These linked materials are submitted transparently as a proposed resolution, not as evidence of an already accepted site result or worldwide priority; review of the source scope and proof integration is requested.",
+  "references": [
+    "https://arxiv.org/abs/2001.11372v1",
+    "https://arxiv.org/abs/2602.20861v1",
+    "https://getcurious.cc/downloads/fused-antisymmetrizer-centrality.pdf",
+    "https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean"
+  ],
+  "fields": [
+    "Representation Theory",
+    "Associative Rings",
+    "Group Theory"
+  ],
+  "authors": [
+    "N. Crampé",
+    "L. Poulain d'Andecy"
+  ],
+  "year": 2020,
+  "proposer": "Alphabeta-Math"
+}

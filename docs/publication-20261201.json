@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-01T13:00:29.712725+00:00",
+  "pdf": "https://getcurious.cc/downloads/fused-antisymmetrizer-centrality.pdf",
+  "pdfSha256": "427523be7883eba590a169e16f64ed91bd2b909675bec5e22a17b3e800a93491",
+  "pdfBytes": 367752,
+  "liveHttpStatus": 200,
+  "contentType": "application/pdf",
+  "liveExactByteMatch": true,
+  "mathPageDownloadLinkVerified": true,
+  "siteCommit": "cc1a8601f5505855ba59c562079b204ba401be3a",
+  "cloudflareCheck": "success",
+  "cloudflareDeployment": "https://dash.cloudflare.com/?to=/614c120e77bc4a7e375a309430847d83/pages/view/getcurious/ff461a49-85ce-4c3f-a134-80dfc73515e5",
+  "citationGitHubURL": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+  "citationHyperlinkChecked": true,
+  "mathematicalTextChanged": false,
+  "all33NativeLeanSourcesUnchanged": true,
+  "leftToSolveStatus": "Separate centrality proposal prepared; not yet filed."
+}

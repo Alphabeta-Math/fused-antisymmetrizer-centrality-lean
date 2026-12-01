@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-01T12:56:53.142494+00:00",
+  "scope": "Reference [3] now visibly links to the owner GitHub source/Lean repository; mathematical text unchanged.",
+  "githubURL": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+  "pdfPages": 8,
+  "pdfHyperlinkVerified": true,
+  "mathematicalLeanSourcesChanged": false,
+  "englishFiles": [
+    {
+      "path": "english/fused-antisymmetrizer-centrality.tex",
+      "sha256": "f82224a1cbd2efb6ba6028dd7296562d5ac65b168137ad0dd01c147df196e56f",
+      "bytes": 25805
+    },
+    {
+      "path": "english/fused-antisymmetrizer-centrality.pdf",
+      "sha256": "427523be7883eba590a169e16f64ed91bd2b909675bec5e22a17b3e800a93491",
+      "bytes": 367752
+    }
+  ]
+}

@@ -23,14 +23,16 @@
     },
     {
       "path": "english/fused-antisymmetrizer-centrality.tex",
-      "sha256": "6b221beee7d24adcdb87cf51e2a80be3332d129b1c810fdeb0718877880f3c19",
-      "bytes": 25943
+      "sha256": "f82224a1cbd2efb6ba6028dd7296562d5ac65b168137ad0dd01c147df196e56f",
+      "bytes": 25805
     },
     {
       "path": "english/fused-antisymmetrizer-centrality.pdf",
-      "sha256": "b063d407f4126cad9a613dc575933e989c912a7076164e213a432ca1d71225de",
-      "bytes": 343344
+      "sha256": "427523be7883eba590a169e16f64ed91bd2b909675bec5e22a17b3e800a93491",
+      "bytes": 367752
     }
   ],
-  "external_pdfs": "Cached locally only; not redistributed or relicensed."
+  "external_pdfs": "Cached locally only; not redistributed or relicensed.",
+  "citation_update_utc": "2026-12-01T12:56:53.142494+00:00",
+  "citation_update": "Reference [3] now visibly links to the owner GitHub source/Lean repository; mathematical text unchanged."
 }

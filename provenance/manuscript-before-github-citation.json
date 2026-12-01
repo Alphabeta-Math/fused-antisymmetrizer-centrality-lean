@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-01T08:56:18.507804+00:00",
+  "files": [
+    {
+      "path": "sources/2001.11372.pdf",
+      "sha256": "f2b775d5b8e853a1efa7d81ed935e9bcf0e8098d034e489d7c3549cfc721fe8b",
+      "bytes": 563782
+    },
+    {
+      "path": "sources/2602.20861.pdf",
+      "sha256": "d75846ec0ddc4e11019ca849bc1b7791f381c7e6f6611f8c2ee227d6caac2390",
+      "bytes": 671514
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/source/mackey-bimodules.tex",
+      "sha256": "e0e33e0ffe41479d6efa97a326e56486d12554154e802db1fee41cd327496327",
+      "bytes": 195502
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/DIAGRAMS.md",
+      "sha256": "a05e8c86785411ea98059e583658a1c38a1d8ca9789d317a36d0f0b844619008",
+      "bytes": 19512
+    },
+    {
+      "path": "english/fused-antisymmetrizer-centrality.tex",
+      "sha256": "6b221beee7d24adcdb87cf51e2a80be3332d129b1c810fdeb0718877880f3c19",
+      "bytes": 25943
+    },
+    {
+      "path": "english/fused-antisymmetrizer-centrality.pdf",
+      "sha256": "b063d407f4126cad9a613dc575933e989c912a7076164e213a432ca1d71225de",
+      "bytes": 343344
+    }
+  ],
+  "external_pdfs": "Cached locally only; not redistributed or relicensed."
+}
