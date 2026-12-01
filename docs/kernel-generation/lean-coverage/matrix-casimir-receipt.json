@@ -1,0 +1,17 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "--root=/tmp/fused-kernel-quantum/lean-coverage",
+    "-o",
+    "/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.olean",
+    "/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
+  "returncode": 0,
+  "toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "source_sha256": "54f9a4025426ade288fa9d1ea5e3c13e3534086b15a787f74d12e3f9fac00199",
+  "olean_sha256": "e45423bbfcc4400a71bedb692a30d3b45f0fe10623193f1f25e8d856ac329cb0"
+}

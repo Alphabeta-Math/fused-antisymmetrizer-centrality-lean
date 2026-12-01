@@ -1,0 +1,97 @@
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:17:2: error: unsolved goals
+case pos
+R : Type u_1
+ι : Type u_2
+inst✝² : CommSemiring R
+inst✝¹ : Fintype ι
+inst✝ : DecidableEq ι
+M : Matrix ι ι R
+s : R
+a : ι
+⊢ ∑ x,
+      ∑ c,
+        ((Matrix.of fun i' j' => if x = i' ∧ c = j' then 1 else 0) * M *
+            Matrix.of fun i' j' => if c = i' ∧ x = j' then s else 0)
+          a a =
+    ∑ i, s * M i i
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:20:2: error: unsolved goals
+case neg
+R : Type u_1
+ι : Type u_2
+inst✝² : CommSemiring R
+inst✝¹ : Fintype ι
+inst✝ : DecidableEq ι
+M : Matrix ι ι R
+s : R
+a b : ι
+hab : ¬a = b
+⊢ ∑ x,
+      ∑ c,
+        ((Matrix.of fun i' j' => if x = i' ∧ c = j' then 1 else 0) * M *
+            Matrix.of fun i' j' => if c = i' ∧ x = j' then s else 0)
+          a b =
+    0
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:18:10: warning: This simp argument is unused:
+  Matrix.single_mul_mul_single
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single, Matrix.trace, Matrix.one_apply, Finset.mul_sum, Finset.sum_mul, mul_comm, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:19:6: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single_mul_mul_single, Matrix.single, Matrix.trace, Finset.mul_sum, Finset.sum_mul, mul_comm,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:19:40: warning: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single_mul_mul_single, Matrix.single, Matrix.trace, Matrix.one_apply, Finset.mul_sum, mul_comm,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:20:10: warning: This simp argument is unused:
+  Matrix.single_mul_mul_single
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single, Matrix.one_apply, hab, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:20:55: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single_mul_mul_single, Matrix.single, hab, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:28:40: error: unsolved goals
+R : Type u_1
+ι : Type u_2
+inst✝² : CommSemiring R
+inst✝¹ : Fintype ι
+inst✝ : DecidableEq ι
+i j k l : ι
+s : R
+⊢ (if i = l ∧ j = k then s else 0) =
+    ((Matrix.of fun i' j' => if i = i' ∧ j = j' then 1 else 0) *
+        Matrix.of fun i' j' => if k = i' ∧ l = j' then s else 0).trace
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:29:8: warning: This simp argument is unused:
+  Matrix.trace_single_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single, and_comm, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:29:48: warning: This simp argument is unused:
+  and_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace_single_mul, Matrix.single, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FusedKernelExploration.matrixUnitCasimir' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FusedKernelExploration.traceMatrixUnits' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

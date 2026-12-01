@@ -1,0 +1,658 @@
+[
+  {
+    "name": "AtomicModel",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/AtomicModel",
+    "sha": "f7331d67a8506c1e00821dedae8e7806dd4542b2",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/AtomicModel?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/AtomicModel",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/f7331d67a8506c1e00821dedae8e7806dd4542b2",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/AtomicModel?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/f7331d67a8506c1e00821dedae8e7806dd4542b2",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/AtomicModel"
+    }
+  },
+  {
+    "name": "BalancedProjection",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/BalancedProjection",
+    "sha": "25fdae287a2d789c79442358336a94a2ae899051",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/BalancedProjection?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/BalancedProjection",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/25fdae287a2d789c79442358336a94a2ae899051",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/BalancedProjection?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/25fdae287a2d789c79442358336a94a2ae899051",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/BalancedProjection"
+    }
+  },
+  {
+    "name": "BaseChange.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/BaseChange.lean",
+    "sha": "930078f04b263bfc5951e43cc41646482fc1b615",
+    "size": 12139,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/BaseChange.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/BaseChange.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/930078f04b263bfc5951e43cc41646482fc1b615",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/BaseChange.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/BaseChange.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/930078f04b263bfc5951e43cc41646482fc1b615",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/BaseChange.lean"
+    }
+  },
+  {
+    "name": "Basis.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Basis.lean",
+    "sha": "39a9fabbb51727559d545a7b642ac30a14d9a7c4",
+    "size": 8503,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Basis.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Basis.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/39a9fabbb51727559d545a7b642ac30a14d9a7c4",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Basis.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Basis.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/39a9fabbb51727559d545a7b642ac30a14d9a7c4",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Basis.lean"
+    }
+  },
+  {
+    "name": "Block.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Block.lean",
+    "sha": "17aeaeca56dd06d427b05e19d3c063ee0d834e8d",
+    "size": 4555,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Block.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Block.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/17aeaeca56dd06d427b05e19d3c063ee0d834e8d",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Block.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Block.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/17aeaeca56dd06d427b05e19d3c063ee0d834e8d",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Block.lean"
+    }
+  },
+  {
+    "name": "CanonicalTrace.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean",
+    "sha": "d0ab043078bb0c39be56e55077c2a82665b2f3c1",
+    "size": 8755,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/d0ab043078bb0c39be56e55077c2a82665b2f3c1",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/d0ab043078bb0c39be56e55077c2a82665b2f3c1",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean"
+    }
+  },
+  {
+    "name": "Cocenter",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Cocenter",
+    "sha": "d172ce8ba3bf4e36ac07f8bede19dee6397655a1",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Cocenter?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Cocenter",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/d172ce8ba3bf4e36ac07f8bede19dee6397655a1",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Cocenter?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/d172ce8ba3bf4e36ac07f8bede19dee6397655a1",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Cocenter"
+    }
+  },
+  {
+    "name": "Complement.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Complement.lean",
+    "sha": "0c42cd17bbb8b8d26a1f314a47e8cf0703fee713",
+    "size": 9153,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Complement.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Complement.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/0c42cd17bbb8b8d26a1f314a47e8cf0703fee713",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Complement.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Complement.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/0c42cd17bbb8b8d26a1f314a47e8cf0703fee713",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Complement.lean"
+    }
+  },
+  {
+    "name": "ContentSeparation.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/ContentSeparation.lean",
+    "sha": "0e6acf691f4bf95069d18def944b782881d15873",
+    "size": 2461,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/ContentSeparation.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ContentSeparation.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/0e6acf691f4bf95069d18def944b782881d15873",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ContentSeparation.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/ContentSeparation.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/0e6acf691f4bf95069d18def944b782881d15873",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ContentSeparation.lean"
+    }
+  },
+  {
+    "name": "CosetBasis.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/CosetBasis.lean",
+    "sha": "ad3c7cbb11098f31c8d9dd6c59c6a2ca087f9fb0",
+    "size": 21940,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/CosetBasis.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CosetBasis.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/ad3c7cbb11098f31c8d9dd6c59c6a2ca087f9fb0",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CosetBasis.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/CosetBasis.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/ad3c7cbb11098f31c8d9dd6c59c6a2ca087f9fb0",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CosetBasis.lean"
+    }
+  },
+  {
+    "name": "CosetSpanning.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/CosetSpanning.lean",
+    "sha": "516c3c9c97e0de9c0cee290220f3077d6102896d",
+    "size": 11284,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/CosetSpanning.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CosetSpanning.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/516c3c9c97e0de9c0cee290220f3077d6102896d",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CosetSpanning.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/CosetSpanning.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/516c3c9c97e0de9c0cee290220f3077d6102896d",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CosetSpanning.lean"
+    }
+  },
+  {
+    "name": "Coxeter.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Coxeter.lean",
+    "sha": "5eedcc31f8a983ef29fb8ca1d0510005ad4430da",
+    "size": 4350,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Coxeter.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Coxeter.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/5eedcc31f8a983ef29fb8ca1d0510005ad4430da",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Coxeter.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Coxeter.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/5eedcc31f8a983ef29fb8ca1d0510005ad4430da",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Coxeter.lean"
+    }
+  },
+  {
+    "name": "CycleWord.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/CycleWord.lean",
+    "sha": "3b864381b3d16a781732c4e6f001aea0650e37f3",
+    "size": 7876,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/CycleWord.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CycleWord.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/3b864381b3d16a781732c4e6f001aea0650e37f3",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CycleWord.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/CycleWord.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/3b864381b3d16a781732c4e6f001aea0650e37f3",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CycleWord.lean"
+    }
+  },
+  {
+    "name": "Embedding.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Embedding.lean",
+    "sha": "56556faaa495ba815fda8215f2fe87595773883c",
+    "size": 12322,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Embedding.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Embedding.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/56556faaa495ba815fda8215f2fe87595773883c",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Embedding.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Embedding.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/56556faaa495ba815fda8215f2fe87595773883c",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Embedding.lean"
+    }
+  },
+  {
+    "name": "Finite.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean",
+    "sha": "612bd3e356131a4a971613f29de2223d911884d8",
+    "size": 27933,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/612bd3e356131a4a971613f29de2223d911884d8",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/612bd3e356131a4a971613f29de2223d911884d8",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Finite.lean"
+    }
+  },
+  {
+    "name": "GroupAlgebra.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/GroupAlgebra.lean",
+    "sha": "c67f80977d74472651a85c3c59c23ce5f6ac9091",
+    "size": 11271,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/GroupAlgebra.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/GroupAlgebra.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/c67f80977d74472651a85c3c59c23ce5f6ac9091",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/GroupAlgebra.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/GroupAlgebra.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/c67f80977d74472651a85c3c59c23ce5f6ac9091",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/GroupAlgebra.lean"
+    }
+  },
+  {
+    "name": "Hyperbolic",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Hyperbolic",
+    "sha": "6ac0fdb2c8a5e78873bdd48285b0fe7761d240a5",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Hyperbolic?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Hyperbolic",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/6ac0fdb2c8a5e78873bdd48285b0fe7761d240a5",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Hyperbolic?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/6ac0fdb2c8a5e78873bdd48285b0fe7761d240a5",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Hyperbolic"
+    }
+  },
+  {
+    "name": "Infinite.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Infinite.lean",
+    "sha": "480b385e2a65329b3c9433444891bf602b14b008",
+    "size": 38721,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Infinite.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Infinite.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/480b385e2a65329b3c9433444891bf602b14b008",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Infinite.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Infinite.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/480b385e2a65329b3c9433444891bf602b14b008",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Infinite.lean"
+    }
+  },
+  {
+    "name": "Jimbo",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Jimbo",
+    "sha": "30f5546acd579679418f05192787f987b6e69e20",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Jimbo?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Jimbo",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/30f5546acd579679418f05192787f987b6e69e20",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Jimbo?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/30f5546acd579679418f05192787f987b6e69e20",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Jimbo"
+    }
+  },
+  {
+    "name": "JucysMurphy",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy",
+    "sha": "9af641d29cce28456b655e3b3df191b19e40d801",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/9af641d29cce28456b655e3b3df191b19e40d801",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/9af641d29cce28456b655e3b3df191b19e40d801",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/JucysMurphy"
+    }
+  },
+  {
+    "name": "MarkovTrace.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/MarkovTrace.lean",
+    "sha": "a93c4305195b6d255c8aed3bb9c0e8418691eca6",
+    "size": 11451,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/MarkovTrace.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/MarkovTrace.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/a93c4305195b6d255c8aed3bb9c0e8418691eca6",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/MarkovTrace.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/MarkovTrace.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/a93c4305195b6d255c8aed3bb9c0e8418691eca6",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/MarkovTrace.lean"
+    }
+  },
+  {
+    "name": "OcneanuTrace",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/OcneanuTrace",
+    "sha": "bb30571f7314807dd78b3b23795e8d73e5e38063",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/OcneanuTrace?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/OcneanuTrace",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/bb30571f7314807dd78b3b23795e8d73e5e38063",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/OcneanuTrace?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/bb30571f7314807dd78b3b23795e8d73e5e38063",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/OcneanuTrace"
+    }
+  },
+  {
+    "name": "Parabolic",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic",
+    "sha": "89cdd9f47cb4fe809bfb3494f831c693790bdf17",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/89cdd9f47cb4fe809bfb3494f831c693790bdf17",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/89cdd9f47cb4fe809bfb3494f831c693790bdf17",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Parabolic"
+    }
+  },
+  {
+    "name": "PermutationOrbit.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/PermutationOrbit.lean",
+    "sha": "f3c37ae6c36d7bab575b4e3921aae27e66b678fc",
+    "size": 7824,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/PermutationOrbit.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/PermutationOrbit.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/f3c37ae6c36d7bab575b4e3921aae27e66b678fc",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/PermutationOrbit.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/PermutationOrbit.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/f3c37ae6c36d7bab575b4e3921aae27e66b678fc",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/PermutationOrbit.lean"
+    }
+  },
+  {
+    "name": "ReducedWord.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean",
+    "sha": "d51b46902345841d5889e8860162efaf513ce00a",
+    "size": 9650,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/d51b46902345841d5889e8860162efaf513ce00a",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/d51b46902345841d5889e8860162efaf513ce00a",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ReducedWord.lean"
+    }
+  },
+  {
+    "name": "Regular",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Regular",
+    "sha": "90451d18b49b289691185332ac5d452f478bd94c",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Regular?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Regular",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/90451d18b49b289691185332ac5d452f478bd94c",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Regular?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/90451d18b49b289691185332ac5d452f478bd94c",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Regular"
+    }
+  },
+  {
+    "name": "Reverse.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Reverse.lean",
+    "sha": "07d1611c8c0bbc886dc91684f0503c7054d0ddd5",
+    "size": 13379,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Reverse.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Reverse.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/07d1611c8c0bbc886dc91684f0503c7054d0ddd5",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Reverse.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Reverse.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/07d1611c8c0bbc886dc91684f0503c7054d0ddd5",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Reverse.lean"
+    }
+  },
+  {
+    "name": "Seminormal.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean",
+    "sha": "5d37511889c0da92ad4a827179f9d556a4f5640a",
+    "size": 42312,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/5d37511889c0da92ad4a827179f9d556a4f5640a",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/5d37511889c0da92ad4a827179f9d556a4f5640a",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean"
+    }
+  },
+  {
+    "name": "Seminormal",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal",
+    "sha": "40c96763b97f5f830ae21c3e3bc6018f66e3d75a",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/40c96763b97f5f830ae21c3e3bc6018f66e3d75a",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/40c96763b97f5f830ae21c3e3bc6018f66e3d75a",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal"
+    }
+  },
+  {
+    "name": "Semisimple.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Semisimple.lean",
+    "sha": "c31d015d8e78dfb52c00cbf4ba19639bde692ee0",
+    "size": 1892,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Semisimple.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Semisimple.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/c31d015d8e78dfb52c00cbf4ba19639bde692ee0",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Semisimple.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Semisimple.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/c31d015d8e78dfb52c00cbf4ba19639bde692ee0",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Semisimple.lean"
+    }
+  },
+  {
+    "name": "Shuffle",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Shuffle",
+    "sha": "a9990df07da25401c394e32cfbb56014796dbc7f",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Shuffle?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Shuffle",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/a9990df07da25401c394e32cfbb56014796dbc7f",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Shuffle?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/a9990df07da25401c394e32cfbb56014796dbc7f",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Shuffle"
+    }
+  },
+  {
+    "name": "SignedCheckedR.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/SignedCheckedR.lean",
+    "sha": "fb9c9a427a3195b2002dff992d30ad6eac98d96c",
+    "size": 26145,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/SignedCheckedR.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/SignedCheckedR.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/fb9c9a427a3195b2002dff992d30ad6eac98d96c",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/SignedCheckedR.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/SignedCheckedR.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/fb9c9a427a3195b2002dff992d30ad6eac98d96c",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/SignedCheckedR.lean"
+    }
+  },
+  {
+    "name": "Star.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Star.lean",
+    "sha": "27ad04339dfb50abb24280cdc422dcce856d42e4",
+    "size": 10543,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Star.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Star.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/27ad04339dfb50abb24280cdc422dcce856d42e4",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Star.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Star.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/27ad04339dfb50abb24280cdc422dcce856d42e4",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Star.lean"
+    }
+  },
+  {
+    "name": "Symmetrizer",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer",
+    "sha": "bd0240e26485766a4e753c73507849e84145cef4",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/bd0240e26485766a4e753c73507849e84145cef4",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/bd0240e26485766a4e753c73507849e84145cef4",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Symmetrizer"
+    }
+  },
+  {
+    "name": "Tail.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Tail.lean",
+    "sha": "6fe7063a644e8d42234acd0d4abf1bb460c9cdf5",
+    "size": 5693,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Tail.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Tail.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/6fe7063a644e8d42234acd0d4abf1bb460c9cdf5",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Tail.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Tail.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/6fe7063a644e8d42234acd0d4abf1bb460c9cdf5",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Tail.lean"
+    }
+  },
+  {
+    "name": "TemperleyLieb.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/TemperleyLieb.lean",
+    "sha": "863f60c2e280e77026d97bd0bd883f33a7fdcb6f",
+    "size": 13793,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/TemperleyLieb.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/TemperleyLieb.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/863f60c2e280e77026d97bd0bd883f33a7fdcb6f",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/TemperleyLieb.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/TemperleyLieb.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/863f60c2e280e77026d97bd0bd883f33a7fdcb6f",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/TemperleyLieb.lean"
+    }
+  },
+  {
+    "name": "TraceRadical.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/TraceRadical.lean",
+    "sha": "61e8773ce7ec28951ae627c0d6b89ac04508d371",
+    "size": 12317,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/TraceRadical.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/TraceRadical.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/61e8773ce7ec28951ae627c0d6b89ac04508d371",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/TraceRadical.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/TraceRadical.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/61e8773ce7ec28951ae627c0d6b89ac04508d371",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/TraceRadical.lean"
+    }
+  },
+  {
+    "name": "Turnover.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Turnover.lean",
+    "sha": "54c96c91a5dbdec23c756e88eb4c9296c6a2bb52",
+    "size": 14281,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Turnover.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Turnover.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/54c96c91a5dbdec23c756e88eb4c9296c6a2bb52",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Turnover.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Turnover.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/54c96c91a5dbdec23c756e88eb4c9296c6a2bb52",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Turnover.lean"
+    }
+  },
+  {
+    "name": "UnitaryStar.lean",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/UnitaryStar.lean",
+    "sha": "6038890befe71bc2bf25ab333bf31965a9284c7f",
+    "size": 11388,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/UnitaryStar.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/UnitaryStar.lean",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/6038890befe71bc2bf25ab333bf31965a9284c7f",
+    "download_url": "https://raw.githubusercontent.com/TauCetiProject/TauCeti/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/UnitaryStar.lean",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/UnitaryStar.lean?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/blobs/6038890befe71bc2bf25ab333bf31965a9284c7f",
+      "html": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/UnitaryStar.lean"
+    }
+  },
+  {
+    "name": "WenzlParam",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/WenzlParam",
+    "sha": "47cddab97966541150887b905ddecdc5268ced42",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/WenzlParam?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/WenzlParam",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/47cddab97966541150887b905ddecdc5268ced42",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/WenzlParam?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/47cddab97966541150887b905ddecdc5268ced42",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/WenzlParam"
+    }
+  },
+  {
+    "name": "Young",
+    "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Young",
+    "sha": "394a0bb637cb047e190a59667a9829af465b802b",
+    "size": 0,
+    "url": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Young?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+    "html_url": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Young",
+    "git_url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/394a0bb637cb047e190a59667a9829af465b802b",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/TauCetiProject/TauCeti/contents/TauCeti/Algebra/TypeAHeckeAlgebra/Young?ref=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "git": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/394a0bb637cb047e190a59667a9829af465b802b",
+      "html": "https://github.com/TauCetiProject/TauCeti/tree/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Young"
+    }
+  }
+]

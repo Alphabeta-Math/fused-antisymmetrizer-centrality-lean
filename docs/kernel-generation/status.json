@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-01T13:34:07.342579+00:00",
+  "originalTarget": "CP2001.11372v1 Conjecture9.2: kernel generation",
+  "verifiedExistingResult": "Conjecture9.3 only;33 endpoints compiled and verified",
+  "prHold": true,
+  "prOpened": false,
+  "forkBranch": "Alphabeta-Math/open-math-agents:submit/fused-antisymmetrizer-centrality",
+  "currentWork": "Audit relative-norm Schur eigenvalues and minimal-level support, then sorted Bratteli propagation.",
+  "englishProof": "Complete combined proof; two independent reviews ACCEPT",
+  "englishReceipt": "docs/kernel-generation/english-receipt.json",
+  "kernelLeanStatus": "Not yet verified; modern candidate suppliers require compilation and axiom evidence",
+  "forkBranchStatus": "Task-created unsubmitted branch and worktree removed; preparation preserved in this repository",
+  "branch": "main"
+}

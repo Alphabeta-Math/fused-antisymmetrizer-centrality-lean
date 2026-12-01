@@ -9,6 +9,11 @@ if ! kpsewhich tikz.sty >/dev/null || ! kpsewhich microtype.sty >/dev/null; then
   bash "$project_dir/scripts/bootstrap-tex.sh"
   export TEXINPUTS="$tex_tree//:${TEXINPUTS:-}:"
 fi
+document="${1:-fused-antisymmetrizer-centrality}"
+case "$document" in
+  fused-antisymmetrizer-centrality|fused-antisymmetrizer-kernel-and-centrality) ;;
+  *) printf '%s\n' 'Choose the centrality or combined kernel manuscript.' >&2; exit 2 ;;
+esac
 cd -- "$project_dir/english"
-pdflatex -interaction=nonstopmode -halt-on-error fused-antisymmetrizer-centrality.tex
-pdflatex -interaction=nonstopmode -halt-on-error fused-antisymmetrizer-centrality.tex
+pdflatex -interaction=nonstopmode -halt-on-error "$document.tex"
+pdflatex -interaction=nonstopmode -halt-on-error "$document.tex"

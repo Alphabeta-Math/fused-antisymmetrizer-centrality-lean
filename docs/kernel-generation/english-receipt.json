@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-01T13:29:46.779402+00:00",
+  "status": "Complete English proof; two independent manuscript reviews ACCEPT. Kernel Lean extension remains unverified.",
+  "tex": "english/fused-antisymmetrizer-kernel-and-centrality.tex",
+  "texSha256": "8c1b6ace521271daaee995b7075e1b80154568ab0fff752b47b17f8ddde14ed1",
+  "pdf": "english/fused-antisymmetrizer-kernel-and-centrality.pdf",
+  "pdfSha256": "2b70c804ffda37eab21b6221b88b0179ee286ae272f999415d1f221e717a6cfb",
+  "sourceScope": "CPConj9.2: N>=2, positive decreasing blocks, all original complex and indeterminate parameters; Conj9.3 as before.",
+  "newKernelLeanCredit": false,
+  "prHold": true,
+  "branch": "main",
+  "reviews": [
+    "classical/MANUSCRIPT_REVIEW.md",
+    "counterexamples/MANUSCRIPT_REVIEW.md"
+  ]
+}

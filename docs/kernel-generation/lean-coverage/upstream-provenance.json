@@ -1,0 +1,240 @@
+{
+  "repository": "TauCetiProject/TauCeti",
+  "commit": "91605393c18907b1fc127e1cd437538ba3767ebd",
+  "files": [
+    {
+      "path": "lakefile.toml",
+      "github_blob_sha": "ba0096aa31b8917da8fa2081e9144919a1bfcb02",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/lakefile.toml",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "b327004947b76fb29d83802ae54318ea4b0b2ce8b04450dc9830d29ce96a06a0",
+      "bytes": 3565
+    },
+    {
+      "path": "lake-manifest.json",
+      "github_blob_sha": "105bf29a8e5348ccedbe98a5a9506a06066b35d2",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/lake-manifest.json",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "153329791c8cf8c6fe7a98acf31f32b2e71e74e0a9024b4d1f65b91aed7aee66",
+      "bytes": 3194
+    },
+    {
+      "path": "lean-toolchain",
+      "github_blob_sha": "0e037f58f9a1aa2d5139277bcc4be0061ebeeb05",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/lean-toolchain",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+      "bytes": 29
+    },
+    {
+      "path": "TauCeti/Algebra/Ring/GeomSum.lean",
+      "github_blob_sha": "755a668a15331d0d134b68e6c2df45e341c5b171",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/Ring/GeomSum.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "cfef4485558a192a6d1d23d45defccf8276f1175515d3645ee18229aac3fe87b",
+      "bytes": 9598
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Complement.lean",
+      "github_blob_sha": "0c42cd17bbb8b8d26a1f314a47e8cf0703fee713",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Complement.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "f77ff32baaf0fe32369df984a3de45a534b017a5717854d84f61a74eeaf893ff",
+      "bytes": 9153
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/ContentSeparation.lean",
+      "github_blob_sha": "0e6acf691f4bf95069d18def944b782881d15873",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/ContentSeparation.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "c266ed268cbfd40de184cc1793fef54f0819cd85f10103e4f7f10a1e109c755b",
+      "bytes": 2461
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Block.lean",
+      "github_blob_sha": "17aeaeca56dd06d427b05e19d3c063ee0d834e8d",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Block.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "1afb12f79d9ae3bfd8a4c67ee56937eaa8d5398a07b6d5b594096c3dbd1822d9",
+      "bytes": 4555
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/PermutationOrbit.lean",
+      "github_blob_sha": "f3c37ae6c36d7bab575b4e3921aae27e66b678fc",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/PermutationOrbit.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "5bc911c8bda3392f8faeeaf5e8537d8bda97dccb65112feddc10f6cf44ef794a",
+      "bytes": 7824
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Coxeter.lean",
+      "github_blob_sha": "5eedcc31f8a983ef29fb8ca1d0510005ad4430da",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Coxeter.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "aa022398ffface44e51d913146b0f32515807c29fe9b705dc8e311204db2d5c4",
+      "bytes": 4350
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean",
+      "github_blob_sha": "d0ab043078bb0c39be56e55077c2a82665b2f3c1",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "af188f8c617247d1ff3286f67e88214e7f8d4e5d2227fe8c1a60e86d1cf56b55",
+      "bytes": 8755
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean",
+      "github_blob_sha": "5d37511889c0da92ad4a827179f9d556a4f5640a",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "c9342396958294aa6849092b3cc122efd12818e76ff01e14d7334524c8153468",
+      "bytes": 42312
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Jimbo/Trace.lean",
+      "github_blob_sha": "732304f49e39b1350511dfc100c9602e26d58e1f",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Jimbo/Trace.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "fd092c1e74a99a64cc75c7de763ab842710c1004552fa436cf8b5405e8375316",
+      "bytes": 24548
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Jimbo/Basic.lean",
+      "github_blob_sha": "75722c2526c4a50fe62e5e317cd3c0e3d0644b11",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Jimbo/Basic.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "c556eae3c19161a852b8b74332d8602c22e94620affb0186975ac175bb0abf0b",
+      "bytes": 4003
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Young/Symmetrizer.lean",
+      "github_blob_sha": "4d7e84e43a49763a7dc220ade9675d8757314b3a",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Young/Symmetrizer.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "381d088a7dc74f0d8a2ee64ee76cd86e8aa74999e63bb75db8142457c23111b6",
+      "bytes": 20057
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Young/PermutationModule.lean",
+      "github_blob_sha": "b08793588405134b2757b9f9ada205206f6a2912",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Young/PermutationModule.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "bb9e419601a14f193f7dcc125ea5fe3994d99dc5118c42de1f7d359e6cf17544",
+      "bytes": 22482
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Young/Murphy.lean",
+      "github_blob_sha": "e6d097975ad1d078da0b8fb3fbf06cb5566b5d09",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Young/Murphy.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "33260420a62e7644e2798536069c30764b17349a0c28739970192219be666445",
+      "bytes": 14512
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean",
+      "github_blob_sha": "0d4ef0cd404bb088c8729f49162000600537d023",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Split.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "e027ce6f8f8d51ad2dc6427f247f3e646d98dc7c291bb0f705cc2378d1218007",
+      "bytes": 23587
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Irreducible.lean",
+      "github_blob_sha": "66298368524ac0a0d6fdf1be97bf7d3e89c7ffba",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Irreducible.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "01bd540fd8fbbc08f44039e3940d9751bb0537385968c15e1a4f6e04130b737b",
+      "bytes": 14670
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Criterion.lean",
+      "github_blob_sha": "23d9198615568d2ed87e519c9d954a4878c547d2",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Criterion.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "fd576c01116431aa71b42c39cca9819f3210633293c7613fc6bf02146beac901",
+      "bytes": 2015
+    },
+    {
+      "path": "TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Branching.lean",
+      "github_blob_sha": "907c2d8b8cb21d89049c2e22a125535680d48de2",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Algebra/TypeAHeckeAlgebra/Seminormal/Branching.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "7f9d9a1e4a497724c8e6c4262a2088856cfd036505aa8c3e1c3bbe16061c0a61",
+      "bytes": 8681
+    },
+    {
+      "path": "TauCeti/RepresentationTheory/Symmetric/YoungSubgroup/RowStandardTableau.lean",
+      "github_blob_sha": "27b7d253e5748860d7ab83fa603557f594eb1021",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/RepresentationTheory/Symmetric/YoungSubgroup/RowStandardTableau.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "135172a413b78edc975f971a4d48fe21dfacfa7a37658447d357e91d2cefcd73",
+      "bytes": 14367
+    },
+    {
+      "path": "TauCeti/Combinatorics/Young/RowStandardTableau.lean",
+      "github_blob_sha": "416f1e16f252d1285aaacb8f531da4be9423b74e",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/RowStandardTableau.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "6e441ea51141a3f079bc0bb85b5e3460144962dc1b39d5d0a55322b2b6e907fe",
+      "bytes": 16008
+    },
+    {
+      "path": "TauCeti/Combinatorics/Young/StandardTableau/Reading.lean",
+      "github_blob_sha": "bb77306e42d049389f06fb2ea48680919367ed82",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Reading.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "272bf6d73b434b95eb03c8124f22cd9ce047b3ce3bb4ba65f1e198d6eef319ad",
+      "bytes": 13953
+    },
+    {
+      "path": "TauCeti/Combinatorics/Young/StandardTableau/Content.lean",
+      "github_blob_sha": "b189de24bfd12284167faaf460ac297545f03d6d",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Content.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "b5e63db8f51777775b9434ebfe38db12ccceee21615457ead9bce107aab858ed",
+      "bytes": 22279
+    },
+    {
+      "path": "TauCeti/Combinatorics/Young/StandardTableau/Corner/Fun.lean",
+      "github_blob_sha": "5dfa2bdfc2a62bb48ca7c0bb2350bcfbe0e2f5ea",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/Combinatorics/Young/StandardTableau/Corner/Fun.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "0e8334b7f9f89fd4eff202e208c3567e04bcfd3f5119bc6b66692df57308fd8f",
+      "bytes": 5144
+    },
+    {
+      "path": "TauCeti/LinearAlgebra/PerfectPairing/Casimir.lean",
+      "github_blob_sha": "35948686944606a71547ca6dcc1105d43b0a0088",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/91605393c18907b1fc127e1cd437538ba3767ebd/TauCeti/LinearAlgebra/PerfectPairing/Casimir.lean",
+      "encoding": "utf-8",
+      "blob_hash_verified": true,
+      "sha256": "124b194e2af768107d10273e9ff69c3ef18eba0aa0cbec17b3642c93da68a30a",
+      "bytes": 15102
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "sorted_propagation_cases_checked": 4935,
+  "repaired_propagation_failures": [],
+  "cases_refuting_source_first_jprime_rows_unchanged": 215,
+  "unsorted_counterexample": {
+    "k": [
+      1,
+      1,
+      1,
+      3
+    ],
+    "N": 2,
+    "lambda": [
+      3,
+      2,
+      1
+    ],
+    "base_bad_shape": [
+      1,
+      1,
+      1
+    ]
+  },
+  "classical_eigenvalue_checks": [
+    {
+      "lambda": [
+        4,
+        1,
+        1
+      ],
+      "nu": [
+        3
+      ],
+      "norm_eigen": "12",
+      "X_eigen": "3/2"
+    },
+    {
+      "lambda": [
+        3,
+        2,
+        1
+      ],
+      "nu": [
+        2,
+        1
+      ],
+      "norm_eigen": "15",
+      "X_eigen": "15/8"
+    },
+    {
+      "lambda": [
+        2,
+        2,
+        2
+      ],
+      "nu": [
+        1,
+        1,
+        1
+      ],
+      "norm_eigen": "24",
+      "X_eigen": "3"
+    }
+  ]
+}

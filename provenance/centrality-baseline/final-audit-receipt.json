@@ -1,0 +1,232 @@
+{
+  "ok": true,
+  "utc": "2026-12-01T12:44:21.092621+00:00",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "nativeStateSha256": "c13620b0e5c7f408350c5f8bd08e544a95341abb312ec73e23004da1b549f9d4",
+  "proofGraphSha256": "df8c527fa1d9a178a73ca505fc437057970811ed83a6fc171c806ab44f14e6d1",
+  "replayReceiptSha256": "ef4f290f466059dba6e7fd4bf0908c7beabc4825107d8104a0f4c5a2d70ff2bd",
+  "endpointCount": 33,
+  "checks": [
+    {
+      "source": "verification/ExactEndpoints.lean",
+      "sourceSha256": "c06c2ece2f40fb711ff5aa5d739eb15eb54b5eead81b87e3b53d542495cf1cdb",
+      "olean": "evidence/final-audit/ExactEndpoints.olean",
+      "oleanSha256": "5c4a88994258b1d21aa404dc61e9a3f2d8a9e189f65a79de0cabd633d9f2650c",
+      "exitCode": 0,
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/final-audit/ExactEndpoints.olean",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/verification/ExactEndpoints.lean"
+      ],
+      "axioms": {
+        "ExactType_FullCentrality": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_HeckeStandardBasisMultiplication": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ParabolicSymmetrizer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ParabolicAntisymmetrizer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_FusedAntisymmetrizerIdentification": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_BlockParameterUnits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_RegularInductionDotEvaluation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_TypedHeckeCurlEvaluation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ParabolicDoubleCosetMatrices": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ClassicalParabolicMackeyDecomposition": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ClosedMackeyComponentEvaluation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_CentralRelativeNorm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_RightCosetShuffleDichotomy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ParabolicLengthAdditiveDecomposition": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_MackeyCollisionCancellation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_CollisionSimpleIntertwining": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_HeckeInversionAntiAutomorphism": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_UniqueCollisionFreeDoubleCoset": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_InverseReplacementAfterSandwich": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_InverseLiftLengthTriangularity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ExactParabolicCompression": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_SurvivingParabolicIntersection": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_SurvivingNormSummand": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ParabolicCurlPoincareIndex": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_EvaluatedStackedMapCommutation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ClassicalCentralSubsetSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ClassicalSubsetSandwich": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ClassicalParabolicCompression": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_OneDimensionalIdealNormalization": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_TypeACoxeterPresentationAndLength": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ParabolicMinimalRepresentatives": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_ParabolicHeckeSubalgebra": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ExactType_BalancedTensorUniversalProperty": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "source": "submission/StatementCandidate.lean",
+      "sourceSha256": "1b396d44e8360820a17c0e8f443d7b7fdb37c954a9d3c4d1d511dd882ba0463a",
+      "olean": "evidence/final-audit/StatementCandidate.olean",
+      "oleanSha256": "0925e770ac9b369e1fc54b3772feeea6bd6c4ede4303032c2ad8ba399c76f2c8",
+      "exitCode": 0,
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/final-audit/StatementCandidate.olean",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/submission/StatementCandidate.lean"
+      ],
+      "axioms": {}
+    },
+    {
+      "source": "submission/ProofCandidate.lean",
+      "sourceSha256": "9e58a28dd6c28219aafb5b39967023bd8aba444c645362898a7c0653bf953e5d",
+      "olean": "evidence/final-audit/ProofCandidate.olean",
+      "oleanSha256": "9251dff41e6b0cb3c8c068c460039e3b450dc8d2b033d610027ac29a7dd45c6e",
+      "exitCode": 0,
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/evidence/final-audit/ProofCandidate.olean",
+        "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/submission/ProofCandidate.lean"
+      ],
+      "axioms": {
+        "OMA.solution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  ]
+}

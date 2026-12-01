@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-01T13:10:48.033826+00:00",
+  "status": "WITHHELD; no PR opened",
+  "ownerDirection": "Do not file a PR until original Conjecture9.2 is fully resolved. Keep proof work in the same repository on main.",
+  "preparationCommit": "9f19be91776478ae15b5a5d7f608e968e50faa27",
+  "preservedProposal": "submission/cp-fused-antisymmetrizer-centrality.json",
+  "preservedBody": "submission/LEFTTOSOLVE_PR_BODY.md",
+  "cleanup": "Remove only the task-created unsubmitted fork branch and worktree; preserve the original fork checkout and its unrelated work."
+}

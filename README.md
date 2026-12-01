@@ -10,6 +10,10 @@ The [source/status dossier](sources/open-status-check.md) records the 2026 paper
 
 A harmless normalization wording correction in the source’s proof of Proposition 9.5(1) is recorded in [sources/README.md](sources/README.md).
 
+The original LeftToSolve question is **Conjecture 9.2 (kernel generation)** and remains the active objective. This repository currently verifies the separate centrality result. At the owner's direction, **no LeftToSolve PR will be filed until the original question is fully resolved**. [Current scope and hold](docs/kernel-generation/status.json).
+
+The [combined 12-page English proof](english/fused-antisymmetrizer-kernel-and-centrality.pdf), with [LaTeX](english/fused-antisymmetrizer-kernel-and-centrality.tex), now proves the original kernel-generation Conjecture 9.2 in its full source scope and the centrality result. Two independent [manuscript reviews](docs/kernel-generation/english-receipt.json) accepted it. **Kernel-generation Lean verification is still pending; the 33 existing compiled endpoints certify the centrality/compression part. The PR remains withheld.**
+
 ## Main files
 
 - [English PDF](english/fused-antisymmetrizer-centrality.pdf) and [LaTeX](english/fused-antisymmetrizer-centrality.tex), with a precise abstract and typed string diagrams.

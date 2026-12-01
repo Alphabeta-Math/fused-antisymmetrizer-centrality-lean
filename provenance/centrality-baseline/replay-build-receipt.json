@@ -1,0 +1,174 @@
+{
+  "ok": true,
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "nativeStep5": "Deferred; this receipt is only a standalone replay build.",
+  "aggregateSha256": "83ef3f02d068573589617f9f04e4964d9184338a9fd7cd71da2e7134aa02f8b0",
+  "endpoints": [
+    {
+      "id": "BlockParameterUnits",
+      "sourceSha256": "d14a6c3df1d4ddb346045362e16aa88a5a77c44d07f24bde2ce5551d51e90dd3",
+      "oleanSha256": "ef577187334d338b6aab2da5c58bde402ac988ed3a7dba09db2327cd473130c0"
+    },
+    {
+      "id": "OneDimensionalIdealNormalization",
+      "sourceSha256": "355f3a6ea1aabcea1d5f5aeef5d4d3930eb6fdeafc410785ce9336ec7560712f",
+      "oleanSha256": "5f89f146ff4e9f90480ba8024dd436792166cc5f03a25440aea5ef245187b1d0"
+    },
+    {
+      "id": "TypeACoxeterPresentationAndLength",
+      "sourceSha256": "671a88f70d82d6aaff964cfca0a7c0c8f38ab5acc2daf392f9c84ce2eefb7b19",
+      "oleanSha256": "e00d293e7b38367c08150d4a96c17ef38947bf39f152b0c9d3602eda6ffbe450"
+    },
+    {
+      "id": "ParabolicMinimalRepresentatives",
+      "sourceSha256": "631f07235136f86af769f0ca0a2654f9692c24f914c41bdff026f4d5469f65e4",
+      "oleanSha256": "39c4b342abb32f835b8e50a41fcced149ca781c5d166283084d319e56ec5d2e4"
+    },
+    {
+      "id": "BalancedTensorUniversalProperty",
+      "sourceSha256": "6ca67f4079f8f8d22e83e39112a83e2cf072a76128c5dbd6ad5478419d61be58",
+      "oleanSha256": "4d16dbdc903fc220ce65589b77301da3f7529484e78aa807e87e5560ec1e283c"
+    },
+    {
+      "id": "HeckeStandardBasisMultiplication",
+      "sourceSha256": "3b80efb6b0907f733500818ffff7e5681ea76a5dfbc80e3eaece7a985cbe99af",
+      "oleanSha256": "5302149d5ceed7b941f49cd0feea3ecdf77b46393284f9adf0f1d3467d10bfad"
+    },
+    {
+      "id": "ParabolicDoubleCosetMatrices",
+      "sourceSha256": "d041d495b60ed63f5d5228d53da0b0a494590d79c6b8e66dc25b035a3dde0b20",
+      "oleanSha256": "34999228604f48107a404865a2e4cb20ec7753cc5078fe2290767f858c210d2c"
+    },
+    {
+      "id": "RightCosetShuffleDichotomy",
+      "sourceSha256": "5173c2f294ec37cf59fedf704660ef8a53c7813093c23ca48cf365970f3a779c",
+      "oleanSha256": "64b91394dd2cc58916f5b694e694d20d37bba0cde259ffdeb757e3298f079fc0"
+    },
+    {
+      "id": "CollisionSimpleIntertwining",
+      "sourceSha256": "1d0d6867b95b4d7d9e6f23ba2d42eac2b7f08c157515bc4fa4fea38edaf1e657",
+      "oleanSha256": "39eee79b4a9846fe3bd171af447ae692385702126444d7ea880e71f66d69306d"
+    },
+    {
+      "id": "ParabolicHeckeSubalgebra",
+      "sourceSha256": "e37d341d75f32a25e9b1fe9faa5c329c2ef661e8b531853250ac656bcf3718ce",
+      "oleanSha256": "9b8f112f890d24e0764d19af4838e8063586b702c51e0d6c72609b10f24e4ff2"
+    },
+    {
+      "id": "ParabolicSymmetrizer",
+      "sourceSha256": "89d42d91e042f3b36c2f67a0757c577a08f82f04ce98391e407e19427957b4d4",
+      "oleanSha256": "32cf65f0b80fc11ee4823f05ac721c26170759840ecf6758ae88abbadb8f0e5a"
+    },
+    {
+      "id": "ParabolicAntisymmetrizer",
+      "sourceSha256": "59b3838fcda1d228b669b71f083036d2238c42bb459c79392093729edb0fdb54",
+      "oleanSha256": "a0aa917395baa94df3de7a6fa3021e1ffd6073c1d65ab475c1ccbd7bfa8a4bbf"
+    },
+    {
+      "id": "ClassicalParabolicMackeyDecomposition",
+      "sourceSha256": "b2d73428088607b81854a8eeb09d57715d7d880a22204f7a772936271cc5c803",
+      "oleanSha256": "81138d84faba861149cba96218aed2ffcd61e04cdf1ffe4dc6e02195f49674f2"
+    },
+    {
+      "id": "CentralRelativeNorm",
+      "sourceSha256": "6bdbdffe39a065315c67592e59d2bb5aee4eddba63a33284549e314ed10eb981",
+      "oleanSha256": "4bcb8ef675a391ae0bfeb49054f2311f0452d2a17a90b2dd0d06dfa0983f3a51"
+    },
+    {
+      "id": "ParabolicLengthAdditiveDecomposition",
+      "sourceSha256": "3d8d7f24beb58aed9ab960bacbd3037f1fe72f9c5ea1831edcc507e889e6fb03",
+      "oleanSha256": "64cb0177eddb8f651ac6c0b37d728fb4bb880ff254d4b0342023dc1403b01717"
+    },
+    {
+      "id": "RegularInductionDotEvaluation",
+      "sourceSha256": "c028312f0e6e829231e90b73ae2d8e983cb45f8d78c01d48d61330af80a8c779",
+      "oleanSha256": "f8c6ee3ca7bd6ed94cc0f5efed6c91e9fa4cd99d9aa7cf5fc67f416138364058"
+    },
+    {
+      "id": "TypedHeckeCurlEvaluation",
+      "sourceSha256": "45d91260eaf431f67415967cbf0c23f6ff3553dd531500a57d677f7f35dfd590",
+      "oleanSha256": "3a27f8271cf8adffc1abb0fcb7f11164a5f7406018a72d78f4531567872d48ac"
+    },
+    {
+      "id": "HeckeInversionAntiAutomorphism",
+      "sourceSha256": "2a2a00c3ccdb472d73aefe5d0f674e0f1cfcdd9e38a71c1e2ddf67b24d23fded",
+      "oleanSha256": "f30d8653d3d302e09d8d0bf10fbcd4569e2bfec9226cd61d96be7d778198ac06"
+    },
+    {
+      "id": "UniqueCollisionFreeDoubleCoset",
+      "sourceSha256": "24defbb80c098e9996e4a88a93bdf48b7cd716df3ad5afcc1c4e0cd9d76172a1",
+      "oleanSha256": "c2d1211b7f3a2d80f573bbdefad02aa2a1d9dd76547d30089fdd569944f55c47"
+    },
+    {
+      "id": "FusedAntisymmetrizerIdentification",
+      "sourceSha256": "416fe67a7e700e7536b48acb95975bd95e292f7096ff5358ac96a36bc722776d",
+      "oleanSha256": "2c4373d4eb1d1f5e518a044ba5eaa1b8c51ee0be9b009d54f67024c74b03e0bd"
+    },
+    {
+      "id": "MackeyCollisionCancellation",
+      "sourceSha256": "e8eea3cf198415802c1c2ff17bd2313e451cce8e5a49706c49cf984c726bd616",
+      "oleanSha256": "eba1db00898a47b7a7e371f0c429605cab04b440babce97627cde94a863b61ab"
+    },
+    {
+      "id": "SurvivingParabolicIntersection",
+      "sourceSha256": "e01d5c9764e5b63b98b1c853110e094554ec4f4fe6dacb180000785960d3f0d8",
+      "oleanSha256": "4d3aeb388d4d22b8121c76c684ab2c9a16760c17fe70330d0d1409ccab7375e5"
+    },
+    {
+      "id": "ClassicalCentralSubsetSum",
+      "sourceSha256": "9a97dc7e95d4d45308ecffb9855a1021c5661309df8eeee08ec176281b7ac301",
+      "oleanSha256": "7e5b8f608534e717861c8cafd98ccc3c261d1f41f5c02666edd45e0dd584d3c0"
+    },
+    {
+      "id": "InverseLiftLengthTriangularity",
+      "sourceSha256": "27c0d9ea501197b20e563c43f7006d60e4e43e132cf294a3903506aa2758b770",
+      "oleanSha256": "e675c4821f934c6027b4fff14794438135ddbb2848d6c3417c9cb54d760193c4"
+    },
+    {
+      "id": "ParabolicCurlPoincareIndex",
+      "sourceSha256": "ff43bec9adc1a590264aac64d9b630c66ca67ea4aff08ed42e40b325cf71e128",
+      "oleanSha256": "7adbd12024b01d2fef87f3d7cbd75a3ce40b1d78c85c978c1f845543cefb33bc"
+    },
+    {
+      "id": "ClassicalSubsetSandwich",
+      "sourceSha256": "45d0bb815be289a2dcf90e681e6804ea4f96544b5aa1ea7655f1d34c09eb1e78",
+      "oleanSha256": "a5c91f42d076f7bec9a854f840e4ba4e1f2872f2656310394b2ab1b67bbed201"
+    },
+    {
+      "id": "InverseReplacementAfterSandwich",
+      "sourceSha256": "a2acdc2da4ca952943d1e5cc2051082d8d6f31cc662c41508710ae93099d7038",
+      "oleanSha256": "75f0189ad6df10496de8bba406ff36376ff73af824ef781ac0a84e1daae85900"
+    },
+    {
+      "id": "ClassicalParabolicCompression",
+      "sourceSha256": "235fe4f3e2a0cb95a06700beec4e0d6b93bca2a302f05a4e0d529b27c12bb2fb",
+      "oleanSha256": "09f65ccc524be48eed8d90abc777e0310bdde49fb29260dfb56737e3569b524f"
+    },
+    {
+      "id": "SurvivingNormSummand",
+      "sourceSha256": "0c7021ca4aa26d84f40a798cf98cb861ec49c845f139b2677d7bbb21c7e184c4",
+      "oleanSha256": "fcb91228b0b73701caa0da50517031cb99238bcb29c0bd43c42a86c71d6d77de"
+    },
+    {
+      "id": "ExactParabolicCompression",
+      "sourceSha256": "9ce38f154d8926367e485812007fceeaeef0913f72213f0f233044f082133266",
+      "oleanSha256": "a9ec7ee72db267493f09aab36999eb545dbd11836c98c74cc7fd94814ed7836e"
+    },
+    {
+      "id": "FullCentrality",
+      "sourceSha256": "4c43d858d193412b4bae4a5572f44704f6435155323e0cc7795cd0a5ba45052a",
+      "oleanSha256": "d6d8395720fe47d52e87f1112e5ccd6972f0a34fb40334e1bd536e89f81676a8"
+    },
+    {
+      "id": "ClosedMackeyComponentEvaluation",
+      "sourceSha256": "0d265cc41ffb49c1ae4425e9a0451ccf9b62b5670e166ca7e061543b09233655",
+      "oleanSha256": "15aa4f35ad802a7da305e0ebe24621d44423f2a2b5351dd61a3a3e0f99b69058"
+    },
+    {
+      "id": "EvaluatedStackedMapCommutation",
+      "sourceSha256": "36d2ebce3f33116fa3b317e5079db9bc5656586a799211a5ff404597cffeb835",
+      "oleanSha256": "57c518418be488b7bb3389b33d74fae09081ac3d119aac0e3e57e0a442ae23d5"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+PASS (2, 2, 1) r 3 q 1 PBW 120
+PASS (2, 2, 1) r 3 q 2 PBW 120
+PASS (2, 2, 1) r 3 q -1 PBW 120
+PASS (2, 2, 2) r 3 q 1 PBW 720
+PASS (2, 2, 2) r 3 q 2 PBW 720
+PASS (2, 2, 2) r 3 q -1 PBW 720
+PASS (3, 2) r 2 q 1 PBW 120
+PASS (3, 2) r 2 q 2 PBW 120
+PASS (3, 2) r 2 q -1 PBW 120

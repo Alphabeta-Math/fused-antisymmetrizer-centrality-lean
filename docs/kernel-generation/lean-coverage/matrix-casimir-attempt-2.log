@@ -1,0 +1,51 @@
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:21:2: error: unsolved goals
+case neg
+R : Type u_1
+ι : Type u_2
+inst✝² : CommSemiring R
+inst✝¹ : Fintype ι
+inst✝ : DecidableEq ι
+M : Matrix ι ι R
+s : R
+a b : ι
+hab : ¬a = b
+⊢ (∑ x, if x = a ∧ x = b then ∑ x, M x x * s else 0) = 0
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:19:10: warning: This simp argument is unused:
+  Matrix.single_mul_mul_single
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single, Matrix.trace, Matrix.one_apply, Finset.mul_sum, Finset.sum_mul, mul_comm, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:20:6: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single_mul_mul_single, Matrix.single, Matrix.trace, Finset.mul_sum, Finset.sum_mul, mul_comm,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:20:40: warning: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single_mul_mul_single, Matrix.single, Matrix.trace, Matrix.one_apply, Finset.mul_sum, mul_comm,
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:21:10: warning: This simp argument is unused:
+  Matrix.single_mul_mul_single
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single, Matrix.one_apply, hab, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/fused-kernel-quantum/lean-coverage/MatrixCasimir.lean:21:55: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single_mul_mul_single, Matrix.single, hab, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FusedKernelExploration.matrixUnitCasimir' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FusedKernelExploration.traceMatrixUnits' depends on axioms: [propext, Classical.choice, Quot.sound]

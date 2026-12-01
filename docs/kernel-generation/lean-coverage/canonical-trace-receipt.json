@@ -1,0 +1,20 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "--root=/tmp/fused-kernel-quantum/lean-coverage",
+    "-o",
+    "/tmp/fused-kernel-quantum/lean-coverage/NativeCanonicalTraceAudit.olean",
+    "/tmp/fused-kernel-quantum/lean-coverage/NativeCanonicalTraceAudit.lean"
+  ],
+  "cwd": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean",
+  "returncode": 0,
+  "toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "original_source": "/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/.lake/packages/TauCeti/TauCeti/Algebra/TypeAHeckeAlgebra/CanonicalTrace.lean",
+  "original_source_sha256": "af188f8c617247d1ff3286f67e88214e7f8d4e5d2227fe8c1a60e86d1cf56b55",
+  "audit_source_sha256": "534efdf9fa3a4afb8d25497fdf0f08ecaa62a4ea05d96f6caffe35b9a04eb927",
+  "adaptation": "original source copied byte for byte, with #check/#print axioms appended only",
+  "olean_sha256": "d6a7e17d51ff25d70ac21207d0e2f9a6e832f786d6a56f3e011dd45aca7a88fc"
+}

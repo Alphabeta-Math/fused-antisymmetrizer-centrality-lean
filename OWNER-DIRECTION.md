@@ -60,3 +60,15 @@ Supplementary concrete-type-A checks are retained in evidence/typea-antisym-conn
 Final graph audit recovery is documented in [docs/lean/final-graph-validation.md](docs/lean/final-graph-validation.md). This is a metadata connection correction with unchanged proof sources and endpoints; the native coordinator and compiler gates remain authoritative.
 
 The native coordinator subsequently chose local helper repairs for the three transitive-call findings (receipt `proof-coordinator-48585be4-0771-4db6-8e22-b085fda04439.json`). These small proof-body repairs are authorized; preserve the reviewed statements, all33 items and native gates. This supersedes the earlier suggestion to preserve the bodies while recovering only metadata. See the updated final-graph-validation note.
+
+## Original-question correction and publication hold
+
+The owner clarified that the original LeftToSolve target is **CP Conjecture 9.2 (kernel generation)**, not just the separate centrality Conjecture 9.3. The existing 33-endpoint formalization and published PDF establish Conjecture 9.3 only. Do not describe them as resolving the original catalogue question. Work toward a complete proof of Conjecture 9.2 in its original range, retaining the decreasing-positive-block hypothesis for propagation.
+
+The owner explicitly directs: **withhold every LeftToSolve PR until the original question is fully resolved**. No PR has been opened. A proposal branch was pushed to the owner's fork before this hold; it must remain unsubmitted. Do not file a centrality-only proposal as a substitute for the original target.
+
+The user also requested that bibliography reference [3] visibly link to the owner's GitHub diagram repository. The revised eight-page centrality PDF is already published on getcurious.cc with the exact hyperlink checked; this editorial change does not extend its mathematical scope.
+
+## Supplier and axiom requirements for the kernel extension
+
+The owner requires only reputable/established Lean libraries with actual verification evidence, and no additional axioms. Use mathlib and exact existing verified owner proofs as the base. Any candidate supplier must have pinned source, successful compilation, faithful exact-type connection and a recursive axiom audit. Allowed standard Lean axioms are propext, Classical.choice and Quot.sound; no sorryAx, custom project axioms or unproved interface assumptions may substitute for the actual kernel theorem. Newer TauCeti source is an investigation lead, not admitted proof evidence; establish applicability and compiled evidence before any use, and do not infer reputation from size or a skipped CI job.

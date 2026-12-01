@@ -1,0 +1,115 @@
+{
+  "queried_commit": "91605393c18907b1fc127e1cd437538ba3767ebd",
+  "successful_runs_total": 34,
+  "main_integration_runs": [
+    {
+      "id": 46653439559,
+      "name": "main-integration pr=48622 head=0804821f0cd4befd9ad49e63fef43fc2ba6f3bba main=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/46653439559",
+      "conclusion": "success",
+      "head_sha": "91605393c18907b1fc127e1cd437538ba3767ebd"
+    },
+    {
+      "id": 46651071542,
+      "name": "main-integration pr=48622 head=0804821f0cd4befd9ad49e63fef43fc2ba6f3bba main=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/46651071542",
+      "conclusion": "success",
+      "head_sha": "91605393c18907b1fc127e1cd437538ba3767ebd"
+    },
+    {
+      "id": 46648904151,
+      "name": "main-integration pr=48622 head=0804821f0cd4befd9ad49e63fef43fc2ba6f3bba main=91605393c18907b1fc127e1cd437538ba3767ebd",
+      "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/46648904151",
+      "conclusion": "success",
+      "head_sha": "91605393c18907b1fc127e1cd437538ba3767ebd"
+    }
+  ],
+  "checked_main_integration_jobs": [
+    {
+      "name": "main-integration / pick-runner",
+      "conclusion": "success",
+      "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/46653439559/job/142663442255",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Set up runner",
+          "conclusion": "success"
+        },
+        {
+          "name": "Choose a native GitHub bulk-build concurrency slot",
+          "conclusion": "success"
+        },
+        {
+          "name": "Checkout workflow-pinned runner configuration",
+          "conclusion": "success"
+        },
+        {
+          "name": "Checkout pinned shared implementation",
+          "conclusion": "success"
+        },
+        {
+          "name": "Prepare trusted project scripts",
+          "conclusion": "success"
+        },
+        {
+          "name": "Mint the read-only runner inventory token",
+          "conclusion": "success"
+        },
+        {
+          "name": "Select destination in configured preference order",
+          "conclusion": "success"
+        },
+        {
+          "name": "Balance the GitHub bulk-build concurrency slot",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Defer a main-integration build while the Fleet PR pool is busy",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Mint the read-only runner inventory token",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Checkout pinned shared implementation",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Checkout workflow-pinned runner configuration",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete runner",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "main-integration / sandboxed-build",
+      "conclusion": "skipped",
+      "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/46653439559/job/142663606339",
+      "steps": []
+    },
+    {
+      "name": "main-integration / publish-merge-group-cache",
+      "conclusion": "skipped",
+      "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/46653439559/job/142663606777",
+      "steps": []
+    },
+    {
+      "name": "main-integration / finalize-merge-group-build",
+      "conclusion": "skipped",
+      "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/46653439559/job/142663606854",
+      "steps": []
+    }
+  ],
+  "disposition": "The inspected successful main-integration workflow deferred its build; sandboxed-build was skipped. This is not evidence that the needed latest modules compiled. Full CI history was not exhausted."
+}

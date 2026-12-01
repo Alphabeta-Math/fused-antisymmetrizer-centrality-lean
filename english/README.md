@@ -15,3 +15,5 @@ The checked PDF and source hashes are recorded in `../sources/manifest.json`.
 Future PDF builds may differ in creation-time metadata while using the same
 LaTeX source. Formal verification status is recorded separately; the PDF
 does not assert completion of a Lean proof.
+
+The combined manuscript `fused-antisymmetrizer-kernel-and-centrality.tex`/`.pdf` adds the full original kernel-generation argument. It has passed two independent English reviews; new kernel-generation Lean certification remains pending. Build it with `../scripts/build-english.sh fused-antisymmetrizer-kernel-and-centrality`. The old centrality manuscript is retained as the source of the already verified33 endpoints.

@@ -1,3 +1,5 @@
+**Submission hold:** the owner requires full resolution of the original kernel-generation Conjecture 9.2 before any PR. No PR is open. The centrality proposal branch on the owner's fork is unsubmitted and is not a substitute for that objective.
+
 # LeftToSolve submission preparation
 
 The complete centrality result is **Crampé–Poulain d’Andecy, arXiv:2001.11372v1, Conjecture 9.3**, PDF page 42. The existing `arxiv-2001.11372` catalogue text concerns the distinct kernel-generation Conjecture 9.2. This submission needs a separate source-scoped centrality statement; it must not mark that broader entry solved.
