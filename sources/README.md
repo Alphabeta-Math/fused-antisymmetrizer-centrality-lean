@@ -3,6 +3,10 @@
 **Read [the current owner directions](../OWNER-DIRECTION.md) before Lean
 planning or proof work.** Existing owner proofs have priority, and compiler
 versions are acceptable when their exact compilation evidence is retained.
+The supervisor checked the current source and `.olean` hashes against
+successful receipts for six relevant owner declarations; see
+[`provenance/owner-suppliers.json`](../provenance/owner-suppliers.json).
+Applicability to the new endpoints remains a separate native connection check.
 
 The endpoint is Crampé–Poulain d’Andecy **Conjecture 9.3**, centrality of the fused antisymmetrizer at `r=N+1` blocks. Its normalization is the signed Hecke sum in §9, equations (39)–(40) and Proposition 9.4, using the algebra inverse of the positive braid lift. The conjecture occurs on PDF page 42 of [arXiv:2001.11372v1](https://arxiv.org/abs/2001.11372v1). The entire paper was downloaded; source inspection concentrated on §3.1, Remark 3.3 and §9.
 
