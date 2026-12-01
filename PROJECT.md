@@ -1,5 +1,9 @@
 # Project
 
+The current complete paper is the [kernel-generation and centrality PDF](english/fused-antisymmetrizer-kernel-and-centrality.pdf).
+Historical centrality endpoint citations below are pinned to the exact earlier
+manuscript in Git history, preserving their original page and equation locators.
+
 ## FullCentrality: Full centrality
 
 Main result; compiled and axiom-checked.
@@ -86,7 +90,7 @@ Kernel generation in [1, Conjecture 9.2], or
 not used or claimed here. The later paper still lists centrality
 as conjectural in Remark 6.12.
 
-[§1, pp. 1–2 (setup and Eqs. (1)–(6)); Theorem 1.1 (thm:centrality), p. 2; §7, p. 7 (scope)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2)
+[§1, pp. 1–2 (setup and Eqs. (1)–(6)); Theorem 1.1 (thm:centrality), p. 2; §7, p. 7 (scope)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2)
 
 ### Alphabeta Math
 
@@ -94,7 +98,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The owner-designated local TeX and matching PDF agree on Theorem 1.1, §1, pp. 1–2, Eqs. (1)–(6), with the scope stated in §7. The type quantifies over commutative unital rings, unit q, and exactly N + 1 ≥ 2 arbitrary positive block sizes with unit Q_P. It uses the native type-A Hecke presentation, right-to-left permutation composition, Coxeter inversion length and the consecutive-block stabilizer in zero-based coordinates. The descending factors in Eq. (5) give the positive lift, and Eq. (6) takes its inverse in the unit group of the Hecke algebra. The conclusion places X in the center of Mathlib’s idempotent corner. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of verified owner proofs and accepts kernel versions with retained compilation evidence. It leaves Theorem 1.1 as stated in the manuscript. The endpoint type elaborated in the shared slot on Lean 4.36.0-rc2. The public PDF URL returned HTTP 503, so the local TeX and PDF were used. The defect-report URL returned HTTP 404, and issue searches by theorem title, number, and internal ID returned no matches. Any correction in the inaccessible report remains unverified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The owner-designated local TeX and matching PDF agree on Theorem 1.1, §1, pp. 1–2, Eqs. (1)–(6), with the scope stated in §7. The type quantifies over commutative unital rings, unit q, and exactly N + 1 ≥ 2 arbitrary positive block sizes with unit Q_P. It uses the native type-A Hecke presentation, right-to-left permutation composition, Coxeter inversion length and the consecutive-block stabilizer in zero-based coordinates. The descending factors in Eq. (5) give the positive lift, and Eq. (6) takes its inverse in the unit group of the Hecke algebra. The conclusion places X in the center of Mathlib’s idempotent corner. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of verified owner proofs and accepts kernel versions with retained compilation evidence. It leaves Theorem 1.1 as stated in the manuscript. The endpoint type elaborated in the shared slot on Lean 4.36.0-rc2. The public PDF URL returned HTTP 503, so the local TeX and PDF were used. The defect-report URL returned HTTP 404, and issue searches by theorem title, number, and internal ID returned no matches. Any correction in the inaccessible report remains unverified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem FullCentrality : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -169,7 +173,7 @@ There is the analogous rule on the right. These are the conventional
 Hecke presentation and standard basis in [1, \S3.1]; the
 argument below does not assume any centrality or kernel theorem.
 
-[§1, p. 1, Eqs. (1)–(2)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=1)
+[§1, p. 1, Eqs. (1)–(2)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=1)
 
 ### Alphabeta Math
 
@@ -183,7 +187,7 @@ Let $(S,m)$, $W$, $\ell$ be as in [[def-hh-coxeter-matrix-word-group-and-length]
 
 ### Lean statement
 
-Translation source: article. The owner designates the new English manuscript as the original article. Its local TeX and matching PDF agree in §1, p. 1, equations (1)–(2). The type uses the native type-A quotient, reduced-word basis, right-to-left permutation multiplication and inversion length. The supplied defect-report URL returned HTTP 404, leaving any correction for this endpoint unverified. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md authorizes reuse of existing owner proofs and accepts kernel versions with compilation and axiom evidence. The endpoint check used the compiled native TauCeti declarations on Lean 4.36.0-rc2, with axiom dependencies propext, Classical.choice and Quot.sound. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=1 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The owner designates the new English manuscript as the original article. Its local TeX and matching PDF agree in §1, p. 1, equations (1)–(2). The type uses the native type-A quotient, reduced-word basis, right-to-left permutation multiplication and inversion length. The supplied defect-report URL returned HTTP 404, leaving any correction for this endpoint unverified. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md authorizes reuse of existing owner proofs and accepts kernel versions with compilation and axiom evidence. The endpoint check used the compiled native TauCeti declarations on Lean 4.36.0-rc2, with axiom dependencies propext, Classical.choice and Quot.sound. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=1 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem HeckeStandardBasisMultiplication : ∀ (R : Type _) [CommRing R] (q : Units R) (N : Nat),
@@ -249,7 +253,7 @@ $T_se=eT_s=qe$ for every simple generator of $P$.
 Consequently $T_pe=eT_p=q^{\ell(p)}e$ for $p\in P$.
 The fused algebra is the corner $e\mathcal H_m e$, with unit $e$.
 
-[§1, p. 2, Eq. (3) and following paragraph](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2)
+[§1, p. 2, Eq. (3) and following paragraph](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2)
 
 ### Alphabeta Math
 
@@ -257,7 +261,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. Equation (3) and the following paragraph agree in the local TeX and PDF of the owner-designated English manuscript, §1, p. 2. The type uses the actual type-A Hecke algebra and its standard basis, Coxeter inversion length, the subgroup preserving the ordered consecutive blocks encoded by finSigmaFinEquiv, and Mathlib's corner ring of the idempotent. The supplied defect-report URL returned HTTP 404, so its contents and any correction for this endpoint could not be verified. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md authorizes reuse of the owner's verified Lean proofs and accepts kernel versions with compilation and axiom evidence. The statement was checked on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. Equation (3) and the following paragraph agree in the local TeX and PDF of the owner-designated English manuscript, §1, p. 2. The type uses the actual type-A Hecke algebra and its standard basis, Coxeter inversion length, the subgroup preserving the ordered consecutive blocks encoded by finSigmaFinEquiv, and Mathlib's corner ring of the idempotent. The supplied defect-report URL returned HTTP 404, so its contents and any correction for this endpoint could not be verified. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md authorizes reuse of the owner's verified Lean proofs and accepts kernel versions with compilation and axiom evidence. The statement was checked on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem ParabolicSymmetrizer : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -313,7 +317,7 @@ Pairing again gives $T_sa=aT_s=-q^{-1}a$ for simple $s\in\mathfrak S_r$.
 It follows that $a$ is central in $\mathcal H_J$: its other factor has
 generators distant from $T_1,\ldots,T_{r-1}$.
 
-[§1, p. 2, Eq. (4) and following paragraph](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2)
+[§1, p. 2, Eq. (4) and following paragraph](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2)
 
 ### Alphabeta Math
 
@@ -321,7 +325,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree in §1, p. 2, Eq. (4) and the following paragraph. The type retains the positive block sizes, r = N + 1 ≥ 2, and the unit hypotheses on q and Q_P from §1. The native parabolic eigen-sum on the first r positions is the signed standard-basis sum of Eq. (4). The generator indexing is zero-based, multiplication acts from right to left, and native Coxeter length counts inversions. The centrality clause includes membership in the actual parabolic Hecke subalgebra and commutation with each of its elements. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 directs reuse of existing owner proofs and accepts any Lean kernel version with compilation and axiom evidence. The type elaborated against the configured imports on Lean 4.36.0-rc2. The supplied defect-report URL returned HTTP 404, so a correction for this endpoint could not be verified from that report. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree in §1, p. 2, Eq. (4) and the following paragraph. The type retains the positive block sizes, r = N + 1 ≥ 2, and the unit hypotheses on q and Q_P from §1. The native parabolic eigen-sum on the first r positions is the signed standard-basis sum of Eq. (4). The generator indexing is zero-based, multiplication acts from right to left, and native Coxeter length counts inversions. The centrality clause includes membership in the actual parabolic Hecke subalgebra and commutation with each of its elements. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 directs reuse of existing owner proofs and accepts any Lean kernel version with compilation and axiom evidence. The type elaborated against the configured imports on Lean 4.36.0-rc2. The supplied defect-report URL returned HTTP 404, so a correction for this endpoint could not be verified from that report. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem ParabolicAntisymmetrizer : ∀ (R : Type _) [CommRing R] (q : Units R) (N : Nat),
@@ -383,7 +387,7 @@ The source identification is [1, \S9, algebraic interpretation,
 [2, Definition 6.8] uses a nonzero power of $q$ times the
 normalization (4), which does not affect centrality.
 
-[§1, p. 2, Eqs. (5)–(6) and their conventions](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2)
+[§1, p. 2, Eqs. (5)–(6) and their conventions](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2)
 
 ### Alphabeta Math
 
@@ -391,7 +395,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF of the owner-designated English manuscript agree in §1, p. 2, Eqs. (5)–(6). The translation uses the native type-A Hecke algebra, right-to-left permutation composition, Coxeter inversion length and zero-based generator indices. It lists the braid factors in ascending block order and the generators within each factor in descending order, with empty products equal to one. The source element is the signed sum of the algebraic images of the fused braids in Crampé–Poulain d’Andecy §9, Eqs. (39)–(40) and Proposition 9.4. The sandwich uses the inverse in the Hecke algebra’s unit group. The relation to Guilhot–Poulain d’Andecy Eq. (51) and Definition 6.8 uses the unit scalar q to the power r(r−1)/2. The defect-report URL returned HTTP 404 and the public issue list was empty, so no correction for this endpoint could be verified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s verified Lean proofs and accepts any kernel version with compilation and axiom evidence. The statement elaborated against the configured imports using the shared compilation slot on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2 https://arxiv.org/pdf/2001.11372v1#page=40 https://arxiv.org/pdf/2602.20861v1#page=32 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF of the owner-designated English manuscript agree in §1, p. 2, Eqs. (5)–(6). The translation uses the native type-A Hecke algebra, right-to-left permutation composition, Coxeter inversion length and zero-based generator indices. It lists the braid factors in ascending block order and the generators within each factor in descending order, with empty products equal to one. The source element is the signed sum of the algebraic images of the fused braids in Crampé–Poulain d’Andecy §9, Eqs. (39)–(40) and Proposition 9.4. The sandwich uses the inverse in the Hecke algebra’s unit group. The relation to Guilhot–Poulain d’Andecy Eq. (51) and Definition 6.8 uses the unit scalar q to the power r(r−1)/2. The defect-report URL returned HTTP 404 and the public issue list was empty, so no correction for this endpoint could be verified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s verified Lean proofs and accepts any kernel version with compilation and axiom evidence. The statement elaborated against the configured imports using the shared compilation slot on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2 https://arxiv.org/pdf/2001.11372v1#page=40 https://arxiv.org/pdf/2602.20861v1#page=32 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem FusedAntisymmetrizerIdentification : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -475,7 +479,7 @@ unit, each factor is a unit. Thus every $[k_i]_{q^2}$ is invertible.
 If some $k_i\ge2$, then $1+q^2=[2]_{q^2}$ and
 $q+q^{-1}=q^{-1}[2]_{q^2}$ are invertible as well.
 
-[§1, pp. 1–2, definition of Q_P and unit consequences after Theorem 1.1](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2)
+[§1, pp. 1–2, definition of Q_P and unit consequences after Theorem 1.1](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2)
 
 ### Alphabeta Math
 
@@ -483,7 +487,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The owner request designates the new English manuscript as the original source. The local TeX and matching PDF agree in §1, pp. 1–2, on the definition of Q_P and its unit consequences after Theorem 1.1. The supplied defect-report URL returned HTTP 404, so no correction for this endpoint could be verified from it. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The owner request designates the new English manuscript as the original source. The local TeX and matching PDF agree in §1, pp. 1–2, on the definition of Q_P and its unit consequences after Theorem 1.1. The supplied defect-report URL returned HTTP 404, so no correction for this endpoint could be verified from it. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem BlockParameterUnits : ∀ (R : Type _) [CommRing R] (q : Units R) (N : Nat),
@@ -547,7 +551,7 @@ over the parabolic Hecke subalgebras. A braid lift $T_w$ is a
 Hecke-operator coupon, not a group-element dot. We impose only the
 explicit Hecke relations (1)--(2).
 
-[§2, pp. 2–3, regular-strand display and its dot and coupon conventions](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2)
+[§2, pp. 2–3, regular-strand display and its dot and coupon conventions](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2)
 
 ### Alphabeta Math
 
@@ -555,7 +559,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree in §2, pp. 2–3, on the regular induction strand from the trivial subgroup, the signed and averaging sums at q = 1, bottom-to-top composition of evaluated maps, and the separate Hecke coupons and averaging-idempotent image. The Lean type uses the left regular modules with their indicated right actions, the first-r and two-block parabolics, and the specialization that sends the standard Hecke basis to the group-algebra basis. The supplied defect-report URL returned HTTP 404. The repository issue list was empty, and any correction at the supplied URL remains unverified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md authorizes verified owner proof reuse and retains Xiao's typed diagram conventions. The owner's compiled MackeyDiagrams.Dot.evalUp agrees with Mathlib right multiplication as an R-linear map in the owner build. The native endpoint type elaborated on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree in §2, pp. 2–3, on the regular induction strand from the trivial subgroup, the signed and averaging sums at q = 1, bottom-to-top composition of evaluated maps, and the separate Hecke coupons and averaging-idempotent image. The Lean type uses the left regular modules with their indicated right actions, the first-r and two-block parabolics, and the specialization that sends the standard Hecke basis to the group-algebra basis. The supplied defect-report URL returned HTTP 404. The repository issue list was empty, and any correction at the supplied URL remains unverified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md authorizes verified owner proof reuse and retains Xiao's typed diagram conventions. The owner's compiled MackeyDiagrams.Dot.evalUp agrees with Mathlib right multiplication as an R-linear map in the owner build. The native endpoint type elaborated on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem RegularInductionDotEvaluation : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -685,7 +689,7 @@ follow from the displayed formulas. Thus
 $\mu C_a\widetilde\eta(h)=hZ$ is the evaluated curl, with no
 centrality assumption hidden in its typing.
 
-[§2, p. 3, Eq. (7), the right-curl figure, and the paragraph giving its precise typing](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=3)
+[§2, p. 3, Eq. (7), the right-curl figure, and the paragraph giving its precise typing](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=3)
 
 ### Alphabeta Math
 
@@ -693,7 +697,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local manuscript TeX and matching PDF agree in §2, p. 3, Eq. (7), the right-curl figure, and its typing paragraph. Xiao’s group-algebra transfer is the cited antecedent for the Hecke curl. The statement retains the block and unit hypotheses of §1, uses minimal representatives of the cosets dJ, and uses the positive standard-basis lift of the inverse permutation in the second tensor factor. The concrete balanced quotient carries commuting left and right actions, and the bundled cup, insertion, and cap satisfy both bimodule equivariance laws. Their composite is right multiplication by the displayed norm. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 directs reuse of checked owner proofs and accepts any Lean kernel version with compilation and axiom evidence. Under request ID BalancedTensorUniversalProperty, the quotient’s regular-action specialization was checked against the compiled owner theorem ModuleTensorUniversalProperty. The endpoint type elaborated on Lean 4.36.0-rc2 with axiom dependencies propext, Classical.choice, and Quot.sound. The supplied defect-report URL returned HTTP 404 and the repository’s issue list was empty, so any correction in that report remains unverified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=3 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local manuscript TeX and matching PDF agree in §2, p. 3, Eq. (7), the right-curl figure, and its typing paragraph. Xiao’s group-algebra transfer is the cited antecedent for the Hecke curl. The statement retains the block and unit hypotheses of §1, uses minimal representatives of the cosets dJ, and uses the positive standard-basis lift of the inverse permutation in the second tensor factor. The concrete balanced quotient carries commuting left and right actions, and the bundled cup, insertion, and cap satisfy both bimodule equivariance laws. Their composite is right multiplication by the displayed norm. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 directs reuse of checked owner proofs and accepts any Lean kernel version with compilation and axiom evidence. Under request ID BalancedTensorUniversalProperty, the quotient’s regular-action specialization was checked against the compiled owner theorem ModuleTensorUniversalProperty. The endpoint type elaborated on Lean 4.36.0-rc2 with axiom dependencies propext, Classical.choice, and Quot.sound. The supplied defect-report URL returned HTTP 404 and the repository’s issue list was empty, so any correction in that report remains unverified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=3 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem TypedHeckeCurlEvaluation : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -790,7 +794,7 @@ to the first $\alpha_i$ points in each $B_i$, and send the remaining
 points increasingly to the complement. It is the minimal element
 of its $P$--$J$ double coset.
 
-[§2, pp. 3–4, Eq. (8) and the definition of K_α; §4, pp. 4–5, definition of d_α](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=3)
+[§2, pp. 3–4, Eq. (8) and the definition of K_α; §4, pp. 4–5, definition of d_α](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=3)
 
 ### Alphabeta Math
 
@@ -798,7 +802,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree in §2, pp. 3–4, Eq. (8) and the definition of K_α, and in §4, pp. 4–5, on the increasing representative and its minimum length. The Lean type records the 2 × r matrix by its first row and reconstructs the second row by subtraction. The zero-based contiguous block coordinates preserve the manuscript’s block order and the Coxeter length is the inversion count. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s compiled Lean results. The local Lean 4.36.0-rc2 check used Mathlib.GroupTheory.DoubleCoset and confirmed that the owner’s ParabolicOrbitTableClassification pair-table clause specializes to margins k and (r, m − r). The supplied defect-report URL returned HTTP 404, so no correction for this endpoint could be verified there. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=3 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree in §2, pp. 3–4, Eq. (8) and the definition of K_α, and in §4, pp. 4–5, on the increasing representative and its minimum length. The Lean type records the 2 × r matrix by its first row and reconstructs the second row by subtraction. The zero-based contiguous block coordinates preserve the manuscript’s block order and the Coxeter length is the inversion count. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s compiled Lean results. The local Lean 4.36.0-rc2 check used Mathlib.GroupTheory.DoubleCoset and confirmed that the owner’s ParabolicOrbitTableClassification pair-table clause specializes to margins k and (r, m − r). The supplied defect-report URL returned HTTP 404, so no correction for this endpoint could be verified there. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=3 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem ParabolicDoubleCosetMatrices : ∀ (N : Nat),
@@ -863,7 +867,7 @@ same $P$--$J$ boundary. Explicitly the identity is
 \]
 The right conjugation embedding is $k\mapsto d_\alpha^{-1}kd_\alpha$.
 
-[§2, p. 4, the P–J diagram and its explicitly typed isomorphism (q = 1)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4)
+[§2, p. 4, the P–J diagram and its explicitly typed isomorphism (q = 1)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=4)
 
 ### Alphabeta Math
 
@@ -871,7 +875,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree in §2, pp. 3–4, on the count matrices and the displayed classical P–J bimodule isomorphism. The type uses the ordered representatives specified in §4, the intersection K_α, and the right embedding k ↦ d_α⁻¹ k d_α. It retains the ambient parameters from §1, with the unit hypothesis on Q_P specialized to the product of the block factorials. The balanced tensors are realized as free R-modules on balanced pairs of group elements, with both boundary actions and the summand multiplication map specified. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of Ian Xiao’s checked Lean declarations. The owner’s ring-generic balance relation and mixed multiplication suppliers were checked at their existing pins. The endpoint type, the inverse conjugation formula and the TauCeti standard-basis identification at q = 1 were checked at the native Lean 4.36.0-rc2 pins. The supplied defect-report URL returned HTTP 404, so a correction to this endpoint could not be verified there. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree in §2, pp. 3–4, on the count matrices and the displayed classical P–J bimodule isomorphism. The type uses the ordered representatives specified in §4, the intersection K_α, and the right embedding k ↦ d_α⁻¹ k d_α. It retains the ambient parameters from §1, with the unit hypothesis on Q_P specialized to the product of the block factorials. The balanced tensors are realized as free R-modules on balanced pairs of group elements, with both boundary actions and the summand multiplication map specified. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of Ian Xiao’s checked Lean declarations. The owner’s ring-generic balance relation and mixed multiplication suppliers were checked at their existing pins. The endpoint type, the inverse conjugation formula and the TauCeti standard-basis identification at q = 1 were checked at the native Lean 4.36.0-rc2 pins. The supplied defect-report URL returned HTTP 404, so a correction to this endpoint could not be verified there. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=4 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem ClassicalParabolicMackeyDecomposition : ∀ (R : Type*) [CommRing R] (N : Nat),
@@ -980,7 +984,7 @@ Consequently $R_{eZe}=\sum_\alpha\mathcal M_\alpha$ has one fixed
 boundary throughout. We will prove that its evaluation is
 $\beta R_X$, where $\beta=\prod_i[k_i]_{q^2}$.
 
-[§2, p. 4, paragraph after the P–J isomorphism; Eq. (7), p. 3; Proposition 5.1, p. 6, for the total evaluation](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4)
+[§2, p. 4, paragraph after the P–J isomorphism; Eq. (7), p. 3; Proposition 5.1, p. 6, for the total evaluation](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=4)
 
 ### Alphabeta Math
 
@@ -988,7 +992,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The owner-designated local TeX and matching PDF give the closed-component evaluations in §2, PDF page 4, with the typed cup and positive reversed lift in Eq. (7) and the total evaluation in Proposition 5.1, PDF page 6. The Lean type uses the ordered representatives from §4 for the count matrices in Eq. (8), the standard-basis projection on the first factor of the balanced cup at 1, and left regular extension to close each component between the two e projectors. It gives both equalities on the same regular-strand boundary and uses the algebra inverse of the positive braid lift in X. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 directs verified owner reuse and permits the native Lean 4.36.0-rc2 pins. The compiled owner balanced-tensor supplier ModuleTensorUniversalProperty has a checked connection under request ID BalancedTensorUniversalProperty. The endpoint type elaborated on those pins with propext, Classical.choice, and Quot.sound. The supplied defect-report URL returned HTTP 404 and the repository issue list was empty. Any correction in that report remains unverified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The owner-designated local TeX and matching PDF give the closed-component evaluations in §2, PDF page 4, with the typed cup and positive reversed lift in Eq. (7) and the total evaluation in Proposition 5.1, PDF page 6. The Lean type uses the ordered representatives from §4 for the count matrices in Eq. (8), the standard-basis projection on the first factor of the balanced cup at 1, and left regular extension to close each component between the two e projectors. It gives both equalities on the same regular-strand boundary and uses the algebra inverse of the positive braid lift in X. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 directs verified owner reuse and permits the native Lean 4.36.0-rc2 pins. The compiled owner balanced-tensor supplier ModuleTensorUniversalProperty has a checked connection under request ID BalancedTensorUniversalProperty. The endpoint type elaborated on those pins with propext, Classical.choice, and Quot.sound. The supplied defect-report URL returned HTTP 404 and the repository issue list was empty. Any correction in that report remains unverified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=4 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem ClosedMackeyComponentEvaluation : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -1122,7 +1126,7 @@ where $D_J$ consists of minimal representatives of the right cosets
 $W/J$. The positive reversed lift in (7) is the dual-basis
 leg of the cup, not the algebra inverse.
 
-[§3, Lemma 3.1 (lem:norm), p. 4; D_J and positive reversed lift in §2, Eq. (7), p. 3](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4)
+[§3, Lemma 3.1 (lem:norm), p. 4; D_J and positive reversed lift in §2, Eq. (7), p. 3](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=4)
 
 ### Alphabeta Math
 
@@ -1130,7 +1134,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree on Lemma 3.1, §3, p. 4, with the conventions of §1 and Eq. (7) in §2. The type retains the block parameter and denominator hypotheses, takes the minimal representatives of the cosets dJ, and uses the positive standard-basis lift of the inverse permutation in the final factor. The supplied defect-report URL returned HTTP 404, so any correction there for this exact statement could not be verified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of verified owner proofs and accepts other Lean kernel versions with compilation evidence. The endpoint type elaborated against the compiled native type-A APIs under Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree on Lemma 3.1, §3, p. 4, with the conventions of §1 and Eq. (7) in §2. The type retains the block parameter and denominator hypotheses, takes the minimal representatives of the cosets dJ, and uses the positive standard-basis lift of the inverse permutation in the final factor. The supplied defect-report URL returned HTTP 404, so any correction there for this exact statement could not be verified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of verified owner proofs and accepts other Lean kernel versions with compilation evidence. The endpoint type elaborated against the compiled native type-A APIs under Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=4 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem CentralRelativeNorm : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -1181,7 +1185,7 @@ positions of that part, so $sd=dt$ for a simple $t\in J$;
 $\ell(sd)=\ell(dt)=\ell(d)+1$. This proves the required
 pair/fixed-coset dichotomy directly.
 
-[§3, p. 4, first paragraph of the proof of Lemma 3.1](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4)
+[§3, p. 4, first paragraph of the proof of Lemma 3.1](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=4)
 
 ### Alphabeta Math
 
@@ -1189,7 +1193,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and PDF agree on the selected result in §3, p. 4, at the start of the proof of Lemma 3.1. The type retains r = N + 1 and m = ∑ kᵢ from §1 and uses zero-based positions, right-to-left composition, and TauCeti minimal representatives of cosets dJ. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s Lean proofs and accepts compilation and axiom evidence from any Lean kernel version. The supplied defect-report URL returned HTTP 404, so the report and any correction for this endpoint could not be verified. The type elaborated on the pinned Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and PDF agree on the selected result in §3, p. 4, at the start of the proof of Lemma 3.1. The type retains r = N + 1 and m = ∑ kᵢ from §1 and uses zero-based positions, right-to-left composition, and TauCeti minimal representatives of cosets dJ. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s Lean proofs and accepts compilation and axiom evidence from any Lean kernel version. The supplied defect-report URL returned HTTP 404, so the report and any correction for this endpoint could not be verified. The type elaborated on the pinned Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=4 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem RightCosetShuffleDichotomy : ∀ (N : Nat),
@@ -1263,7 +1267,7 @@ $u$ of $P/K_\alpha$, with additive lengths. This is also the
 ordered-matching construction for the block matrix
 (8). There is no assumed monotonicity of the $k_i$.
 
-[§4, pp. 4–5, Eq. (9) and surrounding text; §2, p. 4, for the Hecke bimodule interpretation](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5)
+[§4, pp. 4–5, Eq. (9) and surrounding text; §2, p. 4, for the Hecke bimodule interpretation](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5)
 
 ### Alphabeta Math
 
@@ -1271,7 +1275,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and PDF agree in §4, pp. 4–5, Eq. (9) and its surrounding statement. The zero-based block coordinates preserve the manuscript’s block order, and the minimum predicates use the cosets wJ and uK. The reference in §2, p. 4 is expressed by the positive standard-basis factorization and the internal sum of double-coset spans, stable under left H_P and right H_J multiplication. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of verified owner proofs, including the compiled ParabolicOrbitTableClassification for the counts. The shared-slot Lean 4.36.0-rc2 check elaborated the statement and verified the triple-product connection to the native TauCeti length-additive multiplication theorem using only standard axioms. The supplied defect-report URL returned HTTP 404, and the repository’s public issue tracker contained no correction for this endpoint. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=4 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and PDF agree in §4, pp. 4–5, Eq. (9) and its surrounding statement. The zero-based block coordinates preserve the manuscript’s block order, and the minimum predicates use the cosets wJ and uK. The reference in §2, p. 4 is expressed by the positive standard-basis factorization and the internal sum of double-coset spans, stable under left H_P and right H_J multiplication. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of verified owner proofs, including the compiled ParabolicOrbitTableClassification for the counts. The shared-slot Lean 4.36.0-rc2 check elaborated the statement and verified the triple-product connection to the native TauCeti length-additive multiplication theorem using only standard axioms. The supplied defect-report URL returned HTTP 404, and the repository’s public issue tracker contained no correction for this endpoint. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=4 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem ParabolicLengthAdditiveDecomposition : ∀ (N : Nat),
@@ -1359,7 +1363,7 @@ Lemma 4.1 (Mackey collision cancellation). If some $\alpha_i\ge2$, then
 $eT_wa=0$ for every $w\in Pd_\alpha J$, and
 $aT_ve=0$ for every $v\in Jd_\alpha^{-1}P$.
 
-[§4, Lemma 4.1 (lem:collision), p. 5; Eq. (8), p. 3, and Eq. (9), p. 5, for the indexing and representatives](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5)
+[§4, Lemma 4.1 (lem:collision), p. 5; Eq. (8), p. 3, and Eq. (9), p. 5, for the indexing and representatives](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5)
 
 ### Alphabeta Math
 
@@ -1367,7 +1371,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree on Lemma 4.1 in §4, p. 5, with the parameters and symmetrizers of §1, the counts of Eq. (8), and the ordered representative preceding Eq. (9). The two conclusions use membership in P dα J and J dα⁻¹ P, expressed by their left and right subgroup factors. The supplied defect-report URL returned HTTP 404, and the repository issue list contained no correction for this lemma. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 prioritizes verified owner proofs and accepts kernel versions with retained compilation evidence. The statement elaborated with the configured imports on Lean 4.36.0-rc2 through the shared slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree on Lemma 4.1 in §4, p. 5, with the parameters and symmetrizers of §1, the counts of Eq. (8), and the ordered representative preceding Eq. (9). The two conclusions use membership in P dα J and J dα⁻¹ P, expressed by their left and right subgroup factors. The supplied defect-report URL returned HTTP 404, and the repository issue list contained no correction for this lemma. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 prioritizes verified owner proofs and accepts kernel versions with retained compilation evidence. The statement elaborated with the configured imports on Lean 4.36.0-rc2 through the shared slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem MackeyCollisionCancellation : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -1435,7 +1439,7 @@ Two consecutive selected entries in $B_i$ yield simple
 transpositions $s\in P$ and $t\in\mathfrak S_r$ with
 $s d_\alpha=d_\alpha t$, both length-additively.
 
-[§4, p. 5, first paragraph of the proof of Lemma 4.1 (some α_i ≥ 2)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5)
+[§4, p. 5, first paragraph of the proof of Lemma 4.1 (some α_i ≥ 2)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5)
 
 ### Alphabeta Math
 
@@ -1443,7 +1447,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree in §4, p. 5, at the start of the proof of Lemma 4.1. The type uses the count margins of Eq. (8) and the increasing representative specified in §4. The zero-based Coxeter generators swap adjacent positions, and permutation multiplication acts right to left. The subgroup S fixes the complement of the first r positions pointwise, so it is the embedded symmetric group on those positions. Both length equalities use the native type-A Coxeter length. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s compiled results and accepts compilation and axiom evidence from any Lean kernel version. The proposition elaborated with the configured project imports on Lean 4.36.0-rc2. The supplied defect-report URL returned HTTP 404, so its contents and any correction to this endpoint could not be verified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree in §4, p. 5, at the start of the proof of Lemma 4.1. The type uses the count margins of Eq. (8) and the increasing representative specified in §4. The zero-based Coxeter generators swap adjacent positions, and permutation multiplication acts right to left. The subgroup S fixes the complement of the first r positions pointwise, so it is the embedded symmetric group on those positions. Both length equalities use the native type-A Coxeter length. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s compiled results and accepts compilation and axiom evidence from any Lean kernel version. The proposition elaborated with the configured project imports on Lean 4.36.0-rc2. The supplied defect-report URL returned HTTP 404, so its contents and any correction to this endpoint could not be verified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem CollisionSimpleIntertwining : ∀ (N : Nat),
@@ -1500,7 +1504,7 @@ Main result; compiled and axiom-checked.
 The anti-automorphism $T_w\mapsto T_{w^{-1}}$ fixes $a$ and $e$,
 and proves the other assertion.
 
-[§4, p. 5, end of the proof of Lemma 4.1](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5)
+[§4, p. 5, end of the proof of Lemma 4.1](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5)
 
 ### Alphabeta Math
 
@@ -1512,7 +1516,7 @@ Let $R$, $v_s$, $H$, $T_s$ be as in [[def-hh-universal-coxeter-hecke-parameters-
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree on the selected result at the end of the proof of Lemma 4.1 in §4, p. 5. An R-algebra equivalence to the opposite algebra expresses the anti-automorphism taking each standard basis element to the lift of the inverse permutation and fixing the symmetrizer e and antisymmetrizer a of §1, Eqs. (3)–(4). The type keeps the positive block sizes, r = N + 1 ≥ 2, and the unit assumptions on q and Q_P, with right-to-left permutation multiplication and Coxeter inversion length. The supplied defect-report URL returned HTTP 404, and the repository issue index and endpoint search yielded no correction. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 prioritizes reuse of verified owner proofs and accepts compiler versions with retained evidence. The statement elaborated against the configured native imports on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree on the selected result at the end of the proof of Lemma 4.1 in §4, p. 5. An R-algebra equivalence to the opposite algebra expresses the anti-automorphism taking each standard basis element to the lift of the inverse permutation and fixing the symmetrizer e and antisymmetrizer a of §1, Eqs. (3)–(4). The type keeps the positive block sizes, r = N + 1 ≥ 2, and the unit assumptions on q and Q_P, with right-to-left permutation multiplication and Coxeter inversion length. The supplied defect-report URL returned HTTP 404, and the repository issue index and endpoint search yielded no correction. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 prioritizes reuse of verified owner proofs and accepts compiler versions with retained evidence. The statement elaborated against the configured native imports on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem HeckeInversionAntiAutomorphism : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -1563,7 +1567,7 @@ representative is $\gamma$ of (5).
 Thus no permutation of length less than $\ell(\gamma)$ belongs
 to the surviving double coset.
 
-[§4, p. 5, between Lemmas 4.1 and 4.2; see Eq. (8), p. 3, and Eq. (5), p. 2](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5)
+[§4, p. 5, between Lemmas 4.1 and 4.2; see Eq. (8), p. 3, and Eq. (5), p. 2](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5)
 
 ### Alphabeta Math
 
@@ -1571,7 +1575,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree in §4, p. 5, between Lemmas 4.1 and 4.2. The count-vector margins come from Eq. (8), and the ordered first-block-point shuffle comes from Eq. (5). The type uses zero-based contiguous block coordinates, the double cosets PγJ, and native type-A Coxeter length. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the compiled owner table-classification result for the count-table prerequisite. The proposition elaborated in the shared compilation slot on Lean 4.36.0-rc2. The supplied defect-report URL returned HTTP 404, and the repository’s public issue list contained no correction for this endpoint. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree in §4, p. 5, between Lemmas 4.1 and 4.2. The count-vector margins come from Eq. (8), and the ordered first-block-point shuffle comes from Eq. (5). The type uses zero-based contiguous block coordinates, the double cosets PγJ, and native type-A Coxeter length. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the compiled owner table-classification result for the count-table prerequisite. The proposition elaborated in the shared compilation slot on Lean 4.36.0-rc2. The supplied defect-report URL returned HTTP 404, and the repository’s public issue list contained no correction for this endpoint. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem UniqueCollisionFreeDoubleCoset : ∀ (N : Nat),
@@ -1623,7 +1627,7 @@ Lemma 4.2 (Inverse replacement after the sandwich). One has
  \qquad X=eT_\gamma aT_{\gamma^{-1}}e.
 \]
 
-[§4, Lemma 4.2 (lem:inverse), p. 5; §1, p. 2, Eqs. (5)–(6) for the algebra inverse and positive lift](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5)
+[§4, Lemma 4.2 (lem:inverse), p. 5; §1, p. 2, Eqs. (5)–(6) for the algebra inverse and positive lift](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5)
 
 ### Alphabeta Math
 
@@ -1631,7 +1635,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local English TeX and matching PDF agree on Lemma 4.2 in §4, p. 5, with the setup and Eqs. (3)–(6) in §1. The translation uses zero-based block coordinates and specifies γ by its ordered first-point images and its increasing restriction to the remaining points. Γ is the unit with value Tγ. The two equalities distinguish the algebra inverse of Γ from the positive basis lift T indexed by γ⁻¹. The supplied defect-report URL returned HTTP 404. The repository issue list and exact lemma-title search returned no correction. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 prioritizes verified owner proofs and accepts kernel versions with retained compilation and axiom evidence. The proposition elaborated against the configured imports through the shared slot on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local English TeX and matching PDF agree on Lemma 4.2 in §4, p. 5, with the setup and Eqs. (3)–(6) in §1. The translation uses zero-based block coordinates and specifies γ by its ordered first-point images and its increasing restriction to the remaining points. Γ is the unit with value Tγ. The two equalities distinguish the algebra inverse of Γ from the positive basis lift T indexed by γ⁻¹. The supplied defect-report URL returned HTTP 404. The repository issue list and exact lemma-title search returned no correction. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 prioritizes verified owner proofs and accepts kernel versions with retained compilation and axiom evidence. The proposition elaborated against the configured imports through the shared slot on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem InverseReplacementAfterSandwich : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -1697,7 +1701,7 @@ Every such $v$ lies outside $J\gamma^{-1}P$, by its minimality.
 Lemma~4.1 consequently kills it between $a$ and $e$.
 If all $k_i=1$ then $\gamma=1$ and the identity is immediate.
 
-[§4, p. 5, proof of Lemma 4.2](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5)
+[§4, p. 5, proof of Lemma 4.2](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5)
 
 ### Alphabeta Math
 
@@ -1705,7 +1709,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF give the strict length span inclusion in §4, p. 5, in the proof of Lemma 4.2. The type retains the §1 ring and block assumptions and specifies γ by its ordered first-point images and its increasing restriction to the remaining points. It uses zero-based coordinates, right-to-left permutation composition, and Coxeter inversion length. The unit representing Γ has value Tγ, so its inverse gives the algebra inverse in the difference, and T indexed by γ⁻¹ gives the positive lift. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 prioritizes verified owner proofs and accepts compiler versions with retained evidence. The proposition elaborated with the configured native imports in the shared compilation slot on Lean 4.36.0-rc2. The supplied defect-report URL returned HTTP 404. The public issue list and exact endpoint search yielded no correction. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF give the strict length span inclusion in §4, p. 5, in the proof of Lemma 4.2. The type retains the §1 ring and block assumptions and specifies γ by its ordered first-point images and its increasing restriction to the remaining points. It uses zero-based coordinates, right-to-left permutation composition, and Coxeter inversion length. The unit representing Γ has value Tγ, so its inverse gives the algebra inverse in the difference, and T indexed by γ⁻¹ gives the positive lift. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 prioritizes verified owner proofs and accepts compiler versions with retained evidence. The proposition elaborated with the configured native imports in the shared compilation slot on Lean 4.36.0-rc2. The supplied defect-report URL returned HTTP 404. The public issue list and exact endpoint search yielded no correction. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem InverseLiftLengthTriangularity : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -1751,7 +1755,7 @@ Proposition 5.1 (Exact parabolic compression). With $Z$ as in (7),
  eZe=\beta X,\qquad \beta=\prod_{i=1}^r[k_i]_{q^2}.\tag{10}
 \]
 
-[§5, Proposition 5.1 (prop:compression), Eq. (10), p. 6; Z in §2, Eq. (7), p. 3](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6)
+[§5, Proposition 5.1 (prop:compression), Eq. (10), p. 6; Z in §2, Eq. (7), p. 3](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=6)
 
 ### Alphabeta Math
 
@@ -1759,7 +1763,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local English TeX and matching PDF agree on Proposition 5.1, §5, Eq. (10), with the hypotheses of §1 and the relative norm in Eq. (7). The type uses the actual type-A Hecke algebra, the positive standard-basis lift indexed by d⁻¹ in the norm over length minima in dJ, and the algebra inverse of the explicit positive braid word in Eqs. (5)–(6). The supplied defect-report URL returned HTTP 404. Repository issue searches for the proposition title and number found no matches, so any correction in the report remains unverified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s compiled Lean proofs and accepts kernel versions with retained compilation evidence. The proposition type elaborated with the configured native imports in the shared compilation slot on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local English TeX and matching PDF agree on Proposition 5.1, §5, Eq. (10), with the hypotheses of §1 and the relative norm in Eq. (7). The type uses the actual type-A Hecke algebra, the positive standard-basis lift indexed by d⁻¹ in the norm over length minima in dJ, and the algebra inverse of the explicit positive braid word in Eqs. (5)–(6). The supplied defect-report URL returned HTTP 404. Repository issue searches for the proposition title and number found no matches, so any correction in the report remains unverified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s compiled Lean proofs and accepts kernel versions with retained compilation evidence. The proposition type elaborated with the configured native imports in the shared compilation slot on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem ExactParabolicCompression : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -1829,7 +1833,7 @@ The intersection for the sole remaining matrix is
 Its minimal right-$J$ representatives are $d=u\gamma$, where
 $u$ runs over the minimal representatives of $P/K$.
 
-[§5, p. 6, proof of Proposition 5.1, intersection and representatives after Eq. (10)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6)
+[§5, p. 6, proof of Proposition 5.1, intersection and representatives after Eq. (10)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=6)
 
 ### Alphabeta Math
 
@@ -1837,7 +1841,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree in §5, p. 6, on the intersection and the representatives in the proof of Proposition 5.1. The shuffle is specified as in §1, Eq. (5), and length additivity is recorded for every minimal representative as in §4. Within the block-preserving subgroup P, fixing the first point of every block gives exactly the embedded product of the permutation groups on the block complements. The type uses zero-based coordinates, permutation multiplication acting right to left, and length minima in dJ and uK. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner's verified Lean suppliers and accepts any kernel version with retained compilation evidence. The statement elaborated on Lean 4.36.0-rc2 through the shared compilation slot with the compiled owner table-classification module available. The supplied defect-report URL returned HTTP 404. The public issue list contained no correction for this endpoint. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree in §5, p. 6, on the intersection and the representatives in the proof of Proposition 5.1. The shuffle is specified as in §1, Eq. (5), and length additivity is recorded for every minimal representative as in §4. Within the block-preserving subgroup P, fixing the first point of every block gives exactly the embedded product of the permutation groups on the block complements. The type uses zero-based coordinates, permutation multiplication acting right to left, and length minima in dJ and uK. The post-Step 2 owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner's verified Lean suppliers and accepts any kernel version with retained compilation evidence. The statement elaborated on Lean 4.36.0-rc2 through the shared compilation slot with the compiled owner table-classification module available. The supplied defect-report URL returned HTTP 404. The public issue list contained no correction for this endpoint. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=5 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem SurvivingParabolicIntersection : ∀ (N : Nat),
@@ -1892,7 +1896,7 @@ Lemma~4.2, each summand becomes
  =q^{2\ell(u)}X.
 \]
 
-[§5, p. 6, proof of Proposition 5.1, display following the surviving intersection](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6)
+[§5, p. 6, proof of Proposition 5.1, display following the surviving intersection](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=6)
 
 ### Alphabeta Math
 
@@ -1900,7 +1904,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local English TeX and PDF agree on the displayed evaluation in §5, p. 6, in the proof of Proposition 5.1, with the definitions in §1, Eqs. (3)–(6). The type expresses the two equalities of that display for d = uγ with u of minimum Coxeter length in uK, where K = P ∩ γJγ⁻¹. It uses zero-based coordinates for the consecutive blocks and preserves the algebra inverse in X and the positive lifts indexed by inverse permutations in the norm summand. The supplied defect-report URL returned HTTP 404. The repository issue list and the summand issue search yielded no correction. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s verified proofs and accepts kernel versions with retained compilation evidence. The proposition elaborated on Lean 4.36.0-rc2 through the shared compilation slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local English TeX and PDF agree on the displayed evaluation in §5, p. 6, in the proof of Proposition 5.1, with the definitions in §1, Eqs. (3)–(6). The type expresses the two equalities of that display for d = uγ with u of minimum Coxeter length in uK, where K = P ∩ γJγ⁻¹. It uses zero-based coordinates for the consecutive blocks and preserves the algebra inverse in X and the positive lifts indexed by inverse permutations in the norm summand. The supplied defect-report URL returned HTTP 404. The repository issue list and the summand issue search yielded no correction. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s verified proofs and accepts kernel versions with retained compilation evidence. The proposition elaborated on Lean 4.36.0-rc2 through the shared compilation slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem SurvivingNormSummand : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -1977,7 +1981,7 @@ Its Hecke value is precisely the Poincar\'e index $\beta$ computed
 above. This evaluation, rather than an assumed isotopy, is the
 new $q$-deformed curl rule used here.
 
-[§5, p. 6, last display of the proof of Proposition 5.1 and the following paragraph](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6)
+[§5, p. 6, last display of the proof of Proposition 5.1 and the following paragraph](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=6)
 
 ### Alphabeta Math
 
@@ -1985,7 +1989,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree in §5, p. 6 on the weighted P/K sum in the proof of Proposition 5.1 and the following closed-curl evaluation. The type uses the manuscript’s block-complement description of the surviving intersection K, with first points fixed inside P. It indexes the sum by Coxeter-length minima in the cosets uK and records the ordinary subgroup index and its specialization at q = 1. It retains the §1 coefficient-ring and denominator-unit hypotheses. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md authorizes checked owner proof reuse and accepts any kernel version with compilation evidence. The endpoint type elaborated on the native Lean 4.36.0-rc2 pins through the shared compilation slot. The supplied defect-report URL returned HTTP 404, and the repository issue list was empty. Any correction in the report remains unverified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree in §5, p. 6 on the weighted P/K sum in the proof of Proposition 5.1 and the following closed-curl evaluation. The type uses the manuscript’s block-complement description of the surviving intersection K, with first points fixed inside P. It indexes the sum by Coxeter-length minima in the cosets uK and records the ordinary subgroup index and its specialization at q = 1. It retains the §1 coefficient-ring and denominator-unit hypotheses. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md authorizes checked owner proof reuse and accepts any kernel version with compilation evidence. The endpoint type elaborated on the native Lean 4.36.0-rc2 pins through the shared compilation slot. The supplied defect-report URL returned HTTP 404, and the repository issue list was empty. Any correction in the report remains unverified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem ParabolicCurlPoincareIndex : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -2058,7 +2062,7 @@ The middle equality is exactly the preceding algebra calculation.
 Every coupon is expanded by its earlier definition. The displayed
 commutation is thus a proved equality of evaluated diagrams.
 
-[§5, p. 6, proof of Theorem 1.1 and the subsequent equality of evaluated stacked maps (regular 𝓗_m–R boundary)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6)
+[§5, p. 6, proof of Theorem 1.1 and the subsequent equality of evaluated stacked maps (regular 𝓗_m–R boundary)](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=6)
 
 ### Alphabeta Math
 
@@ -2066,7 +2070,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local manuscript TeX and matching PDF agree on the displayed stacked-map identity after the proof of Theorem 1.1 in §5, p. 6. The same coefficient ring, unit parameters and arbitrary positive N + 1 ≥ 2 block sizes apply. The range of h ↦ e * h * e is the corner. Each coupon is right multiplication on the left regular Hecke module with right R-scalar action, and each stack applies its lower coupon first. The display uses the actual inverse of the positive braid lift in X and the positive basis lift of d⁻¹ in Z. Ring.inverse beta is the inverse of the unit beta supplied by the manuscript’s block-unit hypotheses. The owner’s input.request retains Xiao’s typed evaluation and distinguishes Hecke coupons from ordinary group-element dots. The post-Step 2 clarification and OWNER-DIRECTION.md items 3–4 authorize reuse of verified owner proofs and accept kernel versions with retained compilation evidence. The supplied defect-report URL returned HTTP 404, and repository issue searches for the endpoint title and internal ID found no matches. Any correction in the inaccessible report remains unverified. The proposition type elaborated in the shared slot on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local manuscript TeX and matching PDF agree on the displayed stacked-map identity after the proof of Theorem 1.1 in §5, p. 6. The same coefficient ring, unit parameters and arbitrary positive N + 1 ≥ 2 block sizes apply. The range of h ↦ e * h * e is the corner. Each coupon is right multiplication on the left regular Hecke module with right R-scalar action, and each stack applies its lower coupon first. The display uses the actual inverse of the positive braid lift in X and the positive basis lift of d⁻¹ in Z. Ring.inverse beta is the inverse of the unit beta supplied by the manuscript’s block-unit hypotheses. The owner’s input.request retains Xiao’s typed evaluation and distinguishes Hecke coupons from ordinary group-element dots. The post-Step 2 clarification and OWNER-DIRECTION.md items 3–4 authorize reuse of verified owner proofs and accept kernel versions with retained compilation evidence. The supplied defect-report URL returned HTTP 404, and repository issue searches for the endpoint title and internal ID found no matches. Any correction in the inaccessible report remains unverified. The proposition type elaborated in the shared slot on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=6 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem EvaluatedStackedMapCommutation : ∀ (R : Type*) [CommRing R] (q : Units R) (N : Nat),
@@ -2142,7 +2146,7 @@ $C_r=\sum_{|S|=r}A_S$. These are finite scoped sums of
 admissible regular-strand dots. Conjugation sends $A_S$ to
 $A_{gS}$; hence $C_r$ is central in $\mathbb C[W]$.
 
-[§6, p. 7, definitions of A_S and C_r and centrality in ℂ[W]](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7)
+[§6, p. 7, definitions of A_S and C_r and centrality in ℂ[W]](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=7)
 
 ### Alphabeta Math
 
@@ -2150,7 +2154,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local TeX and matching PDF agree in §6, p. 7. The type retains r = N + 1 ≥ 2, the positive block sizes, and the §1 denominator unit hypothesis specialized at q = 1 to the product of block factorials in Complex. Zero-based Fin m labels the m strands. Permutations supported in S form the embedded symmetric group on S, and each signed basis term labels an admissible dot on regular induction from the trivial subgroup. The conclusion is centrality of the sum over all r-element subsets in the complex group algebra. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner's checked Lean proofs and accepts any kernel version with compilation evidence. The type elaborated on the native Lean 4.36.0-rc2 pins. The supplied defect-report URL returned HTTP 404 and the repository issue list was empty, so any correction in that report remains unverified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local TeX and matching PDF agree in §6, p. 7. The type retains r = N + 1 ≥ 2, the positive block sizes, and the §1 denominator unit hypothesis specialized at q = 1 to the product of block factorials in Complex. Zero-based Fin m labels the m strands. Permutations supported in S form the embedded symmetric group on S, and each signed basis term labels an admissible dot on regular induction from the trivial subgroup. The conclusion is centrality of the sum over all r-element subsets in the complex group algebra. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner's checked Lean proofs and accepts any kernel version with compilation evidence. The type elaborated on the native Lean 4.36.0-rc2 pins. The supplied defect-report URL returned HTTP 404 and the repository issue list was empty, so any correction in that report remains unverified. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=7 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem ClassicalCentralSubsetSum : ∀ (N : Nat),
@@ -2194,7 +2198,7 @@ so $eA_Se=0$. All remaining subsets are block transversals.
 The $P$-action is transitive on them; since $ep=pe=e$, their
 compressed diagrams all equal $X$ at $q=1$.
 
-[§6, p. 7, paragraph before the classical compression display](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7)
+[§6, p. 7, paragraph before the classical compression display](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=7)
 
 ### Alphabeta Math
 
@@ -2202,7 +2206,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local English TeX and matching PDF agree on §6, p. 7, through the sentence equating the transversal sandwiches with X at q = 1. The group algebra is over Complex. Zero-based Fin indices represent the consecutive blocks in §1, Q_P specializes to the product of the block factorials, and the generator product in Eq. (5) specializes to the permutation whose group-algebra basis unit and inverse occur in X. The type encodes the signed sums with termwise eligible labels on the regular induction strand from the trivial subgroup, using the prepared owner diagram semantics and transporting the evaluated maps to the complex group algebra. The supplied defect-report URL returned HTTP 404. The public repository issue list was empty and the exact endpoint ID returned no matches in the repository issue search, so any correction in the supplied report remains unverified. The owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s verified Lean work and accepts kernel versions backed by compilation evidence. The type elaborated through the shared compilation slot on the native Lean 4.36.0-rc2 pins. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local English TeX and matching PDF agree on §6, p. 7, through the sentence equating the transversal sandwiches with X at q = 1. The group algebra is over Complex. Zero-based Fin indices represent the consecutive blocks in §1, Q_P specializes to the product of the block factorials, and the generator product in Eq. (5) specializes to the permutation whose group-algebra basis unit and inverse occur in X. The type encodes the signed sums with termwise eligible labels on the regular induction strand from the trivial subgroup, using the prepared owner diagram semantics and transporting the evaluated maps to the complex group algebra. The supplied defect-report URL returned HTTP 404. The public repository issue list was empty and the exact endpoint ID returned no matches in the repository issue search, so any correction in the supplied report remains unverified. The owner clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s verified Lean work and accepts kernel versions backed by compilation evidence. The type elaborated through the shared compilation slot on the native Lean 4.36.0-rc2 pins. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=7 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem ClassicalSubsetSandwich : ∀ (N : Nat),
@@ -2306,7 +2310,7 @@ There are $\prod_i k_i$ transversals, giving
 This is the group version of (10), with the
 same Mackey intersection and the ordinary finite curl index.
 
-[§6, p. 7, classical compression display and following paragraph](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7)
+[§6, p. 7, classical compression display and following paragraph](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=7)
 
 ### Alphabeta Math
 
@@ -2314,7 +2318,7 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
-Translation source: article. The local English TeX and matching PDF agree in §6, p. 7, on the classical compression identity. The type uses the complex group algebra at q = 1, with r = N + 1 ≥ 2, positive consecutive block sizes, and the §1 denominator specialized to the product of block factorials. The signed sum uses permutations supported on each r-element subset. The permutation in X is the group specialization of the ordered generator product in Eq. (5). The scalar is the stated transversal count and ordinary finite curl index. The Mackey intersection fixes the first point in each block within P, as in §5. The defect-report URL returned HTTP 404. The public issue list was empty and an exact endpoint ID search found no issue. Any correction in the supplied report remains unverified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s verified Lean proofs and accepts any kernel version backed by compilation and axiom evidence. Lean 4.36.0-rc2 elaborated the proposition through the shared compilation slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+Translation source: article. The local English TeX and matching PDF agree in §6, p. 7, on the classical compression identity. The type uses the complex group algebra at q = 1, with r = N + 1 ≥ 2, positive consecutive block sizes, and the §1 denominator specialized to the product of block factorials. The signed sum uses permutations supported on each r-element subset. The permutation in X is the group specialization of the ordered generator product in Eq. (5). The scalar is the stated transversal count and ordinary finite curl index. The Mackey intersection fixes the first point in each block within P, as in §5. The defect-report URL returned HTTP 404. The public issue list was empty and an exact endpoint ID search found no issue. Any correction in the supplied report remains unverified. The post-Step 2 clarification in input.request and OWNER-DIRECTION.md items 3–4 authorizes reuse of the owner’s verified Lean proofs and accepts any kernel version backed by compilation and axiom evidence. Lean 4.36.0-rc2 elaborated the proposition through the shared compilation slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=7 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/prerequisite-omissions-and-potential-defects https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/OWNER-DIRECTION.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
 
 ```lean
 theorem ClassicalParabolicCompression : ∀ (N : Nat),
@@ -2382,7 +2386,7 @@ central idempotent; it need not itself be idempotent.
 For example $1-s\in\mathbb C[\mathfrak S_2]$ satisfies $(1-s)^2=2(1-s)$.
 The source's centrality conclusion is unaffected.
 
-[§7, p. 7, wording correction to the proof of [1, Proposition 9.5(1)] and example](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-centrality.pdf#page=7)
+[§7, p. 7, wording correction to the proof of [1, Proposition 9.5(1)] and example](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/16af9ef448fa44a9702d115c419ee5007c56cd68/english/fused-antisymmetrizer-centrality.pdf#page=7)
 
 ### Alphabeta Math
 
