@@ -3140,7 +3140,7 @@ Files: [reviewed translation](translations/RelativeNormCharacterFormula.json), [
 
 ## SignSchurNormalization: Sign Schur normalization and the relative-norm spectrum
 
-Main result; pending.
+Main result; compiled and axiom-checked.
 
 ### Article
 
@@ -3280,7 +3280,7 @@ Immediate internal dependencies: RelativeNormCharacterFormula, ParabolicAntisymm
 
 Existing repository dependencies: none.
 
-Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
+Immediate external dependencies: TauCetiKernelOnesRowLength, TauCetiKernelSignTableauSingleton, TauCetiKernelSignAxialDistance, TauCetiKernelSignBlockSeminormal, TauCetiKernelSignSeminormalScalar, TauCetiKernelSignSeminormalGenerator, TauCetiKernelSignGeneratorCast, TauCetiKernelSignGeneratorAdjoin, TauCetiKernel_canonicalTrace_Tw, TauCetiKernel_canonicalTrace_mul_comm, TauCetiKernel_forall_canonicalTrace_mul_eq_zero_iff, TauCetiKernel_Tw_wordProd, TauCetiKernel_castAdd_T, TauCetiKernelPrefixParabolicRange, TauCetiKernelPrefixRestrictedWord, TauCetiKernelSignWeightedBasisSum, TauCetiKernelSignFullParabolicSum, TauCetiKernelSignParameterRegularity (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
 Files: [reviewed translation](translations/SignSchurNormalization.json), [proof](FusedCentrality/SignSchurNormalization.lean), [compilation evidence](evidence/SignSchurNormalization-compile.json).
 
