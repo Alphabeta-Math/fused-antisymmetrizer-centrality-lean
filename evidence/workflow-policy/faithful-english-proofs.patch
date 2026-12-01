@@ -1,0 +1,80 @@
+commit e0b2e567658357b87cb398040fc99274eab493f1
+Author:     lazyinspirit <242294426+lazyinspirit@users.noreply.github.com>
+AuthorDate: Wed Dec 2 02:51:51 2026 +1100
+Commit:     lazyinspirit <242294426+lazyinspirit@users.noreply.github.com>
+CommitDate: Wed Dec 2 02:51:51 2026 +1100
+
+    Require faithful adaptation of available English proofs in Lean authoring
+
+diff --git a/CLAUDE.md b/CLAUDE.md
+index 657d14b5c7..027b8fa3bc 100644
+--- a/CLAUDE.md
++++ b/CLAUDE.md
+@@ -230,7 +230,12 @@ statements in Step 4 and submit them directly for compilation and axiom checking
+ Check each article’s Alphabeta Math defect report; translate its corrected portal
+ statement when the report identifies the original statement itself as defective.
+ Retain original attribution and record the correction and any reading limits.
+-Use Alphabeta Math’s numbered proof steps as proof-authoring inspiration.
++Replicate available correct English proofs where possible; otherwise emulate
++and adapt them where necessary, preserving their methods and essential
++reductions. Use Alphabeta Math’s numbered proof steps when available, check
++their hypotheses, and record necessary departures and their reasons in proof
++comments and provenance. Reuse applicable verified Lean proofs rather than
++re-authoring them. The continuing coordinator guides substantial route changes.
+ Only substantial standalone missing results become additional prerequisite
+ items; use local Lean proof structure for ordinary decomposition. Proof main
+ agents may expand prerequisite chains and spawn further helper rounds when
+diff --git a/tools/lean-workflow/README.md b/tools/lean-workflow/README.md
+index 2ce050da8f..d4fcdc107b 100644
+--- a/tools/lean-workflow/README.md
++++ b/tools/lean-workflow/README.md
+@@ -59,8 +59,13 @@ It does not alter mathematics, physics or research-article runs.
+    author working alone or for each individual helper, including the item and
+    role. Main authors with helpers are not subject to the 30-minute alert.
+    The driver logs a separate 40-minute investigation marker for any main call;
+-   the supervising agent inspects its activity and resolves concrete blockers. Authors use Alphabeta Math's numbered proof steps as
+-   inspiration, checking applicability and citing useful steps or departures.
++   the supervising agent inspects its activity and resolves concrete blockers.
++   Authors replicate available correct English proofs where possible, otherwise
++   emulating and adapting them where necessary while preserving their methods
++   and essential reductions. Use Alphabeta Math's numbered steps when available,
++   check their hypotheses, and record necessary departures and reasons in proof
++   comments and provenance. Reuse applicable verified Lean proofs. The continuing
++   coordinator guides substantial route changes.
+    A main author may propose a Lean translation correction that preserves the
+    reviewed English endpoint. Active affected assignments and excess authors
+    finish before the correction returns to Step 3 for independent review;
+diff --git a/tools/lean-workflow/coordination.mts b/tools/lean-workflow/coordination.mts
+index 38faa1d85a..c4d96aa673 100644
+--- a/tools/lean-workflow/coordination.mts
++++ b/tools/lean-workflow/coordination.mts
+@@ -76,6 +76,7 @@ export async function coordinateProofs(state: State, worker: Worker, active: str
+       ? 'For this update, return a route for every ID in changedRoutes. Include another route only if a concrete dependency or blocker change affects it. The engine preserves the other routes and their verified suppliers. If changedRoutes is empty and there are no other affected routes, return an empty routes array. Review the current owner holds.'
+       : 'Return one route for every planned item.',
+     'Reconstruct, then maintain, the graph from available Lean proofs to each endpoint. Inspect the pinned mathlib, existing imported project modules, and applicable Lean declarations from established repositories. Match actual types and hypotheses. List exact import module, declaration, revision, permalink (or verified local file URL), and applicability; identify remaining proof gaps in the approach. Keep independent results independent, and give authors actionable instructions for connecting suppliers and closing gaps.',
++    'Guide new proof authoring by the available correct English proof: replicate it where possible, otherwise emulate and adapt it where necessary while preserving its method and essential reductions. Give reasons for necessary departures in the route and require proof comments/provenance to record them. Reuse applicable verified Lean proofs rather than re-authoring them.',
+     'The externalLeanVerifications records are evidence for routing, including proofs checked under other Lean versions. Inspect their exact declarations, checks, and remaining hypotheses. Do not assume a different-version artifact imports into the current workspace or that a conditional adapter proves its assumptions.',
+     'Queued connections go through the compiler in their assigned workspace. Keep their existing dependencies and let the compile and axiom audit resolve their proof holds. For a workspace blocker, identify the exact supplier to connect in the consumer workspace.',
+     ...(state.input.directory === '/home/lazyinspirit/Projects/euler-1747-restricted-prime-factors-lean' ? [
+diff --git a/tools/lean-workflow/engine.mts b/tools/lean-workflow/engine.mts
+index 813fe5ff93..3f32e4ca40 100644
+--- a/tools/lean-workflow/engine.mts
++++ b/tools/lean-workflow/engine.mts
+@@ -564,7 +564,7 @@ export async function run(state: State, worker: Worker, compile: Compile, save:
+         `After ${requiredFailedBuilds} different engine-recorded failed Lean builds of this article theorem, if you suspect a mathematical error in its statement, escalate with statementAmendment: {english, reason}. Give the complete proposed English endpoint and the exact source claim, suspected error, and supporting mathematical evidence or counterexample. A compiler or proof failure alone is insufficient. Return only the escalation. Wait for owner approval before translating the proposed wording or attempting a proof of it.`,
+         'For a new prerequisite with no reviewed translation, author its Lean statement yourself and return statement: {type, value}. Use value null for a theorem and a Lean expression for a definition. These new statements go straight through proof compilation and axiom checks.',
+         'If an endpoint cannot be repaired faithfully, return blocked with the concrete diagnostic and reason.',
+-        'Use Alphabeta Math’s numbered proof steps as inspiration; check their hypotheses and justify each Lean step. Cite step numbers and explain necessary departures in proof comments.',
++        'Replicate the available correct English proof where possible; otherwise emulate and adapt it where necessary, preserving its method and essential reductions. Use Alphabeta Math’s numbered steps when available, check their hypotheses and justify each Lean step. Record necessary departures and reasons in proof comments and provenance; coordinate substantial route changes through the continuing coordinator. Reuse applicable verified Lean proofs rather than re-authoring them.',
+         ...(state.input.directory === '/home/lazyinspirit/Projects/euler-1747-restricted-prime-factors-lean' ? [
+           'For this project, a Lean proof verified on an earlier version is valid proof evidence. Check only the minimum formal connection needed for this existing endpoint; do not rebuild upstream. Use registered Lean results, exact verified external Lean results, or local helper declarations. Do not add unapproved prerequisite IDs.',
+         ] : []),
+@@ -674,7 +674,7 @@ export async function run(state: State, worker: Worker, compile: Compile, save:
+           ...(state.input.directory === '/home/lazyinspirit/Projects/euler-1747-restricted-prime-factors-lean' ? [
+             'For this project, a Lean proof verified on an earlier version is valid proof evidence. Check only the minimum formal connection needed for this existing endpoint; do not rebuild upstream. Use registered Lean results, exact verified external Lean results, or local helper declarations. Do not add unapproved prerequisite IDs.',
+           ] : []),
+-          'Use Alphabeta Math’s numbered proof steps as inspiration; check applicability and cite the steps used.',
++          'Replicate the available correct English proof where possible; otherwise emulate and adapt it where necessary, preserving its method and essential reductions. Use Alphabeta Math’s numbered steps when available, check applicability, cite the steps used and record necessary departures and reasons. Reuse applicable verified Lean proofs.',
+           'Do not translate or review individual numbered proof steps. Cite exact declarations, revisions, licenses and applicability; do not claim compilation without evidence. Do not spawn agents.',
+         ])));
+         state.helperAdvice ??= {}; state.helperAdvice[i.id] = advice; save();

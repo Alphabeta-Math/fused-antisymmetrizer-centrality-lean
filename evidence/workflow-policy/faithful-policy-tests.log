@@ -1,0 +1,38 @@
+lean-workflow: 2026-12-01T15:51:12.374Z start proof-main Direct
+Lean supervisor: 0/2 proved, controller active, 0 stalled, 0 held
+Lean supervisor: 0/2 proved, controller active, 0 stalled, 0 held
+Lean supervisor: investigating; report will be saved to /tmp/lean-supervisor-gA9ofZ/.lake/lean-workflow-supervision/2026-12-01T15-51-12.922Z/report.txt
+Lean supervisor: investigation exited 1; no report returned
+Lean supervisor: 0/2 proved, controller active, 0 stalled, 0 held
+Lean supervisor: investigating; report will be saved to /tmp/lean-supervisor-gA9ofZ/.lake/lean-workflow-supervision/2026-12-01T15-51-13.187Z/report.txt
+Lean supervisor: investigation exited 1; no report returned
+Lean supervisor: 0/2 proved, controller active, 0 stalled, 0 held
+Lean supervisor: investigating; report will be saved to /tmp/lean-supervisor-gA9ofZ/.lake/lean-workflow-supervision/2026-12-01T15-51-13.442Z/report.txt
+Lean supervisor: investigation exited 1; no report returned
+Lean supervisor: 0/2 proved, controller active, 0 stalled, 0 held
+Lean supervisor: investigating; report will be saved to /tmp/lean-supervisor-gA9ofZ/.lake/lean-workflow-supervision/2026-12-01T15-51-13.694Z/report.txt
+Lean supervisor: investigation exited 1; no report returned
+lean-workflow: 2026-12-01T15:51:14.237Z start proof-main Large
+lean-workflow: 2026-12-01T15:51:14.314Z start proof-helper-1 Large
+lean-workflow: 2026-12-01T15:51:14.389Z start proof-coordinator
+lean-workflow: 2026-12-01T15:51:14.444Z start proof-coordinator
+lean-workflow: Stalled parked after two blocker reports with unchanged formal inputs
+lean-workflow: Retry blocker predates current formal inputs; retaining its proof work for a fresh attempt
+lean-workflow: queued connection for ConnectionOnly
+lean-workflow: queued connection for OldSupplier
+lean-workflow: checked supplier SharedSupplier in earlier has a missing or changed SharedSupplier.olean
+lean-workflow: queued connection for UntranslatedDefinition
+lean-workflow: queued connection for ReviewedDefinition
+lean-workflow: queued connection for Held
+lean-workflow: queued connection for AssistedConnection
+lean-workflow: queued connection for AssistedConnection
+lean-workflow: queued connection for WaitingConnection
+lean-workflow: rejected outside local source for Resumed; requesting a scoped repair
+lean-workflow: queued translation review for FirstReview
+lean-workflow: queued translation review for ExactRoot
+lean-workflow: queued translation review for ExactRoot
+lean-workflow: queued translation review for SecondReview
+lean-workflow: queued translation review for SecondReview
+lean-workflow: rejected translation review request bf88254a716bc89ee2bf73f2a30fa5435cd1aa481be593460aed559f423171b7.json: Error: The original translation changed after submission
+lean-workflow: deferred translation review for SecondReview became stale; independent work can continue
+Lean workflow tests passed: owner holds, proof coordination, review and compile retries, dependencies, team caps, and evidence.

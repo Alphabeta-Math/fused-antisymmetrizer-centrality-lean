@@ -1,0 +1,39 @@
+{
+  "endpoint": "SignSchurNormalization",
+  "check": "Proposition elaboration and axiom audit, plus a native relative-norm expression check",
+  "slot": "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+  "kernel": {
+    "lean": "leanprover/lean4:v4.37.0-rc1",
+    "leanCommit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "TauCeti": "91605393c18907b1fc127e1cd437538ba3767ebd",
+    "checkedSupplierOleanSha256": {
+      "ParabolicAntisymmetrizer": "019d10fc7f6228eefbf08b2a1d59f7c3188f49fcc13e5be197514cb67533bf8e"
+    },
+    "command": "bash check-kernel.sh EndpointCheck.lean -o EndpointCheck.olean",
+    "exitCode": 0,
+    "compilerOutput": "'SignSchurNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "baseline": {
+    "lean": "leanprover/lean4:v4.36.0-rc2",
+    "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+    "exitCode": 0,
+    "compilerOutput": "'signRelativeNormBaseline' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "articleSha256": {
+    "tex": "8c1b6ace521271daaee995b7075e1b80154568ab0fff752b47b17f8ddde14ed1",
+    "pdf": "2b70c804ffda37eab21b6221b88b0179ee286ae272f999415d1f221e717a6cfb"
+  },
+  "sha256": {
+    "SignSchurNormalization.type": "a9eef66081234da70c290e86e19f57e2fee9f00c4db1206eb8812ea05c652791",
+    "EndpointCheck.lean": "bcd4a4e01de646b484da7f018e0817474b1ebbd56e924c80efb7f807652f0b73",
+    "EndpointCheck.olean": "4c1719ce2b7469e8df96437e9591ae6547acc70a86a8e2fea4d64f3e0099e774",
+    "BaselineCheck.lean": "188541180afefe4eae49e3b89eba526397fd4d53cc4071035259e4503cfbbd17",
+    "BaselineCheck.olean": "08d5cbfa6f6bfd7cee09124ae872ca428593ee9c2cf58c4131e9ff89f9a095f7",
+    "compile-kernel.log": "c23ff23f7e61c058764f273c5d770f1fa39a09c70f7d2d6ae85532983046c1b9",
+    "compile-baseline.log": "8e146c474016cb0789293d09ecddd6cccb21eff8957609c2a87c5c92bf6403ac",
+    "check-kernel.sh": "2a6735b0e465c5a781389526cbbaf06bd281581a3de93cf334ee0e997b13bf6d",
+    "defect-report-raw.md": "359d14bae62bb091025c88b8cb604b026e96b48513683cf6289ab0d638e0b243",
+    "proposal.json": "093a8376ea2851b958166db116d8478a3bc5092c34fe6999f7d9d075d627ed79"
+  }
+}

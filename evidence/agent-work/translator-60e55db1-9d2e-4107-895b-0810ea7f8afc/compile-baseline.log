@@ -1,0 +1,21 @@
+ParabolicSymmetrizer : ∀ (R : Type u_1) [inst : CommRing R] (q : Rˣ) (N : ℕ),
+  have r := N + 1;
+  2 ≤ r →
+    ∀ (k : Fin r → ℕ),
+      (∀ (i : Fin r), 0 < k i) →
+        let m := Finset.univ.sum k;
+        have blockCoordinates := finSigmaFinEquiv.symm;
+        have block := fun x => (blockCoordinates x).fst;
+        have P := TauCeti.fiberSubgroup block;
+        have qInteger := fun j => ∑ a ∈ Finset.range j, (↑q ^ 2) ^ a;
+        have QP := ∏ i, ∏ j ∈ Finset.range (k i), qInteger (j + 1);
+        ∀ (hQP : IsUnit QP),
+          let H := TauCeti.TypeAHeckeAlgebra R q m;
+          have cs := TauCeti.permCoxeterSystem m;
+          have length := cs.length;
+          have T := TauCeti.TypeAHeckeAlgebra.T q;
+          have Tw := TauCeti.TypeAHeckeAlgebra.Tw q cs;
+          have e := ↑hQP.unit⁻¹ • ∑ p, ↑q ^ length ↑p • Tw ↑p;
+          (∀ (i : Fin (m - 1)), cs.simple i ∈ P → T i * e = ↑q • e ∧ e * T i = ↑q • e) ∧
+            (∀ p ∈ P, Tw p * e = ↑q ^ length p • e ∧ e * Tw p = ↑q ^ length p • e) ∧ ∃ (he : IsIdempotentElem e), ↑1 = e
+'ParabolicSymmetrizer' depends on axioms: [propext, Classical.choice, Quot.sound]

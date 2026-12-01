@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-01T15:52:21.533059+00:00",
+  "ownerInstruction": "continuously supervise",
+  "controller": "fused-kernel-workflow-20261202.service",
+  "supervisionTimer": "fused-kernel-supervision-20261202.timer",
+  "newAcceptedTranslations": [
+    "HeckeCanonicalTraceDuality",
+    "SplitSymmetricTraceWeights",
+    "MatrixUnitHigmanTrace",
+    "RelativeNormCharacterFormula",
+    "SignSchurNormalization",
+    "FirstColumnSignRestriction",
+    "MinimalKernelSpectrum",
+    "MinimalKernelGeneration",
+    "SortedHorizontalStripPredecessor",
+    "FullKernelGeneration"
+  ],
+  "newKernelProofCredit": [],
+  "prHold": true,
+  "scope": "Continuous local supervision of original Conjecture9.2, native Steps3\u20134 and final verification artifacts.",
+  "phase": "All ten new endpoints accepted; continuing coordinator routing before Step4 authoring",
+  "proofMethod": "Replicate available correct English proofs where possible; otherwise emulate/adapt where necessary with reasons. Reuse existing verified Lean.",
+  "workflowPolicyCommit": "e0b2e56765"
+}

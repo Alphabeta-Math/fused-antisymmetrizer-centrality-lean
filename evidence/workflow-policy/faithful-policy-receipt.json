@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-01T15:52:41.774348+00:00",
+  "policyCommit": "e0b2e56765",
+  "patchSha256": "5b04ae9d401c0ee756bc9ef6e8e76c03cf5c6e8a34d17db487afd2d8ddb8a96b",
+  "checks": [
+    {
+      "command": "node tools/research-workflow/node_modules/typescript/bin/tsc -p tools/lean-workflow/tsconfig.json",
+      "exitCode": 0
+    },
+    {
+      "command": "node tools/tsx-run.mjs tools/lean-workflow/test.mts",
+      "exitCode": 0,
+      "log": "faithful-policy-tests.log"
+    }
+  ],
+  "liveDelivery": "Existing input.request instructs all workers to read OWNER-DIRECTION.md; that file now carries the mandatory proof-method direction. The active controller was not restarted.",
+  "proofCreditGranted": false
+}

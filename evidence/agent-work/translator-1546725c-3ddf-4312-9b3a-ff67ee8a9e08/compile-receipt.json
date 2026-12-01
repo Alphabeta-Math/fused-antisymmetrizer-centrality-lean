@@ -1,0 +1,59 @@
+{
+  "endpoint": "MinimalKernelSpectrum",
+  "check": "Statement elaboration and statement axiom audit, plus a type check of the registered compression prerequisite",
+  "slot": "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+  "kernel": {
+    "lean": "leanprover/lean4:v4.37.0-rc1",
+    "leanCommit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "TauCeti": "91605393c18907b1fc127e1cd437538ba3767ebd",
+    "checkedSupplier": {
+      "ExactParabolicCompression": {
+        "sourceSha256": "9ce38f154d8926367e485812007fceeaeef0913f72213f0f233044f082133266",
+        "artifacts": {
+          "olean": "c1c9b577e04171eeee9e8da086e0f100451afd928237851fba2672819d15575a"
+        }
+      }
+    },
+    "command": [
+      "bash",
+      "check-kernel.sh",
+      "EndpointCheck.lean",
+      "-o",
+      "EndpointCheck.olean"
+    ],
+    "exitCode": 0,
+    "compilerOutput": "'MinimalKernelSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "baseline": {
+    "lean": "leanprover/lean4:v4.36.0-rc2",
+    "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+    "command": [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "BaselineCheck.lean",
+      "-o",
+      "BaselineCheck.olean"
+    ],
+    "exitCode": 0,
+    "compilerOutput": "'exactCompressionConnection' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "articleSha256": {
+    "tex": "8c1b6ace521271daaee995b7075e1b80154568ab0fff752b47b17f8ddde14ed1",
+    "pdf": "2b70c804ffda37eab21b6221b88b0179ee286ae272f999415d1f221e717a6cfb"
+  },
+  "sha256": {
+    "EndpointCheck.lean": "a0e4b8b4a27d96aaed025b0c98d1b2bc41f9d28f60e3669125845c935eee9f79",
+    "EndpointCheck.olean": "11e701da9065466dee391245933984e15b632c57aef0530635150470c6f3a8c2",
+    "BaselineCheck.lean": "a925047b7a0573d3d102276ccbd06f2372d90d9d3c6a3c180daf042b159b6def",
+    "BaselineCheck.olean": "d226e4142525d02a58ba7c60fa47d054f9572c1e3623a871a19c460bbb47c078",
+    "check-kernel.sh": "c4e1167d379177eae7a48a1a56c19c475e81df451250708b467ecc8d10ccb7fc",
+    "compile-kernel.log": "fb47c87a05a9dfde6448fe243b74864bbefba92e793d5db6415673eec7b2ad4f",
+    "compile-baseline.log": "7c1fec8f6763b828b00bef4e2993edb8d3554a2797f1bedb4394e5011b0759c6",
+    "defect-report-raw.md": "359d14bae62bb091025c88b8cb604b026e96b48513683cf6289ab0d638e0b243",
+    "proposal.json": "3f6bb6ff59e052a8d4e0e46d753ebed114ed3146f6b036e76315799056157f0c"
+  }
+}

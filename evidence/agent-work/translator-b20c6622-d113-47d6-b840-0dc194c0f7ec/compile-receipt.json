@@ -1,0 +1,62 @@
+{
+  "endpoint": "FullKernelGeneration",
+  "scope": "Statement elaboration and recursive audit of its construction",
+  "kernel": {
+    "lean": "leanprover/lean4:v4.37.0-rc1",
+    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "tauCeti": "91605393c18907b1fc127e1cd437538ba3767ebd",
+    "command": [
+      "bash",
+      "run-check.sh",
+      "-o",
+      "CheckEndpoint.olean"
+    ],
+    "exitCode": 0,
+    "compilerOutput": "'FullKernelGeneration' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "checkedSuppliers": {
+      "ParabolicSymmetrizer": {
+        "sourceSha256": "89d42d91e042f3b36c2f67a0757c577a08f82f04ce98391e407e19427957b4d4",
+        "artifacts": {
+          "olean": "513078b26b27c521d3845479c019709a9dccec660f95c322d2ad6145ae671edd"
+        }
+      },
+      "FusedAntisymmetrizerIdentification": {
+        "sourceSha256": "416fe67a7e700e7536b48acb95975bd95e292f7096ff5358ac96a36bc722776d",
+        "artifacts": {
+          "olean": "7ee066ad93a15810acd0d46eaece2abbf0addf5ad35c723881717121a2e563be"
+        }
+      }
+    }
+  },
+  "baseline": {
+    "lean": "leanprover/lean4:v4.36.0-rc2",
+    "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+    "command": [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-db657b240849bf78.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "BaselineCheck.lean"
+    ],
+    "exitCode": 0,
+    "compilerOutput": "'ParabolicSymmetrizer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FusedAntisymmetrizerIdentification' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "sources": {
+    "english/fused-antisymmetrizer-kernel-and-centrality.tex": "8c1b6ace521271daaee995b7075e1b80154568ab0fff752b47b17f8ddde14ed1",
+    "english/fused-antisymmetrizer-kernel-and-centrality.pdf": "2b70c804ffda37eab21b6221b88b0179ee286ae272f999415d1f221e717a6cfb",
+    "docs/kernel-generation/literature-errors.md": "359d14bae62bb091025c88b8cb604b026e96b48513683cf6289ab0d638e0b243"
+  },
+  "sha256": {
+    "proposal.json": "2579ceab22c37df120fb12b756601917a2036d290fa2a3cbdce7976a4eef6bc8",
+    "CheckEndpoint.lean": "813ad17126a57c71d2f4f17e3586f5ab0b3343c65c7cbb38dc3fb9550ac9f89b",
+    "CheckEndpoint.olean": "ec5578ce4cc88c9403bf180cf689a7b889a0d6bb0e60bbae3f4a63c0854e097e",
+    "CheckHeader.txt": "966050b1b41374ba340467cdb56db51a08108b99cc0e38d5ad9b119ee2bc725e",
+    "endpoint.txt": "043a27ba425c17ce72faf362cb88278362d5bafc7ce354717c38b4b37837b193",
+    "BaselineCheck.lean": "b0e2a79a444b0d2eb3cd4030b3e4e8fc7775bf7cb86a9c6cef92c3c79b5ae233",
+    "check-kernel.sh": "0fe5c736f7790cf2c4205f3fc2ca2f166318e71a79272ec55bda3141e9f93826",
+    "run-check.sh": "59b95dc033471687bdb274057cdb42a9fbafd18bd9501b27b5bf3202b9dc8c20",
+    "kernel-check.log": "30f2a1db43348a638a1c96b70980ea6c855cffc4f5b39ab744fde3d1f3b48f37",
+    "baseline-check.log": "cf379e2d2c2436f326c8652b49bcaf6cbd787976618fc17c899d4c4391707e55"
+  }
+}

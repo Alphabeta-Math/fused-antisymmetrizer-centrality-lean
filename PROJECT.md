@@ -2820,8 +2820,34 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The reviewed kernel manuscript, §7.1, equation (11), specifies the identity-coordinate trace, the pairing with the positive basis lift of the inverse permutation, symmetry, nondegeneracy, and restriction along the standard adjacent-block inclusion. The defect report matches the local copy and lists no correction for this endpoint. The owner direction in input.request confirms the original complex specializations, including q = ±1, and the indeterminate over ℂ. The restriction uses strand counts r and s with m = r + s, including the empty spectator s = 0. The type elaborated through the shared compilation slot in the assigned Lean 4.37.0-rc1 kernel workspace and at the Lean 4.36.0-rc2 baseline. The kernel check identifies the identity-coordinate map definitionally with the audited TauCeti canonical trace. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=7 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+
 ```lean
--- pending
+theorem HeckeCanonicalTraceDuality : let traceFacts := fun (K : Type) [Field K] (q : Units K) =>
+  let H := fun m : Nat => TauCeti.TypeAHeckeAlgebra K q m
+  let Tw := fun m : Nat => TauCeti.TypeAHeckeAlgebra.Tw q (TauCeti.permCoxeterSystem m)
+  let τ := fun m : Nat =>
+    Module.Basis.coord
+      (TauCeti.TypeAHeckeAlgebra.basisTw q (TauCeti.permCoxeterSystem m)) 1
+  (∀ m : Nat,
+    (∀ w : Equiv.Perm (Fin m), τ m (Tw m w) = if w = 1 then (1 : K) else 0) ∧
+    (∀ v w : Equiv.Perm (Fin m),
+      τ m (Tw m v * Tw m (w⁻¹)) = if v = w then (1 : K) else 0) ∧
+    (∀ x y : H m, τ m (x * y) = τ m (y * x)) ∧
+    (∀ x : H m, (∀ y : H m, τ m (x * y) = 0) ↔ x = 0)) ∧
+  (∀ r s : Nat,
+    let ι : TensorProduct K (H r) (H s) →ₐ[K] H (r + s) :=
+      Algebra.TensorProduct.lift
+        (TauCeti.TypeAHeckeAlgebra.castAdd K q r s)
+        (TauCeti.TypeAHeckeAlgebra.natAdd K q r s)
+        (TauCeti.TypeAHeckeAlgebra.commute_castAdd_natAdd (R := K) (q := q))
+    LinearMap.comp (τ (r + s)) (AlgHom.toLinearMap ι) =
+      LinearMap.comp (LinearEquiv.toLinearMap (TensorProduct.lid K K))
+        (TensorProduct.map (τ r) (τ s)))
+(∀ q : Units Complex,
+  (∀ d : Nat, 0 < d → ((q : Complex) ^ 2) ^ d = 1 → (q : Complex) ^ 2 = 1) →
+  traceFacts Complex q) ∧
+traceFacts (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero)
 ```
 
 Immediate internal dependencies: HeckeStandardBasisMultiplication.
@@ -2830,7 +2856,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/HeckeCanonicalTraceDuality.lean), [compilation evidence](evidence/HeckeCanonicalTraceDuality-compile.json).
+Files: [reviewed translation](translations/HeckeCanonicalTraceDuality.json), [proof](FusedCentrality/HeckeCanonicalTraceDuality.lean), [compilation evidence](evidence/HeckeCanonicalTraceDuality-compile.json).
 
 ## SplitSymmetricTraceWeights: Nonzero Schur weights of a split semisimple symmetric trace
 
@@ -2859,8 +2885,19 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The reviewed TeX and PDF agree in §7.1, p. 8. The split decomposition is a finite product of full matrix algebras in chosen bases, and the inverse coefficients of the ordinary block traces are Schur elements in the unit group of K. The defect-report page returned HTTP 503. Its raw GitHub copy matched the checked-in report and lists no defect for this endpoint. The owner direction in input.request selects the combined manuscript and the pinned Lean 4.37.0-rc1 kernel workspace for SplitSymmetricTraceWeights. The type elaborated there and separately on Lean 4.36.0-rc2 through the shared slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=8 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+
 ```lean
--- pending
+theorem SplitSymmetricTraceWeights : ∀ {K : Type*} [Field K] {A : Type*} [Ring A] [Algebra K A] [FiniteDimensional K A]
+    {Λ : Type*} [Fintype Λ] {d : Λ → Type*}
+    [∀ i, Fintype (d i)] [∀ i, DecidableEq (d i)] [∀ i, Nonempty (d i)]
+    (split : A ≃ₐ[K] (∀ i, Matrix (d i) (d i) K))
+    (τ : A →ₗ[K] K),
+    (∀ a b : A, τ (a * b) = τ (b * a)) →
+    (∀ a : A, (∀ b : A, τ (a * b) = 0) → a = 0) →
+    ∃ s : Λ → Kˣ, ∀ a : A,
+      τ a = Finset.sum Finset.univ
+        (fun i => (↑(s i) : K)⁻¹ * Matrix.trace (split a i))
 ```
 
 Immediate internal dependencies: none.
@@ -2869,7 +2906,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/SplitSymmetricTraceWeights.lean), [compilation evidence](evidence/SplitSymmetricTraceWeights-compile.json).
+Files: [reviewed translation](translations/SplitSymmetricTraceWeights.json), [proof](FusedCentrality/SplitSymmetricTraceWeights.lean), [compilation evidence](evidence/SplitSymmetricTraceWeights-compile.json).
 
 ## MatrixUnitHigmanTrace: Matrix-unit evaluation of the closed trace coupon
 
@@ -2918,8 +2955,29 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The reviewed TeX and PDF agree on Lemma 7.1, p. 8. The supplied defect report lists no statement defect for this lemma. The finite product of full matrix algebras represents the split decomposition in chosen bases, and the Schur elements are units with inverse coefficients in the trace formula. Basis independence compares any two trace-dual pairs, including pairs with different finite index types. The owner direction in input.request retains the generic symmetric-algebra scope and assigns the endpoint to the Lean 4.37.0-rc1 kernel workspace. The type elaborated there and independently on Lean 4.36.0-rc2 through the shared compilation slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=8 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+
 ```lean
--- pending
+theorem MatrixUnitHigmanTrace : ∀ {K : Type*} [Field K] {A : Type*} [Ring A] [Algebra K A] [FiniteDimensional K A]
+    {Λ : Type*} [Fintype Λ] {d : Λ → Type*}
+    [∀ ℓ, Fintype (d ℓ)] [∀ ℓ, DecidableEq (d ℓ)] [∀ ℓ, Nonempty (d ℓ)]
+    (split : A ≃ₐ[K] (∀ ℓ, Matrix (d ℓ) (d ℓ) K))
+    (τ : A →ₗ[K] K) (s : Λ → Kˣ),
+    (∀ a b : A, τ (a * b) = τ (b * a)) →
+    (∀ a : A, (∀ b : A, τ (a * b) = 0) → a = 0) →
+    (∀ a : A, τ a = Finset.sum Finset.univ
+      (fun ℓ => (↑(s ℓ) : K)⁻¹ * Matrix.trace (split a ℓ))) →
+    ∀ {ι : Type*} [Fintype ι] (x y : Module.Basis ι K A),
+      (∀ j, τ (x j * y j) = 1) →
+      (∀ i j, i ≠ j → τ (x i * y j) = 0) →
+      ∀ b : A,
+        let C : A := Finset.sum Finset.univ (fun j => x j * b * y j)
+        (∀ {κ : Type*} [Fintype κ] (x' y' : Module.Basis κ K A),
+          (∀ j, τ (x' j * y' j) = 1) →
+          (∀ i j, i ≠ j → τ (x' i * y' j) = 0) →
+          C = Finset.sum Finset.univ (fun j => x' j * b * y' j)) ∧
+        (∀ ℓ, split C ℓ =
+          ((↑(s ℓ) : K) * Matrix.trace (split b ℓ)) • (1 : Matrix (d ℓ) (d ℓ) K))
 ```
 
 Immediate internal dependencies: SplitSymmetricTraceWeights.
@@ -2928,7 +2986,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/MatrixUnitHigmanTrace.lean), [compilation evidence](evidence/MatrixUnitHigmanTrace-compile.json).
+Files: [reviewed translation](translations/MatrixUnitHigmanTrace.json), [proof](FusedCentrality/MatrixUnitHigmanTrace.lean), [compilation evidence](evidence/MatrixUnitHigmanTrace-compile.json).
 
 ## RelativeNormCharacterFormula: Relative-norm character formula with primitive matrix idempotents
 
@@ -2984,8 +3042,92 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The reviewed TeX and PDF agree on Lemma 7.2, p. 8. The supplied defect report dismisses the suspected missing factor and records no correction to this statement. The article GitHub view returned HTTP 503, and the raw GitHub PDF matched the reviewed local copy. The owner clarification in input.request confirms the original complex specializations including q = ±1, the indeterminate over ℂ, and the displayed coefficient without a spectator dimension factor. The strand counts are r = N + 1 with N ≥ 2 and s = m − r, including s = 0. The standard adjacent-block inclusion and parabolic minima give the sum over dJ with the positive basis lift of d⁻¹. Schur elements are the reciprocals of the canonical trace values on rank-one block idempotents, and the restricted ranks of those idempotents give the multiplicities. The exact type elaborated through the shared slot at the assigned Lean 4.37.0-rc1 kernel pin. The adjacent-block inclusion and positive-basis norm also elaborated at Lean 4.36.0-rc2 through that slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=8 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+
 ```lean
--- pending
+theorem RelativeNormCharacterFormula : let endpoint := fun (K : Type) [Field K] (q : Units K)
+    (regular : ∀ d : Nat, 0 < d →
+      TauCeti.TypeAHeckeAlgebra.additiveContent ((q : K) ^ 2) (d : Int) ≠ 0) =>
+  ∀ (N : Nat) (_ : 2 ≤ N) (s : Nat),
+    let r := N + 1
+    let m := r + s
+    let H := fun n : Nat => TauCeti.TypeAHeckeAlgebra K q n
+    let B := TensorProduct K (H r) (H s)
+    let inclusion : B →ₐ[K] H m :=
+      Algebra.TensorProduct.lift
+        (TauCeti.TypeAHeckeAlgebra.castAdd K q r s)
+        (TauCeti.TypeAHeckeAlgebra.natAdd K q r s)
+        (TauCeti.TypeAHeckeAlgebra.commute_castAdd_natAdd (R := K) (q := q))
+    let cs := TauCeti.permCoxeterSystem m
+    let minimum := CoxeterSystem.IsMinimalCosetRep cs (TauCeti.blockParabolicSet r s)
+    letI : DecidablePred minimum := Classical.decPred minimum
+    let D := Finset.filter minimum (Finset.univ : Finset (Equiv.Perm (Fin m)))
+    let Tw : Equiv.Perm (Fin m) → H m := TauCeti.TypeAHeckeAlgebra.Tw q cs
+    let Tableau := fun (n : Nat) (lam : Nat.Partition n) =>
+      TauCeti.StandardYoungTableau (YoungDiagram.ofPartition lam)
+    let row := fun (n : Nat) (lam : Nat.Partition n) =>
+      TauCeti.StandardYoungTableau.rowSuperstandard (YoungDiagram.ofPartition lam)
+    let split := fun n : Nat =>
+      TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv (n := n) (q := q)
+        (fun d hd _ => regular d hd)
+    let block := fun (n : Nat) (lam : Nat.Partition n) =>
+      LinearMap.comp (LinearMap.proj lam) (AlgEquiv.toLinearMap (split n))
+    let τ := fun n : Nat =>
+      TauCeti.TypeAHeckeAlgebra.canonicalTrace (q := q) (TauCeti.permCoxeterSystem n)
+    let τB : B →ₗ[K] K :=
+      LinearMap.comp (LinearEquiv.toLinearMap (TensorProduct.lid K K))
+        (TensorProduct.map (τ r) (τ s))
+    let primitive := fun (n : Nat) (lam : Nat.Partition n) =>
+      (AlgEquiv.symm (split n)) (Pi.single lam (Matrix.single (row n lam) (row n lam) (1 : K)))
+    let labels := Nat.Partition r × Nat.Partition s
+    let primitiveB := fun μ : labels =>
+      TensorProduct.tmul K (primitive r μ.1) (primitive s μ.2)
+    let blockB := fun μ : labels =>
+      LinearMap.comp
+        (TensorProduct.lift (Matrix.kroneckerBilinear (R := K) (α := K)))
+        (TensorProduct.map (block r μ.1) (block s μ.2))
+    let sH := fun lam : Nat.Partition m => (τ m (primitive m lam))⁻¹
+    let sB := fun μ : labels => (τB (primitiveB μ))⁻¹
+    let multiplicity := fun (lam : Nat.Partition m) (μ : labels) =>
+      Module.finrank K
+        (LinearMap.range (Matrix.toLin' (block m lam (inclusion (primitiveB μ)))))
+    ∀ (c : Subalgebra.center K B) (lam : Nat.Partition m),
+      let cScalar := fun μ : labels =>
+        let t := (row r μ.1, row s μ.2)
+        blockB μ c.val t t
+      let norm := Finset.sum D (fun d => Tw d * inclusion c.val * Tw (d⁻¹))
+      block m lam norm =
+        (sH lam * Finset.sum Finset.univ (fun μ : labels =>
+          (multiplicity lam μ : K) * cScalar μ / sB μ)) •
+          (1 : Matrix (Tableau m lam) (Tableau m lam) K)
+(∀ (q : Units Complex)
+    (hq : (q : Complex) ^ 2 = 1 ∨
+      ∀ d : Nat, 0 < d → ((q : Complex) ^ 2) ^ d ≠ 1),
+  endpoint Complex q (by
+    intro d hd
+    rcases hq with h | h
+    · simpa [h, TauCeti.TypeAHeckeAlgebra.additiveContent_one] using
+        (Nat.cast_ne_zero.mpr (Nat.ne_of_gt hd) : (d : Complex) ≠ 0)
+    · intro hz
+      have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+        (pow_ne_zero 2 q.ne_zero) (d : Int)
+      rw [hz, mul_zero, zpow_natCast] at hmul
+      exact h d hd (sub_eq_zero.mp hmul.symm))) ∧
+endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
+  intro d hd hz
+  have hpow : ((RatFunc.X : RatFunc Complex) ^ 2) ^ d = 1 := by
+    have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+      (pow_ne_zero 2 (RatFunc.X_ne_zero (K := Complex))) (d : Int)
+    change TauCeti.TypeAHeckeAlgebra.additiveContent
+      ((RatFunc.X : RatFunc Complex) ^ 2) (d : Int) = 0 at hz
+    rw [hz, mul_zero, zpow_natCast] at hmul
+    exact sub_eq_zero.mp hmul.symm
+  rw [← pow_mul, ← RatFunc.algebraMap_X, ← map_pow,
+    ← map_one (algebraMap (Polynomial Complex) (RatFunc Complex))] at hpow
+  have hdeg := congrArg (Polynomial.natDegree : Polynomial Complex → Nat)
+    ((RatFunc.algebraMap_injective Complex) hpow)
+  rw [Polynomial.natDegree_X_pow, Polynomial.natDegree_one] at hdeg
+  omega)
 ```
 
 Immediate internal dependencies: MatrixUnitHigmanTrace, HeckeCanonicalTraceDuality, ParabolicLengthAdditiveDecomposition.
@@ -2994,7 +3136,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/RelativeNormCharacterFormula.lean), [compilation evidence](evidence/RelativeNormCharacterFormula-compile.json).
+Files: [reviewed translation](translations/RelativeNormCharacterFormula.json), [proof](FusedCentrality/RelativeNormCharacterFormula.lean), [compilation evidence](evidence/RelativeNormCharacterFormula-compile.json).
 
 ## SignSchurNormalization: Sign Schur normalization and the relative-norm spectrum
 
@@ -3034,8 +3176,104 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. The reviewed TeX and PDF agree in §7.2, pp. 8–9, on the sign normalization, the product-trace Schur factors and Eq. (12). The supplied defect report was accessible and its raw copy matched the local report. It confirms the coefficient as printed. Owner clarification article-extension-ee94a607e80c7753 selects the combined manuscript and retains N ≥ 2 and all original parameters, including q = ±1 and the rational-function indeterminate. The formula uses r = N + 1 and m = r + s, including the empty spectator at s = 0. The sum uses the minimum of each coset dJ and the positive basis lift of d⁻¹. Schur elements are reciprocal trace values on rank-one block idempotents. The ranks of the included idempotents on each ambient block give the restriction multiplicities in Eq. (12). The type elaborated on the assigned Lean 4.37.0-rc1 pin, and the relative-norm expression elaborated separately on Lean 4.36.0-rc2. Both checks used the shared slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=8 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+
 ```lean
--- pending
+theorem SignSchurNormalization : let endpoint := fun (K : Type) [Field K] (q : Units K)
+    (regular : ∀ d : Nat, 0 < d →
+      TauCeti.TypeAHeckeAlgebra.additiveContent ((q : K) ^ 2) (d : Int) ≠ 0) =>
+  ∀ (N : Nat) (_ : 2 ≤ N) (s : Nat),
+    let r := N + 1
+    let m := r + s
+    let H := fun n : Nat => TauCeti.TypeAHeckeAlgebra K q n
+    let B := TensorProduct K (H r) (H s)
+    let inclusion : B →ₐ[K] H m :=
+      Algebra.TensorProduct.lift
+        (TauCeti.TypeAHeckeAlgebra.castAdd K q r s)
+        (TauCeti.TypeAHeckeAlgebra.natAdd K q r s)
+        (TauCeti.TypeAHeckeAlgebra.commute_castAdd_natAdd (R := K) (q := q))
+    let Tableau := fun (n : Nat) (lam : Nat.Partition n) =>
+      TauCeti.StandardYoungTableau (YoungDiagram.ofPartition lam)
+    let row := fun (n : Nat) (lam : Nat.Partition n) =>
+      TauCeti.StandardYoungTableau.rowSuperstandard (YoungDiagram.ofPartition lam)
+    let split := fun n : Nat =>
+      TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv (n := n) (q := q)
+        (fun d hd _ => regular d hd)
+    let block := fun (n : Nat) (lam : Nat.Partition n) =>
+      LinearMap.comp (LinearMap.proj lam) (AlgEquiv.toLinearMap (split n))
+    let trace := fun n : Nat =>
+      TauCeti.TypeAHeckeAlgebra.canonicalTrace (q := q) (TauCeti.permCoxeterSystem n)
+    let traceB : B →ₗ[K] K :=
+      LinearMap.comp (LinearEquiv.toLinearMap (TensorProduct.lid K K))
+        (TensorProduct.map (trace r) (trace s))
+    let primitive := fun (n : Nat) (lam : Nat.Partition n) =>
+      (AlgEquiv.symm (split n)) (Pi.single lam (Matrix.single (row n lam) (row n lam) (1 : K)))
+    let primitiveB := fun (alpha : Nat.Partition r) (nu : Nat.Partition s) =>
+      TensorProduct.tmul K (primitive r alpha) (primitive s nu)
+    let schur := fun (n : Nat) (lam : Nat.Partition n) => (trace n (primitive n lam))⁻¹
+    let schurB := fun (alpha : Nat.Partition r) (nu : Nat.Partition s) =>
+      (traceB (primitiveB alpha nu))⁻¹
+    let epsilon := TauCeti.Nat.Partition.ones r
+    let zSign : H r :=
+      (AlgEquiv.symm (split r)) (Pi.single epsilon (1 : Matrix (Tableau r epsilon) (Tableau r epsilon) K))
+    let signScalar : K := -((q⁻¹ : Units K) : K)
+    let csR := TauCeti.permCoxeterSystem r
+    let aR : H r := Finset.sum (Finset.univ : Finset (Equiv.Perm (Fin r)))
+      (fun w => signScalar ^ CoxeterSystem.length csR w • TauCeti.TypeAHeckeAlgebra.Tw q csR w)
+    let pR : K := Finset.sum (Finset.univ : Finset (Equiv.Perm (Fin r)))
+      (fun w => ((q⁻¹ : Units K) : K) ^ (2 * CoxeterSystem.length csR w))
+    let cs := TauCeti.permCoxeterSystem m
+    let prefixIndices : Set (Fin (m - 1)) :=
+      {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+    let a : H m := TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs prefixIndices signScalar
+    let minimum := CoxeterSystem.IsMinimalCosetRep cs (TauCeti.blockParabolicSet r s)
+    letI : DecidablePred minimum := Classical.decPred minimum
+    let D := Finset.filter minimum (Finset.univ : Finset (Equiv.Perm (Fin m)))
+    let Tw : Equiv.Perm (Fin m) → H m := TauCeti.TypeAHeckeAlgebra.Tw q cs
+    let Z := Finset.sum D (fun d => Tw d * a * Tw (d⁻¹))
+    let multiplicity := fun (lam : Nat.Partition m) (alpha : Nat.Partition r) (nu : Nat.Partition s) =>
+      Module.finrank K
+        (LinearMap.range (Matrix.toLin' (block m lam (inclusion (primitiveB alpha nu)))))
+    (∀ i : Fin (r - 1),
+      block r epsilon (TauCeti.TypeAHeckeAlgebra.T q i) =
+        signScalar • (1 : Matrix (Tableau r epsilon) (Tableau r epsilon) K)) ∧
+    aR = pR • zSign ∧
+    pR = schur r epsilon ∧
+    (∀ (alpha : Nat.Partition r) (nu : Nat.Partition s),
+      schurB alpha nu = schur r alpha * schur s nu) ∧
+    (∀ lam : Nat.Partition m,
+      block m lam Z =
+        (schur m lam * Finset.sum Finset.univ (fun nu : Nat.Partition s =>
+          (multiplicity lam epsilon nu : K) / schur s nu)) •
+          (1 : Matrix (Tableau m lam) (Tableau m lam) K))
+(∀ (q : Units Complex)
+    (hq : (q : Complex) ^ 2 = 1 ∨
+      ∀ d : Nat, 0 < d → ((q : Complex) ^ 2) ^ d ≠ 1),
+  endpoint Complex q (by
+    intro d hd
+    rcases hq with h | h
+    · simpa [h, TauCeti.TypeAHeckeAlgebra.additiveContent_one] using
+        (Nat.cast_ne_zero.mpr (Nat.ne_of_gt hd) : (d : Complex) ≠ 0)
+    · intro hz
+      have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+        (pow_ne_zero 2 (Units.ne_zero q)) (d : Int)
+      rw [hz, mul_zero, zpow_natCast] at hmul
+      exact h d hd (sub_eq_zero.mp hmul.symm))) ∧
+endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
+  intro d hd hz
+  have hpow : ((RatFunc.X : RatFunc Complex) ^ 2) ^ d = 1 := by
+    have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+      (pow_ne_zero 2 (RatFunc.X_ne_zero (K := Complex))) (d : Int)
+    change TauCeti.TypeAHeckeAlgebra.additiveContent
+      ((RatFunc.X : RatFunc Complex) ^ 2) (d : Int) = 0 at hz
+    rw [hz, mul_zero, zpow_natCast] at hmul
+    exact sub_eq_zero.mp hmul.symm
+  rw [← pow_mul, ← RatFunc.algebraMap_X, ← map_pow,
+    ← map_one (algebraMap (Polynomial Complex) (RatFunc Complex))] at hpow
+  have hdeg := congrArg (Polynomial.natDegree : Polynomial Complex → Nat)
+    ((RatFunc.algebraMap_injective Complex) hpow)
+  rw [Polynomial.natDegree_X_pow, Polynomial.natDegree_one] at hdeg
+  omega)
 ```
 
 Immediate internal dependencies: RelativeNormCharacterFormula, ParabolicAntisymmetrizer.
@@ -3044,7 +3282,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/SignSchurNormalization.lean), [compilation evidence](evidence/SignSchurNormalization-compile.json).
+Files: [reviewed translation](translations/SignSchurNormalization.json), [proof](FusedCentrality/SignSchurNormalization.lean), [compilation evidence](evidence/SignSchurNormalization-compile.json).
 
 ## FirstColumnSignRestriction: First-column sign restriction and multiplicity one
 
@@ -3255,8 +3493,99 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. Proposition 7.4 on page 9 agrees in the reviewed TeX and PDF. The supplied defect report was accessible, and its raw copy matches the local report. It records no statement correction for Proposition 7.4. Owner clarification article-extension-ee94a607e80c7753 selects the combined manuscript and the Lean 4.37.0-rc1 kernel workspace. The type retains N ≥ 2, arbitrary positive base-level block sizes, every admitted complex unit including q = ±1, and the actual rational-function indeterminate. The scalar identities use the inclusion of the image of the block symmetrizer into the actual seminormal module. Schur elements are reciprocals of canonical trace values on rank-one block idempotents. The row lengths specify the column-deleted partition, including the empty partition when m = r. The shared-slot check elaborated the Lean 4.37 statement, and a separate Lean 4.36 check verified the existing compression type. Both audits reported only standard axioms. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=9 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+
 ```lean
--- pending
+theorem MinimalKernelSpectrum : let endpoint := fun (K : Type) [Field K] (q : Units K)
+    (regular : ∀ d : Nat, 0 < d →
+      TauCeti.TypeAHeckeAlgebra.additiveContent ((q : K) ^ 2) (d : Int) ≠ 0) =>
+  ∀ (N : Nat) (_ : 2 ≤ N),
+    let r := N + 1
+    ∀ (k : Fin r → Nat) (_ : ∀ i : Fin r, 0 < k i),
+      let m := Finset.sum Finset.univ k
+      let H := fun n : Nat => TauCeti.TypeAHeckeAlgebra K q n
+      let cs := TauCeti.permCoxeterSystem m
+      let qInteger := fun j : Nat =>
+        Finset.sum (Finset.range j) (fun n => ((q : K) ^ 2) ^ n)
+      let QP := Finset.prod Finset.univ (fun i : Fin r =>
+        Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+      let hQP : IsUnit QP := by
+        apply isUnit_iff_ne_zero.mpr
+        dsimp only [QP]
+        refine Finset.prod_ne_zero_iff.mpr (fun i _ => Finset.prod_ne_zero_iff.mpr (fun j _ => ?_))
+        simpa only [qInteger, TauCeti.TypeAHeckeAlgebra.additiveContent_natCast] using
+          regular (j + 1) (Nat.succ_pos j)
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H m := (↑((IsUnit.unit hQP)⁻¹) : K) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : K) ^ CoxeterSystem.length cs (Subtype.val p) •
+            TauCeti.TypeAHeckeAlgebra.Tw q cs (Subtype.val p))
+      let prefixIndices : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let a : H m := TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs
+        prefixIndices (-((q⁻¹ : Units K) : K))
+      let b := fun i : Fin r => Finset.sum (Finset.Iio i) k
+      let word : List (Fin (m - 1)) :=
+        List.flatMap (fun i : Fin r =>
+          List.filter (fun j : Fin (m - 1) => decide (i.val ≤ j.val ∧ j.val < b i))
+            (List.reverse (List.finRange (m - 1)))) (List.finRange r)
+      let Gamma : Units (H m) := List.prod (List.map (TauCeti.TypeAHeckeAlgebra.unitT q) word)
+      let X : H m := e * (↑Gamma : H m) * a * (↑(Gamma⁻¹) : H m) * e
+      let beta := Finset.prod Finset.univ (fun i : Fin r => qInteger (k i))
+      let schur := fun (n : Nat) (lam : Nat.Partition n) =>
+        let split := TauCeti.TypeAHeckeAlgebra.seminormalPiEquiv (n := n) (q := q)
+          (fun d hd _ => regular d hd)
+        let t := TauCeti.StandardYoungTableau.rowSuperstandard (YoungDiagram.ofPartition lam)
+        let primitive := (AlgEquiv.symm split) (Pi.single lam (Matrix.single t t (1 : K)))
+        (TauCeti.TypeAHeckeAlgebra.canonicalTrace (q := q) (TauCeti.permCoxeterSystem n)
+          primitive)⁻¹
+      ∀ lam : Nat.Partition m,
+        let shape := YoungDiagram.ofPartition lam
+        let V := TauCeti.StandardYoungTableau shape → K
+        let cast : H m ≃ₐ[K] H shape.card :=
+          AlgEquiv.cast (A := H) (Eq.symm (YoungDiagram.card_ofPartition lam))
+        let ρ : H m →ₐ[K] Module.End K V :=
+          AlgHom.comp (TauCeti.TypeAHeckeAlgebra.seminormalRep q shape
+            (fun d hd _ => regular d hd)) (AlgEquiv.toAlgHom cast)
+        let corner : Submodule K V := LinearMap.range (ρ e)
+        corner ≠ ⊥ →
+          shape.colLen 0 ≤ r ∧
+          (shape.colLen 0 < r → ∀ v : ↥corner, ρ X (v : V) = 0) ∧
+          (shape.colLen 0 = r →
+            ∃ nu : Nat.Partition (m - r),
+              (∀ row : Nat, (YoungDiagram.ofPartition nu).rowLen row = shape.rowLen row - 1) ∧
+              let scalar := schur m lam / (beta * schur (m - r) nu)
+              scalar ≠ 0 ∧ ∀ v : ↥corner, ρ X (v : V) = scalar • (v : V))
+(∀ (q : Units Complex)
+    (hq : (q : Complex) ^ 2 = 1 ∨
+      ∀ d : Nat, 0 < d → ((q : Complex) ^ 2) ^ d ≠ 1),
+  endpoint Complex q (by
+    intro d hd
+    rcases hq with h | h
+    · simpa [h, TauCeti.TypeAHeckeAlgebra.additiveContent_one] using
+        (Nat.cast_ne_zero.mpr (Nat.ne_of_gt hd) : (d : Complex) ≠ 0)
+    · intro hz
+      have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+        (pow_ne_zero 2 (Units.ne_zero q)) (d : Int)
+      rw [hz, mul_zero, zpow_natCast] at hmul
+      exact h d hd (sub_eq_zero.mp hmul.symm))) ∧
+endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
+  intro d hd hz
+  have hpow : ((RatFunc.X : RatFunc Complex) ^ 2) ^ d = 1 := by
+    have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+      (pow_ne_zero 2 (RatFunc.X_ne_zero (K := Complex))) (d : Int)
+    change TauCeti.TypeAHeckeAlgebra.additiveContent
+      ((RatFunc.X : RatFunc Complex) ^ 2) (d : Int) = 0 at hz
+    rw [hz, mul_zero, zpow_natCast] at hmul
+    exact sub_eq_zero.mp hmul.symm
+  rw [← pow_mul, ← RatFunc.algebraMap_X, ← map_pow,
+    ← map_one (algebraMap (Polynomial Complex) (RatFunc Complex))] at hpow
+  have hdeg := congrArg (Polynomial.natDegree : Polynomial Complex → Nat)
+    ((RatFunc.algebraMap_injective Complex) hpow)
+  rw [Polynomial.natDegree_X_pow, Polynomial.natDegree_one] at hdeg
+  omega)
 ```
 
 Immediate internal dependencies: FirstColumnSignRestriction, SignSchurNormalization, ExactParabolicCompression.
@@ -3265,7 +3594,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/MinimalKernelSpectrum.lean), [compilation evidence](evidence/MinimalKernelSpectrum-compile.json).
+Files: [reviewed translation](translations/MinimalKernelSpectrum.json), [proof](FusedCentrality/MinimalKernelSpectrum.lean), [compilation evidence](evidence/MinimalKernelSpectrum-compile.json).
 
 ## MinimalKernelGeneration: Kernel generation on the first N+1 blocks
 
@@ -3315,8 +3644,139 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. Theorem 7.5 on page 9 agrees in the reviewed TeX and PDF. The defect report was accessible and its raw copy matched the local report. It records no statement correction for Theorem 7.5. Owner clarification article-extension-ee94a607e80c7753 selects the combined manuscript and the Lean 4.37.0-rc1 kernel workspace. The type keeps N ≥ 2 and arbitrary positive block sizes at r = N + 1. It covers all admitted complex units, including q = ±1, and the actual rational-function indeterminate over Complex. The parameter cases establish the quantum-factorial invertibility needed to construct the block idempotent. The two-sided ideal is generated by the concrete sandwich in the Hecke corner using the algebra inverse of the positive braid lift. The tensor action is transported from Jimbo by pointwise Fin.rev on words and the canonical tensor-basis equivalence, with q fixed. Its restriction to the image of the block idempotent supplies the kernel on the right. The statement elaborated and passed the standard-axiom audit in the assigned Lean 4.37.0-rc1 workspace. The registered idempotence supplier passed a separate Lean 4.36.0-rc2 check. Both checks used the shared compilation slot. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=9 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+
 ```lean
--- pending
+theorem MinimalKernelGeneration : let cornerAction :=
+  fun (K H U : Type) [Field K] [Ring H] [Algebra K H] [AddCommGroup U] [Module K U]
+      (π : H →ₐ[K] Module.End K U) (e : H) (he : IsIdempotentElem e) =>
+    let A := IsIdempotentElem.Corner he
+    let V := LinearMap.range (π e)
+    show A →+* Module.End K ↥V from by
+      let preserves (x : A) : ∀ v ∈ V, π (Subtype.val x) v ∈ V := by
+        intro v _
+        have hx := ((Subsemigroup.mem_corner_iff he).mp (Subtype.property x)).1
+        refine ⟨π (Subtype.val x) v, ?_⟩
+        change π e (π (Subtype.val x) v) = _
+        rw [← mul_apply_eq_comp, ← map_mul, hx]
+      let act (x : A) : Module.End K ↥V :=
+        LinearMap.restrict (π (Subtype.val x)) (preserves x)
+      refine { toFun := act, map_zero' := ?zero, map_one' := ?one,
+               map_add' := ?add, map_mul' := ?mul }
+      case zero =>
+        apply LinearMap.ext
+        intro v
+        apply Subtype.ext
+        change π 0 (Subtype.val v) = 0
+        simp only [map_zero, LinearMap.zero_apply]
+      case one =>
+        apply LinearMap.ext
+        intro v
+        apply Subtype.ext
+        change π e (Subtype.val v) = Subtype.val v
+        obtain ⟨w, hw⟩ := (LinearMap.mem_range.mp (Subtype.property v))
+        rw [← hw, ← mul_apply_eq_comp, ← map_mul, he.eq]
+      case add =>
+        intro x y
+        apply LinearMap.ext
+        intro v
+        apply Subtype.ext
+        change π (Subtype.val x + Subtype.val y) (Subtype.val v) =
+          π (Subtype.val x) (Subtype.val v) + π (Subtype.val y) (Subtype.val v)
+        simp only [map_add, LinearMap.add_apply]
+      case mul =>
+        intro x y
+        apply LinearMap.ext
+        intro v
+        apply Subtype.ext
+        change π (Subtype.val x * Subtype.val y) (Subtype.val v) =
+          π (Subtype.val x) (π (Subtype.val y) (Subtype.val v))
+        rw [map_mul, mul_apply_eq_comp]
+let endpoint := fun (K : Type) [Field K] (q : Units K)
+    (regular : ∀ d : Nat, 0 < d →
+      TauCeti.TypeAHeckeAlgebra.additiveContent ((q : K) ^ 2) (d : Int) ≠ 0) =>
+  ∀ (N : Nat) (hN : 2 ≤ N),
+    let r := N + 1
+    ∀ (k : Fin r → Nat) (hk : ∀ i : Fin r, 0 < k i),
+      let m := Finset.sum Finset.univ k
+      let H := fun n : Nat => TauCeti.TypeAHeckeAlgebra K q n
+      let cs := TauCeti.permCoxeterSystem m
+      let qInteger := fun j : Nat =>
+        Finset.sum (Finset.range j) (fun n => ((q : K) ^ 2) ^ n)
+      let QP := Finset.prod Finset.univ (fun i : Fin r =>
+        Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+      let hQP : IsUnit QP := by
+        apply isUnit_iff_ne_zero.mpr
+        dsimp only [QP]
+        refine Finset.prod_ne_zero_iff.mpr (fun i _ => Finset.prod_ne_zero_iff.mpr (fun j _ => ?_))
+        simpa only [qInteger, TauCeti.TypeAHeckeAlgebra.additiveContent_natCast] using
+          regular (j + 1) (Nat.succ_pos j)
+      let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+      let P := TauCeti.fiberSubgroup (fun x : Fin m => (coordinates x).1)
+      letI : Fintype ↥P := Fintype.ofFinite ↥P
+      let e : H m := (↑((IsUnit.unit hQP)⁻¹) : K) •
+        Finset.sum Finset.univ (fun p : ↥P =>
+          (q : K) ^ CoxeterSystem.length cs (Subtype.val p) •
+            TauCeti.TypeAHeckeAlgebra.Tw q cs (Subtype.val p))
+      let prefixIndices : Set (Fin (m - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let a : H m := TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs
+        prefixIndices (-((q⁻¹ : Units K) : K))
+      let b := fun i : Fin r => Finset.sum (Finset.Iio i) k
+      let word : List (Fin (m - 1)) :=
+        List.flatMap (fun i : Fin r =>
+          List.filter (fun j : Fin (m - 1) => decide (i.val ≤ j.val ∧ j.val < b i))
+            (List.reverse (List.finRange (m - 1)))) (List.finRange r)
+      let Gamma : Units (H m) := List.prod (List.map (TauCeti.TypeAHeckeAlgebra.unitT q) word)
+      let he : IsIdempotentElem e := by
+        obtain ⟨he, _⟩ :=
+          (ParabolicSymmetrizer K q N (Nat.le_trans hN (Nat.le_succ N)) k hk hQP).2.2
+        exact he
+      let A := IsIdempotentElem.Corner he
+      let middle : H m := (↑Gamma : H m) * a * (↑(Gamma⁻¹) : H m)
+      let X : A := ⟨e * middle * e, ⟨middle, rfl⟩⟩
+      let U := PiTensorProduct K (fun _ : Fin m => Finsupp (Fin N) K)
+      let tensorBasis : U ≃ₗ[K] Finsupp (Fin m → Fin N) K := by
+        classical
+        exact PiTensorProduct.ofFinsuppEquiv'
+      let colourRev : Equiv.Perm (Fin m → Fin N) :=
+        Equiv.piCongrRight (fun _ : Fin m => (Fin.revPerm : Equiv.Perm (Fin N)))
+      let reverseWords : Finsupp (Fin m → Fin N) K ≃ₗ[K] Finsupp (Fin m → Fin N) K :=
+        Finsupp.domLCongr colourRev
+      let wordToTensor := LinearEquiv.trans reverseWords (LinearEquiv.symm tensorBasis)
+      let π : H m →ₐ[K] Module.End K U :=
+        AlgHom.comp (AlgEquiv.toAlgHom (LinearEquiv.conjAlgEquiv K wordToTensor))
+          (TauCeti.TypeAHeckeAlgebra.jimbo (Fin N) q (n := m))
+      let ρ := cornerAction K (H m) U π e he
+      TwoSidedIdeal.span ({X} : Set A) = TwoSidedIdeal.ker ρ
+(∀ (q : Units Complex)
+    (hq : (q : Complex) ^ 2 = 1 ∨
+      ∀ d : Nat, 0 < d → ((q : Complex) ^ 2) ^ d ≠ 1),
+  endpoint Complex q (by
+    intro d hd
+    rcases hq with h | h
+    · simpa [h, TauCeti.TypeAHeckeAlgebra.additiveContent_one] using
+        (Nat.cast_ne_zero.mpr (Nat.ne_of_gt hd) : (d : Complex) ≠ 0)
+    · intro hz
+      have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+        (pow_ne_zero 2 (Units.ne_zero q)) (d : Int)
+      rw [hz, mul_zero, zpow_natCast] at hmul
+      exact h d hd (sub_eq_zero.mp hmul.symm))) ∧
+endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
+  intro d hd hz
+  have hpow : ((RatFunc.X : RatFunc Complex) ^ 2) ^ d = 1 := by
+    have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+      (pow_ne_zero 2 (RatFunc.X_ne_zero (K := Complex))) (d : Int)
+    change TauCeti.TypeAHeckeAlgebra.additiveContent
+      ((RatFunc.X : RatFunc Complex) ^ 2) (d : Int) = 0 at hz
+    rw [hz, mul_zero, zpow_natCast] at hmul
+    exact sub_eq_zero.mp hmul.symm
+  rw [← pow_mul, ← RatFunc.algebraMap_X, ← map_pow,
+    ← map_one (algebraMap (Polynomial Complex) (RatFunc Complex))] at hpow
+  have hdeg := congrArg (Polynomial.natDegree : Polynomial Complex → Nat)
+    ((RatFunc.algebraMap_injective Complex) hpow)
+  rw [Polynomial.natDegree_X_pow, Polynomial.natDegree_one] at hdeg
+  omega)
 ```
 
 Immediate internal dependencies: MinimalKernelSpectrum.
@@ -3325,7 +3785,7 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/MinimalKernelGeneration.lean), [compilation evidence](evidence/MinimalKernelGeneration-compile.json).
+Files: [reviewed translation](translations/MinimalKernelGeneration.json), [proof](FusedCentrality/MinimalKernelGeneration.lean), [compilation evidence](evidence/MinimalKernelGeneration-compile.json).
 
 ## SortedHorizontalStripPredecessor: A forbidden predecessor survives in the decreasing block tower
 
@@ -3487,8 +3947,195 @@ No Alphabeta Math source recorded.
 
 ### Lean statement
 
+Translation source: article. Theorem 1.2 on page 2 agrees in the reviewed TeX and PDF. The article and defect report were accessible, and their GitHub copies match the local files. The report gives no statement correction for this theorem. Owner clarification article-extension-ee94a607e80c7753 selects the combined manuscript and the Lean 4.37.0-rc1 kernel workspace for the original Crampé–Poulain d’Andecy Conjecture 9.2. This endpoint retains N ≥ 2, every n > N, and decreasing positive block sizes. The article's unordered base case is the separate MinimalKernelGeneration endpoint. The parameter clauses cover the rational-function indeterminate over Complex and every admitted complex unit, including q = ±1. They discharge the quantum-factorial invertibility used to define the symmetrizers. The generator is the concrete first-N+1-block sandwich using the algebra inverse, placed on the initial strands by the disjoint-block inclusion with the remaining-block symmetrizer. The conclusion identifies that element in the full corner and states both the two-sided ideal equality and the quotient algebra isomorphism induced by the restricted action. The action uses the canonical tensor-basis equivalence and pointwise Fin.rev colour reversal at the same q to implement the owner's CP convention. The type elaborated through the shared compilation slot on the assigned Lean 4.37.0-rc1 pins and its construction used only standard axioms. The registered symmetrizer and fused antisymmetrizer identification also passed separate shared-slot audits on Lean 4.36.0-rc2. https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf#page=2 https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md [Defect report](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/docs/kernel-generation/literature-errors.md).
+
 ```lean
--- pending
+theorem FullKernelGeneration : let cornerAlgebra := fun (K H : Type) [Field K] [Ring H] [Algebra K H]
+    (e : H) (he : IsIdempotentElem e) =>
+  let A := IsIdempotentElem.Corner he
+  show Algebra K A from by
+    let scalar (c : K) : A := ⟨c • e, (Subsemigroup.mem_corner_iff he).2
+      ⟨by rw [mul_smul_comm, he.eq], by rw [smul_mul_assoc, he.eq]⟩⟩
+    let scalars : K →+* A :=
+      { toFun := scalar
+        map_zero' := Subtype.ext (zero_smul K e)
+        map_one' := Subtype.ext (one_smul K e)
+        map_add' := fun c d => Subtype.ext (add_smul c d e)
+        map_mul' := fun c d => Subtype.ext (show (c * d) • e = (c • e) * (d • e) from by
+          rw [smul_mul_assoc, mul_smul_comm, he.eq, smul_smul]) }
+    exact RingHom.toAlgebra' scalars (fun c x => Subtype.ext (by
+      change (c • e) * Subtype.val x = Subtype.val x * (c • e)
+      obtain ⟨hl, hr⟩ := (Subsemigroup.mem_corner_iff he).1 (Subtype.property x)
+      rw [smul_mul_assoc, mul_smul_comm, hl, hr]))
+let cornerAction :=
+  fun (K H U : Type) [Field K] [Ring H] [Algebra K H] [AddCommGroup U] [Module K U]
+      (π : H →ₐ[K] Module.End K U) (e : H) (he : IsIdempotentElem e) =>
+    let A := IsIdempotentElem.Corner he
+    letI : Algebra K A := cornerAlgebra K H e he
+    let V := LinearMap.range (π e)
+    show A →ₐ[K] Module.End K ↥V from by
+      let preserves (x : A) : ∀ v ∈ V, π (Subtype.val x) v ∈ V := by
+        intro v _
+        have hx := ((Subsemigroup.mem_corner_iff he).1 (Subtype.property x)).1
+        refine ⟨π (Subtype.val x) v, ?_⟩
+        change π e (π (Subtype.val x) v) = _
+        rw [← mul_apply_eq_comp, ← map_mul, hx]
+      let act (x : A) : Module.End K ↥V :=
+        LinearMap.restrict (π (Subtype.val x)) (preserves x)
+      have fixed (v : ↥V) : π e (Subtype.val v) = Subtype.val v := by
+        obtain ⟨w, hw⟩ := LinearMap.mem_range.mp (Subtype.property v)
+        rw [← hw, ← mul_apply_eq_comp, ← map_mul, he.eq]
+      refine { toFun := act, map_zero' := ?zero, map_one' := ?one,
+               map_add' := ?add, map_mul' := ?mul, commutes' := ?scalar }
+      case zero =>
+        apply LinearMap.ext
+        intro v
+        apply Subtype.ext
+        change π 0 (Subtype.val v) = 0
+        simp only [map_zero, LinearMap.zero_apply]
+      case one =>
+        apply LinearMap.ext
+        intro v
+        exact Subtype.ext (fixed v)
+      case add =>
+        intro x y
+        apply LinearMap.ext
+        intro v
+        apply Subtype.ext
+        change π (Subtype.val x + Subtype.val y) (Subtype.val v) =
+          π (Subtype.val x) (Subtype.val v) + π (Subtype.val y) (Subtype.val v)
+        simp only [map_add, LinearMap.add_apply]
+      case mul =>
+        intro x y
+        apply LinearMap.ext
+        intro v
+        apply Subtype.ext
+        change π (Subtype.val x * Subtype.val y) (Subtype.val v) =
+          π (Subtype.val x) (π (Subtype.val y) (Subtype.val v))
+        rw [map_mul, mul_apply_eq_comp]
+      case scalar =>
+        intro c
+        apply LinearMap.ext
+        intro v
+        apply Subtype.ext
+        change π (c • e) (Subtype.val v) = c • Subtype.val v
+        rw [_root_.map_smul, LinearMap.smul_apply, fixed]
+let endpoint := fun (K : Type) [Field K] (q : Units K)
+    (regular : ∀ d : Nat, 0 < d →
+      TauCeti.TypeAHeckeAlgebra.additiveContent ((q : K) ^ 2) (d : Int) ≠ 0) =>
+  let H := fun m : Nat => TauCeti.TypeAHeckeAlgebra K q m
+  let m := fun {s : Nat} (k : Fin s → Nat) => Finset.sum Finset.univ k
+  let qInteger := fun j : Nat =>
+    Finset.sum (Finset.range j) (fun a => ((q : K) ^ 2) ^ a)
+  let QP := fun {s : Nat} (k : Fin s → Nat) =>
+    Finset.prod Finset.univ (fun i : Fin s =>
+      Finset.prod (Finset.range (k i)) (fun j => qInteger (j + 1)))
+  let quantumUnit (s : Nat) (k : Fin s → Nat) : IsUnit (QP k) := by
+    apply isUnit_iff_ne_zero.mpr
+    dsimp only [QP]
+    refine Finset.prod_ne_zero_iff.mpr (fun i _ => Finset.prod_ne_zero_iff.mpr (fun j _ => ?_))
+    simpa only [qInteger, TauCeti.TypeAHeckeAlgebra.additiveContent_natCast] using
+      regular (j + 1) (Nat.succ_pos j)
+  let e := fun {s : Nat} (k : Fin s → Nat) =>
+    let cs := TauCeti.permCoxeterSystem (m k)
+    let coordinates := Equiv.symm (_root_.finSigmaFinEquiv (n := k))
+    let P := TauCeti.fiberSubgroup (fun x : Fin (m k) => (coordinates x).1)
+    letI : Fintype ↥P := Fintype.ofFinite ↥P
+    (↑((IsUnit.unit (quantumUnit s k))⁻¹) : K) •
+      Finset.sum Finset.univ (fun p : ↥P =>
+        (q : K) ^ CoxeterSystem.length cs (Subtype.val p) •
+          TauCeti.TypeAHeckeAlgebra.Tw q cs (Subtype.val p))
+  let idempotent (s : Nat) (hs : 2 ≤ s) (k : Fin s → Nat) (hk : ∀ i : Fin s, 0 < k i) :
+      IsIdempotentElem (e k) := by
+    cases s with
+    | zero => exact (Nat.not_succ_le_zero 1 hs).elim
+    | succ u =>
+      obtain ⟨he, _⟩ := (_root_.ParabolicSymmetrizer K q u hs k hk (quantumUnit (u + 1) k)).2.2
+      exact he
+  let blockInclusion := fun (a b : Nat) (x : H a) (y : H b) =>
+    (TauCeti.TypeAHeckeAlgebra.stageEquiv K q (a + b)).symm
+      (TauCeti.InfiniteTypeAHeckeAlgebra.blockIncl K q a b
+        (TensorProduct.tmul K
+          (TauCeti.TypeAHeckeAlgebra.stageEquiv K q a x)
+          (TauCeti.TypeAHeckeAlgebra.stageEquiv K q b y)))
+  ∀ (N : Nat) (hN : 2 ≤ N),
+    let r := N + 1
+    ∀ (n : Nat) (hn : N < n) (k : Fin n → Nat) (hk : ∀ i : Fin n, 0 < k i),
+      Antitone k →
+      let d := n - r
+      let split : r + d = n := Nat.add_sub_of_le hn
+      let blocks := fun i : Fin (r + d) => k (Fin.cast split i)
+      let initialBlocks := fun i : Fin r => blocks (Fin.castAdd d i)
+      let suffix := fun i : Fin d => blocks (Fin.natAdd r i)
+      let strandSplit : m initialBlocks + m suffix = m k := by
+        have hcount := Fin.sum_univ_add blocks
+        have hcast := Fintype.sum_equiv (Fin.castOrderIso split).toEquiv blocks k (fun _ => rfl)
+        exact Eq.trans hcount.symm hcast
+      let cs := TauCeti.permCoxeterSystem (m initialBlocks)
+      let prefixIndices : Set (Fin (m initialBlocks - 1)) :=
+        {i | Fin.val (TauCeti.BraidGroup.strandSucc i) < r}
+      let a : H (m initialBlocks) := TauCeti.TypeAHeckeAlgebra.parabolicEigenSum (q := q) cs
+        prefixIndices (-((q⁻¹ : Units K) : K))
+      let b := fun i : Fin r => Finset.sum (Finset.Iio i) initialBlocks
+      let word : List (Fin (m initialBlocks - 1)) :=
+        List.flatMap (fun i : Fin r =>
+          List.filter (fun j : Fin (m initialBlocks - 1) => decide (i.val ≤ j.val ∧ j.val < b i))
+            (List.reverse (List.finRange (m initialBlocks - 1)))) (List.finRange r)
+      let Gamma : Units (H (m initialBlocks)) := List.prod (List.map (TauCeti.TypeAHeckeAlgebra.unitT q) word)
+      let X : H (m initialBlocks) :=
+        e initialBlocks * (↑Gamma : H (m initialBlocks)) * a * (↑(Gamma⁻¹) : H (m initialBlocks)) * e initialBlocks
+      let included : H (m k) := AlgEquiv.cast (R := K) (A := H) strandSplit
+        (blockInclusion (m initialBlocks) (m suffix) X (e suffix))
+      let he := idempotent n (Nat.le_trans hN (Nat.le_of_lt hn)) k hk
+      let A := IsIdempotentElem.Corner he
+      letI : Algebra K A := cornerAlgebra K (H (m k)) (e k) he
+      let U := PiTensorProduct K (fun _ : Fin (m k) => Finsupp (Fin N) K)
+      let tensorBasis : U ≃ₗ[K] Finsupp (Fin (m k) → Fin N) K := by
+        classical
+        exact PiTensorProduct.ofFinsuppEquiv'
+      let colourRev : Equiv.Perm (Fin (m k) → Fin N) :=
+        Equiv.piCongrRight (fun _ : Fin (m k) => (Fin.revPerm : Equiv.Perm (Fin N)))
+      let reverseWords : Finsupp (Fin (m k) → Fin N) K ≃ₗ[K] Finsupp (Fin (m k) → Fin N) K :=
+        Finsupp.domLCongr colourRev
+      let wordToTensor := LinearEquiv.trans reverseWords (LinearEquiv.symm tensorBasis)
+      let π : H (m k) →ₐ[K] Module.End K U :=
+        AlgHom.comp (AlgEquiv.toAlgHom (LinearEquiv.conjAlgEquiv K wordToTensor))
+          (TauCeti.TypeAHeckeAlgebra.jimbo (Fin N) q (n := m k))
+      let ρ := cornerAction K (H (m k)) U π (e k) he
+      ∃ Xn : A,
+        Subtype.val Xn = included ∧
+        let J := TwoSidedIdeal.span ({Xn} : Set A)
+        TwoSidedIdeal.ker ρ = J ∧
+        ∃ f : (TwoSidedIdeal.ringCon J).Quotient ≃ₐ[K] AlgHom.range ρ,
+          ∀ x : A, Subtype.val (f (RingCon.mkₐ K (TwoSidedIdeal.ringCon J) x)) = ρ x
+(∀ (q : Units Complex)
+    (hq : (q : Complex) ^ 2 = 1 ∨
+      ∀ d : Nat, 0 < d → ((q : Complex) ^ 2) ^ d ≠ 1),
+  endpoint Complex q (by
+    intro d hd
+    rcases hq with h | h
+    · simpa [h, TauCeti.TypeAHeckeAlgebra.additiveContent_one] using
+        (Nat.cast_ne_zero.mpr (Nat.ne_of_gt hd) : (d : Complex) ≠ 0)
+    · intro hz
+      have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+        (pow_ne_zero 2 (Units.ne_zero q)) (d : Int)
+      rw [hz, mul_zero, zpow_natCast] at hmul
+      exact h d hd (sub_eq_zero.mp hmul.symm))) ∧
+endpoint (RatFunc Complex) (Units.mk0 RatFunc.X RatFunc.X_ne_zero) (by
+  intro d hd hz
+  have hpow : ((RatFunc.X : RatFunc Complex) ^ 2) ^ d = 1 := by
+    have hmul := TauCeti.TypeAHeckeAlgebra.sub_one_mul_additiveContent
+      (pow_ne_zero 2 (RatFunc.X_ne_zero (K := Complex))) (d : Int)
+    change TauCeti.TypeAHeckeAlgebra.additiveContent
+      ((RatFunc.X : RatFunc Complex) ^ 2) (d : Int) = 0 at hz
+    rw [hz, mul_zero, zpow_natCast] at hmul
+    exact sub_eq_zero.mp hmul.symm
+  rw [← pow_mul, ← RatFunc.algebraMap_X, ← map_pow,
+    ← map_one (algebraMap (Polynomial Complex) (RatFunc Complex))] at hpow
+  have hdeg := congrArg (Polynomial.natDegree : Polynomial Complex → Nat)
+    ((RatFunc.algebraMap_injective Complex) hpow)
+  rw [Polynomial.natDegree_X_pow, Polynomial.natDegree_one] at hdeg
+  omega)
 ```
 
 Immediate internal dependencies: MinimalKernelGeneration, SortedHorizontalStripPredecessor, FusedAntisymmetrizerIdentification.
@@ -3497,4 +4144,4 @@ Existing repository dependencies: none.
 
 Immediate external dependencies: none declared (see [ledger](EXTERNAL_PROOFS.md)); mathlib is imported as the base library.
 
-Files: [proof](FusedCentrality/FullKernelGeneration.lean), [compilation evidence](evidence/FullKernelGeneration-compile.json).
+Files: [reviewed translation](translations/FullKernelGeneration.json), [proof](FusedCentrality/FullKernelGeneration.lean), [compilation evidence](evidence/FullKernelGeneration-compile.json).

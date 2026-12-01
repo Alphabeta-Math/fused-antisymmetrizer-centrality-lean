@@ -2,12 +2,27 @@
 
 The owner clarified during this run:
 
+**Current Step4 proof-method direction:** replicate each available correct English
+proof where possible; otherwise emulate and adapt it where necessary. Preserve
+its mathematical method, essential reductions and original endpoint. Record
+necessary departures and their reasons in proof comments and provenance, with
+substantial changes coordinated through the continuing proof coordinator. This
+applies to main authors, helpers and the coordinator. Reuse an applicable
+already verified Lean proof when available; this direction does not require
+rewriting the existing33 centrality/compression proofs. Corrected source proofs
+take precedence over the invalid intermediate assertions recorded in the defect
+report. The full kernel argument remains the manuscript's compression, trace
+character, first-column restriction, nonzero support and sorted propagation
+route. Ordinary formal decomposition and necessary concrete source bridges are
+permitted. No extra axioms or weakening of hypotheses/conclusions is permitted.
+
 **Live kernel-extension progress and compiler routing:** read
 [docs/kernel-generation/NEXT.md](docs/kernel-generation/NEXT.md) and current
 native state/logs. The selected modern suppliers and exact24-source connection
 have now passed compilation and axiom checks; historical source-lead notes below
-do not describe their current evidence. Step3 for the ten additional kernel
-results is active; new kernel-generation proof credit remains pending.
+do not describe their current evidence. Step3 for all ten additional kernel
+results has passed; the continuing coordinator is preparing Step4 proof routes.
+New kernel-generation proof credit remains pending.
 
 1. The English proof must use Ian Xiao's string-diagram language wherever
    appropriate. The manuscript's typed curl, Mackey resolution and stacked

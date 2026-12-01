@@ -8,6 +8,8 @@ The existing **33 centrality/compression endpoints completed native Lean Steps 2
 
 All work stays on the sole `main` branch of this public repository. **Every LeftToSolve PR remains withheld until the original kernel-generation question and its required verification are fully resolved.** The old centrality-only [submission preparation](submission/README.md) is historical, not a substitute for that target.
 
+The reviewed twelve-page [PDF is published on getcurious.cc](https://getcurious.cc/downloads/fused-antisymmetrizer-kernel-and-centrality.pdf). The [publication receipt](docs/publication-kernel-20261202.json) verifies the exact bytes and the hyperlink to the owner’s diagram-theory GitHub repository; the site labels kernel-generation Lean verification as in progress.
+
 Formal verification in progress.
 
 [Article](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/blob/main/english/fused-antisymmetrizer-kernel-and-centrality.pdf) · [Alphabeta Math](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean)

@@ -1,0 +1,4 @@
+EndpointCheck.lean:57:10: error(lean.unknownIdentifier): Unknown constant `TauCeti.TypeAHeckeAlgebra.AlgEquiv.cast`
+EndpointCheck.lean:24:15: error(lean.unknownIdentifier): Unknown constant `Finset.prod_ne_zero`
+EndpointCheck.lean:25:8: error: No goals to be solved
+'MinimalKernelSpectrum' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
