@@ -1,0 +1,1 @@
+'_private.CheckTensorConnection.0.tensorConnection' depends on axioms: [propext, Classical.choice, Quot.sound]

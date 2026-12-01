@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "sourceModules": 41,
+  "sourcesUnchanged": true,
+  "lean": "4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "axiomAudit": "axiom-audit.log",
+  "auditedDeclarations": [
+    "MackeyDiagrams.Dot.evalUp_apply",
+    "MackeyDiagrams.DotLabel.upDrawing_basis",
+    "MackeyDiagrams.DotLabel.upDrawing_compose",
+    "MackeyDiagrams.DotLabel.upDrawing_identity",
+    "MackeyDiagrams.IndexedDrawing.eval_apply",
+    "MackeyDiagrams.AlgebraUpDot.eval_apply",
+    "MackeyDiagrams.AlgebraUpDot.whisker",
+    "MackeyDiagrams.ScopedDiagram.rightCurlUp",
+    "MackeyDiagrams.Biset.Hom.inclusion_projection",
+    "MackeyDiagrams.Biset.Hom.projection_between_disjoint",
+    "MackeyDiagrams.Biset.Hom.sum_partition_projections",
+    "MackeyDiagrams.orthogonalDirectSum",
+    "OwnerReuse.owner_regular_dot_connection"
+  ],
+  "allowedAxioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "archiveSha256": "028dfb0c220be7bfe333fb0d2650fe8a701e3b5bf4b112927d8e393fe13b915b",
+  "archiveBytes": 7856829,
+  "scope": "Actual generic diagram core and source-1 bridge only; no native endpoint proof credit."
+}

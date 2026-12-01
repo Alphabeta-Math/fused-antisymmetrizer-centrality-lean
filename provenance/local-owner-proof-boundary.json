@@ -1,0 +1,9 @@
+{
+  "declaration": "ParabolicOrbitTableClassification",
+  "originalSource": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/Proofs/ParabolicOrbitTableClassification.lean",
+  "originalSourceSha256": "374b5245148e142b791eb2024181291602a6489897c6968bc41e992285c5b394",
+  "originalReceipt": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/evidence/ParabolicOrbitTableClassification-compile.json",
+  "originalGitHead": "unavailable: no valid HEAD object",
+  "evidenceBoundary": "Verified existing local owner proof, not a claimed immutable upstream GitHub revision. Complete proof body copied unchanged and newly compiled at this project native pins.",
+  "localSource": "OwnerReuse/ParabolicOrbitTableClassification.lean"
+}

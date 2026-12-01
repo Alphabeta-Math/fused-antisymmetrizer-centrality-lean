@@ -1,0 +1,23 @@
+'MackeyDiagrams.Dot.evalUp_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.DotLabel.upDrawing_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.DotLabel.upDrawing_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.DotLabel.upDrawing_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.IndexedDrawing.eval_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.AlgebraUpDot.eval_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.AlgebraUpDot.whisker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.ScopedDiagram.rightCurlUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+MackeyDiagrams.ConjEmbedding.id.{u_1} {U : Type u_1} [Group U] (H : Subgroup U) : MackeyDiagrams.ConjEmbedding H H
+MackeyDiagrams.DotLabel.upDrawing.{u, v} {U : Type u} [Group U] {H G : Subgroup U} {R : Type v} [CommSemiring R]
+  {a b : MackeyDiagrams.ConjEmbedding H G} (label : MackeyDiagrams.DotLabel R a b) :
+  MackeyDiagrams.LabelledDrawing R (MackeyDiagrams.Word.up a) (MackeyDiagrams.Word.up b)
+'MackeyDiagrams.Biset.Hom.inclusion_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Biset.Hom.projection_between_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Biset.Hom.sum_partition_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.orthogonalDirectSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+MackeyDiagrams.orthogonalDirectSum.{u, v, w} {R : Type v} [CommSemiring R] {J : Type w} {V : Type u} [AddCommMonoid V]
+  [Module R V] {W : J → Type u} [(j : J) → AddCommMonoid (W j)] [(j : J) → Module R (W j)] (inc : (j : J) → W j →ₗ[R] V)
+  (proj : (j : J) → V →ₗ[R] W j) (finite : ∀ (x : V), (Function.support fun j => (inc j) ((proj j) x)).Finite)
+  (sum : ∀ (x : V), x = ∑ j ∈ ⋯.toFinset, (inc j) ((proj j) x))
+  (diagonal : ∀ (j : J) (y : W j), (proj j) ((inc j) y) = y)
+  (offDiagonal : ∀ (i j : J), i ≠ j → ∀ (y : W i), (proj j) ((inc i) y) = 0) : V ≃ₗ[R] Π₀ (j : J), W j
+'OwnerReuse.owner_regular_dot_connection' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -20,3 +20,7 @@ name = "OwnerReuse"
 
 [[lean_lib]]
 name = "Supplementary"
+
+[[lean_lib]]
+name = "MackeyDiagrams"
+srcDir = "vendor/mackey-core"

@@ -1,7 +1,8 @@
 {
   "archive": "evidence/owner-reuse-compiled.tar.gz",
-  "bytes": 822854,
-  "sha256": "49ce73c830f020ceaa7e0bec5ad93268fc6ab41c4c86f28419689541b92ef080",
+  "bytes": 844336,
+  "sha256": "c1b19ff1f19b3e194c91489e34448a64f43c83871a1c34e5481e131806425515",
   "pins": "provenance/supplementary-parabolic.json",
+  "additionalImportArchive": "evidence/owner-mackey-core/compiled-closure.tar.gz",
   "scope": "Checked suppliers only; no main centrality credit."
 }

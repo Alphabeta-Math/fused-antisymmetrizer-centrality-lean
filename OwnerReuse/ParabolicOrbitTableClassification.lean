@@ -6,8 +6,7 @@ The imports are selected for this project; the complete declarations and proof b
 import TauCeti.GroupTheory.Perm.FiberSubgroup
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 import TauCeti.Data.Sym.Basic
-import Supplementary.PermParabolic
-import OwnerReuse.ModuleTensorUniversalProperty
+import OwnerReuse.PreparedSuppliers
 import Mathlib.Basic.Complex.Basic
 
 set_option maxHeartbeats 2000000

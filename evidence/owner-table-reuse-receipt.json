@@ -2,12 +2,13 @@
   "ok": true,
   "origin": "https://github.com/Alphabeta-Math/kronecker-parabolic-lean/blob/main/Proofs/ParabolicOrbitTableClassification.lean",
   "originalSourceSha256": "374b5245148e142b791eb2024181291602a6489897c6968bc41e992285c5b394",
-  "adaptation": "Complete original proof body unchanged; imports selected for native project, exposing separately checked shuffle and owner tensor suppliers.",
-  "sourceSha256": "dd9aad1bc441513e66787ff3db5515a7b06ec1a5843bf997ef00999216013264",
-  "oleanSha256": "851b6fe227e5b98bace005044aece0e7267f040aaed27b6baf18749612facb28",
+  "adaptation": "Complete original proof body unchanged; imports select prepared project suppliers.",
+  "sourceSha256": "93f2175e2db6cbfe75d0bc79322fff64f2b6187889d0f82abdb969e9055df54e",
+  "oleanSha256": "5525146997855a1f7e44b6a9f472ff5a1132aecea46d961b7ddb38aeaf33745d",
   "lean": "4.36.0-rc2",
   "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
   "compileLog": "owner-table-reuse-build.log",
   "axiomLog": "owner-table-reuse-axioms.log",
-  "history": "owner-table-imports-only-receipt.json retains the earlier imports-only check."
+  "history": "owner-table-imports-only-receipt.json retains the earlier imports-only check.",
+  "originalPublicationBoundary": "Original owner Kronecker working repository currently has no valid Git HEAD. Original source and successful compilation receipt identify the local result; origin URL is an intended repository location, not an immutable published source. The entire proof body is retained and compiled in this standalone repository."
 }

@@ -1,0 +1,15 @@
+MackeyDiagrams.Dot.{u_1} {U : Type u_1} [Group U] {H G : Subgroup U} (a b : MackeyDiagrams.ConjEmbedding H G) : Type u_1
+MackeyDiagrams.Dot.evalUp_apply.{u_1, u_2} {U : Type u_1} [Group U] {H G : Subgroup U}
+  {a b : MackeyDiagrams.ConjEmbedding H G} (R : Type u_2) [CommSemiring R] (d : MackeyDiagrams.Dot a b)
+  (x : MonoidAlgebra R ↥G) : (MackeyDiagrams.Dot.evalUp R d) x = x * MonoidAlgebra.single d.element 1
+MackeyDiagrams.Dot.evalUp_intertwines_right.{u_1, u_2} {U : Type u_1} [Group U] {H G : Subgroup U}
+  {a b : MackeyDiagrams.ConjEmbedding H G} (R : Type u_2) [CommSemiring R] (d : MackeyDiagrams.Dot a b) (h : ↥H)
+  (x : MonoidAlgebra R ↥G) :
+  (MackeyDiagrams.Dot.evalUp R d) (x * MonoidAlgebra.single (a.toHom h) 1) =
+    (MackeyDiagrams.Dot.evalUp R d) x * MonoidAlgebra.single (b.toHom h) 1
+MackeyDiagrams.Dot.evalUp_then.{u_1, u_2} {U : Type u_1} [Group U] {H G : Subgroup U}
+  {a b c : MackeyDiagrams.ConjEmbedding H G} (R : Type u_2) [CommSemiring R] (d : MackeyDiagrams.Dot a b)
+  (e : MackeyDiagrams.Dot b c) :
+  MackeyDiagrams.Dot.evalUp R (d.vertical e) = MackeyDiagrams.Dot.evalUp R e ∘ₗ MackeyDiagrams.Dot.evalUp R d
+'MackeyDiagrams.Dot.evalUp_intertwines_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MackeyDiagrams.Dot.evalUp_then' depends on axioms: [propext, Classical.choice, Quot.sound]

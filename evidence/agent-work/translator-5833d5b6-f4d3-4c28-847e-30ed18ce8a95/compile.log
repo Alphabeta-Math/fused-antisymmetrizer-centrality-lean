@@ -1,0 +1,7 @@
+'ParabolicAntisymmetrizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_eq_sum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Finite ↥(cs.parabolic J)] [Fintype ↥(cs.parabolic J)] (a : R) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a = ∑ w, a ^ cs.length ↑w • TauCeti.TypeAHeckeAlgebra.Tw q cs ↑w
+TauCeti.permCoxeterSystem_length_eq_card_inversion {n : ℕ} (σ : Equiv.Perm (Fin n)) :
+  (TauCeti.permCoxeterSystem n).length σ = {p | p.1 < p.2 ∧ σ p.2 < σ p.1}.card

@@ -1,0 +1,52 @@
+[
+  {
+    "module": "MackeyDiagrams.Dot",
+    "source_sha256": "c19f7d943afc8d4129fc03858864eb976a4beae4b5f9552b418d0804bf9508c7",
+    "olean_sha256": "92803853248d9da687837698cdd85c7528b2a5bf7d1b3f5dcd4d4619928bef6b"
+  },
+  {
+    "module": "MackeyDiagrams.DotLabels",
+    "source_sha256": "582ad650cad815bc5aa04a5381bebabafad1adc6806deeea1581370e0fe10e60",
+    "olean_sha256": "9f962486ce22a47f2c31728767eb7dbb590cc6a561910cf0e6abd96c38520040"
+  },
+  {
+    "module": "MackeyDiagrams.LinearDots",
+    "source_sha256": "2b1254eace998a72daf1d033a892815daea97191c45b2488479fa5d8ef8f6eb8",
+    "olean_sha256": "f8cb3816045db3d9f059138441ac8b7f583f220a15f4e4f22359a9037d68bd56"
+  },
+  {
+    "module": "MackeyDiagrams.LinearDotComposition",
+    "source_sha256": "8a2f2ab811886e1551011499fecf62754b0df0ce30435e43025bc4e656545eac",
+    "olean_sha256": "8aaddedc744a1ab89828a573741ccf2c366980fa489315eddb32953dbe5af012"
+  },
+  {
+    "module": "MackeyDiagrams.IndexedDrawing",
+    "source_sha256": "81d91f9aceca3a90d9ac315298cd7988f57c0c22b3e6770d1ab1a5cb15afd0e6",
+    "olean_sha256": "e415c24a686e3f87b3b535bb83575f494b6b6a6fe7551a8727466c5c5e1ea307"
+  },
+  {
+    "module": "MackeyDiagrams.AlgebraDot",
+    "source_sha256": "4be5488dedff5b8fec0b4385b805f92476a0d533124e4b15210f01b8512cf596",
+    "olean_sha256": "54bf98c71aa4057d571b4ef84a366595557e4c79e6cbee81188c517c727efa2a"
+  },
+  {
+    "module": "MackeyDiagrams.RightCurlLabels",
+    "source_sha256": "8d15bfa0e054f0220aac901a991b90986eccc51fc8a4037e96748099ffd2e573",
+    "olean_sha256": "837c0ece0ce560bc2502234f9d1f5679b1019906a337e53797f5a2a68fa853be"
+  },
+  {
+    "module": "MackeyDiagrams.LanguageChecks",
+    "source_sha256": "b5b543b5e2d6dc1e3e7f2feff82d6155e66defa697762b504d34c69d48c332b7",
+    "olean_sha256": "aa68ee83815205eb7b753f0bbcf880d0cee8b8ae86b20f4950ff91d9966a13a5"
+  },
+  {
+    "module": "MackeyDiagrams.MackeyOrthogonality",
+    "source_sha256": "08004608d65ba56d85f8a5ec83737ebc5ad68314dce98ac8fb6888c5680c7f8c",
+    "olean_sha256": "2a1b36bdf32abd1a132d543e50bd878b89f726a7c845999d9c21f3768c0db2f7"
+  },
+  {
+    "module": "MackeyDiagrams.MackeyDirectSum",
+    "source_sha256": "3f19b122455e121d1b330e1b88b9581a6c451843b19bb8a8d2dd1b4081f3153a",
+    "olean_sha256": "d1e6d01da5393fbc9bc49221fff087dcd5193fd74e42c66106fc92b21b9e6e7f"
+  }
+]

@@ -1,0 +1,14 @@
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:45:2: warning: Unused tactic linter: `change
+  (Diagram.mixedProjectionTail (R := R) a b l r d).eval.toLinearMap (Finsupp.single _ 1) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:61:2: warning: Unused tactic linter: `change
+  (Diagram.mixedProjectionTail (R := R) a b l r d).eval.toLinearMap (Finsupp.single _ 1) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/home/lazyinspirit/Projects/fused-antisymmetrizer-centrality-lean/vendor/mackey-core/MackeyDiagrams/ProjectionFiber.lean:149:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hv
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

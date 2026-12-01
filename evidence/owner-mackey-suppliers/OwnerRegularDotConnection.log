@@ -1,0 +1,1 @@
+'owner_regular_dot_connection' depends on axioms: [propext, Classical.choice, Quot.sound]

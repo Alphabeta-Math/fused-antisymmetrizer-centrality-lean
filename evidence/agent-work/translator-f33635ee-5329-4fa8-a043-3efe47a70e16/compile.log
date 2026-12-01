@@ -1,0 +1,18 @@
+'FusedAntisymmetrizerIdentification' depends on axioms: [propext, Classical.choice, Quot.sound]
+TauCeti.TypeAHeckeAlgebra.Tw_wordProd.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2} [Group W]
+  (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) {ω : List (Fin (n - 1))} (hω : cs.IsReduced ω) :
+  TauCeti.TypeAHeckeAlgebra.Tw q cs (cs.wordProd ω) = (List.map (TauCeti.TypeAHeckeAlgebra.T q) ω).prod
+TauCeti.TypeAHeckeAlgebra.isUnit_Tw.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} {W : Type u_2} [Group W]
+  (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (w : W) : IsUnit (TauCeti.TypeAHeckeAlgebra.Tw q cs w)
+TauCeti.TypeAHeckeAlgebra.val_unitT.{u_1} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ} (i : Fin (n - 1)) :
+  ↑(TauCeti.TypeAHeckeAlgebra.unitT q i) = TauCeti.TypeAHeckeAlgebra.T q i
+TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_eq_sum.{u_1, u_2} {R : Type u_1} [CommRing R] {q : Rˣ} {n : ℕ}
+  {W : Type u_2} [Group W] (cs : CoxeterSystem (CoxeterMatrix.A (n - 1)) W) (J : Set (Fin (n - 1)))
+  [Finite ↥(cs.parabolic J)] [Fintype ↥(cs.parabolic J)] (a : R) :
+  TauCeti.TypeAHeckeAlgebra.parabolicEigenSum cs J a = ∑ w, a ^ cs.length ↑w • TauCeti.TypeAHeckeAlgebra.Tw q cs ↑w
+finSigmaFinEquiv_apply {m : ℕ} {n : Fin m → ℕ} (k : (i : Fin m) × Fin (n i)) :
+  ↑(finSigmaFinEquiv k) = ∑ i, n (Fin.castLE ⋯ i) + ↑k.snd
+'TauCeti.TypeAHeckeAlgebra.Tw_wordProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.TypeAHeckeAlgebra.isUnit_Tw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.TypeAHeckeAlgebra.val_unitT' depends on axioms: [propext, Quot.sound]
+'TauCeti.TypeAHeckeAlgebra.parabolicEigenSum_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,72 @@
+[
+  {
+    "declaration": "CurlWithCentralizingDot",
+    "source": "Proofs/CurlWithCentralizingDot.lean",
+    "source_sha256": "af589cfbb543e9fd4f48d6bed6c0b83c2241210deb689cf52827c58480fb988b",
+    "receipt_source_match": true,
+    "receipt": "evidence/CurlWithCentralizingDot-compile.json",
+    "receipt_sha256": "70b6258c584db07d59c0db7ba43f577ce2ebe55f471a3d3c40ca903174c7381a",
+    "build_code": 0,
+    "axiom_code": 0,
+    "axiom_line": [
+      "'CurlWithCentralizingDot' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean_sha256": "22fd6f2f1e3e21da33b11cfa39fc9dc67d2e7bfa26aa8c324a2e03995acc30ca"
+  },
+  {
+    "declaration": "ParabolicCurlFactorization",
+    "source": "Proofs/ParabolicCurlFactorization.lean",
+    "source_sha256": "471a5ea7e8535c24f2a07320ad809620cf7be951800cda1517f17effd9d0010a",
+    "receipt_source_match": true,
+    "receipt": "evidence/ParabolicCurlFactorization-compile.json",
+    "receipt_sha256": "047da208dd1bc0ec6e88390cf11448c9b6d517a97e38749dba822c0105dc8fcc",
+    "build_code": 0,
+    "axiom_code": 0,
+    "axiom_line": [
+      "'ParabolicCurlFactorization' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean_sha256": "7d76b6f4b534b919164dd6f8bbddfb1ffdae7906ea664eb248ce1762396875c4"
+  },
+  {
+    "declaration": "ParabolicCurlsFromBlockRefinements",
+    "source": "Proofs/ParabolicCurlsFromBlockRefinements.lean",
+    "source_sha256": "205e414e0fc961e67139ceb6ae17445466edb3f654d08f16f6bd55293de3e005",
+    "receipt_source_match": true,
+    "receipt": "evidence/ParabolicCurlsFromBlockRefinements-compile.json",
+    "receipt_sha256": "5bf55d7173707a585df2dd43a7dcb600bfc518610bac9d07988b7c4a32290e0b",
+    "build_code": 0,
+    "axiom_code": 0,
+    "axiom_line": [
+      "'ParabolicCurlsFromBlockRefinements' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean_sha256": "6e75a6cf4e3b44f3cc2350027c7e4020685f97bc7ac4baf4ab9ad94d7f492126"
+  },
+  {
+    "declaration": "MackeyDecompositionWithParabolicRepresentatives",
+    "source": "Proofs/MackeyDecompositionWithParabolicRepresentatives.lean",
+    "source_sha256": "b77b12d5d1d0c28fce18ce7a3edb7919c1832eb829044077d3a7fff5cd1de574",
+    "receipt_source_match": true,
+    "receipt": "evidence/MackeyDecompositionWithParabolicRepresentatives-compile.json",
+    "receipt_sha256": "006fbd1b1c7242283e95b5962d0e0e38e5b08814b211d7d2fd3da29c659c2a9f",
+    "build_code": 0,
+    "axiom_code": 0,
+    "axiom_line": [
+      "'MackeyDecompositionWithParabolicRepresentatives' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean_sha256": "73ef6c822798ee128f5c081621aee96c17780072f1766f4a6590943314a0e98c"
+  },
+  {
+    "declaration": "GeneralizedMackeyDecomposition",
+    "source": "Proofs/GeneralizedMackeyDecomposition.lean",
+    "source_sha256": "044084754209ae3de60b4056dbe9a817bdf369063bb483e8ffaa6e945a2557b2",
+    "receipt_source_match": true,
+    "receipt": "evidence/GeneralizedMackeyDecomposition-compile.json",
+    "receipt_sha256": "60e802f0417ea57fee56cae61b487f67d1dfdf56ea21eea1f8fc48dfe425358d",
+    "build_code": 0,
+    "axiom_code": 0,
+    "axiom_line": [
+      "'GeneralizedMackeyDecomposition' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean_sha256": "e89ba2c42e6e8701595d4ab09d11256231d5c07d1e05e5779f2e88a6c23eb314"
+  }
+]

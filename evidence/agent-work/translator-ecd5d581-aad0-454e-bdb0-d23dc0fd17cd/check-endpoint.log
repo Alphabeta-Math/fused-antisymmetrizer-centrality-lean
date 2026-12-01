@@ -1,0 +1,7 @@
+'ParabolicLengthAdditiveDecomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParabolicOrbitTableClassification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.isMinimalCosetRep_blockParabolicSet_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.TypeAHeckeAlgebra.Tw_mul_Tw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.TypeAHeckeAlgebra.span_image_Tw_parabolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.permCoxeterSystem_length_eq_card_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.CheckEndpoint.0.lengthAdditiveBasisProduct' depends on axioms: [propext, Classical.choice, Quot.sound]

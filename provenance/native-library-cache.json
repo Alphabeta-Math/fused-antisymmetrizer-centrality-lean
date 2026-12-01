@@ -1,0 +1,26 @@
+{
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "actualSourceRoot": "/home/lazyinspirit/Projects/kronecker-parabolic-lean/.lake/packages/TauCeti/.lake/packages/mathlib",
+  "expected": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "checkedExamples": [
+    {
+      "source": "Mathlib/GroupTheory/Perm/Sign.lean",
+      "sourceMatchesHead": true,
+      "sourceSha256": "de094cc7c5204776bb987f1bd3e108d66e2c39b934f5dbf03a886a11430b2adf",
+      "oleanSha256": "4c7747a6e2d068b47cbb8fbd4ccd5f7746f08412548312b63931fe33e129f14a"
+    },
+    {
+      "source": "Mathlib/Algebra/RingQuot.lean",
+      "sourceMatchesHead": true,
+      "sourceSha256": "d7eaa47f37e208b17b09b45c62f60d38ab3e9610117018159d7873909cf4d0e2",
+      "oleanSha256": "03a80e575470ebaa0b7ae487c4b88d834581e45e3695f69c349ee00da7602e3d"
+    },
+    {
+      "source": "Mathlib/GroupTheory/QuotientGroup/Basic.lean",
+      "sourceMatchesHead": true,
+      "sourceSha256": "a68bf16ba1239aa5ca1ba47ff58e9cae6d8cbdc4a5fbe584bee81b2834d09eee",
+      "oleanSha256": "80cf9297a09c21150911aa8537981d895fec32262bfb58ccedb32dfdb13841a3"
+    }
+  ],
+  "scope": "Selected source bytes match pinned HEAD; artifact hashes retained. This is not a fresh upstream rebuild or an exhaustive source/artifact audit."
+}

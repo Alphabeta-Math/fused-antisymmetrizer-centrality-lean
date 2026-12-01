@@ -1,0 +1,258 @@
+{
+  "ownerDirection": "Use my own Lean proofs whenever they are available",
+  "originalRepository": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+  "originalWorkingRoot": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean",
+  "originalGitHead": "e365e037251b6961dd46aad7dd37066d28745dcf",
+  "originalMathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+  "nativeMathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "lean": "4.36.0-rc2",
+  "scope": "Only selected source closure for actual dot/scoped-drawing and generic Mackey linearization; sources copied unchanged, no incompatible oleans imported.",
+  "modules": [
+    {
+      "module": "MackeyDiagrams.Embedding",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Embedding.lean",
+      "sourceSha256": "aa3743ef693b2ba53a39bf55f97adcb03f9fc8330dce5203bab49b1f4a4566d5",
+      "oleanSha256": "81dd5f34f3a5deac84d0450290fcb8faca2845fda87fa74a7f277208d019d772"
+    },
+    {
+      "module": "MackeyDiagrams.Dot",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Dot.lean",
+      "sourceSha256": "c19f7d943afc8d4129fc03858864eb976a4beae4b5f9552b418d0804bf9508c7",
+      "oleanSha256": "29a4c457e24eb70a648941cc7be879675b90f556d215eb53d032f4320f7a3b2f"
+    },
+    {
+      "module": "MackeyDiagrams.Biset",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Biset.lean",
+      "sourceSha256": "0e1469df7139a937f649a741281d0891588ec589df0b46bd122cb390b5f6b252",
+      "oleanSha256": "29db242c9e7bf54fbdb61d0ec93635e0a2849e308073e7a7bf9bc008611db270"
+    },
+    {
+      "module": "MackeyDiagrams.Linear",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Linear.lean",
+      "sourceSha256": "9f22b655ebe182c336bd978ab77b26f639f504dfbd0fb2cce8f9b52f5f11413b",
+      "oleanSha256": "09bc2100fd3b99c08e748a733ac11fec592963804adf939e60a8075344902fac"
+    },
+    {
+      "module": "MackeyDiagrams.Generators",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Generators.lean",
+      "sourceSha256": "309c9bf934e1b32d08a8c25107f66ddf7d7a5abc7601f3beeb58152a934fac98",
+      "oleanSha256": "e2ed6d5de552b378f06b51d6640d7d866568c074d7862bc434bfb444aee6235b"
+    },
+    {
+      "module": "MackeyDiagrams.Trace",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Trace.lean",
+      "sourceSha256": "477d2b80f0dfcde88984396e9c3ac984033edb279581c6d91cc12df523796527",
+      "oleanSha256": "6e524fb1f5d622fa580dadd396339a173190515ecea6040c762fcf2ebfcb0900"
+    },
+    {
+      "module": "MackeyDiagrams.Transfer",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Transfer.lean",
+      "sourceSha256": "61db06af9cf58c5006e39a66df497eabd06a5456c310f10bcf1df4edc83ad5eb",
+      "oleanSha256": "04bf351e3e7c3d29cbfb04dfddce4e0d4fcb600ba3b1d754063a0b9493243d7b"
+    },
+    {
+      "module": "MackeyDiagrams.Mixed",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Mixed.lean",
+      "sourceSha256": "afcb7c755c84989ddc812d98557f501290469d6d9e1136839c3618aa55c73ce0",
+      "oleanSha256": "02732f876c566e5024869ba2ed29a411cd5ac2a2d11fe64f5effb60579113fd8"
+    },
+    {
+      "module": "MackeyDiagrams.Associator",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Associator.lean",
+      "sourceSha256": "435ba63a12852052e15b4a0aa42800e77de61eb15d85a7ca8a36314603302403",
+      "oleanSha256": "7ff9c0ba4874bd7882b2a1c794e972c6582075f0c6b87211cdb35aa980e3273d"
+    },
+    {
+      "module": "MackeyDiagrams.Unitors",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Unitors.lean",
+      "sourceSha256": "14a6e9d8aec3e8ccdbe852df20c74b351f5ca95dbf89a0d3092198f6049d4133",
+      "oleanSha256": "a53fbc1e3ba6beda502ad2dc990688f5be5cb38a3e07938b50980b395665d7ac"
+    },
+    {
+      "module": "MackeyDiagrams.Diagram",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Diagram.lean",
+      "sourceSha256": "71e5520da9171f024692c5ac4cd6045b4d087785070a6781839d4addba66ba31",
+      "oleanSha256": "21299edb61192cc6d57733b2c79bda7c96172c976b458c277089fc2cecb66ac5"
+    },
+    {
+      "module": "MackeyDiagrams.Identities",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Identities.lean",
+      "sourceSha256": "7796c8e3a56f678c6fdc1f578a029d8b7258ec724d2425ac6d6f17c847aa5302",
+      "oleanSha256": "ca00fc4384b9755423c9a4e119e00da7e34c766b1f38ffec7f42235f0f7f0093"
+    },
+    {
+      "module": "MackeyDiagrams.Parallel",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Parallel.lean",
+      "sourceSha256": "4e8dfd35bb3a16e343607f728e8c990fc0b5382067970420485afe11c3aa852a",
+      "oleanSha256": "a07b360294550a85abb534ad5e857fa0dec83116191e1bf8f65517cf07052972"
+    },
+    {
+      "module": "MackeyDiagrams.ParallelDown",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/ParallelDown.lean",
+      "sourceSha256": "3ca8424907ecc9773d95c7dccc3127f0788650a61acf7a3a2dfc7c44dc107bc1",
+      "oleanSha256": "68051c00da3314f1dcd00bfbf89c9b88c9cbfa38c46f1073d6b38447b38574e3"
+    },
+    {
+      "module": "MackeyDiagrams.LinearDots",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/LinearDots.lean",
+      "sourceSha256": "2b1254eace998a72daf1d033a892815daea97191c45b2488479fa5d8ef8f6eb8",
+      "oleanSha256": "7cf07c4186423d5046f6decebb352f86e93dbe77170651d38c6e6a15e8fa7304"
+    },
+    {
+      "module": "MackeyDiagrams.AlgebraDot",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/AlgebraDot.lean",
+      "sourceSha256": "4be5488dedff5b8fec0b4385b805f92476a0d533124e4b15210f01b8512cf596",
+      "oleanSha256": "64dfcd67caafbfe3e055f85b5691006adccad4d30a727759c688ce3537030ae3"
+    },
+    {
+      "module": "MackeyDiagrams.BentVertices",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/BentVertices.lean",
+      "sourceSha256": "6a05964d782a0700a5adc98fd158b8eab16a50931cc4e372a37feedfff6b820c",
+      "oleanSha256": "247a61ad78cf41b3862785b5d7ab709e6dbf9d9d59a72d405d01e789e350893b"
+    },
+    {
+      "module": "MackeyDiagrams.ScopedCup",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/ScopedCup.lean",
+      "sourceSha256": "1089b5d24184f922dd7723d5a20b4a8b881918e23bf34634f73c1fb10a0d88e3",
+      "oleanSha256": "e1d44aff6d215d2fd794ba4e6297339a2a16a3a19382eaa6f9325c02f9e939b8"
+    },
+    {
+      "module": "MackeyDiagrams.DotChain",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/DotChain.lean",
+      "sourceSha256": "76e11c0267eccb963b92c8ae58be5e223ab761071ccf42909ac4d1f26ac7b0ee",
+      "oleanSha256": "e26e343a6ed9da7705656c1f5e87f7e47b30371554558679311f03d968150958"
+    },
+    {
+      "module": "MackeyDiagrams.ParallelDotChain",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/ParallelDotChain.lean",
+      "sourceSha256": "abab81255e317f87b753f12346d3e1450b7de324d804029325392d0869c872a1",
+      "oleanSha256": "805115f4bee8711d7b96a7a460a47b4aad3892bcfe443cc80d0a83e38c14154d"
+    },
+    {
+      "module": "MackeyDiagrams.ScopedCupEquivariance",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/ScopedCupEquivariance.lean",
+      "sourceSha256": "a5cf0830e88238eb62f8b0a4dd4b0d902f5b300176f63baab5f52a9101f6e8d6",
+      "oleanSha256": "48da51da39756d0d75b85789dd8816c9a511a093947edbdca81a0645f305dc5e"
+    },
+    {
+      "module": "MackeyDiagrams.MixedProjectionExpansion",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/MixedProjectionExpansion.lean",
+      "sourceSha256": "e1bfa09edeecb252601f00e384422f3b5d4d3706eaebb8b0cb2054ea38e0a04d",
+      "oleanSha256": "010e42484c391b8c76b2e1612113d3fb9f999a8895d3910e77f5bafaa289491c"
+    },
+    {
+      "module": "MackeyDiagrams.StructuralBasis",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/StructuralBasis.lean",
+      "sourceSha256": "f53bbb62a3d7bd7c5f9c9e03f813a336727759f5b6a39322a80a666585acaded",
+      "oleanSha256": "e6622e08431cc262f056b9f530d138cc48f1b79b4655830033357b1acda86a9c"
+    },
+    {
+      "module": "MackeyDiagrams.MixedIdentities",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/MixedIdentities.lean",
+      "sourceSha256": "c739722827ee60ea5b7fc6c7ed0aa51bba24a6c551728259f89aeaf1cb4f0975",
+      "oleanSha256": "658e2c16e0553d5695b7fb3edb3e80085c6c50954d5f026cfb120f1cccb5e381"
+    },
+    {
+      "module": "MackeyDiagrams.ProjectionFiber",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/ProjectionFiber.lean",
+      "sourceSha256": "be139d4bbb1f557a41436ae45c6aed3128772c28c746e8df641a0bf7588e8f04",
+      "oleanSha256": "bfb3433000a1031636f72abae6963a8ee9425646ccae177b31343805396a51bb"
+    },
+    {
+      "module": "MackeyDiagrams.ProjectionDotChain",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/ProjectionDotChain.lean",
+      "sourceSha256": "3c83c33ef5c25d09230440fbf8b326418019eccf760e1466856306d3b912101d",
+      "oleanSha256": "dcbd3f89df47a97b48036799ea887445d592091e5250af96a5ff09e5ef4e1c7f"
+    },
+    {
+      "module": "MackeyDiagrams.Boundary",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Boundary.lean",
+      "sourceSha256": "e6f5f86fde88be5d72d39e4221e2543b2ad08186598f8bd4252eb2a746fb0f76",
+      "oleanSha256": "ab6d23e054374dbe255c790444fd6b08af1bf0ef051859e1961471b0a2559847"
+    },
+    {
+      "module": "MackeyDiagrams.HorizontalComposition",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/HorizontalComposition.lean",
+      "sourceSha256": "6f285aec79e47e8175326e915ce43e0bd6c2a2e4f9a3d15f28cc9847753551d2",
+      "oleanSha256": "6cfa826b58a2da81b6975f6ed46e508136f9f9f74cce06c823efa8dd6f2f1296"
+    },
+    {
+      "module": "MackeyDiagrams.BoundaryEvaluation",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/BoundaryEvaluation.lean",
+      "sourceSha256": "0882d9b673ab860edda4bbbd4c7a04995aeec3949278fbf12415561874af39f2",
+      "oleanSha256": "39fdc692fd18bb8005ba9c6b9dfba801856a9352d8425eba57e1eda598c700b0"
+    },
+    {
+      "module": "MackeyDiagrams.Replacement",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Replacement.lean",
+      "sourceSha256": "f1ee53485b5f5e66e054be2da80ed8fe74f57291c9e4ed5b2a4e532b2345051b",
+      "oleanSha256": "4dfec35c823466b53e0c8fc0db7649ae9757ed9c6d8529f41394eb4c2f858175"
+    },
+    {
+      "module": "MackeyDiagrams.RightCurlLabels",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/RightCurlLabels.lean",
+      "sourceSha256": "8d15bfa0e054f0220aac901a991b90986eccc51fc8a4037e96748099ffd2e573",
+      "oleanSha256": "45ea94b167f6715f12b68054f380bbe3e1b22214ae7d5e96afc729fc0255b088"
+    },
+    {
+      "module": "MackeyDiagrams.Trivalent",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Trivalent.lean",
+      "sourceSha256": "38ac3656939cb746d918084f4ebc302cf53ed089ae6c8539287452e17059a08a",
+      "oleanSha256": "7d0773ba58a2ba6cdcc15ee9e78d4f9ef291e9e736b5f43e31c5e05566e19fb2"
+    },
+    {
+      "module": "MackeyDiagrams.DrawingShape",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/DrawingShape.lean",
+      "sourceSha256": "551876dfe50a2f3c871d6d2230c2c919d30a4de71cf683ce1a0c1f2c3d5151dd",
+      "oleanSha256": "fb705be78c12689ae814650611e35872a5137de556ab6dddc9470ddd203db135"
+    },
+    {
+      "module": "MackeyDiagrams.LinearDotComposition",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/LinearDotComposition.lean",
+      "sourceSha256": "8a2f2ab811886e1551011499fecf62754b0df0ce30435e43025bc4e656545eac",
+      "oleanSha256": "428bab34a3ecd9aad6c8ea7fe3940a72db4fd370361a94584e59970b77a10c5e"
+    },
+    {
+      "module": "MackeyDiagrams.DotLabels",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/DotLabels.lean",
+      "sourceSha256": "582ad650cad815bc5aa04a5381bebabafad1adc6806deeea1581370e0fe10e60",
+      "oleanSha256": "de8369c759acc3df3a3665ce1c0154bdaafa9a7fc996677037b9a85a5d84d0aa"
+    },
+    {
+      "module": "MackeyDiagrams.PlanarShape",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/PlanarShape.lean",
+      "sourceSha256": "da276779707d995f477ed2a18a6cb12d20259649865f42bb583cbdac2cf147cd",
+      "oleanSha256": "fe88946b02add7bd3c9a50f2ed6233095a6b7dd2efcb6e43c6fa2c0baefcadf1"
+    },
+    {
+      "module": "MackeyDiagrams.LanguageChecks",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/LanguageChecks.lean",
+      "sourceSha256": "b5b543b5e2d6dc1e3e7f2feff82d6155e66defa697762b504d34c69d48c332b7",
+      "oleanSha256": "3e5586ec918500df70f536e72dc830e308241ab30c042e32cd7c91f79ba3634a"
+    },
+    {
+      "module": "MackeyDiagrams.MackeySummand",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/MackeySummand.lean",
+      "sourceSha256": "daadca418c06fa2a901ff571b252446e745c8d9d26dae0148282a28ed4bac788",
+      "oleanSha256": "bf69434426355b2f507f9d32c4827b2a08eaf943cfcbc57f0b6deb7f692264bd"
+    },
+    {
+      "module": "MackeyDiagrams.MackeyOrthogonality",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/MackeyOrthogonality.lean",
+      "sourceSha256": "08004608d65ba56d85f8a5ec83737ebc5ad68314dce98ac8fb6888c5680c7f8c",
+      "oleanSha256": "b71c7c2f3c1cca83605b9b9270e78b2f69695af5e6cabd36d3a7b3c9ed92ab2e"
+    },
+    {
+      "module": "MackeyDiagrams.MackeyDirectSum",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/MackeyDirectSum.lean",
+      "sourceSha256": "3f19b122455e121d1b330e1b88b9581a6c451843b19bb8a8d2dd1b4081f3153a",
+      "oleanSha256": "0a0e745084e0794085706442d596559984d35807059f8c83ee81e6f81b5de6b6"
+    },
+    {
+      "module": "MackeyDiagrams.IndexedDrawing",
+      "originalSource": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/IndexedDrawing.lean",
+      "sourceSha256": "81d91f9aceca3a90d9ac315298cd7988f57c0c22b3e6770d1ab1a5cb15afd0e6",
+      "oleanSha256": "e44dacd0d28c6a1687719b26c8a093770b5fe9e053a36e34f9423176fe69f9b2"
+    }
+  ]
+}
