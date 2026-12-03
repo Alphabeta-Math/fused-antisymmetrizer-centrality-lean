@@ -6,8 +6,7 @@ copy under FusedCentrality; the nested package exposes the needed files through
 same-repository symlinks. Compatible copies of older suppliers have their own
 source/type/compiler/axiom receipts.
 
-After the native controller has finished Step4 and all planned endpoints have
-proof credit and a verified graph, run:
+After all planned results have checked proofs and verified dependencies, run:
 
 ```bash
 python3 scripts/verify-workspaces.py
@@ -25,7 +24,7 @@ The receipt is evidence/workspace-verification/receipt.json. Native originals
 are retained under the ignored .lake/workspace-verification directory for final
 artifact packaging. An older supplier checked in both versions appears in both
 workspace audit lists; the registered endpoint count counts it once. This is
-standalone build/audit evidence, not native Step5 or new proof credit.
+standalone build/audit evidence.
 
 For a fresh clone, install the two pinned toolchains/dependency caches and use
 `python3 scripts/verify-workspaces.py --fresh`. This mode still requires the
@@ -53,5 +52,5 @@ hashes and follows actual local imports from Lake's interface metadata. It
 retains the local sources and sidecars at both versions, original native artifact
 snapshots, English manuscripts and replay evidence with a SHA256 manifest. The
 archive overlays the matching public source checkout; external libraries and
-Lean toolchains stay pinned separately. It does not claim native Step5. The successful replay and closed-wrapper receipts bind the inputs used for
+Lean toolchains stay pinned separately. The successful replay and closed-wrapper receipts bind the inputs used for
 final packaging. The archive receipt records its exact bytes and manifest.

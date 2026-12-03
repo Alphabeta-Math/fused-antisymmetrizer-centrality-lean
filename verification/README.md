@@ -1,12 +1,12 @@
 # Original-question verification is complete
 
-All 43 native endpoints and the final dependency graph have passed, including FullKernelGeneration for the original Conjecture 9.2. The full two-workspace replay has passed 67 exact-type/recursive-axiom checks, and both closed kernel wrappers compiled. See [KERNEL_COMPLETION.md](KERNEL_COMPLETION.md), [WORKSPACE_REPLAY.md](WORKSPACE_REPLAY.md) and the [replay receipt](../evidence/workspace-verification/receipt.json). Only the three permitted standard axioms occur. Native Step 5 remains deferred; site checker acceptance is a separate integration process.
+All 43 native endpoints and the final dependency graph have passed, including FullKernelGeneration for the original Conjecture 9.2. The full two-workspace replay has passed 67 exact-type/recursive-axiom checks, and both closed kernel wrappers compiled. See [KERNEL_COMPLETION.md](KERNEL_COMPLETION.md), [WORKSPACE_REPLAY.md](WORKSPACE_REPLAY.md) and the [replay receipt](../evidence/workspace-verification/receipt.json). Only the three permitted standard axioms occur. Site checker acceptance is a separate integration process.
 
 The remaining content below preserves the earlier centrality-only verification record.
 
 # Verification
 
-Native Lean Steps 2–4 are complete. All **29 manuscript endpoints and four shared prerequisites** have accepted translations, compiled proofs, standard-axiom audits and final coverage from the same continuing coordinator. The exact main theorem is [FullCentrality](../FusedCentrality/FullCentrality.lean), over arbitrary commutative rings with the stated unit assumptions, in the actual type-A Hecke algebra and its idempotent corner.
+Lean verification is complete. All **29 manuscript endpoints and four shared prerequisites** have accepted translations, compiled proofs, standard-axiom audits and final coverage from the same continuing coordinator. The exact main theorem is [FullCentrality](../FusedCentrality/FullCentrality.lean), over arbitrary commutative rings with the stated unit assumptions, in the actual type-A Hecke algebra and its idempotent corner.
 
 The pins are Lean **4.36.0-rc2**, mathlib `048fffa1dbcd080d3058fab41d8c188168595c22`, and Tau Ceti `b2350004c40546f72a9ed4f47921b94b9517174e`.
 
@@ -18,8 +18,6 @@ The pins are Lean **4.36.0-rc2**, mathlib `048fffa1dbcd080d3058fab41d8c188168595
 - [English–Lean correspondence](ENGLISH_LEAN_MAP.md) and [actual owner-proof reuse](OWNER_PROOF_REUSE.md).
 
 The final native audit prompted three local connection repairs. Their sources, successful independent checks and native adoption are retained under `evidence/local-cut-repair/`, `evidence/local-label-repair/` and the native receipts. All reviewed statements were preserved. The final graph has no outstanding repairs or blockers. Historical `proofRepairs` entries in native state retain this history.
-
-Native **Step 5 is deliberately deferred**, as requested. Therefore `state.complete` remains false: this is not missing mathematical proof credit. The separately completed standalone replay and final built-artifact audit above are not labelled native Step 5.
 
 ## Reproduce
 

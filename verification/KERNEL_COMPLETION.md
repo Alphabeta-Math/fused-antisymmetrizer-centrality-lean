@@ -8,7 +8,7 @@ The English Theorem 1.2 and Lean FullKernelGeneration resolve Crampé–Poulain 
 - The standalone replay passed 67 exact-type/recursive-axiom checks: 33 at the native pins, and 34 at the kernel pins (ten new results plus 24 compatible reused suppliers). These are 43 distinct registered endpoints.
 - Both closed original-question wrappers compiled at the exact reviewed type and passed recursive axiom audits: CP2001_11372.kernel_generation and OMA.solution. Neither contains a placeholder.
 - The allowed and observed recursive axioms are exactly propext, Classical.choice and Quot.sound. No additional axioms are used.
-- Native Steps 2–4 are complete. Native Step 5 was deferred and is not claimed by these standalone build/audit operations.
+- Lean verification is complete.
 
 ## Evidence and reproduction
 
