@@ -1,0 +1,89 @@
+{
+  "recorded_at_utc": "2026-12-03T12:45:27.356087+00:00",
+  "change": "Add the owner’s GitHub citation to each post-abstract AI usage disclaimer. Replace the Kemp bibliography’s aiXiv URL with GitHub and remove its Scope and provenance paragraph.",
+  "citation_url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+  "mathematical_statements_and_proofs_changed": false,
+  "lean_sources_changed": false,
+  "prior_disclosure_revision": "publication/ai-usage-disclaimer/revision.json",
+  "papers": [
+    {
+      "source": "english/fused-antisymmetrizer-kernel-and-centrality.tex",
+      "slug": "fused-antisymmetrizer-kernel-and-centrality",
+      "scope": "all 43 centrality and kernel-generation endpoints",
+      "before_commit": "80fb1c49de5f4b758a01ebb2adb0f638b4cfe81f",
+      "before_source_sha256": "8c1b6ace521271daaee995b7075e1b80154568ab0fff752b47b17f8ddde14ed1",
+      "before_pdf_sha256": "2b70c804ffda37eab21b6221b88b0179ee286ae272f999415d1f221e717a6cfb",
+      "mathematical_body_sha256": "cc6095c4648d125326b7f4d15b9eeb5d7126dd4bc90b84311d699b74807fb637",
+      "source_sha256": "bed7a1399a4ccd5a5130d921ab5542681aa08256d7d99f530fb00c73306d22a2",
+      "engine": "pdflatex",
+      "pdf_sha256": "f2640bd7492c5f846a0c801716831b53412677bc7c3cfdd3980bf9a669d3fd40",
+      "pdf_bytes": 459527,
+      "build_command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "fused-antisymmetrizer-kernel-and-centrality.tex"
+      ],
+      "passes": 3,
+      "build_warnings": [
+        "Underfull \\hbox (badness 6792) in paragraph at lines 924--928",
+        "Underfull \\hbox (badness 1540) in paragraph at lines 924--928"
+      ],
+      "pages": 12,
+      "pdf_text_disclaimer_verified": true,
+      "pdf_tick_verified": true,
+      "build_log": "publication/ai-usage-disclaimer/fused-antisymmetrizer-kernel-and-centrality-build.log.gz",
+      "build_log_sha256": "ef70d0cba40468104176af1cfd4b8fe7d30037b41947beb15ba6cb2a69f255c8",
+      "citation_previous_commit": "f35d71c25ab539e0fd8f43ac849756e129d28799",
+      "citation_previous_source_sha256": "39162d75f9a0f456f95b68a6a4c82ee60e93f696cc795d99e8f25b5e19ee0f52",
+      "citation_previous_pdf_sha256": "fc1cad659714496503fe8a2df56dd48b7ca6bbed994aa2d956dbbeb3372108a2",
+      "citation_key": "Xiao",
+      "citation_url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+      "citation_build_log": "publication/ai-usage-disclaimer/fused-antisymmetrizer-kernel-and-centrality-citation-build.log.gz",
+      "citation_build_log_sha256": "ccf3971d6b5597b5517b7ed2286179d789753cccd587b1834673cd7aa8404267",
+      "mathematical_statements_and_proofs_sha256": "306f6e9a12e12a16bdd388de05c549c26d2c688d05c0d47f57e0957dde181d55",
+      "disclaimer_citation_verified": true,
+      "github_bibliography_link_verified": true
+    },
+    {
+      "source": "english/earlier-centrality-only/fused-antisymmetrizer-centrality.tex",
+      "slug": "fused-antisymmetrizer-centrality",
+      "scope": "33 centrality/compression endpoints; this earlier paper does not cover kernel generation",
+      "before_commit": "80fb1c49de5f4b758a01ebb2adb0f638b4cfe81f",
+      "before_source_sha256": "f82224a1cbd2efb6ba6028dd7296562d5ac65b168137ad0dd01c147df196e56f",
+      "before_pdf_sha256": "427523be7883eba590a169e16f64ed91bd2b909675bec5e22a17b3e800a93491",
+      "mathematical_body_sha256": "e2867b6ca6e318c78c065cb013be1dfe87641099eddf59a0772141a0051564ca",
+      "source_sha256": "6ef9cccd30e831b4ea797d206f6c473e0fb6676898c28da94941a725568ed2c1",
+      "engine": "pdflatex",
+      "pdf_sha256": "66b8246034bec91a48aaaef33d980405d422808a7388afc8664376feb0ebf775",
+      "pdf_bytes": 377211,
+      "build_command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "fused-antisymmetrizer-centrality.tex"
+      ],
+      "passes": 3,
+      "build_warnings": [
+        "Underfull \\hbox (badness 6792) in paragraph at lines 580--584",
+        "Underfull \\hbox (badness 1540) in paragraph at lines 580--584"
+      ],
+      "pages": 8,
+      "pdf_text_disclaimer_verified": true,
+      "pdf_tick_verified": true,
+      "build_log": "publication/ai-usage-disclaimer/fused-antisymmetrizer-centrality-build.log.gz",
+      "build_log_sha256": "0b9fbb18f95f2cd1d28a45a798a6067776783aa7b0c384fcd5da1294e53b0dfa",
+      "prior_source_git_ref": "80fb1c4^:english/fused-antisymmetrizer-centrality.tex",
+      "citation_previous_commit": "f35d71c25ab539e0fd8f43ac849756e129d28799",
+      "citation_previous_source_sha256": "397ccf92ea52e66db4a85c86a19d6e68d30ac3b0273f737d40fbd7918e9ecbd6",
+      "citation_previous_pdf_sha256": "0ba8f5b54ed2af18d01f9a7f8bb08f06721db8eed03d93a2872e87279da56079",
+      "citation_key": "Xiao",
+      "citation_url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+      "citation_build_log": "publication/ai-usage-disclaimer/fused-antisymmetrizer-centrality-citation-build.log.gz",
+      "citation_build_log_sha256": "4b2fec7eaf04131cac2196298a10ebf9bccf0492facd6df701a3a35c5b9a3f48",
+      "mathematical_statements_and_proofs_sha256": "213f91be9d5584120d22c04b6a59379b5c27af77d765817ba725f133c5e14dbb",
+      "disclaimer_citation_verified": true,
+      "github_bibliography_link_verified": true
+    }
+  ]
+}
