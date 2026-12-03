@@ -12,8 +12,13 @@ fi
 document="${1:-fused-antisymmetrizer-kernel-and-centrality}"
 case "$document" in
   fused-antisymmetrizer-kernel-and-centrality) ;;
-  *) printf '%s\n' 'Choose the complete kernel-and-centrality manuscript.' >&2; exit 2 ;;
+  fused-antisymmetrizer-centrality) ;;
+  *) printf '%s\n' 'Choose the complete manuscript or the earlier centrality-only manuscript.' >&2; exit 2 ;;
 esac
-cd -- "$project_dir/english"
+if [[ "$document" == fused-antisymmetrizer-centrality ]]; then
+  cd -- "$project_dir/english/earlier-centrality-only"
+else
+  cd -- "$project_dir/english"
+fi
 pdflatex -interaction=nonstopmode -halt-on-error "$document.tex"
 pdflatex -interaction=nonstopmode -halt-on-error "$document.tex"

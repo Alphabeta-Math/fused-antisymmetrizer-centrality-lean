@@ -4,7 +4,7 @@ The complete twelve-page [PDF](fused-antisymmetrizer-kernel-and-centrality.pdf)
 and matching [LaTeX source](fused-antisymmetrizer-kernel-and-centrality.tex)
 prove Conjecture 9.2 (kernel generation) and Conjecture 9.3 (centrality).
 The abstract states the full problem and the role of Ian Xiao’s string diagrams
-and parabolic Mackey theory. This is the sole current English manuscript.
+and parabolic Mackey theory. This is the current complete manuscript.
 
 All 43 Lean endpoints have compiled and passed native dependency-graph
 verification. See the [completion record](../verification/KERNEL_COMPLETION.md)
@@ -23,7 +23,9 @@ The [reviewed manuscript receipt](../docs/kernel-generation/english-receipt.json
 records the full paper’s source and PDF hashes. Future builds can differ in
 creation-time metadata.
 
-The superseded centrality-only PDF and source were removed from the current
-tree. Historical review and source records still describe that earlier
-manuscript; their exact source remains available in
-[Git history](https://github.com/Alphabeta-Math/fused-antisymmetrizer-centrality-lean/tree/16af9ef448fa44a9702d115c419ee5007c56cd68/english).
+The [earlier centrality-only PDF](earlier-centrality-only/fused-antisymmetrizer-centrality.pdf)
+and [source](earlier-centrality-only/fused-antisymmetrizer-centrality.tex) are retained
+with the requested AI usage disclaimer and ticked Lean verification label.
+Build that version with `bash scripts/build-english.sh fused-antisymmetrizer-centrality`.
+It covers centrality, while the complete manuscript also covers kernel generation.
+Historical source and review records remain in Git history.
